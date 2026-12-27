@@ -1,11 +1,9 @@
 {
- "generated_at": "2026-12-27T14:18:13Z",
- "count": 681,
- "fresh": 742,
- "ok_sources": 38,
- "errors": [
-  "ReliefWeb: empty body HTTP 202"
- ],
+ "generated_at": "2026-12-27T14:37:12Z",
+ "count": 689,
+ "fresh": 762,
+ "ok_sources": 39,
+ "errors": [],
  "sources_meta": [
   {
    "id": "gh_cisa_kev",
@@ -283,9 +281,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -510,6 +508,43 @@
  ],
  "items": [
   {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Tracking the US warship spotted off Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+   "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel &#039;Woody&#039; Williams as it approached the Cuban coast.",
+   "published_at": "2026-12-27T14:02:39Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "663d7c884117",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘紧张或推升避险需求并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-25T14:02:39Z",
+   "title_zh": "美军舰现身古巴近海追踪",
+   "summary_zh": "半岛电视台追踪到美军舰“赫谢尔·伍迪·威廉姆斯”号于12月24日至25日接近古巴海岸。",
+   "ai_analysis": {
+    "impact": "关注黄金、原油及全球股指波动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪舰艇动向，评估避险资产配置。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_guardian",
    "source_name": "Guardian World",
    "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
@@ -519,16 +554,16 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-   "summary_zh": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
+   "title_zh": "澳大利亚经济阴云：2027年能否放晴",
+   "summary_zh": "文章讨论澳大利亚是否面临衰退、房价走向及2027年经济前景的不确定性。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Australia）。",
+    "impact": "关注澳元及全球股指。",
     "direction": "watch",
     "cross_domain": [
      "trade",
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪澳洲政策与房价数据。"
    },
    "id": "c432fd0ca666",
    "place": "Australia",
@@ -539,11 +574,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Australia）。",
+   "financial_impact": "政策与外贸变化或影响关税预期和跨境资本流动。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T14:00:56Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_guardian",
@@ -555,17 +590,16 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Reform UK reported to watchdog amid claims of data harvesting from petitions",
-   "summary_zh": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general election. Downing Street said it had no record of receiving any of the dozens of petitions that have been promoted ",
+   "title_zh": "英国改革党因请愿数据采集被举报",
+   "summary_zh": "英国改革党被指在大选前从在线请愿中采集数据，已向信息专员办公室举报；唐宁街称未收到相关请愿记录。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（United Kingdom）。",
+    "impact": "关注英镑及英国股指。",
     "direction": "watch",
     "cross_domain": [
      "trade",
-     "resources",
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "关注ICO调查进展及政治风险。"
    },
    "id": "ac12d22512f9",
    "place": "United Kingdom",
@@ -578,11 +612,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（United Kingdom）。",
+   "financial_impact": "政治与监管风险或影响英国资产情绪。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T14:00:54Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_scmp",
@@ -594,16 +628,15 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
-   "summary_zh": "Ten pull-ups are enough to pass one part of the physical screening test for the US Navy Seals, one of the world’s most elite military forces. At a Chinese university, the same performance would earn a male student a bare pass in his first two years and a failing grade in his third. The unlikely comparison has struck a chord on Chinese social media, where uni",
+   "title_zh": "美军海豹突击队体能测试在中国社媒走红",
+   "summary_zh": "美军海豹突击队体能测试仅需10个引体向上，与中国大学生体测标准对比引发热议。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-    "direction": "risk-up",
+    "impact": "关注舆论与消费情绪。",
+    "direction": "watch",
     "cross_domain": [
-     "trade",
-     "finance"
+     "trade"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "低优先级跟踪。"
    },
    "id": "4d3fd468157a",
    "place": null,
@@ -614,11 +647,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
+   "financial_impact": "社会话题对金融市场影响有限。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T14:00:06Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_yahoo",
@@ -630,15 +663,15 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
-   "summary_zh": "Trump's index-style brokerage stocks beat the market in 2026, while Trump Media and World Liberty crashed.",
+   "title_zh": "特朗普指数型股票跑赢，同名品牌亏损30亿美元",
+   "summary_zh": "2026年特朗普指数型券商股跑赢市场，而特朗普媒体与World Liberty大幅下跌。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "impact": "关注相关概念股波动。",
     "direction": "watch",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪特朗普相关资产表现。"
    },
    "id": "5a898436b63f",
    "place": null,
@@ -649,11 +682,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+   "financial_impact": "个股分化或传导至股指与市场情绪。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T14:00:00Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_verge",
@@ -665,16 +698,15 @@
    "category_hint": "ai",
    "score_hint": 46,
    "domain": "ai",
-   "title_zh": "[人工智能] The latest Yoto Mini is my kid’s favorite (and only) gadget",
-   "summary_zh": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#8230;]",
+   "title_zh": "新款Yoto Mini成孩子最爱设备",
+   "summary_zh": "评测介绍新款Yoto Mini儿童音乐播放器，作者近三岁儿子长期使用。",
    "ai_analysis": {
-    "impact": "人工智能进展可能重定价科技与半导体资产；关注AI 与半导体、全球主要股指（全球）。",
+    "impact": "关注儿童科技消费趋势。",
     "direction": "watch",
     "cross_domain": [
-     "ai",
-     "finance"
+     "ai"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "低优先级跟踪。"
    },
    "id": "7c3859b2ebca",
    "place": null,
@@ -685,11 +717,11 @@
     "AI 与半导体",
     "全球主要股指"
    ],
-   "financial_impact": "人工智能进展可能重定价科技与半导体资产；关注AI 与半导体、全球主要股指（全球）。",
+   "financial_impact": "消费电子需求信号，影响有限。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T14:00:00Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_yahoo",
@@ -701,15 +733,16 @@
    "category_hint": "finance",
    "score_hint": 50,
    "domain": "finance",
-   "title_zh": "[金融市场] Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.",
-   "summary_zh": "One famous hedge fund manager appears to be betting that robotaxis could make this platform more valuable, not less.",
+   "title_zh": "阿克曼最大外部持仓为优步股票",
+   "summary_zh": "对冲基金经理阿克曼押注Robotaxi将提升优步平台价值。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+    "impact": "关注优步及AI出行概念股。",
     "direction": "watch",
     "cross_domain": [
-     "finance"
+     "finance",
+     "ai"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪Robotaxi进展与持仓变化。"
    },
    "id": "75cba5cca6bb",
    "place": null,
@@ -721,11 +754,11 @@
     "全球主要股指",
     "AI 与半导体"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+   "financial_impact": "自动驾驶预期或重定价出行平台估值。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:50:02Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_investing",
@@ -737,15 +770,15 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] Israel’s central bank governor Amir Yaron announces his resignation",
-   "summary_zh": "Israel’s central bank governor Amir Yaron announces his resignation",
+   "title_zh": "以色列央行行长亚龙宣布辞职",
+   "summary_zh": "以色列央行行长Amir Yaron宣布辞职。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Israel）。",
-    "direction": "watch",
+    "impact": "关注以色列资产及谢克尔汇率。",
+    "direction": "risk-up",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪继任人选与货币政策走向。"
    },
    "id": "fdf852713943",
    "place": "Israel",
@@ -756,11 +789,50 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Israel）。",
+   "financial_impact": "央行人事变动或影响利率预期与汇率。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:42:19Z",
-   "ai_enriched": false
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "AI, Inflation and Politics Shape Wall Street's Outlook",
+   "url": "https://finance.yahoo.com/video/ai-inflation-politics-shape-wall-133842881.html?.tsrc=rss",
+   "summary": "Bloomberg's Tom Keene and Scarlet Fu join Bloomberg This Weekend to reflect on a turbulent year for financial markets and discuss the outlook for 2027, including persistent economic inequality, uncertainty over AI investment returns and investor appetite for major technology IPOs. Speaking with hosts David Gura and Christina Ruffini, Keene and Fu also examin",
+   "published_at": "2026-12-27T13:38:42Z",
+   "category_hint": "finance",
+   "score_hint": 65,
+   "domain": "finance",
+   "id": "d7526121a9b8",
+   "place": "Wall Street",
+   "region": "North America",
+   "lat": 40.7074,
+   "lng": -74.0113,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "外汇市场",
+    "利率与债市",
+    "AI 与半导体"
+   ],
+   "financial_impact": "AI回报与通胀预期或影响股指与利率。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-25T13:38:42Z",
+   "title_zh": "AI、通胀与政治塑造华尔街展望",
+   "summary_zh": "彭博评论员回顾动荡一年并展望2027年，涉及经济不平等、AI投资回报不确定性与科技IPO需求。",
+   "ai_analysis": {
+    "impact": "关注科技股与债市。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "ai"
+    ],
+    "action": "跟踪AI资本开支与IPO窗口。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_nyt",
@@ -810,15 +882,15 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] Are Growth Stocks Suddenly \"Historically\" Cheap? This Fidelity Expert Thinks So.",
-   "summary_zh": "The recent stock market sell-off might have made growth stocks a better buy for 2027.",
+   "title_zh": "成长股是否突然“历史性”便宜",
+   "summary_zh": "富达专家认为近期抛售使成长股在2027年更具吸引力。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
+    "impact": "关注成长股与股指。",
+    "direction": "risk-down",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "评估成长股配置机会。"
    },
    "id": "1a28b6ad6b87",
    "place": null,
@@ -829,11 +901,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+   "financial_impact": "估值修复或带动成长股反弹。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:35:02Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_bbc",
@@ -845,17 +917,16 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] El Niño-linked heatwave in Bolivia kills 13, president says",
-   "summary_zh": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "title_zh": "玻利维亚厄尔尼诺热浪致13人死亡",
+   "summary_zh": "总统帕斯称对死亡深感悲痛，气温达40摄氏度。",
    "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+    "impact": "关注大宗商品与避险资产。",
     "direction": "risk-up",
     "cross_domain": [
      "military",
-     "resources",
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪气候灾害对商品供给影响。"
    },
    "id": "ce042d733476",
    "place": null,
@@ -867,11 +938,11 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+   "financial_impact": "极端天气或影响农产品与能源需求。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T13:34:38Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_yahoo",
@@ -883,15 +954,15 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed.",
-   "summary_zh": "Two blockbuster drugs have buried the Humira patent cliff, and Wall Street still leaves room on the table. What would AbbVie need to deliver in 2027 to turn a steady performer into a standout, and what could derail it?",
+   "title_zh": "艾伯维2026年上涨28%，华尔街24买入1卖出",
+   "summary_zh": "两款重磅药物弥补修美乐专利悬崖，文章讨论2027年增长空间与风险。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Wall Street）。",
+    "impact": "关注艾伯维及医药板块。",
     "direction": "watch",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪新药销售与专利风险。"
    },
    "id": "400a8aae5350",
    "place": "Wall Street",
@@ -902,11 +973,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Wall Street）。",
+   "financial_impact": "医药股业绩预期或影响板块估值。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:33:50Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_investing",
@@ -918,15 +989,15 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
-   "summary_zh": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+   "title_zh": "高盛2026年十大问题：预测与实况对比",
+   "summary_zh": "回顾高盛对2026年十大问题的预测与实际结果。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（全球）。",
+    "impact": "关注黄金、外汇与股指。",
     "direction": "watch",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "复盘预测偏差以调整策略。"
    },
    "id": "1c74f74d65d9",
    "place": null,
@@ -938,11 +1009,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（全球）。",
+   "financial_impact": "预测复盘或影响市场预期校准。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:27:13Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_guardian",
@@ -954,16 +1025,16 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-   "summary_zh": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets remained stretched and worsening weather deterred consumers from making a dash later in the day. Shopper numbers were down 9.4% on Boxing Day compared with last ye",
+   "title_zh": "英国节礼日客流同比降近10%",
+   "summary_zh": "预算紧张与恶劣天气抑制消费，商业街客流下降13%。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United Kingdom）。",
-    "direction": "watch",
+    "impact": "关注英镑与英国零售板块。",
+    "direction": "risk-up",
     "cross_domain": [
      "trade",
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪英国消费数据与零售财报。"
    },
    "id": "be1ae3ed7f75",
    "place": "United Kingdom",
@@ -974,11 +1045,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United Kingdom）。",
+   "financial_impact": "消费疲软或拖累英国经济增长与零售股。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:21:26Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_investing",
@@ -990,15 +1061,16 @@
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
-   "title_zh": "[金融市场] Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "summary_zh": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "title_zh": "以色列在击杀真主党指挥官后空袭黎巴嫩东部",
+   "summary_zh": "以色列对黎巴嫩东部发动新一轮空袭，此前击杀真主党军事指挥官。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Lebanon）。",
-    "direction": "watch",
+    "impact": "关注黄金、原油与地区股指。",
+    "direction": "risk-up",
     "cross_domain": [
-     "finance"
+     "finance",
+     "military"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪冲突升级与能源价格。"
    },
    "id": "50e5d919dc1e",
    "place": "Lebanon",
@@ -1009,11 +1081,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Lebanon）。",
+   "financial_impact": "中东冲突升级或推升避险与油价。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:18:22Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",
@@ -1061,16 +1133,16 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Cold end to 2026 expected in UK with snow possible in some areas",
-   "summary_zh": "Temperatures continue to fall after one of mildest Christmas Days on record with yet ‘colder air’ from Wednesday The UK is expected to experience a cold end to 2027, with low temperatures expected widely and possible snow in some areas. Temperatures continue to fall after one of the mildest Christmas Days on record, with blustery showers and colder weather l",
+   "title_zh": "英国2026年末预计寒冷并有降雪",
+   "summary_zh": "气温持续下降，部分地区可能降雪，周三起冷空气来袭。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United Kingdom）。",
+    "impact": "关注英国能源与零售。",
     "direction": "watch",
     "cross_domain": [
      "trade",
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪天气对能源需求影响。"
    },
    "id": "334695eaefcb",
    "place": "United Kingdom",
@@ -1081,11 +1153,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United Kingdom）。",
+   "financial_impact": "寒冷天气或影响能源需求与消费活动。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:09:15Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",
@@ -1134,17 +1206,15 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong police investigate suspected cigar bar burglary in Central",
-   "summary_zh": "Police are investigating a suspected burglary at a cigar bar in Hong Kong’s Central during the Christmas holiday, with officers identifying four to five suspects so far. The force said on Sunday that an employee at a cigar bar on Duddell Street in Central alerted officers the previous day, reporting that some merchandise was missing. The value of the stolen ",
+   "title_zh": "香港警方调查中环雪茄吧疑似盗窃案",
+   "summary_zh": "圣诞假期中环一家雪茄吧疑似遭窃，警方已锁定四至五名嫌疑人。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
+    "impact": "关注香港零售安全。",
     "direction": "watch",
     "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
+     "trade"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "低优先级跟踪。"
    },
    "id": "20e1e210a803",
    "place": "Hong Kong",
@@ -1157,11 +1227,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
+   "financial_impact": "局部治安事件对市场影响有限。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T13:06:18Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",
@@ -1321,16 +1391,15 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] 2 riders saddle up to save 27-year-old horse as Hong Kong riding school folds",
-   "summary_zh": "An elderly horse has found new owners and will move to a new stable, following welfare concerns as a Hong Kong private riding school with 26 animals prepares to close. The development followed news that the International Riding Centre in Yuen Long would shut by the end of the month, prompting residents and the Hong Kong Jockey Club to intervene so two horses",
+   "title_zh": "香港骑术学校倒闭，两骑手救助27岁老马",
+   "summary_zh": "元朗国际骑术中心月底关闭，26匹马安置引发关注，两匹马获新主人。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hong Kong）。",
+    "impact": "关注香港消费服务行业。",
     "direction": "watch",
     "cross_domain": [
-     "trade",
-     "finance"
+     "trade"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "低优先级跟踪。"
    },
    "id": "6fbddc4bb2b0",
    "place": "Hong Kong",
@@ -1341,11 +1410,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hong Kong）。",
+   "financial_impact": "局部事件对金融市场影响有限。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T12:45:58Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_investing",
@@ -1357,15 +1426,15 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
-   "summary_zh": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+   "title_zh": "沙特股市收低，Tadawul全股指数跌0.66%",
+   "summary_zh": "沙特股市收盘下跌，Tadawul全股指数跌0.66%。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Saudi Arabia）。",
-    "direction": "watch",
+    "impact": "关注沙特股指与原油。",
+    "direction": "risk-up",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪油价与沙特市场资金流。"
    },
    "id": "9c64f6203224",
    "place": "Saudi Arabia",
@@ -1376,11 +1445,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Saudi Arabia）。",
+   "financial_impact": "油价与地区情绪或影响沙特股市。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T12:45:04Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_guardian",
@@ -1501,16 +1570,16 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Nepal helicopter crash kills 4",
-   "summary_zh": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard, including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes over the decades. The helicopter, operated by the private company Simrik Air, was heading to a hydrop",
+   "title_zh": "尼泊尔直升机坠毁致4人死亡",
+   "summary_zh": "尼泊尔东部一架Simrik Air直升机坠毁，机上4人全部遇难，包括飞行员。",
    "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
+    "impact": "关注尼泊尔旅游与航空业。",
+    "direction": "risk-up",
     "cross_domain": [
      "trade",
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "跟踪事故调查与旅游影响。"
    },
    "id": "caf6a34ca0dc",
    "place": null,
@@ -1522,11 +1591,11 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（全球）。",
+   "financial_impact": "航空安全事件或影响当地旅游与保险。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T12:07:11Z",
-   "ai_enriched": false
+   "ai_enriched": true
   },
   {
    "source": "gh_bbc",
@@ -1687,8 +1756,8 @@
    "category_hint": "ai",
    "score_hint": 56,
    "domain": "ai",
-   "title_zh": "[人工智能] How China’s EVs became an existential threat to the US",
-   "summary_zh": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in [&#8230;]",
+   "title_zh": "中国电动汽车如何成为美国的生存威胁",
+   "summary_zh": "很少有人像迈克尔·邓恩那样近距离见证全球汽车业的转型。作为《大众机械》传奇汽车间谍吉姆·邓恩之子，迈克尔在底特律长大，曾驾驶父亲的接应车搜寻伪装原型车。大学学习中文后，迈克尔·邓恩移居中国……",
    "ai_analysis": {
     "impact": "人工智能进展可能重定价科技与半导体资产；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（China）。",
     "direction": "watch",
@@ -1724,8 +1793,8 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
-   "summary_zh": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+   "title_zh": "我们正目睹股市出现自1871年1月以来仅第六次的情况，历史对股市下一步走向再清晰不过",
+   "summary_zh": "过去156年里，一项久经考验的指标一直持续预示华尔街的方向性走势。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Wall Street）。",
     "direction": "watch",
@@ -1759,7 +1828,7 @@
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
-   "title_zh": "[金融市场] Iran prioritises military spending as war squeezes finances",
+   "title_zh": "战争挤压财政，伊朗优先保障军费开支",
    "summary_zh": "Iran prioritises military spending as war squeezes finances",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Iran）。",
@@ -1795,7 +1864,7 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] China completes US trade barrier probes, holds back findings",
+   "title_zh": "中国完成对美贸易壁垒调查，暂不公布结果",
    "summary_zh": "China completes US trade barrier probes, holds back findings",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（China）。",
@@ -1868,8 +1937,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Cathay Pacific London-bound flight diverts to Chengdu over technical issue",
-   "summary_zh": "A Cathay Pacific flight from Hong Kong to London has been diverted to the mainland Chinese city of Chengdu, in Sichuan province, due to a technical issue. In reply to the South China Morning Post, the airline said on Sunday that flight CX257, bound for London Heathrow, had diverted as a precautionary measure and “in accordance with standard procedures”. The ",
+   "title_zh": "国泰航空飞伦敦航班因技术问题备降成都",
+   "summary_zh": "国泰航空一架从香港飞往伦敦的航班因技术问题备降中国内地四川省成都市。该航空公司周日回应《南华早报》称，飞往伦敦希思罗的CX257航班出于预防措施并“按照标准程序”备降。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hong Kong）。",
     "direction": "watch",
@@ -1904,8 +1973,8 @@
    "category_hint": "finance",
    "score_hint": 54,
    "domain": "finance",
-   "title_zh": "[金融市场] Serbs vote for president to succeed Vučić in new political era",
-   "summary_zh": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
+   "title_zh": "塞尔维亚人投票选举总统接替武契奇，开启新政治时代",
+   "summary_zh": "在致命军工厂爆炸事件后，基层学生运动候选人拉多米尔·赛契奇预计将赢得周日选举。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -1939,8 +2008,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-   "summary_zh": "Strike action and train crew shortages expected to cause significant disruption, with east coast mainline particularly affected Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast mainline between Doncaster, York, Darlington, Newcastle",
+   "title_zh": "铁路乘客被敦促避免周日前往英格兰北部和苏格兰",
+   "summary_zh": "罢工行动和列车乘务人员短缺预计将造成严重中断，东海岸干线受影响尤为严重。铁路乘客被建议避免周日前往英格兰北部及进入苏格兰的线路，因为部分线路出现严重中断。唐卡斯特、约克、达灵顿、纽卡斯尔之间的东海岸干线……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -1975,8 +2044,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Trabzonspor and Salah: Can the team and its city harness his star power?",
-   "summary_zh": "Trabzon is basking in the attention after Mohamed Salah&#039;s arrival, and the city is trying to ensure lasting gains.",
+   "title_zh": "特拉布宗体育与萨拉赫：球队和城市能否借其明星效应获益？",
+   "summary_zh": "穆罕默德·萨拉赫到来后，特拉布宗备受关注，这座城市正努力确保获得持久收益。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -2013,8 +2082,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Nurse survives DR Congo clinic attack as Ebola cases soar",
-   "summary_zh": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
+   "title_zh": "刚果（金）诊所遇袭，一名护士幸存，埃博拉病例激增",
+   "summary_zh": "刚果（金）一家诊所遇袭，一名护士险些被活活烧死，但仍幸存。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -2051,8 +2120,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-   "summary_zh": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
+   "title_zh": "印度板球明星科利抨击“令人恐惧”的粉丝并要求尊重隐私",
+   "summary_zh": "这位印度前队长表示，粉丝拦停他的车、敲打车窗并攀附车辆，而他的家人就在车内。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注网络安全与金融基础设施、全球主要股指、黄金与避险（India）。",
     "direction": "risk-up",
@@ -2090,8 +2159,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-   "summary_zh": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several recharge",
+   "title_zh": "经济困境加剧，尼日利亚总统“T-Pain”寻求连任",
+   "summary_zh": "生活成本、安全状况恶化和停电是选民对博拉·蒂努布政府的不满所在。最近一个周二上午，警长桑迪在尼日利亚河流州和巴耶尔萨州交界处拦下一辆私家车。这名警察想从安全检查站搭便车到附近市场给几部手机充电……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Nigeria）。",
     "direction": "watch",
@@ -2126,8 +2195,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-   "summary_zh": "President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.",
+   "title_zh": "以色列在击毙真主党高级指挥官后猛烈打击黎巴嫩贝卡地区",
+   "summary_zh": "总统约瑟夫·奥恩谴责袭击是“危险升级和对黎巴嫩主权的公然侵犯”。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
     "direction": "risk-up",
@@ -2164,8 +2233,8 @@
    "category_hint": "military",
    "score_hint": 70,
    "domain": "military",
-   "title_zh": "[军事与地缘] Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-   "summary_zh": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+   "title_zh": "以色列对黎巴嫩东部贝卡谷地发动一波袭击",
+   "summary_zh": "视频记录了以色列空袭击中黎巴嫩东部纳比奇特村一栋建筑的瞬间。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注网络安全与金融基础设施、全球主要股指、黄金与避险（Lebanon）。",
     "direction": "risk-up",
@@ -2194,6 +2263,42 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+   "url": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref",
+   "summary": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Please refer to the attached file. (Khartoum, 27 December 2026) An apparent escalation of conflict in the Sudan, Gedaref State, is a direct threat to the safety and wellbeing of the civilian population, in those areas. Over the pa",
+   "published_at": "2026-12-27T11:15:11Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "fa123caf0476",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-25T11:15:11Z",
+   "title_zh": "联合国驻苏丹驻地和人道主义协调员丹尼斯·布朗就加达里夫冲突升级发表声明",
+   "summary_zh": "国家：苏丹 来源：联合国人道主义事务协调厅、联合国驻苏丹驻地和人道主义协调员 请参阅附件。（喀土穆，2026年12月27日）苏丹加达里夫州冲突明显升级，直接威胁这些地区平民的安全与福祉。超过……",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
@@ -2203,8 +2308,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] ‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-   "summary_zh": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+   "title_zh": "“你以为情况不会更糟”：伊朗平民经历动荡一年",
+   "summary_zh": "2026年以抗议、战争和互联网断网为特征，伊朗各界人士担心未来一年将十分艰难。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Iran）。",
     "direction": "risk-up",
@@ -2241,7 +2346,7 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
+   "title_zh": "InvestingPro对EPC的公允价值判断在7个月内带来61%回报",
    "summary_zh": "InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
@@ -2276,8 +2381,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-   "summary_zh": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
+   "title_zh": "加沙医生阿布·萨菲亚在以色列拘留中满两年：须知事项",
+   "summary_zh": "这位53岁的医生未经指控被关押并遭受酷刑，尽管外界多次呼吁释放。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Israel）。",
     "direction": "risk-up",
@@ -2314,7 +2419,7 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] InvestingPro called KARD’s 47% fall while Wall Street said buy",
+   "title_zh": "华尔街建议买入时，InvestingPro曾预警KARD将下跌47%",
    "summary_zh": "InvestingPro called KARD’s 47% fall while Wall Street said buy",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Wall Street）。",
@@ -2349,8 +2454,8 @@
    "category_hint": "trade",
    "score_hint": 56,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Israel hits east Lebanon after strike kills Hezbollah leader",
-   "summary_zh": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+   "title_zh": "以色列在击毙真主党领导人后打击黎巴嫩东部",
+   "summary_zh": "以色列在要求居民撤离后对黎巴嫩东部贝卡谷地实施空袭。此前一天，以色列一次空袭在贝鲁特附近击毙一名真主党高级指挥官。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Lebanon）。",
     "direction": "watch",
@@ -2385,8 +2490,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Fire in Japan’s Hokkaido leaves 4 dead, others missing",
-   "summary_zh": "Four bodies were found, and a man was taken to a hospital after a fire broke out at a Hokkaido residence in Japan on Sunday, local authorities said, adding that other people remain unaccounted for. Firefighters said they received an emergency call reporting that six people were trapped in the fire, which started around 1am in the town of Iwanai, northern Jap",
+   "title_zh": "日本北海道火灾致4人死亡，另有人员失踪",
+   "summary_zh": "当地政府称，周日日本北海道一处住宅发生火灾，发现四具遗体，一名男子被送医，另有人员仍下落不明。消防员表示，他们接到紧急电话称有六人被困火中，火灾于凌晨1点左右发生在日本北部岩内町……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Japan）。",
     "direction": "watch",
@@ -2424,8 +2529,8 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-   "summary_zh": "The S&P 500 is set for a ho-hum 2026. These three stocks could leave it in the dust next year.",
+   "title_zh": "预测：这3只股票将在2027年跑赢标普500指数",
+   "summary_zh": "标普500指数2026年预计表现平平。这三只股票明年可能将其远远甩在身后。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -2459,8 +2564,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Suspected illegal petrol station found after car yard blaze damaged 5 vehicles",
-   "summary_zh": "Hong Kong firefighters have uncovered a suspected illegal petrol station storing thousands of litres of fuel after a blaze at a Tin Shui Wai car yard severely damaged five vehicles. A middle-aged man with multiple burns was also found near the scene on Sunday morning, and police were investigating whether his injuries were linked to the fire. “We have reason",
+   "title_zh": "车场火灾损毁5辆车后，发现疑似非法加油站",
+   "summary_zh": "香港消防员在天水围一处车场发生火灾、严重损毁五辆车后，发现一个储存数千升燃油的疑似非法加油站。周日早上，现场附近还发现一名多处烧伤的中年男子，警方正在调查其伤势是否与火灾有关。“我们有理由……”",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hong Kong）。",
     "direction": "watch",
@@ -2495,8 +2600,8 @@
    "category_hint": "trade",
    "score_hint": 72,
    "domain": "trade",
-   "title_zh": "[外贸与政策] AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-   "summary_zh": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet Caixin. Settlement accounts li",
+   "title_zh": "报道称AI黑客攻击瞄准中国企业支付与银行连接，造成数百万元损失",
+   "summary_zh": "据中国财经媒体财新报道，使用人工智能工具的黑客瞄准将企业直接与中国银行连接的企业支付系统，至少一家公司损失数百万元人民币，引发对企业软件与银行系统连接的新安全担忧。结算账户……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、利率与债市、AI 与半导体（全球）。",
     "direction": "risk-up",
@@ -2537,7 +2642,7 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] Bitcoin ticks up near $50,000, but sentiment remains subdued",
+   "title_zh": "比特币小幅上涨接近5万美元，但市场情绪依然低迷",
    "summary_zh": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
@@ -2572,7 +2677,7 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "title_zh": "[金融市场] Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
+   "title_zh": "Bohemiax AI发布AI辅助交易与金融市场分析框架",
    "summary_zh": "Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
@@ -2608,8 +2713,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
-   "summary_zh": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat. No 10 staff fear the prime minist",
+   "title_zh": "唐宁街10号遭遇“猫”灾？伯纳姆的宠物狗计划令员工忧心",
+   "summary_zh": "首相正就阿克塞尔入住唐宁街对“首席捕鼠官”拉里可能造成的影响进行“外交层面”的考量。安迪·伯纳姆的新年决心是把爱犬阿克塞尔带到唐宁街居住，这引发政府内部担忧，担心新来者会影响唐宁街最受欢迎的居民——猫咪拉里。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -2644,8 +2749,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-   "summary_zh": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+   "title_zh": "巴西一家养老院发生火灾，十余名住户遇难",
+   "summary_zh": "圣诞节当天，巴西南部一家养老院发生火灾，造成至少14人死亡。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Brazil）。",
     "direction": "risk-up",
@@ -2682,8 +2787,8 @@
    "category_hint": "finance",
    "score_hint": 64,
    "domain": "finance",
-   "title_zh": "[金融市场] Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-   "summary_zh": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+   "title_zh": "以色列击毙真主党指挥官，反对艾森科特政府的抗议爆发",
+   "summary_zh": "比拉勒·阿布·伊萨在贝鲁特附近的一次空袭中被击中，同时特拉维夫冲突中有120多人受伤。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Tel Aviv）。",
     "direction": "risk-up",
@@ -2708,6 +2813,43 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Afghanistan: IPC Acute Food Insecurity Analysis - September 2026 - September 2027",
+   "url": "https://reliefweb.int/report/afghanistan/afghanistan-ipc-acute-food-insecurity-analysis-september-2026-september-2027",
+   "summary": "Country: Afghanistan Source: Integrated Food Security Phase Classification Please refer to the attached file. Overview Afghanistan continues to face worsening acute food insecurity and malnutrition. The current analysis reports the highest acute malnutrition levels ever recorded for the period, and a deterioration in acute food insecurity since 2024. Economi",
+   "published_at": "2026-12-27T10:14:47Z",
+   "category_hint": "weather",
+   "score_hint": 62,
+   "domain": "weather",
+   "id": "3e7e96596639",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "利率与债市",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注利率与债市、海运运价、原油与能源（全球）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-25T10:14:47Z",
+   "title_zh": "阿富汗：IPC急性粮食不安全分析——2026年9月至2027年9月",
+   "summary_zh": "国家：阿富汗 来源：粮食安全阶段综合分类。阿富汗仍面临日益恶化的急性粮食不安全和营养不良问题。本次分析报告显示，该时期急性营养不良水平创历史新高，且急性粮食不安全状况自2024年以来进一步恶化。",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注利率与债市、海运运价、原油与能源（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Cuba approves homegrown Alzheimer’s drug",
@@ -2717,8 +2859,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Cuba approves homegrown Alzheimer’s drug",
-   "summary_zh": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+   "title_zh": "古巴批准本土研发的阿尔茨海默病药物",
+   "summary_zh": "在美国燃料封锁导致卫生系统承压之际，NeuralCIM获批上市。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Cuba）。",
     "direction": "risk-up",
@@ -2755,8 +2897,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Chinese man raises ‘music chickens’ that listen to classical tunes while roaming forest",
-   "summary_zh": "A music graduate student from eastern China has put his studies on hold to raise musical chickens in his hometown, boosting local tourism and village incomes. Li Tianhao, 28, from Zhejiang province, was pursuing a master’s degree in music engineering at the Shanghai Conservatory of Music. In September 2023, armed with a business plan, he took a leave of abse",
+   "title_zh": "中国男子养“音乐鸡”，让鸡在林中听古典音乐",
+   "summary_zh": "一名来自中国东部的音乐专业研究生暂停学业，回到家乡养殖“音乐鸡”，带动了当地旅游业和村民收入。28岁的李天浩来自浙江省，曾在上海音乐学院攻读音乐工程硕士学位。2023年9月，他带着一份商业计划书办理了休学。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Shanghai）。",
     "direction": "watch",
@@ -2791,8 +2933,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-   "summary_zh": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
+   "title_zh": "温暖天气扰乱秘鲁土豆收成，餐馆被迫限量供应",
+   "summary_zh": "圣诞节前，温暖天气扰乱了秘鲁的土豆收成，迫使利马的炸鸡餐馆调整或限量供应薯条。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -2829,8 +2971,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] How Ukraine Is Fighting Russia Around the World",
-   "summary_zh": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+   "title_zh": "乌克兰如何在世界各地对抗俄罗斯",
+   "summary_zh": "乌克兰派出特种部队、无人机团队和技术力量，从非洲到中东开辟了多条对抗俄罗斯的战线。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Ukraine）。",
     "direction": "risk-up",
@@ -2867,8 +3009,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
-   "summary_zh": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedy When Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day one and was reprinted twice. With future print runs upped to 40,000, an eager public paid a shilling a copy. Reviews of th",
+   "title_zh": "新展览解读狄更斯《荒凉山庄》，纪念出版175周年",
+   "summary_zh": "这场展览展示狄更斯最伟大的小说之一，探讨这部作品如何在个人悲剧的背景下写成。狄更斯出版《荒凉山庄》首期月刊时，2.5万册当天售罄并两次重印。此后印量提高到4万册，热情的读者每册支付一先令。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -2903,8 +3045,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] India’s airlines keep failing, even as millions take to the skies",
-   "summary_zh": "For Priyasha Bhardwaj, a Mumbai-based actress, the soaring cost of flying home for Christmas has put a visit to see family in New Delhi out of reach, after one-way fares nearly doubled in a month to 15,000 rupees (US$160). “Diwali or Christmas, you want to be with your family, but now I don’t think I can this year,” said Bhardwaj, who is cutting back on trav",
+   "title_zh": "印度航空公司接连倒闭，尽管数百万人乘机出行",
+   "summary_zh": "对孟买女演员普里亚莎·巴德瓦杰来说，圣诞节回家探亲的机票价格飙升，使新德里之行变得难以承受——单程票价一个月内几乎翻倍，达到1.5万卢比（160美元）。“无论是排灯节还是圣诞节，你都希望和家人在一起，但今年我觉得去不了了，”巴德瓦杰说，她正在削减旅行开支。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（New Delhi）。",
     "direction": "watch",
@@ -2939,8 +3081,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] China’s students flock to gardening, baking classes to escape academic burnout",
-   "summary_zh": "Hu Lewen, a second-year student majoring in world history at Nankai University in northern China’s Tianjin municipality, spent a recent class with shears in hand, trimming branches and leaves instead of jotting down notes on ancient empires and treaties. She was enrolled in Campus Labour Education and Life Skills Improvement, a new general elective that teac",
+   "title_zh": "中国学生涌向园艺和烘焙课程，以摆脱学业倦怠",
+   "summary_zh": "中国北方天津南开大学世界史专业大二学生胡乐文最近一堂课上手持剪刀修剪枝叶，而不是记录古代帝国和条约的笔记。她选修了“校园劳动教育与生活技能提升”这门新的通识选修课。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
     "direction": "watch",
@@ -2975,8 +3117,8 @@
    "category_hint": "trade",
    "score_hint": 59,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Chasing a white Christmas: Hong Kong travellers press ahead amid Hokkaido snow",
-   "summary_zh": "Hong Kong tour groups and travellers are pressing ahead with white Christmas holidays in Hokkaido even as severe blizzards and heavy snow wreak havoc on the Japanese tourist hotspot. More than 200 flights across Japan have been cancelled since Saturday amid a ‘once-in-a-decade’ snowstorm, including 156 at Hokkaido’s New Chitose Airport, the main gateway to S",
+   "title_zh": "追逐白色圣诞：北海道暴雪中香港旅客仍按计划出行",
+   "summary_zh": "尽管严重暴风雪和大雪肆虐日本旅游热点，香港旅行团和旅客仍按计划前往北海道度过白色圣诞。自周六以来，日本各地已有200多个航班取消，其中北海道新千岁机场取消156个航班。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
     "direction": "risk-up",
@@ -3014,8 +3156,8 @@
    "category_hint": "trade",
    "score_hint": 46,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Serbia votes for president in shadow of factory blasts",
-   "summary_zh": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+   "title_zh": "塞尔维亚在工厂爆炸阴影下举行总统选举",
+   "summary_zh": "学生抗议运动中的重要人物拉多米尔·萨伊契奇被普遍视为总统职位的有力竞争者。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -3050,8 +3192,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-   "summary_zh": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benj",
+   "title_zh": "以色列部长将在最新一夜暴力抗议后与总理举行紧急会议",
+   "summary_zh": "周六晚，在前领导人本雅明·内塔尼亚胡发表讲话后，特拉维夫的人群燃放烟花并向骑警投掷金属路障。以色列国家安全部长亚伊尔·戈兰将于周日与该国新总理加迪·艾森科特举行紧急会议，此前特拉维夫发生了内塔尼亚胡支持者的暴力抗议。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Tel Aviv）。",
     "direction": "watch",
@@ -3089,8 +3231,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-   "summary_zh": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+   "title_zh": "也门政府军对多省胡塞武装目标发动空袭",
+   "summary_zh": "沙特联军支持的也门部队声称对胡塞武装目标发动了一系列袭击。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Yemen）。",
     "direction": "risk-up",
@@ -3127,8 +3269,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Beirut flights to resume after street protests stopped air travel",
-   "summary_zh": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "title_zh": "街头抗议导致航空中断后，贝鲁特航班将恢复",
+   "summary_zh": "在真主党与政府多年来最严重的对峙中，旅客被迫拖着行李步行。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
     "direction": "risk-up",
@@ -3165,8 +3307,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-   "summary_zh": "The killing of Hajj Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+   "title_zh": "以色列击毙真主党指挥官，黎巴嫩抗议暂停：目前已知情况",
+   "summary_zh": "哈吉·阿布·伊萨被击毙之际，该组织正广泛抗议黎巴嫩政府。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
     "direction": "risk-up",
@@ -3203,8 +3345,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "summary_zh": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "title_zh": "支持内塔尼亚胡的抗议者与以色列警察冲突，数十人受伤",
+   "summary_zh": "数百名示威者冲破路障进入特拉维夫主干道，防暴警察使用震爆弹。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Tel Aviv）。",
     "direction": "risk-up",
@@ -3241,8 +3383,8 @@
    "category_hint": "military",
    "score_hint": 55,
    "domain": "military",
-   "title_zh": "[军事与地缘] Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-   "summary_zh": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+   "title_zh": "图集：尽管努力恢复道路通行，贝鲁特机场仍一片混乱",
+   "summary_zh": "道路封闭后，贝鲁特机场附近一片混乱，旅客在尘土飞扬的路边艰难前行，志愿者提供帮助。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Beirut）。",
     "direction": "risk-up",
@@ -3280,8 +3422,8 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "title_zh": "[外贸与政策] As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
-   "summary_zh": "Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northern Ireland will be taxed at rates ranging from 24 per cent t",
+   "title_zh": "英国新房产税推出，香港和内地投资者面临回报风险",
+   "summary_zh": "包括来自香港和中国内地的买家在内的英国住宅地产海外投资者，将在2027年和2028年面临一波税收和监管改革。分析人士警告，这可能进一步侵蚀回报，尤其是在英格兰。自2027年4月6日起，英格兰、威尔士和北爱尔兰的租金利润将按24%起的税率征税。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、利率与债市、外汇市场（Hong Kong）。",
     "direction": "risk-up",
@@ -3318,8 +3460,8 @@
    "category_hint": "trade",
    "score_hint": 62,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-   "summary_zh": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the US company’s decision to restrict AI research using Claude. On Tuesday, Ant Group’s AI research team, InclusionAI, applied",
+   "title_zh": "部分中国开发者采用“禁止Claude”许可，阻止Anthropic使用其AI模型",
+   "summary_zh": "包括蚂蚁集团一个AI研究团队在内的一些中国科技开发者已采取行动，限制Anthropic访问和使用其软件、AI模型和在线内容。此前，这家美国公司决定限制使用Claude进行AI研究，引发全球反弹。周二，蚂蚁集团AI研究团队InclusionAI提交了相关申请。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、AI 与半导体、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -3356,8 +3498,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
-   "summary_zh": "A court in Russia’s Far East has fined a Chinese tourist for “inciting hatred” in a WeChat video about the historical territorial status of port city Vladivostok. According to the court ruling, the tourist posted a video to the messaging and social media app that sought to portray Russians in the Far East as “invaders” on “ancestrally Chinese territories”. T",
+   "title_zh": "俄罗斯法院因符拉迪沃斯托克视频“煽动仇恨”罚款中国游客",
+   "summary_zh": "俄罗斯远东一家法院对一名中国游客处以罚款，原因是其在微信视频中涉及港口城市符拉迪沃斯托克的历史领土地位，构成“煽动仇恨”。根据法院裁决，该游客在微信上发布视频，试图将远东的俄罗斯人描绘成“祖先属于中国的领土”上的“入侵者”。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Russia）。",
     "direction": "watch",
@@ -3395,8 +3537,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-   "summary_zh": "Italian goalkeeper&#039;s mistake against Newcastle is his sixth error to lead directly to a goal this season.",
+   "title_zh": "曼城主帅马雷斯卡承认失误频频的门将多纳鲁马可能需要“休息”",
+   "summary_zh": "这位意大利门将对阵纽卡斯尔时的失误，是他本赛季第六次直接导致丢球的失误。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -3433,8 +3575,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Las Vegas continues sporting transformation with NBA expansion franchise",
-   "summary_zh": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+   "title_zh": "拉斯维加斯迎来NBA扩军球队，体育转型持续推进",
+   "summary_zh": "NBA将落户拉斯维加斯，这是联盟20多年来首次扩军，该市也将集齐美国主要职业体育联盟球队。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注原油与能源、海运运价、黄金与避险（全球）。",
     "direction": "risk-up",
@@ -3472,8 +3614,8 @@
    "category_hint": "trade",
    "score_hint": 46,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-   "summary_zh": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+   "title_zh": "以色列：支持内塔尼亚胡的抗议者在特拉维夫与警察冲突",
+   "summary_zh": "针对以色列新政府的又一场抗议演变为暴力事件，多名警察在冲突中受伤。前总理本雅明·内塔尼亚胡呼吁非暴力，但同时号召举行更多集会。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Tel Aviv）。",
     "direction": "watch",
@@ -3499,6 +3641,42 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
+   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
+   "summary": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+   "published_at": "2026-12-27T08:39:59Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "d3d025387dbc",
+   "place": "Yemen",
+   "region": "Middle East",
+   "lat": 15.5527,
+   "lng": 48.5164,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Yemen）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-25T08:39:59Z",
+   "title_zh": "也门SLSC情况更新——2026年12月27日——DTM流离失所数据",
+   "summary_zh": "国家：也门。来源：CCCM集群、庇护所集群、庇护所、土地与场地协调集群、联合国难民署。请参阅附件。",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Yemen）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
@@ -3508,8 +3686,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Crowd crushes at Christmas charity events kill dozens in Nigeria",
-   "summary_zh": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+   "title_zh": "尼日利亚圣诞慈善活动发生人群踩踏，致数十人死亡",
+   "summary_zh": "尼日利亚圣诞慈善活动发生人群踩踏，两天内至少39人死亡。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Nigeria）。",
     "direction": "risk-up",
@@ -3537,6 +3715,42 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
+   "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
+   "summary": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+   "published_at": "2026-12-27T08:36:07Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "6ad4e1126207",
+   "place": "Yemen",
+   "region": "Middle East",
+   "lat": 15.5527,
+   "lng": 48.5164,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Yemen）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-25T08:36:07Z",
+   "title_zh": "也门SLSC情况更新——2026年12月27日——RRM流离失所数据",
+   "summary_zh": "国家：也门。来源：CCCM集群、庇护所集群、庇护所、土地与场地协调集群、联合国难民署。请参阅附件。",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Yemen）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -3546,8 +3760,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary_zh": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "title_zh": "美国大使称古巴政权“不稳”，军事活动引发关注",
+   "summary_zh": "美国驻联合国大使迈克·沃尔兹发表上述言论之际，外界日益猜测美国正考虑对其加勒比邻国采取军事行动。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Cuba）。",
     "direction": "risk-up",
@@ -3584,8 +3798,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] How Europe’s 2027 elections could reshape its ties with Moscow and Beijing",
-   "summary_zh": "When leaders of the Group of 20 lined up for their group photos at the G20 summit in Miami, Chinese President Xi Jinping stood next to host US President Donald Trump. German Chancellor Friedrich Merz and Japanese Prime Minister Sanae Takaichi, leaders of two of America’s closest allies, had to stand farther back. After the summit, Trump and Xi dined together",
+   "title_zh": "欧洲2027年选举或重塑其与莫斯科和北京的关系",
+   "summary_zh": "在迈阿密举行的二十国集团峰会上，各国领导人合影时，中国国家主席习近平站在东道主美国总统特朗普身旁。德国总理弗里德里希·默茨和日本首相高市早苗这两位美国最亲密盟友的领导人则不得不站在更靠后的位置。峰会后，特朗普与习近平共进晚餐。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Beijing）。",
     "direction": "watch",
@@ -3620,8 +3834,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Chinese car ban is US protectionism disguised as national security",
-   "summary_zh": "The US Senate unanimously passed the Connected Vehicle Security Act on December 16, mirroring the December 9 vote in the House of Representatives. The bill, designed to last at least 15 years, would bar connected vehicles and core components linked to China, Russia, Iran and North Korea from the US market. There are, however, almost no Chinese cars to ban. N",
+   "title_zh": "中国汽车禁令是以国家安全为名的美国保护主义",
+   "summary_zh": "美国参议院于12月16日一致通过《联网汽车安全法案》，与12月9日众议院的投票相呼应。该法案拟实施至少15年，将禁止与中国、俄罗斯、伊朗和朝鲜有关联的联网汽车及核心零部件进入美国市场。然而，几乎没有中国汽车可供禁止。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Pyongyang）。",
     "direction": "watch",
@@ -3656,8 +3870,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-   "summary_zh": "UN migration agency says 5,000 people flee the town in a single day.",
+   "title_zh": "苏丹加勒巴特数千人逃离，政府军与快速支援部队在埃塞俄比亚边境附近交战",
+   "summary_zh": "联合国移民机构称，一天内有5000人逃离该镇。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -3694,8 +3908,8 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong rolls out nearly 20 of 30 first-batch AI projects to boost public services",
-   "summary_zh": "Hong Kong has rolled out nearly 20 of 30 planned artificial intelligence projects across 13 departments to enhance public services, spanning weather forecasts, environmental monitoring, handling complaints and real-time street flooding detection. The AI Efficacy Enhancement Team, established in October 2025, has also integrated AI applications into day-to-da",
+   "title_zh": "香港推出首批30个人工智能项目中的近20个，以提升公共服务",
+   "summary_zh": "香港已在13个部门推出30个计划中人工智能项目中的近20个，以提升公共服务，涵盖天气预报、环境监测、投诉处理和实时街道积水检测。2025年10月成立的人工智能效能提升团队也已将人工智能应用融入日常工作。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、AI 与半导体、全球主要股指（Hong Kong）。",
     "direction": "risk-up",
@@ -3732,7 +3946,7 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "title_zh": "[金融市场] UBS names top small- and mid-cap biotech picks for 2027",
+   "title_zh": "瑞银公布2027年中小盘生物科技首选股",
    "summary_zh": "UBS names top small- and mid-cap biotech picks for 2027",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
@@ -3781,8 +3995,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T08:03:35Z",
-   "title_zh": "[军事与地缘] As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-   "summary_zh": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+   "title_zh": "特朗普施压古巴更换领导人之际，一位卡斯特罗家族继承人走上前台",
+   "summary_zh": "在特朗普政府向古巴施压之际，古巴副总理发挥核心作用，并被推举为潜在的未来领导人。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Cuba）。",
     "direction": "risk-up",
@@ -3805,8 +4019,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "summary_zh": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in the mid-1950s and putting it on track to overtake the number of CDs sold for the first time since t",
+   "title_zh": "黑胶复兴：英国唱片销量今年有望增长高达10%",
+   "summary_zh": "经过近二十年的增长，黑胶唱片明年可能超过CD，成为销量最大的实体音乐格式。今年将标志着黑胶唱片销量连续近二十年年度增长，这一连续增长纪录自20世纪50年代中期官方排行榜推出以来未曾出现，并有望自那时以来首次超过CD销量。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United Kingdom）。",
     "direction": "watch",
@@ -3841,8 +4055,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-   "summary_zh": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
+   "title_zh": "塞尔维亚爆炸事件向俄罗斯昔日朋友发出信号：无人安全",
+   "summary_zh": "与亚美尼亚和摩尔多瓦一样，塞尔维亚正面临关于其长期伙伴所构成威胁的令人不安的问题。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Russia）。",
     "direction": "risk-up",
@@ -3879,8 +4093,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] China’s new Kenyan book hub opens new chapter in soft power drive in Africa",
-   "summary_zh": "Books explaining how China is governed, its efforts to tackle poverty and how officials are selected are among the offerings at a new China Hub at the Kenya National Library Service’s headquarters in Nairobi. The hub holds about 6,000 books and also features a photographic exhibition about China’s World Heritage sites, virtual tours of these sites and other ",
+   "title_zh": "中国在肯尼亚的新图书中心为非洲软实力攻势开启新篇章",
+   "summary_zh": "内罗毕肯尼亚国家图书馆服务总部新设的中国中心提供介绍中国治理方式、扶贫努力和官员选拔的书籍。该中心藏书约6000册，还设有关于中国世界遗产的摄影展、这些遗产的虚拟导览等。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（China）。",
     "direction": "risk-up",
@@ -3916,8 +4130,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Police use stun grenades and water cannon on Tel Aviv protesters",
-   "summary_zh": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+   "title_zh": "警方在特拉维夫抗议者中使用震爆弹和水炮",
+   "summary_zh": "以色列前总理本雅明·内塔尼亚胡表示，集会将持续到加迪·艾森科特的新政府被推翻为止。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Tel Aviv）。",
     "direction": "risk-up",
@@ -3954,8 +4168,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong flu season yet to peak and could last until Chinese New Year, expert warns",
-   "summary_zh": "Hong Kong’s current influenza season has yet to peak and will spill into Chinese New Year, an infectious disease expert has warned, urging children and high-risk adults to get vaccinated after five child flu deaths. David Hui Shu-cheong, a professor of respiratory medicine at the Chinese University of Hong Kong, said on Sunday that the summer influenza seaso",
+   "title_zh": "专家警告：香港流感季尚未见顶，可能持续至农历新年",
+   "summary_zh": "香港传染病专家警告，当前流感季尚未见顶，并将延续至农历新年，在五名儿童死于流感后，敦促儿童和高风险成年人接种疫苗。香港中文大学呼吸医学教授许树昌周日表示，夏季流感季……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Hong Kong）。",
     "direction": "risk-up",
@@ -3991,8 +4205,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "summary_zh": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "title_zh": "喀麦隆体育场Tiakola演唱会前发生踩踏，九人死亡",
+   "summary_zh": "人们开始在场地入口处推挤，导致一些人跌倒并被踩踏。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -4029,8 +4243,8 @@
    "category_hint": "military",
    "score_hint": 55,
    "domain": "military",
-   "title_zh": "[军事与地缘] Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "summary_zh": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+   "title_zh": "反对以色列新政府的大型亲内塔尼亚胡集会爆发冲突",
+   "summary_zh": "大批右翼抗议者与警方发生冲突，一些人高喊反阿拉伯口号。前总理本雅明·内塔尼亚胡呼吁支持者抵制其对手的政府。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Israel）。",
     "direction": "risk-up",
@@ -4068,8 +4282,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-   "summary_zh": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+   "title_zh": "尽管被判死刑，谢赫·哈西娜为何仍想返回孟加拉国",
+   "summary_zh": "在其政府被推翻两年多后，这位前总理计划从印度返回，而达卡警告将立即逮捕她。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（India）。",
     "direction": "risk-up",
@@ -4106,8 +4320,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-   "summary_zh": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a de",
+   "title_zh": "检察官警告：孟加拉国被罢免总理谢赫·哈西娜若周一返回将面临“立即”逮捕",
+   "summary_zh": "哈西娜的政党人民联盟表示，哈西娜将于周一尝试进入孟加拉国。她自2024年逃离大规模起义以来一直流亡印度。孟加拉国首席检察官周日警告，被罢免的总理谢赫·哈西娜若从印度流亡地返回，将面临立即逮捕，而次日正是她宣称的归国之日。哈西娜面临……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（India）。",
     "direction": "risk-up",
@@ -4143,8 +4357,8 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "title_zh": "[军事与地缘] Trump has not lost his power to shape US politics",
-   "summary_zh": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+   "title_zh": "特朗普尚未失去塑造美国政治的力量",
+   "summary_zh": "即使作为跛脚鸭总统，他仍有能力决定共和党的未来。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
     "direction": "risk-up",
@@ -4182,8 +4396,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-   "summary_zh": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner r",
+   "title_zh": "在动物关笼引发强烈抗议后，欧盟将逐步淘汰母猪分娩栏",
+   "summary_zh": "明年将提交“向圈养系统过渡”的立法草案，以及禁止母鸡笼养和扑杀雄性雏鸡的提案。在公众对动物关笼的强烈抗议下，根据即将出台的欧盟法律，将母猪关在严重损害其健康和福利的栏中的做法将被逐步淘汰。欧盟委员……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指、利率与债市（全球）。",
     "direction": "watch",
@@ -4219,8 +4433,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-   "summary_zh": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and self",
+   "title_zh": "英国空管负责人：“99.9%的时间里不会出错”",
+   "summary_zh": "马丁·罗尔夫在民航局新年审查9月航班混乱事件前排除辞职可能。英国主要空中交通管制服务的负责人在独立审查其最新系统故障的报告下月提交部长之前，排除了辞职可能。英国国家空中交通服务公司首席执行官马丁·罗尔夫……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United Kingdom）。",
     "direction": "watch",
@@ -4268,8 +4482,8 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T07:00:44Z",
-   "title_zh": "[外贸与政策] The ‘problem-solving court’ that looks for ways to keep women out of prison",
-   "summary_zh": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending A heavily pregnant woman was being told off by a judge. She was in court for stealing hundreds of pounds’ worth of wine from a shop in Bristol, the sort of offence she had committed on a string of previous occasions – and been jailed for. But the district ju",
+   "title_zh": "寻找让女性免于入狱途径的“问题解决法庭”",
+   "summary_zh": "布里斯托尔法庭旨在寻找更宽容、更有效的判决，并帮助防止人们再次犯罪。一名怀孕严重的女子正被法官训斥。她因从布里斯托尔一家商店偷窃价值数百英镑的葡萄酒而出庭，这类罪行她此前已多次犯下并被判入狱。但地区法官……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -4291,8 +4505,8 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "title_zh": "[军事与地缘] One killed as two trains collide in northern Egypt",
-   "summary_zh": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
+   "title_zh": "埃及北部两列火车相撞，一人死亡",
+   "summary_zh": "周六，埃及达卡利亚省两列火车相撞，至少一人死亡，另一人受伤。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注利率与债市、黄金与避险、原油与能源（全球）。",
     "direction": "risk-up",
@@ -4344,8 +4558,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T06:58:06Z",
-   "title_zh": "[军事与地缘] Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-   "summary_zh": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza&#039;s healthcare.",
+   "title_zh": "胡萨姆·阿布·萨菲亚医生是以色列医疗暴行的活生生的受虐象征",
+   "summary_zh": "在阿布·萨菲亚医生于拘留中遭受虐待之际，以色列继续摧毁加沙的医疗体系。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Israel）。",
     "direction": "risk-up",
@@ -4368,8 +4582,8 @@
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
-   "title_zh": "[金融市场] China securities group urges coordinated support to stabilize stock market: report",
-   "summary_zh": "China securities group urges coordinated support to stabilize stock market: report",
+   "title_zh": "中国证券业团体呼吁协同支持以稳定股市：报道",
+   "summary_zh": "据报道，中国证券业团体呼吁各方协同发力，支持稳定股票市场。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（China）。",
     "direction": "watch",
@@ -4406,8 +4620,8 @@
    "category_hint": "trade",
    "score_hint": 54,
    "domain": "trade",
-   "title_zh": "[外贸与政策] First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-   "summary_zh": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week.",
+   "title_zh": "本季首个气旋逼近昆士兰，维多利亚州和南澳州面临灾难性山火风险",
+   "summary_zh": "澳大利亚东南部的狂风暴雨天气有所缓解，但南澳州东部和维多利亚州西部山火风险上升。昆士兰民众正为今季首个气旋做准备，而全国另一端的家庭则需应对下周预报的灾难性火险。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Australia）。",
     "direction": "watch",
@@ -4442,8 +4656,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] China recovers final volume of 2,300-year-old classical text from the US",
-   "summary_zh": "An 80-year effort to bring home one of China’s oldest surviving written treasures has reached completion, with the final and most intact section of the 2,300-year-old Zidanku Silk Manuscripts returning from the United States. China’s National Cultural Heritage Administration announced on Saturday that the collection’s first volume, known as Sishi Ling, is no",
+   "title_zh": "中国从美国追回2300年前古籍的最后部分",
+   "summary_zh": "历时80年追索中国最古老现存文献之一的工作宣告完成，2300年前的子弹库帛书最后且最完整的一卷从美国回归。中国国家文物局周六宣布，该批文献的第一卷《四时令》已回归。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United States）。",
     "direction": "watch",
@@ -4478,8 +4692,8 @@
    "category_hint": "trade",
    "score_hint": 57,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Don’t rely too much on AI, says entrepreneur who rebuilt late activist Webb’s database",
-   "summary_zh": "A tech entrepreneur has rebuilt a free database created over nearly three decades by the late Hong Kong corporate governance activist David Webb, saying his biggest takeaway was that humans should not rely too much on artificial intelligence (AI) but on their own wisdom in making decisions. Keith Li King-wah, co-founder and principal trainer of Allytic AI, s",
+   "title_zh": "重建已故维权人士韦伯数据库的企业家：不要过度依赖人工智能",
+   "summary_zh": "一位科技企业家重建了已故香港公司治理维权人士大卫·韦伯近三十年建立的免费数据库。他表示，最大的体会是人们在决策时不应过度依赖人工智能，而应依靠自身智慧。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、AI 与半导体、全球主要股指（Hong Kong）。",
     "direction": "watch",
@@ -4531,8 +4745,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T06:03:04Z",
-   "title_zh": "[军事与地缘] Panic inside New Jersey shopping mall amid reports of active shooter",
-   "summary_zh": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+   "title_zh": "新泽西购物中心传出枪手消息引发恐慌",
+   "summary_zh": "节礼日购物者在美国新泽西州美国梦购物中心内一名枪手开火后纷纷躲避。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（United States）。",
     "direction": "risk-up",
@@ -4555,8 +4769,8 @@
    "category_hint": "finance",
    "score_hint": 61,
    "domain": "finance",
-   "title_zh": "[金融市场] Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
-   "summary_zh": "Investors who wait for the economy to improve before buying stocks could miss out on some substantial gains.",
+   "title_zh": "巴菲特写道：“若等到知更鸟报春，春天已过。”历史显示股市通常在衰退中何时见底",
+   "summary_zh": "等待经济好转后再买入股票的投资者，可能错过可观的涨幅。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -4591,8 +4805,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Deadlock, denial and disowning war: how international law was undermined in 2026",
-   "summary_zh": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco R",
+   "title_zh": "僵局、否认与推卸战争责任：2026年国际法如何遭到削弱",
+   "summary_zh": "全球武装冲突增多，新一轮核军备竞赛启动，美国加入以色列对伊朗的战争。这一年，本应维护国际法的人却选择抛弃这套执行不力的价值观与自我约束准则，随之而来的混乱令人目睹。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Israel）。",
     "direction": "risk-up",
@@ -4628,8 +4842,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hangzhou Wahaha heiress Kelly Zong Fuli resurfaces after inheritance feud",
-   "summary_zh": "Following an inheritance dispute that shocked the public, Hangzhou Wahaha Group heiress Kelly Zong Fuli faces an uphill battle to restore confidence in the family behind the Chinese beverage giant. Wahaha reportedly suspended one of its major production bases in Hangzhou, in east China’s Zhejiang province, in November, while some employees at the site saw th",
+   "title_zh": "杭州娃哈哈继承人宗馥莉在继承纠纷后重新露面",
+   "summary_zh": "在一场令公众震惊的继承纠纷后，杭州娃哈哈集团继承人宗馥莉面临恢复这家中国饮料巨头家族信心的艰巨挑战。据报道，娃哈哈11月暂停了位于浙江杭州的一处主要生产基地，部分员工也受到影响。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（China）。",
     "direction": "watch",
@@ -4670,8 +4884,8 @@
    "place": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
    "lat": 8.351,
    "lng": 31.169,
-   "title_zh": "[极端天气与灾害] Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
-   "summary_zh": "Orange Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda from: 21 May 2026 to: 25 Dec 2026 .",
+   "title_zh": "刚果民主共和国、喀麦隆、埃塞俄比亚、肯尼亚、尼日利亚、卢旺达、苏丹、南苏丹、乍得、坦桑尼亚、乌干达干旱",
+   "summary_zh": "橙色干旱预警：刚果民主共和国、喀麦隆、埃塞俄比亚、肯尼亚、尼日利亚、卢旺达、苏丹、南苏丹、乍得、坦桑尼亚、乌干达，时间为2026年5月21日至2026年12月25日。",
    "ai_analysis": {
     "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda）。",
     "direction": "risk-up",
@@ -4706,8 +4920,8 @@
    "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
    "lat": 13.746,
    "lng": 107.999,
-   "title_zh": "[极端天气与灾害] Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-   "summary_zh": "Orange Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam from: 21 Mar 2026 to: 25 Dec 2026 .",
+   "title_zh": "文莱、印度尼西亚、柬埔寨、老挝、马来西亚、巴布亚新几内亚、菲律宾、越南干旱",
+   "summary_zh": "橙色干旱预警：文莱、印度尼西亚、柬埔寨、老挝、马来西亚、巴布亚新几内亚、菲律宾、越南，时间为2026年3月21日至2026年12月25日。",
    "ai_analysis": {
     "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam）。",
     "direction": "risk-up",
@@ -4742,8 +4956,8 @@
    "place": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
    "lat": 14.402,
    "lng": -88.561,
-   "title_zh": "[极端天气与灾害] Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
-   "summary_zh": "Orange Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador from: 21 May 2026 to: 25 Dec 2026 .",
+   "title_zh": "伯利兹、哥斯达黎加、多米尼加共和国、危地马拉、洪都拉斯、墨西哥、尼加拉瓜、巴拿马、萨尔瓦多干旱",
+   "summary_zh": "橙色干旱预警：伯利兹、哥斯达黎加、多米尼加共和国、危地马拉、洪都拉斯、墨西哥、尼加拉瓜、巴拿马、萨尔瓦多，时间为2026年5月21日至2026年12月25日。",
    "ai_analysis": {
     "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador）。",
     "direction": "risk-up",
@@ -4778,8 +4992,8 @@
    "place": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
    "lat": 9.161,
    "lng": -79.547,
-   "title_zh": "[极端天气与灾害] Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad and Tobago, Venezuela",
-   "summary_zh": "Orange Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad and Tobago, Venezuela from: 21 Apr 2026 to: 25 Dec 2026 .",
+   "title_zh": "阿鲁巴、玻利维亚、巴西、哥伦比亚、厄瓜多尔、圭亚那、巴拿马、秘鲁、苏里南、特立尼达和多巴哥、委内瑞拉干旱",
+   "summary_zh": "橙色干旱预警：阿鲁巴、玻利维亚、巴西、哥伦比亚、厄瓜多尔、圭亚那、巴拿马、秘鲁、苏里南、特立尼达和多巴哥、委内瑞拉，时间为2026年4月21日至2026年12月25日。",
    "ai_analysis": {
     "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela）。",
     "direction": "risk-up",
@@ -4811,8 +5025,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hezbollah says top commander killed in Israeli strike near Beirut",
-   "summary_zh": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the clo",
+   "title_zh": "真主党称高级指挥官在以色列空袭贝鲁特附近时身亡",
+   "summary_zh": "以色列军方在贝鲁特以南击毙真主党军事指挥官阿布·伊萨，这是以色列新领导层上任后首次针对真主党高级人物的此类打击。真主党称，周六在黎巴嫩山地区的空袭是近期最接近的一次。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Lebanon）。",
     "direction": "risk-up",
@@ -4862,8 +5076,8 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T05:36:19Z",
-   "title_zh": "[金融市场] AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-   "summary_zh": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "title_zh": "据财新报道，人工智能驱动的黑客攻击波及50多家中国支付机构",
+   "summary_zh": "据财新报道，人工智能驱动的黑客攻击波及50多家中国支付机构。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
     "direction": "watch",
@@ -4898,8 +5112,8 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T05:28:25Z",
-   "title_zh": "[金融市场] Israel kills Hezbollah military commander near Beirut",
-   "summary_zh": "Israel kills Hezbollah military commander near Beirut",
+   "title_zh": "以色列在贝鲁特附近击毙真主党军事指挥官",
+   "summary_zh": "以色列在贝鲁特附近击毙真主党军事指挥官。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Lebanon）。",
     "direction": "watch",
@@ -4920,8 +5134,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-   "summary_zh": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia ",
+   "title_zh": "游泳一次最高88澳元：维多利亚州又一地方议会因成本考虑关闭或缩减公共泳池",
+   "summary_zh": "澳大利亚皇家救生协会称，修复或更换500座达到使用寿命的澳大利亚公共泳池预计需要134亿澳元。维多利亚州中部一小镇群的五座公共泳池成为最新面临永久关闭威胁的设施。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Australia）。",
     "direction": "watch",
@@ -4970,8 +5184,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T05:06:12Z",
-   "title_zh": "[军事与地缘] US ambassador says Cuba is the ‘most isolated’ it has ever been",
-   "summary_zh": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+   "title_zh": "美国大使称古巴处于“前所未有的孤立”状态",
+   "summary_zh": "美国常驻联合国大使迈克·沃尔兹表示，古巴在外交上处于“前所未有的孤立”状态。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Cuba）。",
     "direction": "risk-up",
@@ -4994,8 +5208,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Will Serbia’s New Government Take On Russia?",
-   "summary_zh": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+   "title_zh": "塞尔维亚新政府会对俄罗斯采取行动吗？",
+   "summary_zh": "周日选举可能开启塞尔维亚新的政治格局。有关莫斯科轰炸塞尔维亚一家工厂的指控将成为新政府面临的首批挑战之一。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Moscow）。",
     "direction": "risk-up",
@@ -5032,8 +5246,8 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "title_zh": "[军事与地缘] Pope Leo Is Still Sometimes Just Bob Prevost",
-   "summary_zh": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
+   "title_zh": "教宗利奥有时仍只是鲍勃·普雷沃斯特",
+   "summary_zh": "教宗利奥常以就任教宗前的名字称呼自己，模糊了精神领袖与私人个体之间的界限。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -5070,8 +5284,8 @@
    "category_hint": "military",
    "score_hint": 75,
    "domain": "military",
-   "title_zh": "[军事与地缘] In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-   "summary_zh": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
+   "title_zh": "在深圳电子市场，中国梦与美国头疼",
+   "summary_zh": "这座城市的硬件市场颂扬拼搏与白手起家的财富，同时也是俄罗斯战争机器零部件可能易手之处。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注网络安全与金融基础设施、全球主要股指、黄金与避险（Russia）。",
     "direction": "risk-up",
@@ -5125,8 +5339,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T05:00:20Z",
-   "title_zh": "[金融市场] New ECB president faces ‘baptism of fire’ over public debt and inflation",
-   "summary_zh": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+   "title_zh": "欧洲央行新行长面临公共债务与通胀的“火线考验”",
+   "summary_zh": "接受英国《金融时报》调查的经济学家指出，主权债务危机可能是巴勃罗·埃尔南德斯·德科斯2月上任后面临的最大挑战之一。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
     "direction": "risk-up",
@@ -5147,8 +5361,8 @@
    "category_hint": "finance",
    "score_hint": 63,
    "domain": "finance",
-   "title_zh": "[金融市场] Wall Street’s value stocks beat growth by widest margin in decades",
-   "summary_zh": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+   "title_zh": "华尔街价值股跑赢成长股幅度为数十年来最大",
+   "summary_zh": "随着人工智能行情回落，被视为抵御经济下行保护的价值股大幅上涨。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（Wall Street）。",
     "direction": "risk-up",
@@ -5183,8 +5397,8 @@
    "category_hint": "finance",
    "score_hint": 59,
    "domain": "finance",
-   "title_zh": "[金融市场] Can a bit more discipline liberate me in 2027?",
-   "summary_zh": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
+   "title_zh": "多一点自律能否让我在2027年获得自由？",
+   "summary_zh": "在人工智能、GLP-1药物和无尽干扰的时代，做困难的事或许能让我们获得自由。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
     "direction": "risk-up",
@@ -5219,8 +5433,8 @@
    "category_hint": "finance",
    "score_hint": 69,
    "domain": "finance",
-   "title_zh": "[金融市场] Inside Ukraine’s $12bn scam call centre industry",
-   "summary_zh": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
+   "title_zh": "探秘乌克兰120亿美元的诈骗呼叫中心产业",
+   "summary_zh": "在一个处于战争状态的国家，德米特罗找到了一份看似普通企业工作的“办公室”工作，却步入了犯罪地下世界。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Ukraine）。",
     "direction": "risk-up",
@@ -5256,8 +5470,8 @@
    "category_hint": "finance",
    "score_hint": 59,
    "domain": "finance",
-   "title_zh": "[金融市场] Top trader raises alarm on ‘Balkanisation’ of food supply",
-   "summary_zh": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+   "title_zh": "顶级贸易商就食品供应“巴尔干化”发出警报",
+   "summary_zh": "奥兰农业负责人称，新的美国和中国贸易集团正在重塑全球食品市场。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（United States）。",
     "direction": "risk-up",
@@ -5291,8 +5505,8 @@
    "category_hint": "finance",
    "score_hint": 54,
    "domain": "finance",
-   "title_zh": "[金融市场] Gazans repay loans for destroyed homes",
-   "summary_zh": "Palestinian banks are deducting payments for assets that often no longer exist",
+   "title_zh": "加沙民众为被毁房屋偿还贷款",
+   "summary_zh": "巴勒斯坦银行仍在扣除已往往不复存在的资产的贷款还款。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Gaza）。",
     "direction": "watch",
@@ -5326,8 +5540,8 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] Is F5 Stock Outperforming the S&P 500?",
-   "summary_zh": "Despite F5’s underperformance relative to the S&P 500 Index over the past year, analysts are moderately optimistic about the stock’s prospects.",
+   "title_zh": "F5股票表现是否跑赢标普500指数？",
+   "summary_zh": "尽管F5过去一年表现落后于标普500指数，但分析师对该股前景持温和乐观态度。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
     "direction": "watch",
@@ -5362,8 +5576,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong must adopt ‘bottom-line thinking’ to weather global risks: Paul Chan",
-   "summary_zh": "Hong Kong must prepare and adopt “bottom-line thinking” to cope with possible risks and weather a volatile global economic environment, despite strong economic growth in 2026, the city’s finance chief has warned. Financial Secretary Paul Chan Mo-po also pledged to capitalise on the city’s strengths under the “one country, two systems” governing principle to ",
+   "title_zh": "陈茂波：香港须以“底线思维”应对全球风险",
+   "summary_zh": "香港财政司司长陈茂波警告，尽管2026年经济增长强劲，香港仍须做好准备并采取“底线思维”，以应对可能的风险和动荡的全球经济环境。他还承诺在“一国两制”原则下发挥香港优势。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Hong Kong）。",
     "direction": "risk-up",
@@ -5399,8 +5613,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Japan defence chief Koizumi in a tight spot over soldier’s alleged fatal assault",
-   "summary_zh": "Defence Minister Shinjiro Koizumi, seen by many as a future Japanese prime minister, is facing a test of his credentials as his crisis management has come to the fore over the death of a Ground Self-Defence Force officer allegedly assaulted by fellow members. His perceived inability to stand firm against pressure from the prime minister’s office over the siz",
+   "title_zh": "日本防卫大臣小泉因士兵涉嫌致命袭击陷入困境",
+   "summary_zh": "被视为未来日本首相人选的防卫大臣小泉进次郎正面临考验，一名陆上自卫队军官据称遭同僚袭击身亡，其危机处理能力受到关注。他被认为在首相官邸就规模问题施压时未能坚持立场。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
     "direction": "watch",
@@ -5435,8 +5649,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Bunnings warns all online customers they may have been affected in cyber-attack",
-   "summary_zh": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 cus",
+   "title_zh": "Bunnings警告所有网购客户可能受网络攻击影响",
+   "summary_zh": "这家五金巨头向客户发送邮件，同时伊莱克斯披露约1.8万名网购客户的信用卡信息可能被盗。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -5488,7 +5702,7 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T04:20:41Z",
-   "title_zh": "[金融市场] China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+   "title_zh": "财新报道：中国支付账户遭AI辅助网络攻击",
    "summary_zh": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（China）。",
@@ -5511,8 +5725,8 @@
    "category_hint": "trade",
    "score_hint": 59,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive",
-   "summary_zh": "This article was first published on December 28, 2006. Cyberspace chaos leaves region reeling By SCMP reporters People across the region were yesterday starkly faced with the answer to the question they have been asking since a vast and little-under-stood network of computers took over their daily lives: what would we do without the internet? And as users in",
+   "title_zh": "2006年台湾地震后香港遭遇网络中断——南华早报档案",
+   "summary_zh": "本文最初于2006年12月28日发表。网络空间混乱令整个地区陷入震荡。自庞大且鲜为人知的计算机网络接管日常生活以来，人们一直追问的问题终于有了答案：没有互联网我们该怎么办？",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
     "direction": "risk-up",
@@ -5564,8 +5778,8 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "title_zh": "[军事与地缘] Israel releases footage of deadly airstrike in southern Syria",
-   "summary_zh": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+   "title_zh": "以色列公布在叙利亚南部致命空袭的画面",
+   "summary_zh": "以色列军方周日公布了其称在叙利亚南部打死一人的空袭画面。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Israel）。",
     "direction": "risk-up",
@@ -5588,8 +5802,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] ‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-   "summary_zh": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to co",
+   "title_zh": "“教会抛弃了我们”：喀拉拉邦修女讲述对抗天主教主教的维权之路",
+   "summary_zh": "2022年主教弗朗哥·穆拉卡尔被控强奸拉尼特修女一案获判无罪后，她被迫与其他修女一起做衣服生意，同时等待上诉。在破败修道院的后屋里，缝纫机的轻响穿过科塔亚姆闷热的午后。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -5624,8 +5838,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Charity calls for better mental health support for ethnic minority Hongkongers",
-   "summary_zh": "Growing up in Hong Kong, Aisha* struggled with self-doubt and insecurity about her cultural identity and sometimes had suicidal thoughts. A third-generation Pakistani Hongkonger whose grandfather served in the police force, the 20-year-old faced discrimination from an early age despite being born in the city and speaking fluent Cantonese. As the only Pakista",
+   "title_zh": "慈善机构呼吁为少数族裔香港人提供更好的心理健康支持",
+   "summary_zh": "在香港长大的艾莎*曾因文化身份而自我怀疑、缺乏安全感，有时甚至产生自杀念头。这位20岁的第三代巴基斯坦裔香港人尽管出生在香港、粤语流利，却从小就面临歧视。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
     "direction": "watch",
@@ -5663,8 +5877,8 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "title_zh": "[外贸与政策] How China’s navy is teaming manned patrol planes with drones to hunt submarines",
-   "summary_zh": "China’s growing integration of crewed aircraft and drones is transforming its anti-submarine warfare (ASW) capabilities, a Chinese military magazine has observed, pointing to an exercise earlier this year. The exercise featured a PLA Navy anti-submarine patrol aircraft teaming up with an unmanned aerial vehicle (UAV) to conduct coordinated searches for a sim",
+   "title_zh": "中国海军如何将有人巡逻机与无人机结合猎潜",
+   "summary_zh": "中国军事杂志指出，中国日益将有人驾驶飞机与无人机整合，正在改变其反潜作战能力，并提到今年早些时候的一次演习。演习中，解放军海军反潜巡逻机与无人机协同搜索模拟目标。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（China）。",
     "direction": "risk-up",
@@ -5714,8 +5928,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T03:55:34Z",
-   "title_zh": "[军事与地缘] Serbia heads to presidential polls in shadow of deadly factory blasts",
-   "summary_zh": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
+   "title_zh": "塞尔维亚在致命工厂爆炸阴影下举行总统选举",
+   "summary_zh": "致命工厂爆炸扰乱竞选活动后，学生支持的候选人被视为总统选举领跑者。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -5738,8 +5952,8 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong’s Livi Bank suspends FPS transfers on app after detecting ‘unusual activity’",
-   "summary_zh": "Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual bank Livi Bank after it flagged unusual activity on its app, without saying when they will resume. Livi Bank, which is backed by Bank of China (Hong Kong), said on Saturday that it had identified “limited unusual activity” on its app the previous day but had not detected",
+   "title_zh": "香港理慧银行在发现“异常活动”后暂停应用内转数快转账",
+   "summary_zh": "香港虚拟银行理慧银行在标记其应用出现异常活动后，客户转数快服务仍处于暂停状态，且未说明何时恢复。该行由中国银行（香港）支持，周六表示前一天发现应用存在“有限的异常活动”，但未发现其他问题。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hong Kong）。",
     "direction": "watch",
@@ -5788,8 +6002,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T03:44:05Z",
-   "title_zh": "[军事与地缘] Protesters tear down posters of Shah Rukh Khan’s latest film",
-   "summary_zh": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+   "title_zh": "抗议者撕毁沙鲁克·汗新片海报",
+   "summary_zh": "抗议者因争议打斗场面撕毁了宝莱坞明星沙鲁克·汗新片《King》的海报。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -5826,8 +6040,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T03:21:40Z",
-   "title_zh": "[军事与地缘] Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-   "summary_zh": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+   "title_zh": "以色列针对真主党指挥官的袭击威胁“脆弱”停火",
+   "summary_zh": "以色列针对真主党指挥官比拉勒·阿布·伊萨的袭击可能打破黎巴嫩脆弱的停火。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
     "direction": "risk-up",
@@ -5850,8 +6064,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
-   "summary_zh": "Catch up on some of SCMP’s biggest stories about Xi Jinping and Donald Trump’s meetings this year. If you would like to see more of our reporting, please consider subscribing. 1. The longest day – how the Xi-Trump summit reset China-US ties in 12 hours In May, Chinese President Xi Jinping held closed-door talks with his American counterpart Donald Trump foll",
+   "title_zh": "从北京到迈阿密：关于习近平与特朗普2026年四次峰会的10篇必读报道",
+   "summary_zh": "回顾南华早报今年关于习近平与特朗普会晤的重大报道。5月，中国国家主席习近平与美国领导人特朗普在闭门会谈后举行会晤。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Beijing）。",
     "direction": "watch",
@@ -5903,8 +6117,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T03:11:59Z",
-   "title_zh": "[军事与地缘] Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-   "summary_zh": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
+   "title_zh": "以色列定点空袭在贝鲁特附近击毙真主党参谋长",
+   "summary_zh": "以色列军方称，针对比拉勒·阿布·伊萨的袭击旨在“消除直接威胁”。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
     "direction": "risk-up",
@@ -5940,7 +6154,7 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T03:09:24Z",
-   "title_zh": "[金融市场] Musk says SpaceX to give two shares to newly claimed child accounts",
+   "title_zh": "马斯克称SpaceX将向新认领的儿童账户赠送两股股票",
    "summary_zh": "Musk says SpaceX to give two shares to newly claimed child accounts",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
@@ -5962,8 +6176,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
-   "summary_zh": "Singapore had an eventful 2026, marked by an opposition leader’s political setback, mounting trade friction with Washington and an unwelcome return of transboundary haze. The year opened with the removal of Workers’ Party chief Pritam Singh as Leader of the Opposition. The ruling People’s Action Party later faced a minister’s unexpected resignation. Meanwhil",
+   "title_zh": "2026年的新加坡：政治震荡、方言争论与11年来最严重雾霾",
+   "summary_zh": "新加坡2026年多事之秋，反对党领袖政治受挫、与华盛顿贸易摩擦加剧，跨境雾霾不受欢迎地回归。年初工人党领袖毕丹星被免去反对党领袖职务，执政人民行动党随后又有一名部长意外辞职。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Washington）。",
     "direction": "watch",
@@ -5998,8 +6212,8 @@
    "category_hint": "finance",
    "score_hint": 62,
    "domain": "finance",
-   "title_zh": "[金融市场] See How China’s Navy Is Advancing in the Pacific",
-   "summary_zh": "An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.",
+   "title_zh": "看中国海军如何在太平洋推进",
+   "summary_zh": "对十多年舰船航行的分析显示，中国舰船正在扩大活动范围。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（China）。",
     "direction": "risk-up",
@@ -6033,8 +6247,8 @@
    "category_hint": "finance",
    "score_hint": 58,
    "domain": "finance",
-   "title_zh": "[金融市场] The Clue Linking a Chain of European Disasters to Sabotage",
-   "summary_zh": "Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.",
+   "title_zh": "将欧洲一系列灾难与破坏活动联系起来的线索",
+   "summary_zh": "官员与俄罗斯关联的许多爆炸和火灾都发生在黎明前，而这对工业事故而言并不寻常。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Russia）。",
     "direction": "risk-up",
@@ -6068,8 +6282,8 @@
    "category_hint": "finance",
    "score_hint": 57,
    "domain": "finance",
-   "title_zh": "[金融市场] Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
-   "summary_zh": "Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.",
+   "title_zh": "特朗普在南美的右翼盟友遭遇不满之墙",
+   "summary_zh": "民调暴跌、抗议和选举受挫可能削弱华盛顿在贸易、移民和对抗中国方面依赖的联盟。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Washington）。",
     "direction": "watch",
@@ -6116,7 +6330,7 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T02:48:21Z",
-   "title_zh": "[金融市场] China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+   "title_zh": "需求疲弱，中国11月工业利润增速降至三个月低点",
    "summary_zh": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（China）。",
@@ -6152,8 +6366,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T02:30:37Z",
-   "title_zh": "[军事与地缘] Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-   "summary_zh": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+   "title_zh": "苏丹东部战线会把埃塞俄比亚拖入更大冲突吗？",
+   "summary_zh": "边境冲突引发担忧：苏丹战争可能把埃塞俄比亚和其他地区大国拖入更广泛的对抗。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
     "direction": "risk-up",
@@ -6189,7 +6403,7 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-25T02:30:25Z",
-   "title_zh": "[金融市场] Musk says SpaceX will transfer two shares to claimed US child accounts",
+   "title_zh": "马斯克称SpaceX将向认领的美国儿童账户转移两股股票",
    "summary_zh": "Musk says SpaceX will transfer two shares to claimed US child accounts",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
@@ -6248,8 +6462,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
-   "summary_zh": "After a delivery rider in eastern China turned a lost dog into a viral star, the dog’s original owner resurfaced two years later, suing for both custody and a share of the earnings. In 2024, a food delivery rider surnamed Yue came across a lost Border Collie at a crossroads in Hefei, Anhui province. After inquiries with nearby security guards, neighbours and",
+   "title_zh": "中国外卖骑手收养走失犬走红，原主人索要宠物及收益分成",
+   "summary_zh": "中国东部一名外卖骑手将一只走失犬打造成网络明星后，犬只原主人两年后现身，起诉要求归还犬只并分得收益。2024年，安徽合肥一名岳姓外卖骑手在十字路口发现一只走失的边境牧羊犬，向附近保安、邻居等人询问后……",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
     "direction": "watch",
@@ -6284,8 +6498,8 @@
    "category_hint": "finance",
    "score_hint": 68,
    "domain": "finance",
-   "title_zh": "[金融市场] Forget humanoids for routine factory work, says Japanese robotics boss",
-   "summary_zh": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+   "title_zh": "日本机器人企业负责人：常规工厂作业不必依赖人形机器人",
+   "summary_zh": "川崎重工负责人表示，机器人能否颠覆制造业仍远未确定。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（Japan）。",
     "direction": "risk-up",
@@ -6321,8 +6535,8 @@
    "category_hint": "finance",
    "score_hint": 54,
    "domain": "finance",
-   "title_zh": "[金融市场] Japan’s infrastructure ‘time bombs’",
-   "summary_zh": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+   "title_zh": "日本基础设施的“定时炸弹”",
+   "summary_zh": "支出紧缩与劳动力短缺使老化网络的维护愈发困难。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Japan）。",
     "direction": "watch",
@@ -6356,8 +6570,8 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "[金融市场] Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
-   "summary_zh": "Investors who waited for a better price earlier this month got one, but they didn't have much time to take advantage of it.",
+   "title_zh": "现在买入先锋标普500 ETF，还是等待再次下跌？",
+   "summary_zh": "本月早些时候等待更佳价格的投资者确实等到了机会，但可利用的时间并不多。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",
@@ -6406,8 +6620,8 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-25T01:53:44Z",
-   "title_zh": "[军事与地缘] Hezbollah suspends longest sit-in after Beirut airport halts flights",
-   "summary_zh": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
+   "title_zh": "贝鲁特机场停飞后真主党结束最长静坐抗议",
+   "summary_zh": "真主党支持者封锁通往机场的道路后，黎巴嫩国家航空公司取消36个航班。",
    "ai_analysis": {
     "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Lebanon）。",
     "direction": "risk-up",
@@ -7979,6 +8193,42 @@
     "cross_domain": [
      "trade",
      "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 05 (al 26 de diciembre 2026)",
+   "url": "https://reliefweb.int/report/ecuador/ecuador-enos-lluvia-e-inundaciones-flash-update-no-05-al-26-de-diciembre-2026",
+   "summary": "Country: Ecuador Source: UN Country Team in Ecuador Please refer to the attached file. DESTACADOS Al menos 17 personas fallecieron por deslizamientos de tierra en Esmeraldas y Atacames tras las intensas lluvias del 24 y 25 de diciembre, según informó Roberto Luque, ministro de Infraestructura y Tecnología y presidente del Comité de Operaciones de Emergencia ",
+   "published_at": "2026-12-26T21:27:43Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "c0a4417d84bb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-24T21:27:43Z",
+   "title_zh": "[极端天气与灾害] Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 05 (al 26 de diciembre 2026)",
+   "summary_zh": "Country: Ecuador Source: UN Country Team in Ecuador Please refer to the attached file. DESTACADOS Al menos 17 personas fallecieron por deslizamientos de tierra en Esmeraldas y Atacames tras las intensas lluvias del 24 y 25 de diciembre, según informó Roberto Luque, ministro de Infraestructura y Tecnología y presidente del Comité de Operaciones de Emergencia ",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
@@ -17849,6 +18099,43 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+   "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
+   "summary": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Situation Report N.º 2 Date: 24 December 2026 Reporting cut-off: Afternoon, 24 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related contamination of the Estero San Francisco and Río Mapocho (Anglo American Sur S.A. – Los Bronces Mine)",
+   "published_at": "2026-12-25T21:27:05Z",
+   "category_hint": "weather",
+   "score_hint": 57,
+   "domain": "weather",
+   "id": "d0aacce027f0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "关键矿产"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注海运运价、原油与能源、关键矿产（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-23T21:27:05Z",
+   "title_zh": "[极端天气与灾害] CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+   "summary_zh": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Situation Report N.º 2 Date: 24 December 2026 Reporting cut-off: Afternoon, 24 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related contamination of the Estero San Francisco and Río Mapocho (Anglo American Sur S.A. – Los Bronces Mine)",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注海运运价、原油与能源、关键矿产（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_investing",
    "source_name": "Investing.com",
    "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
@@ -18147,6 +18434,78 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+   "published_at": "2026-12-25T20:15:01Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "27d7ec7428fb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-23T20:15:01Z",
+   "title_zh": "[极端天气与灾害] DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
+   "summary_zh": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+   "published_at": "2026-12-25T20:13:11Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "ebb121b6992a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-23T20:13:11Z",
+   "title_zh": "[极端天气与灾害] DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
+   "summary_zh": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
@@ -18216,6 +18575,42 @@
     "cross_domain": [
      "trade",
      "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+   "published_at": "2026-12-25T20:11:57Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "e32f50611f59",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-23T20:11:57Z",
+   "title_zh": "[极端天气与灾害] DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
+   "summary_zh": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
@@ -19947,119 +20342,6 @@
    "ai_enriched": false
   },
   {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-   "summary": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
-   "published_at": "2026-12-25T14:29:32Z",
-   "category_hint": "military",
-   "score_hint": 54,
-   "id": "6ef23ac791b3",
-   "domain": "military",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指",
-    "黄金与避险",
-    "原油与能源"
-   ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注AI 与半导体、全球主要股指、黄金与避险（Ukraine）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-23T14:29:32Z",
-   "title_zh": "[军事与地缘] Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-   "summary_zh": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注AI 与半导体、全球主要股指、黄金与避险（Ukraine）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "China launches remote-sensing satellites",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-   "summary": "China launches remote-sensing satellites",
-   "published_at": "2026-12-25T14:28:11Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "id": "d75d21cdca7f",
-   "domain": "military",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（China）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-23T14:28:11Z",
-   "title_zh": "[军事与地缘] China launches remote-sensing satellites",
-   "summary_zh": "China launches remote-sensing satellites",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（China）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_coindesk",
-   "source_name": "CoinDesk",
-   "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-   "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
-   "published_at": "2026-12-25T14:24:30Z",
-   "category_hint": "finance",
-   "score_hint": 66,
-   "domain": "finance",
-   "title_zh": "[金融市场] Coinbase exploited for more than $80 million through deposit-processing bug",
-   "summary_zh": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "id": "51ff8c4107c2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-23T14:24:30Z",
-   "ai_enriched": false
-  },
-  {
    "source": "gh_cisa_adv",
    "source_name": "CISA Advisories",
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -21254,7 +21536,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、海运运价、原油与能源（Japan）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
    "summary_zh": "Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
    "ai_analysis": {
@@ -21294,7 +21576,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、海运运价（全球）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Asian tech stocks slump as US passes AI chip export control bill",
    "summary_zh": "Asian tech stocks slump as US passes AI chip export control bill",
    "ai_analysis": {
@@ -21342,7 +21624,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21368,7 +21650,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Ukraine）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Southeast Asians lured into Russia's Ukraine war by fake job offers",
    "summary_zh": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
    "ai_analysis": {
@@ -21405,7 +21687,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] From Trump to Takaichi, populist politics take toll on national strength",
    "summary_zh": "From Trump to Takaichi, populist politics take toll on national strength",
    "ai_analysis": {
@@ -21441,7 +21723,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（South Korea）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] South Korean shipbuilders HD Hyundai, Hanwha chase US military deals",
    "summary_zh": "South Korean shipbuilders HD Hyundai, Hanwha chase US military deals",
    "ai_analysis": {
@@ -21490,7 +21772,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21516,7 +21798,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（Japan）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
    "summary_zh": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
    "ai_analysis": {
@@ -21553,7 +21835,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
    "summary_zh": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
    "ai_analysis": {
@@ -21589,7 +21871,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（London）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] London bets on Kazakh and Uzbek state giants to end IPO drought",
    "summary_zh": "London bets on Kazakh and Uzbek state giants to end IPO drought",
    "ai_analysis": {
@@ -21639,7 +21921,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注原油与能源、海运运价、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21678,7 +21960,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21714,7 +21996,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hanoi）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21752,7 +22034,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注原油与能源、外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21791,7 +22073,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21829,7 +22111,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注原油与能源、外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -21854,7 +22136,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Mizuho Securities to expand access for US-listed stocks in Japan",
    "summary_zh": "Mizuho Securities to expand access for US-listed stocks in Japan",
    "ai_analysis": {
@@ -21891,7 +22173,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Thai delivery riders demand minimum pay rate as fuel costs soar",
    "summary_zh": "Thai delivery riders demand minimum pay rate as fuel costs soar",
    "ai_analysis": {
@@ -21927,7 +22209,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Canada）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] India scores 3 trade deals with US, EU and Canada, but what's in store now?",
    "summary_zh": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
    "ai_analysis": {
@@ -21963,7 +22245,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] US and China extend trade truce by 6 months to July 10",
    "summary_zh": "US and China extend trade truce by 6 months to July 10",
    "ai_analysis": {
@@ -22001,7 +22283,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Nissan shares jump 14% on report of engine tie-up talks with Toyota",
    "summary_zh": "Nissan shares jump 14% on report of engine tie-up talks with Toyota",
    "ai_analysis": {
@@ -22040,7 +22322,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Hong Kong airport lounge operator eyes demand beyond just flights in Asia",
    "summary_zh": "Hong Kong airport lounge operator eyes demand beyond just flights in Asia",
    "ai_analysis": {
@@ -22078,7 +22360,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] China's local state-owned enterprises scrap $18bn in bond sales",
    "summary_zh": "China's local state-owned enterprises scrap $18bn in bond sales",
    "ai_analysis": {
@@ -22114,7 +22396,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan underwear brand Wacoal taps Bollywood star, lower prices for India market",
    "summary_zh": "Japan underwear brand Wacoal taps Bollywood star, lower prices for India market",
    "ai_analysis": {
@@ -22151,7 +22433,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan eyes more retail government bond buyers with $6 minimum, higher rates",
    "summary_zh": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
    "ai_analysis": {
@@ -22189,7 +22471,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] China fines Japanese rare-earth companies over export violations",
    "summary_zh": "China fines Japanese rare-earth companies over export violations",
    "ai_analysis": {
@@ -22228,7 +22510,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Jimmy Lai hospitalization reports put jailed Hong Kong mogul back in focus",
    "summary_zh": "Jimmy Lai hospitalization reports put jailed Hong Kong mogul back in focus",
    "ai_analysis": {
@@ -22267,7 +22549,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Taiwan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan's Mercian to export affordable domestically-produced wine to Taiwan",
    "summary_zh": "Japan's Mercian to export affordable domestically-produced wine to Taiwan",
    "ai_analysis": {
@@ -22304,7 +22586,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Israel）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Bank of Israel governor urges new PM to mend ties with trade partners",
    "summary_zh": "Bank of Israel governor urges new PM to mend ties with trade partners",
    "ai_analysis": {
@@ -22340,7 +22622,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] US-China trade truce extended 6 months to July 10, Bessent says",
    "summary_zh": "US-China trade truce extended 6 months to July 10, Bessent says",
    "ai_analysis": {
@@ -22378,7 +22660,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Palau president supports Japan defense buildup as 'peace through strength'",
    "summary_zh": "Palau president supports Japan defense buildup as 'peace through strength'",
    "ai_analysis": {
@@ -22415,7 +22697,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Tower for trade deal: Vietnam takes advantage of Trump's private business",
    "summary_zh": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
    "ai_analysis": {
@@ -22463,7 +22745,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22500,7 +22782,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22537,7 +22819,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22574,7 +22856,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22611,7 +22893,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22648,7 +22930,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（United States）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22685,7 +22967,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22722,7 +23004,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22759,7 +23041,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -22785,7 +23067,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（Tokyo）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
    "summary_zh": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
    "ai_analysis": {
@@ -22822,7 +23104,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan's NTT to install speedier fiber-optic cables for AI data centers",
    "summary_zh": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
    "ai_analysis": {
@@ -22859,7 +23141,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026",
    "summary_zh": "Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026",
    "ai_analysis": {
@@ -22896,7 +23178,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] AI anxiety adds edge to South Korea's student protest against judge impeachment",
    "summary_zh": "AI anxiety adds edge to South Korea's student protest against judge impeachment",
    "ai_analysis": {
@@ -22933,7 +23215,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] LG, SK vie to lead South Korea's sovereign AI effort",
    "summary_zh": "LG, SK vie to lead South Korea's sovereign AI effort",
    "ai_analysis": {
@@ -22980,7 +23262,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23016,7 +23298,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23052,7 +23334,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23088,7 +23370,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23124,7 +23406,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23160,7 +23442,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23196,7 +23478,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23232,7 +23514,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23268,7 +23550,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23304,7 +23586,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23340,7 +23622,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23376,7 +23658,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23412,7 +23694,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Taiwan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23450,7 +23732,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注原油与能源、外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23486,7 +23768,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Washington）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23522,7 +23804,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23558,7 +23840,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23594,7 +23876,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23630,7 +23912,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23666,7 +23948,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23702,7 +23984,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23738,7 +24020,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（India）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23774,7 +24056,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23810,7 +24092,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23846,7 +24128,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23882,7 +24164,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23918,7 +24200,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23954,7 +24236,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -23990,7 +24272,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -24015,7 +24297,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Vietnam's VNPT debuts smartphone service developed with Japan's KDDI",
    "summary_zh": "Vietnam's VNPT debuts smartphone service developed with Japan's KDDI",
    "ai_analysis": {
@@ -24051,7 +24333,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
    "summary_zh": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
    "ai_analysis": {
@@ -24087,7 +24369,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Introducing The Nikkei Asia Podcast",
    "summary_zh": "Introducing The Nikkei Asia Podcast",
    "ai_analysis": {
@@ -24123,7 +24405,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan Post Insurance to raise Daiwa asset manager stake to 35%",
    "summary_zh": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
    "ai_analysis": {
@@ -24159,7 +24441,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] China steps up offshore tax drive with public pressure on SOHO tycoon",
    "summary_zh": "China steps up offshore tax drive with public pressure on SOHO tycoon",
    "ai_analysis": {
@@ -24195,7 +24477,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Pakistan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Telecom giant Veon targets rural Pakistan with loss-making Apna bank buyout",
    "summary_zh": "Telecom giant Veon targets rural Pakistan with loss-making Apna bank buyout",
    "ai_analysis": {
@@ -24231,7 +24513,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion",
    "summary_zh": "HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion",
    "ai_analysis": {
@@ -24267,7 +24549,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] China's EV threat pushes Toyota and Nissan to look past 70-year rivalry",
    "summary_zh": "China's EV threat pushes Toyota and Nissan to look past 70-year rivalry",
    "ai_analysis": {
@@ -24303,7 +24585,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Taiwan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
    "summary_zh": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
    "ai_analysis": {
@@ -24339,7 +24621,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan Tobacco, Altria sweeten Imperial bid to $38bn in final offer",
    "summary_zh": "Japan Tobacco, Altria sweeten Imperial bid to $38bn in final offer",
    "ai_analysis": {
@@ -24375,7 +24657,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest",
    "summary_zh": "Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest",
    "ai_analysis": {
@@ -24411,7 +24693,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Toyota, Nissan in talks on engine supply and capital tie-up",
    "summary_zh": "Toyota, Nissan in talks on engine supply and capital tie-up",
    "ai_analysis": {
@@ -24447,7 +24729,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Thailand auto sales rise 17% on year in November on strong EV demand",
    "summary_zh": "Thailand auto sales rise 17% on year in November on strong EV demand",
    "ai_analysis": {
@@ -24483,7 +24765,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan's fiscal 2027 budget to jump a quarter to record $938bn",
    "summary_zh": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
    "ai_analysis": {
@@ -24519,7 +24801,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Singapore）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Singapore's DBS targets China, Philippines in wealth management push",
    "summary_zh": "Singapore's DBS targets China, Philippines in wealth management push",
    "ai_analysis": {
@@ -24555,7 +24837,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] South Korean government says central bank to leave Seoul",
    "summary_zh": "South Korean government says central bank to leave Seoul",
    "ai_analysis": {
@@ -24591,7 +24873,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（India）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Pokemon's battle in India: 'Gotta catch' more than just superfans",
    "summary_zh": "Pokemon's battle in India: 'Gotta catch' more than just superfans",
    "ai_analysis": {
@@ -24627,7 +24909,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United States）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] 7-Eleven's Japanese owner bets big on North American turnaround",
    "summary_zh": "7-Eleven's Japanese owner bets big on North American turnaround",
    "ai_analysis": {
@@ -24663,7 +24945,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan's new security policy aims to sustain society through long crisis",
    "summary_zh": "Japan's new security policy aims to sustain society through long crisis",
    "ai_analysis": {
@@ -24699,7 +24981,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hong Kong）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs",
    "summary_zh": "Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs",
    "ai_analysis": {
@@ -24735,7 +25017,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan weighs easing firewall regulations on bank, securities operations",
    "summary_zh": "Japan weighs easing firewall regulations on bank, securities operations",
    "ai_analysis": {
@@ -24771,7 +25053,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Honda's GM projects wind down as need for new alliances grows",
    "summary_zh": "Honda's GM projects wind down as need for new alliances grows",
    "ai_analysis": {
@@ -24807,7 +25089,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Russia）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
    "summary_zh": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
    "ai_analysis": {
@@ -24843,7 +25125,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "title_zh": "[外贸与政策] Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
    "summary_zh": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
    "ai_analysis": {
@@ -24893,7 +25175,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -24929,7 +25211,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -24965,7 +25247,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25001,7 +25283,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25037,7 +25319,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25073,7 +25355,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25109,7 +25391,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25145,7 +25427,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25181,7 +25463,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25217,7 +25499,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25253,7 +25535,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25289,7 +25571,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25325,7 +25607,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25361,7 +25643,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25397,7 +25679,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25433,7 +25715,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25469,7 +25751,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United States）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25505,7 +25787,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25541,7 +25823,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Washington）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25577,7 +25859,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25613,7 +25895,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25649,7 +25931,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25685,7 +25967,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   },
   {
@@ -25721,7 +26003,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-25T14:18:13Z",
+   "expires_at": "2027-06-25T14:37:12Z",
    "ai_enriched": false
   }
  ]

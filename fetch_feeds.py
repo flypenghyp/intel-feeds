@@ -1,67 +1,310 @@
 # -*- coding: utf-8 -*-
-"""GitHub Actions 采集器 v2：在被墙的海外媒体与国内之间架一座桥。
+"""GitHub Actions 采集器 v3：九领域全球实时情报流水线。
 
-v2 修复（2026-10-22）：
-  * 不再因「0 条」退出 1（只要脚本跑完就成功），避免个别源失效导致整个 job 变红
-  * 每个源独立 try/except + 15s 超时，失败只记 warning
-  * 输出 data/latest.json 时保留上一次成功抓到的条目（合并去重），避免空文件覆盖好数据
-  * 打印汇总表，便于在 Actions 日志里一眼看出哪些源失效
+v3（2026-12-27）：
+  * 覆盖 cyber / military / ai / tech / finance / resources / weather / trade / supply
+  * 每个源独立 try/except + 15s 超时；单源失败只记 warning，脚本始终成功退出
+  * 条目补齐稳定 id、领域、信号等级、留存策略、地理坐标与金融资产映射
+  * 三层存储：latest.json（48h）、timeline.json（永久）、archive/YYYY-MM.json（180 天）
+  * 可选增量 AI  enrichment：仅处理新到的 high/medium 且未 enrichment 条目
 
-运行位置：GitHub Actions（海外网络），每 10 分钟后由 workflow 提交回仓库；
-本地采集器通过 ghproxy.net 拉取 raw 地址。
+运行位置：GitHub Actions（海外网络），每 10 分钟由 workflow 提交回仓库。
 """
+from __future__ import print_function
+
 import datetime as dt
+import hashlib
 import json
 import os
 import re
 import sys
 import time
+import traceback
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/144.0 Safari/537.36')
 
-# (key, 显示名, RSS 地址, 基础分, 领域提示)
+DOMAINS = ('cyber', 'military', 'ai', 'tech', 'finance', 'resources',
+           'weather', 'trade', 'supply')
+
+# (key, 显示名, 主地址, 基础分, 领域, 解析类型, 备用地址列表)
+# 解析类型: rss | kev | gdacs
 FEEDS = [
-    # ---- 全球头条（国内被墙，海外可达）----
-    ('gh_bbc',        'BBC World',          'https://feeds.bbci.co.uk/news/world/rss.xml', 48, 'policy'),
-    ('gh_aljazeera',  'Al Jazeera',         'https://www.aljazeera.com/xml/rss/all.xml', 48, 'policy'),
-    ('gh_dw',         'DW World',           'https://rss.dw.com/rdf/rss-en-world', 46, 'policy'),
-    ('gh_scmp',       'SCMP',               'https://www.scmp.com/rss/91/feed', 46, 'policy'),
-    ('gh_nyt',        'NYT World',          'https://rss.nytimes.com/services/xml/rss/nyt/World.xml', 50, 'policy'),
-    ('gh_guardian',   'Guardian World',     'https://www.theguardian.com/world/rss', 46, 'policy'),
-    ('gh_wsj',        'WSJ World',          'https://feeds.a.dj.com/rss/RSSWorldNews.xml', 50, 'policy'),
-    ('gh_nikkei',     'Nikkei Asia',        'https://asia.nikkei.com/rss/feed/nar', 50, 'economy'),
-    ('gh_politico',   'Politico',           'https://www.politico.com/rss/politicopicks.xml', 44, 'policy'),
-    # ---- 财经 ----
-    ('gh_ft',         'Financial Times',    'https://www.ft.com/rss/home', 52, 'economy'),
-    ('gh_yahoo',      'Yahoo Finance',      'https://finance.yahoo.com/news/rssindex', 44, 'economy'),
-    ('gh_investing',  'Investing.com',      'https://www.investing.com/rss/news.rss', 44, 'economy'),
-    ('gh_oilprice',   'OilPrice',           'https://oilprice.com/rss/main', 50, 'economy'),
-    ('gh_coindesk',   'CoinDesk',           'https://www.coindesk.com/arc/outboundfeeds/rss/', 44, 'economy'),
-    # ---- 防务 ----
-    ('gh_defenseone', 'Defense One',        'https://www.defenseone.com/rss/all/', 52, 'military'),
-    ('gh_twz',        'The War Zone',       'https://www.twz.com/feed', 52, 'military'),
-    ('gh_breakingdef', 'Breaking Defense',  'https://breakingdefense.com/feed/', 50, 'military'),
-    # ---- 科技 / 生物 ----
-    ('gh_techreview',  'MIT Tech Review',   'https://www.technologyreview.com/feed/', 46, 'other'),
-    ('gh_verge',       'The Verge',         'https://www.theverge.com/rss/index.xml', 44, 'other'),
-    ('gh_stat',        'STAT News',         'https://www.statnews.com/feed/', 46, 'other'),
-    ('gh_sciam',       'Scientific American', 'https://www.scientificamerican.com/feed/', 44, 'other'),
-    ('gh_eurekalert',  'EurekAlert',        'https://www.eurekalert.org/news-rss/all', 42, 'other'),
+    # ---- cyber 网络安全（优先）----
+    ('gh_cisa_kev', 'CISA KEV',
+     'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json',
+     82, 'cyber', 'kev', ()),
+    ('gh_cisa_adv', 'CISA Advisories',
+     'https://www.cisa.gov/cybersecurity-advisories/all.xml',
+     78, 'cyber', 'rss',
+     ('https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml',)),
+    ('gh_thn', 'The Hacker News',
+     'https://feeds.feedburner.com/TheHackersNews',
+     70, 'cyber', 'rss', ()),
+    ('gh_bleeping', 'BleepingComputer',
+     'https://www.bleepingcomputer.com/feed/',
+     70, 'cyber', 'rss', ()),
+    ('gh_krebs', 'Krebs on Security',
+     'https://krebsonsecurity.com/feed/',
+     72, 'cyber', 'rss', ()),
+    # ---- military 军事与地缘 ----
+    ('gh_defenseone', 'Defense One',
+     'https://www.defenseone.com/rss/all/', 56, 'military', 'rss', ()),
+    ('gh_twz', 'The War Zone',
+     'https://www.twz.com/feed', 56, 'military', 'rss', ()),
+    ('gh_breakingdef', 'Breaking Defense',
+     'https://breakingdefense.com/feed/', 54, 'military', 'rss', ()),
+    ('gh_bbc', 'BBC World',
+     'https://feeds.bbci.co.uk/news/world/rss.xml', 50, 'military', 'rss', ()),
+    ('gh_aljazeera', 'Al Jazeera',
+     'https://www.aljazeera.com/xml/rss/all.xml', 50, 'military', 'rss', ()),
+    ('gh_nyt', 'NYT World',
+     'https://rss.nytimes.com/services/xml/rss/nyt/World.xml', 50, 'military', 'rss', ()),
+    # ---- ai 人工智能 ----
+    ('gh_techreview', 'MIT Tech Review',
+     'https://www.technologyreview.com/feed/', 50, 'ai', 'rss', ()),
+    ('gh_verge', 'The Verge',
+     'https://www.theverge.com/rss/index.xml', 46, 'ai', 'rss', ()),
+    ('gh_vb_ai', 'VentureBeat AI',
+     'https://venturebeat.com/category/ai/feed/', 50, 'ai', 'rss',
+     ('https://feeds.feedburner.com/venturebeat/SZYF',
+      'https://venturebeat.com/feed/')),
+    # ---- tech 科技与半导体 ----
+    ('gh_techcrunch', 'TechCrunch',
+     'https://techcrunch.com/feed/', 46, 'tech', 'rss', ()),
+    ('gh_ars', 'Ars Technica',
+     'https://feeds.arstechnica.com/arstechnica/index', 46, 'tech', 'rss', ()),
+    ('gh_semiwiki', 'SemiWiki',
+     'https://semiwiki.com/feed/', 50, 'tech', 'rss', ()),
+    ('gh_semieng', 'Semiconductor Engineering',
+     'https://semiengineering.com/feed/', 50, 'tech', 'rss', ()),
+    ('gh_ieee', 'IEEE Spectrum',
+     'https://spectrum.ieee.org/feeds/feed.rss', 46, 'tech', 'rss', ()),
+    # ---- finance 金融市场 ----
+    ('gh_ft', 'Financial Times',
+     'https://www.ft.com/rss/home', 54, 'finance', 'rss', ()),
+    ('gh_yahoo', 'Yahoo Finance',
+     'https://finance.yahoo.com/news/rssindex', 46, 'finance', 'rss',
+     ('https://finance.yahoo.com/rss/headline?s=%5EGSPC',
+      'https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US')),
+    ('gh_investing', 'Investing.com',
+     'https://www.investing.com/rss/news.rss', 46, 'finance', 'rss', ()),
+    ('gh_coindesk', 'CoinDesk',
+     'https://www.coindesk.com/arc/outboundfeeds/rss/', 46, 'finance', 'rss',
+     ('https://feeds.feedburner.com/CoinDesk',)),
+    ('gh_wsj', 'WSJ World',
+     'https://feeds.a.dj.com/rss/RSSWorldNews.xml', 52, 'finance', 'rss',
+     ('https://feeds.content.dowjones.io/public/rss/RSSWorldNews',)),
+    # ---- resources 能源与关键矿产 ----
+    ('gh_oilprice', 'OilPrice',
+     'https://oilprice.com/rss/main', 54, 'resources', 'rss', ()),
+    ('gh_mining', 'Mining.com',
+     'https://www.mining.com/feed/', 52, 'resources', 'rss', ()),
+    # ---- weather 极端天气与灾害 ----
+    ('gh_gdacs', 'GDACS',
+     'https://www.gdacs.org/xml/rss.xml', 60, 'weather', 'gdacs',
+     ('https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ,TC,FL,VO,DR,WF',)),
+    ('gh_reliefweb', 'ReliefWeb',
+     'https://reliefweb.int/updates/rss.xml', 52, 'weather', 'rss',
+     ('https://reliefweb.int/disasters/rss.xml',)),
+    ('gh_unnews', 'UN News',
+     'https://news.un.org/feed/subscribe/en/news/all/rss.xml',
+     48, 'weather', 'rss', ()),
+    ('gh_noaa', 'NOAA',
+     'https://www.noaa.gov/rss.xml', 50, 'weather', 'rss',
+     ('https://www.nhc.noaa.gov/index-at.xml',
+      'https://www.nhc.noaa.gov/index-ep.xml')),
+    ('gh_nhc', 'NHC Atlantic',
+     'https://www.nhc.noaa.gov/index-at.xml', 54, 'weather', 'rss', ()),
+    # ---- trade 外贸与政策 ----
+    ('gh_scmp', 'SCMP',
+     'https://www.scmp.com/rss/91/feed', 48, 'trade', 'rss', ()),
+    ('gh_nikkei', 'Nikkei Asia',
+     'https://asia.nikkei.com/rss/feed/nar', 52, 'trade', 'rss', ()),
+    ('gh_politico', 'Politico',
+     'https://www.politico.com/rss/politicopicks.xml', 46, 'trade', 'rss',
+     ('https://rss.politico.com/politics-news.xml',
+      'https://rss.politico.com/playbook.xml')),
+    ('gh_guardian', 'Guardian World',
+     'https://www.theguardian.com/world/rss', 48, 'trade', 'rss',
+     ('https://www.theguardian.com/international/rss',)),
+    ('gh_dw', 'DW World',
+     'https://rss.dw.com/rdf/rss-en-world', 46, 'trade', 'rss', ()),
+    # ---- supply 全球供应链与海运 ----
+    ('gh_gcaptain', 'gCaptain',
+     'https://gcaptain.com/feed/', 54, 'supply', 'rss', ()),
+    ('gh_splash', 'Splash247',
+     'https://splash247.com/feed/', 52, 'supply', 'rss', ()),
+    ('gh_scdive', 'SupplyChainDive',
+     'https://www.supplychaindive.com/feeds/news/', 50, 'supply', 'rss', ()),
 ]
 
-MIL_WORDS = ('strike', 'strikes', 'attack', 'killed', 'missile', 'drone', 'war', 'troops',
-             'airstrike', 'shelling', 'casualt', 'offensive', 'ceasefire', 'military')
-ECO_WORDS = ('oil', 'brent', 'opec', 'gas', 'price', 'market', 'stocks', 'dollar', 'yield',
-             'inflation', 'tariff', 'sanction', 'trade', 'economy', 'gdp', 'rate', 'earnings')
-TECH_WORDS = ('artificial intelligence', ' ai ', 'semiconductor', 'chip', 'data center',
-              'nvidia', 'quantum', 'robot', 'model', 'openai')
-BIO_WORDS = ('study', 'research', 'virus', 'vaccine', 'cancer', 'clinical', 'gene',
-             'scientists', 'species', 'outbreak', 'fda', 'trial')
+CYBER_WORDS = (
+    'ransomware', 'zero-day', 'zero day', '0-day', 'cve-', 'kev', 'exploit',
+    'exploited', 'vulnerability', 'malware', 'backdoor', 'botnet', 'phishing',
+    'data breach', 'cyberattack', 'cyber attack', 'ddos', 'wiper', 'apt',
+    'supply chain attack', 'critical infrastructure', 'ics', 'scada',
+)
+MIL_WORDS = (
+    'strike', 'strikes', 'attack', 'killed', 'missile', 'drone', 'war', 'troops',
+    'airstrike', 'shelling', 'casualt', 'offensive', 'ceasefire', 'military',
+    'invasion', 'nuclear', 'warhead', 'artillery', 'navy', 'fighter jet',
+)
+ECO_WORDS = (
+    'oil', 'brent', 'opec', 'gas', 'price', 'market', 'stocks', 'dollar', 'yield',
+    'inflation', 'tariff', 'sanction', 'trade', 'economy', 'gdp', 'rate', 'earnings',
+    'federal reserve', 'interest rate', 'bond', 'treasury',
+)
+TECH_WORDS = (
+    'artificial intelligence', ' ai ', 'semiconductor', 'chip', 'data center',
+    'nvidia', 'quantum', 'robot', 'openai', 'gpu', 'foundry', 'tsmc',
+)
+WEATHER_WORDS = (
+    'hurricane', 'typhoon', 'cyclone', 'earthquake', 'flood', 'wildfire',
+    'tsunami', 'drought', 'storm', 'landslide', 'volcano', 'disaster',
+)
+SUPPLY_WORDS = (
+    'shipping', 'freight', 'container', 'port', 'vessel', 'tanker', 'red sea',
+    'suez', 'panama canal', 'supply chain', 'logistics', 'hormuz',
+)
+PERM_CYBER = (
+    'ransomware', 'zero-day', 'zero day', 'actively exploited', 'known exploited',
+    'critical infrastructure', 'nationwide outage', 'wiper', 'supply chain attack',
+    'cisa adds', 'emergency directive',
+)
+PERM_MIL = (
+    'invasion', 'nuclear', 'declaration of war', 'missile strike', 'airstrike',
+    'killed', 'ceasefire', 'martial law', 'no-fly',
+)
+PERM_MACRO = (
+    'emergency rate', 'sovereign default', 'market crash', 'circuit breaker',
+    'opec+', 'strait of hormuz', 'red sea', 'sanctions package', 'export ban',
+    'chip ban', 'debt ceiling',
+)
 
-MAX_AGE_HOURS = 36
+ASSET_CYBER = '网络安全与金融基础设施'
+ASSET_OIL = '原油与能源'
+ASSET_GOLD = '黄金与避险'
+ASSET_FX = '外汇市场'
+ASSET_RATES = '利率与债市'
+ASSET_EQ = '全球主要股指'
+ASSET_AI = 'AI 与半导体'
+ASSET_FREIGHT = '海运运价'
+ASSET_MINERALS = '关键矿产'
+
+MAX_AGE_HOURS = 48
+FETCH_LOOKBACK_HOURS = 168
+KEV_AGE_DAYS = 14
+LATEST_CAP = 1200
+AI_CAP = 15
+FETCH_TIMEOUT = 15
+WORKERS = 8
+ARCHIVE_DAYS = 180
+
+# Longer / more specific needles first after sort.
+PLACES = [
+    (('strait of hormuz', 'hormuz'), 'Strait of Hormuz', 'Middle East', 26.5667, 56.2500),
+    (('bab el-mandeb', 'bab al-mandab', 'bab-el-mandeb'), 'Bab el-Mandeb', 'Middle East', 12.5833, 43.3333),
+    (('red sea',), 'Red Sea', 'Middle East', 20.0000, 38.0000),
+    (('suez canal', 'suez'), 'Suez Canal', 'Middle East', 30.0000, 32.5500),
+    (('strait of malacca', 'malacca'), 'Strait of Malacca', 'Southeast Asia', 2.5000, 101.0000),
+    (('panama canal',), 'Panama Canal', 'Americas', 9.0800, -79.6800),
+    (('taiwan strait',), 'Taiwan Strait', 'East Asia', 24.0000, 119.5000),
+    (('south china sea',), 'South China Sea', 'East Asia', 12.0000, 114.0000),
+    (('black sea',), 'Black Sea', 'Europe', 43.0000, 34.0000),
+    (('bosphorus', 'bosporus'), 'Bosphorus', 'Europe', 41.1200, 29.0700),
+    (('strait of gibraltar', 'gibraltar'), 'Gibraltar', 'Europe', 36.1400, -5.3500),
+    (('cape of good hope',), 'Cape of Good Hope', 'Africa', -34.3500, 18.4700),
+    (('wall street',), 'Wall Street', 'North America', 40.7074, -74.0113),
+    (('silicon valley',), 'Silicon Valley', 'North America', 37.3875, -122.0575),
+    (('washington', 'white house', 'pentagon', 'capitol hill'), 'Washington', 'North America', 38.9072, -77.0369),
+    (('new york', 'manhattan'), 'New York', 'North America', 40.7128, -74.0060),
+    (('kyiv', 'kiev'), 'Kyiv', 'Europe', 50.4501, 30.5234),
+    (('moscow', 'kremlin'), 'Moscow', 'Europe', 55.7558, 37.6173),
+    (('beijing', ' peking'), 'Beijing', 'East Asia', 39.9042, 116.4074),
+    (('shanghai',), 'Shanghai', 'East Asia', 31.2304, 121.4737),
+    (('taipei', 'taiwan'), 'Taiwan', 'East Asia', 25.0330, 121.5654),
+    (('tokyo',), 'Tokyo', 'East Asia', 35.6762, 139.6503),
+    (('seoul',), 'Seoul', 'East Asia', 37.5665, 126.9780),
+    (('hong kong',), 'Hong Kong', 'East Asia', 22.3193, 114.1694),
+    (('singapore',), 'Singapore', 'Southeast Asia', 1.3521, 103.8198),
+    (('london',), 'London', 'Europe', 51.5074, -0.1278),
+    (('brussels', 'european union', 'nato'), 'Brussels', 'Europe', 50.8503, 4.3517),
+    (('paris',), 'Paris', 'Europe', 48.8566, 2.3522),
+    (('berlin',), 'Berlin', 'Europe', 52.5200, 13.4050),
+    (('sydney',), 'Sydney', 'Oceania', -33.8688, 151.2093),
+    (('canberra',), 'Canberra', 'Oceania', -35.2809, 149.1300),
+    (('tel aviv',), 'Tel Aviv', 'Middle East', 32.0853, 34.7818),
+    (('jerusalem',), 'Jerusalem', 'Middle East', 31.7683, 35.2137),
+    (('gaza',), 'Gaza', 'Middle East', 31.5000, 34.4667),
+    (('tehran',), 'Tehran', 'Middle East', 35.6892, 51.3890),
+    (('riyadh',), 'Riyadh', 'Middle East', 24.7136, 46.6753),
+    (('dubai',), 'Dubai', 'Middle East', 25.2048, 55.2708),
+    (('beirut',), 'Beirut', 'Middle East', 33.8938, 35.5018),
+    (('cairo',), 'Cairo', 'Africa', 30.0444, 31.2357),
+    (('delhi', 'new delhi'), 'New Delhi', 'South Asia', 28.6139, 77.2090),
+    (('mumbai',), 'Mumbai', 'South Asia', 19.0760, 72.8777),
+    (('islamabad',), 'Islamabad', 'South Asia', 33.6844, 73.0479),
+    (('kabul',), 'Kabul', 'South Asia', 34.5553, 69.2075),
+    (('pyongyang', 'north korea'), 'Pyongyang', 'East Asia', 39.0392, 125.7625),
+    (('manila',), 'Manila', 'Southeast Asia', 14.5995, 120.9842),
+    (('jakarta',), 'Jakarta', 'Southeast Asia', -6.2088, 106.8456),
+    (('hanoi',), 'Hanoi', 'Southeast Asia', 21.0278, 105.8342),
+    (('bangkok',), 'Bangkok', 'Southeast Asia', 13.7563, 100.5018),
+    (('ankara',), 'Ankara', 'Europe', 39.9334, 32.8597),
+    (('istanbul',), 'Istanbul', 'Europe', 41.0082, 28.9784),
+    (('warsaw',), 'Warsaw', 'Europe', 52.2297, 21.0122),
+    (('helsinki', 'finland'), 'Helsinki', 'Europe', 60.1699, 24.9384),
+    (('stockholm',), 'Stockholm', 'Europe', 59.3293, 18.0686),
+    (('oslo',), 'Oslo', 'Europe', 59.9139, 10.7522),
+    (('ukraine',), 'Ukraine', 'Europe', 48.3794, 31.1656),
+    (('russia',), 'Russia', 'Europe', 61.5240, 105.3188),
+    (('israel',), 'Israel', 'Middle East', 31.0461, 34.8516),
+    (('iran',), 'Iran', 'Middle East', 32.4279, 53.6880),
+    (('iraq',), 'Iraq', 'Middle East', 33.2232, 43.6793),
+    (('syria',), 'Syria', 'Middle East', 34.8021, 38.9968),
+    (('yemen',), 'Yemen', 'Middle East', 15.5527, 48.5164),
+    (('saudi',), 'Saudi Arabia', 'Middle East', 23.8859, 45.0792),
+    (('china',), 'China', 'East Asia', 35.8617, 104.1954),
+    (('japan',), 'Japan', 'East Asia', 36.2048, 138.2529),
+    (('south korea', 'korea'), 'South Korea', 'East Asia', 35.9078, 127.7669),
+    (('india',), 'India', 'South Asia', 20.5937, 78.9629),
+    (('pakistan',), 'Pakistan', 'South Asia', 30.3753, 69.3451),
+    (('united states', 'u.s.', ' usa', 'america'), 'United States', 'North America', 37.0902, -95.7129),
+    (('united kingdom', 'britain', ' uk '), 'United Kingdom', 'Europe', 55.3781, -3.4360),
+    (('germany',), 'Germany', 'Europe', 51.1657, 10.4515),
+    (('france',), 'France', 'Europe', 46.2276, 2.2137),
+    (('australia',), 'Australia', 'Oceania', -25.2744, 133.7751),
+    (('canada',), 'Canada', 'North America', 56.1304, -106.3468),
+    (('brazil',), 'Brazil', 'Americas', -14.2350, -51.9253),
+    (('mexico',), 'Mexico', 'Americas', 23.6345, -102.5528),
+    (('south africa',), 'South Africa', 'Africa', -30.5595, 22.9375),
+    (('nigeria',), 'Nigeria', 'Africa', 9.0820, 8.6753),
+    (('venezuela',), 'Venezuela', 'Americas', 6.4238, -66.5897),
+    (('cuba',), 'Cuba', 'Americas', 21.5218, -77.7812),
+    (('lebanon',), 'Lebanon', 'Middle East', 33.8547, 35.8623),
+    (('hezbollah',), 'Lebanon', 'Middle East', 33.8547, 35.8623),
+    (('odessa', 'odesa'), 'Odesa', 'Europe', 46.4825, 30.7233),
+    (('zaporizhzhia',), 'Zaporizhzhia', 'Europe', 47.8388, 35.1396),
+    (('crimea',), 'Crimea', 'Europe', 45.3453, 34.4997),
+    (('donbas', 'donetsk'), 'Donetsk', 'Europe', 48.0159, 37.8028),
+]
+
+
+def utcnow():
+    return dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+
+
+def iso_z(d):
+    if not d:
+        return ''
+    if isinstance(d, str):
+        return d
+    return d.strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
 def _clean(s, limit=400):
@@ -74,18 +317,28 @@ def _clean(s, limit=400):
 def _parse_date(txt):
     if not txt:
         return None
-    txt = txt.strip()
+    txt = str(txt).strip()
+    txt = txt.replace('Z', '+0000') if txt.endswith('Z') and 'T' in txt else txt
     for fmt in ('%a, %d %b %Y %H:%M:%S %z', '%a, %d %b %Y %H:%M:%S %Z',
-                '%Y-%m-%dT%H:%M:%S%z', '%Y-%m-%dT%H:%M:%SZ', '%Y-%m-%d %H:%M:%S',
-                '%Y-%m-%dT%H:%M:%S.%f%z', '%Y-%m-%d'):
+                '%Y-%m-%dT%H:%M:%S%z', '%Y-%m-%dT%H:%M:%S.%f%z',
+                '%Y-%m-%dT%H:%M:%S%z', '%Y-%m-%dT%H:%M:%S',
+                '%Y-%m-%d %H:%M:%S', '%Y-%m-%d'):
         try:
-            d = dt.datetime.strptime(txt, fmt)
+            d = dt.datetime.strptime(txt.replace('+00:00', '+0000'), fmt)
             if d.tzinfo:
                 d = d.astimezone(dt.timezone.utc).replace(tzinfo=None)
             return d
         except Exception:
             continue
-    return None
+    # ISO fallback
+    try:
+        t = txt.replace('Z', '+00:00')
+        d = dt.datetime.fromisoformat(t)
+        if d.tzinfo:
+            d = d.astimezone(dt.timezone.utc).replace(tzinfo=None)
+        return d
+    except Exception:
+        return None
 
 
 def _text(el, names):
@@ -98,26 +351,76 @@ def _text(el, names):
 
 
 def _link(el):
+    fallback = ''
     for child in el:
         tag = child.tag.split('}')[-1].lower()
-        if tag == 'link':
-            href = child.get('href')
-            if href:
-                return href.strip()
-            if (child.text or '').strip():
-                return child.text.strip()
-    return ''
+        if tag != 'link':
+            continue
+        href = (child.get('href') or '').strip()
+        rel = (child.get('rel') or 'alternate').lower()
+        text = (child.text or '').strip()
+        candidate = href or text
+        if not candidate:
+            continue
+        if rel in ('alternate', ''):
+            return candidate
+        if not fallback:
+            fallback = candidate
+    return fallback
 
 
-def fetch_one(key, name, url, base, hint):
+def _http_get(url, timeout=FETCH_TIMEOUT):
     req = urllib.request.Request(url, headers={
         'User-Agent': UA,
-        'Accept': 'application/rss+xml, application/xml, text/xml, */*',
+        'Accept': 'application/rss+xml, application/atom+xml, application/xml, application/json, text/xml, */*',
+        'Accept-Language': 'en-US,en;q=0.9',
+        'Accept-Encoding': 'identity',
+        'Cache-Control': 'no-cache',
     })
-    with urllib.request.urlopen(req, timeout=15) as r:
-        raw = r.read()
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(), (r.headers.get('Content-Type') or ''), r.getcode()
+
+
+def _looks_like_html(raw, ctype):
+    head = (raw or b'')[:200].lstrip().lower()
+    if b'<html' in head or b'<!doctype html' in head:
+        return True
+    if 'text/html' in (ctype or '').lower() and b'<rss' not in head and b'<feed' not in head and b'<rdf' not in head:
+        return True
+    return False
+
+
+def _norm_url(url):
+    url = (url or '').strip()
+    if not url:
+        return ''
+    url = url.split('#')[0]
+    url = re.sub(r'([?&])(utm_[^=&]+|at_medium|at_campaign|ocid|ncid)=[^&]*', r'\1', url, flags=re.I)
+    url = re.sub(r'[?&]+$', '', url)
+    url = url.replace('?&', '?')
+    return url.rstrip('/').lower()
+
+
+def make_id(url, title):
+    key = _norm_url(url) or re.sub(r'\s+', ' ', (title or '').strip().lower())
+    return hashlib.sha1(key.encode('utf-8')).hexdigest()[:12]
+
+
+def _age_ok(d, now, hours):
+    if not d:
+        return True
+    return (now - d).total_seconds() <= hours * 3600
+
+
+SKIP_TITLE_SNIPPETS = (
+    'hurricane season runs from',
+    'the atlantic hurricane season',
+)
+
+
+def parse_rss(raw, key, name, base, domain, max_age_hours=FETCH_LOOKBACK_HOURS):
     root = ET.fromstring(raw)
-    now = dt.datetime.utcnow()
+    now = utcnow()
     out = []
     for el in root.iter():
         tag = el.tag.split('}')[-1].lower()
@@ -126,93 +429,797 @@ def fetch_one(key, name, url, base, hint):
         title = _clean(_text(el, ('title',)), 200)
         if not title or len(title) < 6:
             continue
-        d = _parse_date(_text(el, ('pubdate', 'published', 'updated', 'date')))
-        if d and (now - d).total_seconds() > MAX_AGE_HOURS * 3600:
+        low_title = title.lower()
+        if any(s in low_title for s in SKIP_TITLE_SNIPPETS):
             continue
-        low = title.lower()
-        score = base
-        cat = hint
-        if any(w in low for w in MIL_WORDS):
-            score += 12
-            cat = 'military'
-        if any(w in low for w in ECO_WORDS):
-            score += 6
-            cat = cat if cat == 'military' else 'economy'
-        if any(w in low for w in TECH_WORDS):
-            score += 4
-        if any(w in low for w in BIO_WORDS):
-            score += 2
-        out.append({
+        d = _parse_date(_text(el, ('pubdate', 'published', 'updated', 'date')))
+        if d and not _age_ok(d, now, max_age_hours):
+            continue
+        summary = _clean(_text(el, ('description', 'summary', 'content', 'encoded')), 360)
+        item = {
             'source': key,
             'source_name': name,
             'title': title,
             'url': _link(el),
-            'summary': _clean(_text(el, ('description', 'summary', 'content', 'encoded')), 360),
-            'published_at': d.strftime('%Y-%m-%dT%H:%M:%SZ') if d else '',
-            'category_hint': cat,
-            'score_hint': min(95, score),
-        })
+            'summary': summary,
+            'published_at': iso_z(d) if d else '',
+            'category_hint': domain,
+            'score_hint': base,
+            'domain': domain,
+        }
+        out.append(score_item(item))
         if len(out) >= 40:
             break
     return out
 
 
-def _load_previous(path):
+def parse_kev(raw, key, name, base, domain):
+    data = json.loads(raw.decode('utf-8', 'replace'))
+    now = utcnow()
+    vulns = list(data.get('vulnerabilities') or [])
+    vulns.sort(key=lambda v: v.get('dateAdded') or '', reverse=True)
+    out = []
+    for v in vulns:
+        added = _parse_date(v.get('dateAdded') or '')
+        if added and (now - added).days > KEV_AGE_DAYS:
+            continue
+        cve = v.get('cveID') or ''
+        vendor = v.get('vendorProject') or ''
+        product = v.get('product') or ''
+        title = _clean('%s: %s' % (cve, v.get('vulnerabilityName') or product or 'Known exploited vulnerability'), 200)
+        summary = _clean(v.get('shortDescription') or v.get('requiredAction') or '', 360)
+        url = 'https://nvd.nist.gov/vuln/detail/%s' % cve if cve else 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+        item = {
+            'source': key,
+            'source_name': name,
+            'title': title,
+            'url': url,
+            'summary': summary,
+            'published_at': iso_z(added) if added else '',
+            'category_hint': domain,
+            'score_hint': min(95, base + 6),
+            'domain': domain,
+        }
+        extra = ' '.join([vendor, product, v.get('knownRansomwareCampaignUse') or ''])
+        out.append(score_item(item, extra_text=extra))
+        if len(out) >= 40:
+            break
+    return out
+
+
+def parse_gdacs(raw, key, name, base, domain):
+    text = raw.decode('utf-8', 'replace').lstrip()
+    if text.startswith('{') or text.startswith('['):
+        data = json.loads(text)
+        feats = data.get('features') or []
+        out = []
+        now = utcnow()
+        for f in feats:
+            p = f.get('properties') or {}
+            geom = f.get('geometry') or {}
+            coords = geom.get('coordinates') or [None, None]
+            title = _clean(p.get('name') or p.get('description') or 'GDACS event', 200)
+            if not title:
+                continue
+            modified = _parse_date(p.get('datemodified') or '')
+            started = _parse_date(p.get('fromdate') or '')
+            current = bool(p.get('iscurrent'))
+            d = modified or started
+            if not current and d and not _age_ok(d, now, FETCH_LOOKBACK_HOURS):
+                continue
+            if current and modified and not _age_ok(modified, now, ARCHIVE_DAYS * 24):
+                continue
+            urls = p.get('url') or {}
+            url = ''
+            if isinstance(urls, dict):
+                url = urls.get('report') or urls.get('details') or ''
+            elif isinstance(urls, str):
+                url = urls
+            alert = (p.get('alertlevel') or '').lower()
+            score = base
+            if alert == 'red':
+                score += 20
+            elif alert == 'orange':
+                score += 12
+            item = {
+                'source': key,
+                'source_name': name,
+                'title': title,
+                'url': url,
+                'summary': _clean(p.get('htmldescription') or p.get('description') or '', 360),
+                'published_at': iso_z(modified or started) if (modified or started) else '',
+                'category_hint': domain,
+                'score_hint': min(95, score),
+                'domain': domain,
+                'place': p.get('country') or '',
+                'lat': coords[1] if len(coords) > 1 else None,
+                'lng': coords[0] if coords else None,
+            }
+            out.append(score_item(item, extra_text=p.get('country') or ''))
+            if len(out) >= 40:
+                break
+        return out
+    return parse_rss(raw, key, name, base, domain, max_age_hours=24 * 7)
+
+
+def score_item(item, extra_text=''):
+    title = item.get('title') or ''
+    summary = item.get('summary') or ''
+    blob = (' %s %s %s ' % (title, summary, extra_text)).lower()
+    score = int(item.get('score_hint') or 40)
+    domain = item.get('domain') or 'trade'
+    if any(w in blob for w in CYBER_WORDS):
+        score += 10
+        if domain not in ('cyber',):
+            # keep source domain; cyber keywords still raise score
+            pass
+    if any(w in blob for w in MIL_WORDS):
+        score += 10
+    if any(w in blob for w in ECO_WORDS):
+        score += 5
+    if any(w in blob for w in TECH_WORDS):
+        score += 4
+    if any(w in blob for w in WEATHER_WORDS):
+        score += 6
+    if any(w in blob for w in SUPPLY_WORDS):
+        score += 5
+    item['score_hint'] = min(95, score)
+    item['category_hint'] = item.get('category_hint') or domain
+    return item
+
+
+def extract_geo(item):
+    if item.get('lat') is not None and item.get('lng') is not None and item.get('place'):
+        if not item.get('region'):
+            item['region'] = _region_for_place(item.get('place'))
+        return item
+    blob = ' %s %s %s ' % (item.get('title') or '', item.get('summary') or '', item.get('place') or '')
+    low = blob.lower()
+    best = None
+    best_len = 0
+    for needles, place, region, lat, lng in PLACES:
+        for n in needles:
+            needle = n.lower()
+            if ' ' in needle or needle.startswith(' ') or needle.endswith(' '):
+                hit = needle in low
+            else:
+                hit = re.search(r'(?<![a-z])' + re.escape(needle.strip()) + r'(?![a-z])', low) is not None
+            if hit and len(needle) > best_len:
+                best = (place, region, lat, lng)
+                best_len = len(needle)
+    if best:
+        item['place'], item['region'], item['lat'], item['lng'] = best
+    else:
+        item.setdefault('place', None)
+        item.setdefault('region', None)
+        item.setdefault('lat', None)
+        item.setdefault('lng', None)
+    return item
+
+
+def _region_for_place(place):
+    if not place:
+        return None
+    low = place.lower()
+    for needles, p, region, lat, lng in PLACES:
+        if p.lower() == low or any(n.strip() == low for n in needles):
+            return region
+    return None
+
+
+def financial_map(item):
+    domain = item.get('domain') or ''
+    blob = (' %s %s ' % (item.get('title') or '', item.get('summary') or '')).lower()
+    assets = []
+
+    def add(a):
+        if a not in assets:
+            assets.append(a)
+
+    if domain == 'cyber' or any(w in blob for w in CYBER_WORDS):
+        add(ASSET_CYBER)
+        add(ASSET_EQ)
+    if domain == 'resources' or any(w in blob for w in ('oil', 'brent', 'opec', 'gas', 'lng', 'pipeline')):
+        add(ASSET_OIL)
+    if any(w in blob for w in ('gold', 'safe haven', 'risk-off', 'war', 'sanction')):
+        add(ASSET_GOLD)
+    if domain == 'finance' or any(w in blob for w in ('dollar', 'yen', 'euro', 'fx', 'currency', 'forex')):
+        add(ASSET_FX)
+        add(ASSET_EQ)
+    if any(w in blob for w in ('yield', 'treasury', 'bond', 'fed', 'rate', 'inflation')):
+        add(ASSET_RATES)
+    if domain in ('ai', 'tech') or any(w in blob for w in TECH_WORDS):
+        add(ASSET_AI)
+        add(ASSET_EQ)
+    if domain == 'supply' or any(w in blob for w in SUPPLY_WORDS):
+        add(ASSET_FREIGHT)
+        add(ASSET_OIL)
+    if domain == 'resources' or any(w in blob for w in ('copper', 'lithium', 'nickel', 'cobalt', 'rare earth', 'mining')):
+        add(ASSET_MINERALS)
+    if domain == 'military':
+        add(ASSET_GOLD)
+        add(ASSET_OIL)
+        add(ASSET_EQ)
+    if domain == 'weather':
+        add(ASSET_OIL)
+        add(ASSET_FREIGHT)
+    if domain == 'trade':
+        add(ASSET_FX)
+        add(ASSET_EQ)
+    if not assets:
+        add(ASSET_EQ)
+    item['financial_assets'] = assets
+    item['financial_impact'] = _impact_summary(item, assets)
+    return item
+
+
+def _impact_summary(item, assets):
+    domain = item.get('domain') or 'trade'
+    place = item.get('place') or item.get('region') or '全球'
+    lead = {
+        'cyber': '网络事件可能冲击关键基础设施与风险偏好',
+        'military': '军事与地缘冲突可能推升避险并扰动能源与航运',
+        'ai': '人工智能进展可能重定价科技与半导体资产',
+        'tech': '科技与半导体动态可能影响成长股与供应链预期',
+        'finance': '金融市场信号可能传导至股指、利率与外汇',
+        'resources': '能源与矿产变化可能影响原油、工业金属与通胀预期',
+        'weather': '极端天气与灾害可能扰动能源、农业与航运',
+        'trade': '外贸与政策变动可能影响关税预期与跨境资本流动',
+        'supply': '航运与供应链中断可能推升运价并影响交付周期',
+    }.get(domain, '事件可能通过风险偏好传导至主要资产')
+    return '%s；关注%s（%s）。' % (lead, '、'.join(assets[:3]), place)
+
+
+def retention_for(item):
+    score = int(item.get('score_hint') or 0)
+    blob = (' %s %s ' % (item.get('title') or '', item.get('summary') or '')).lower()
+    domain = item.get('domain') or ''
+    major = False
+    if domain == 'cyber' and any(w in blob for w in PERM_CYBER):
+        major = True
+    if domain == 'military' and any(w in blob for w in PERM_MIL):
+        major = True
+    if any(w in blob for w in PERM_MACRO):
+        major = True
+    if item.get('source') == 'gh_cisa_kev':
+        major = True
+    if score >= 72 or major:
+        return 'permanent'
+    return '180d'
+
+
+def signal_for(item):
+    score = int(item.get('score_hint') or 0)
+    if item.get('retention') == 'permanent' or score >= 72:
+        return 'high'
+    if score >= 58 or item.get('domain') in ('cyber', 'military'):
+        return 'medium'
+    return 'normal'
+
+
+def fallback_zh(item):
+    domain_zh = {
+        'cyber': '网络安全', 'military': '军事与地缘', 'ai': '人工智能',
+        'tech': '科技与半导体', 'finance': '金融市场', 'resources': '能源与关键矿产',
+        'weather': '极端天气与灾害', 'trade': '外贸与政策', 'supply': '全球供应链与海运',
+    }.get(item.get('domain'), '全球情报')
+    title = item.get('title') or ''
+    summary = item.get('summary') or title
+    item['title_zh'] = item.get('title_zh') or ('[%s] %s' % (domain_zh, title))
+    item['summary_zh'] = item.get('summary_zh') or summary
+    if not item.get('ai_analysis'):
+        direction = 'risk-up' if item.get('signal_level') in ('high', 'medium') else 'watch'
+        cross = [item.get('domain')] if item.get('domain') else []
+        if ASSET_OIL in (item.get('financial_assets') or []) and 'resources' not in cross:
+            cross.append('resources')
+        if ASSET_EQ in (item.get('financial_assets') or []) and 'finance' not in cross:
+            cross.append('finance')
+        item['ai_analysis'] = {
+            'impact': item.get('financial_impact') or '',
+            'direction': direction,
+            'cross_domain': cross,
+            'action': '持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。',
+        }
+    item['ai_enriched'] = bool(item.get('ai_enriched'))
+    return item
+
+
+def enrich_item(item, prev=None):
+    prev = prev or {}
+    # Preserve prior AI cache.
+    for k in ('title_zh', 'summary_zh', 'ai_analysis', 'ai_enriched'):
+        if prev.get(k) not in (None, '', {}, False) and not item.get(k):
+            item[k] = prev.get(k)
+    if prev.get('ai_enriched'):
+        item['ai_enriched'] = True
+        for k in ('title_zh', 'summary_zh', 'ai_analysis'):
+            if prev.get(k):
+                item[k] = prev.get(k)
+
+    item['id'] = item.get('id') or make_id(item.get('url'), item.get('title'))
+    base, src_domain = _feed_meta(item.get('source'))
+    domain = item.get('domain') or src_domain or 'trade'
+    if domain not in DOMAINS:
+        domain = src_domain or 'trade'
+    item['domain'] = domain
+    item['category_hint'] = domain
+    # Recompute from the source base so repeated merges never inflate scores.
+    item['score_hint'] = int(base if base is not None else (item.get('score_hint') or 40))
+    extra = ''
+    if item.get('source') == 'gh_cisa_kev':
+        item['score_hint'] = min(95, item['score_hint'] + 6)
+        extra = 'known exploited vulnerability cisa kev'
+    blob = (' %s %s ' % (item.get('title') or '', item.get('summary') or '')).lower()
+    if item.get('source') == 'gh_gdacs':
+        if 'red' in blob:
+            item['score_hint'] = min(95, item['score_hint'] + 20)
+        elif 'orange' in blob:
+            item['score_hint'] = min(95, item['score_hint'] + 12)
+    item = score_item(item, extra_text=extra)
+    item = extract_geo(item)
+    item = financial_map(item)
+    item['retention'] = retention_for(item)
+    item['signal_level'] = signal_for(item)
+    published = _parse_date(item.get('published_at') or '') or utcnow()
+    if item['retention'] == 'permanent':
+        item['expires_at'] = None
+    else:
+        item['expires_at'] = iso_z(published + dt.timedelta(days=ARCHIVE_DAYS))
+    item = fallback_zh(item)
+    # Keep original keys present
+    for k, default in (
+        ('source', ''), ('source_name', ''), ('title', ''), ('url', ''),
+        ('summary', ''), ('published_at', ''),
+    ):
+        item.setdefault(k, default)
+    return item
+
+
+def _feed_meta(source):
+    for key, name, url, base, domain, kind, fallbacks in FEEDS:
+        if key == source:
+            return base, domain
+    return None, None
+
+
+def _domain_from_source(source):
+    return _feed_meta(source)[1]
+
+
+def fetch_one(feed):
+    key, name, url, base, domain, kind, fallbacks = feed
+    urls = (url,) + tuple(fallbacks or ())
+    last_err = None
+    t0 = time.time()
+    for i, candidate in enumerate(urls):
+        try:
+            raw, ctype, code = _http_get(candidate, timeout=FETCH_TIMEOUT)
+            if not raw:
+                raise RuntimeError('empty body HTTP %s' % code)
+            if kind == 'kev':
+                items = parse_kev(raw, key, name, base, domain)
+            elif kind == 'gdacs':
+                if _looks_like_html(raw, ctype) and i < len(urls) - 1:
+                    raise RuntimeError('HTML/bot-wall, trying fallback')
+                items = parse_gdacs(raw, key, name, base, domain)
+            else:
+                if _looks_like_html(raw, ctype):
+                    raise RuntimeError('HTML response instead of feed')
+                items = parse_rss(raw, key, name, base, domain)
+            # Stale mirrors can still return HTTP 200 with no usable items.
+            if not items and i < len(urls) - 1:
+                raise RuntimeError('no usable items, trying fallback')
+            return {
+                'ok': True,
+                'name': name,
+                'items': items,
+                'elapsed': time.time() - t0,
+                'error': None,
+                'via': candidate,
+            }
+        except Exception as e:
+            last_err = e
+            continue
+    return {
+        'ok': False,
+        'name': name,
+        'items': [],
+        'elapsed': time.time() - t0,
+        'error': '%s: %s' % (name, str(last_err)[:100] if last_err else 'unknown'),
+        'via': url,
+    }
+
+
+def _load_json(path, default):
     try:
         with open(path, encoding='utf-8') as f:
-            return (json.load(f).get('items') or [])
+            return json.load(f)
     except Exception:
-        return []
+        return default
+
+
+def _dump_json(path, payload):
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    os.replace(tmp, path)
+
+
+def _item_time(item):
+    return _parse_date(item.get('published_at') or '') or dt.datetime(1970, 1, 1)
+
+
+def _within_hours(item, now, hours):
+    t = _parse_date(item.get('published_at') or '')
+    if not t:
+        return True
+    return (now - t).total_seconds() <= hours * 3600
+
+
+def _older_than_days(item, now, days):
+    t = _parse_date(item.get('published_at') or '')
+    if not t:
+        exp = _parse_date(item.get('expires_at') or '')
+        if exp:
+            return now > exp
+        return False
+    return (now - t).days > days
+
+
+def load_archive(archive_dir):
+    items = []
+    if not os.path.isdir(archive_dir):
+        return items
+    for fn in sorted(os.listdir(archive_dir)):
+        if not fn.endswith('.json'):
+            continue
+        data = _load_json(os.path.join(archive_dir, fn), {})
+        items.extend(data.get('items') or [])
+    return items
+
+
+def index_by_id(items):
+    out = {}
+    for it in items:
+        iid = it.get('id') or make_id(it.get('url'), it.get('title'))
+        it['id'] = iid
+        prev = out.get(iid)
+        if not prev:
+            out[iid] = it
+            continue
+        # Prefer enriched / higher score / newer
+        if it.get('ai_enriched') and not prev.get('ai_enriched'):
+            out[iid] = it
+        elif int(it.get('score_hint') or 0) > int(prev.get('score_hint') or 0):
+            merged = dict(prev)
+            merged.update(it)
+            if prev.get('ai_enriched'):
+                merged['ai_enriched'] = True
+                for k in ('title_zh', 'summary_zh', 'ai_analysis'):
+                    if prev.get(k):
+                        merged[k] = prev[k]
+            out[iid] = merged
+    return out
+
+
+def sort_items(items):
+    def key(it):
+        t = _item_time(it)
+        score = int(it.get('score_hint') or 0)
+        sig = {'high': 2, 'medium': 1, 'normal': 0}.get(it.get('signal_level'), 0)
+        return (t, score, sig)
+    return sorted(items, key=key, reverse=True)
+
+
+def call_llm(batch):
+    api_key = os.environ.get('OPENAI_API_KEY') or ''
+    if not api_key or not batch:
+        return {}
+    base = (os.environ.get('OPENAI_BASE_URL') or 'https://api.openai.com/v1').rstrip('/')
+    model = os.environ.get('AI_MODEL') or 'gpt-4o-mini'
+    payload_items = [{
+        'id': it['id'],
+        'domain': it.get('domain'),
+        'title': it.get('title'),
+        'summary': it.get('summary'),
+        'place': it.get('place'),
+        'financial_assets': it.get('financial_assets'),
+    } for it in batch]
+    body = {
+        'model': model,
+        'temperature': 0.2,
+        'response_format': {'type': 'json_object'},
+        'messages': [
+            {'role': 'system', 'content': (
+                'You are an intelligence analyst. Return JSON object {"items":[...]} '
+                'with one object per input id. Each object must have: id, title_zh, summary_zh, '
+                'impact, direction (risk-up|risk-down|watch), cross_domain (array of domain ids), '
+                'action. title_zh and summary_zh must be Simplified Chinese. Keep impact and action concise.'
+            )},
+            {'role': 'user', 'content': json.dumps({'items': payload_items}, ensure_ascii=False)},
+        ],
+    }
+    req = urllib.request.Request(
+        base + '/chat/completions',
+        data=json.dumps(body).encode('utf-8'),
+        headers={
+            'Authorization': 'Bearer ' + api_key,
+            'Content-Type': 'application/json',
+            'User-Agent': UA,
+        },
+        method='POST',
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=45) as r:
+            raw = json.loads(r.read().decode('utf-8', 'replace'))
+        content = (((raw.get('choices') or [{}])[0].get('message') or {}).get('content')) or '{}'
+        parsed = json.loads(content)
+        rows = parsed.get('items') if isinstance(parsed, dict) else parsed
+        out = {}
+        if isinstance(rows, list):
+            for row in rows:
+                if isinstance(row, dict) and row.get('id'):
+                    out[row['id']] = row
+        return out
+    except Exception as e:
+        print('AI enrichment skipped this batch: %s' % str(e)[:160])
+        return {}
+
+
+def apply_ai(items, previous_ids):
+    api_key = os.environ.get('OPENAI_API_KEY') or ''
+    if not api_key:
+        print('OPENAI_API_KEY 未配置，跳过 LLM，使用确定性回退字段')
+        return items
+    candidates = []
+    for it in items:
+        if it.get('ai_enriched'):
+            continue
+        if it.get('signal_level') not in ('high', 'medium'):
+            continue
+        candidates.append(it)
+        if len(candidates) >= AI_CAP:
+            break
+    if not candidates:
+        print('AI enrichment: 无待处理 high/medium 新条目')
+        return items
+    print('AI enrichment: 本轮最多 %d 条，实际候选 %d' % (AI_CAP, len(candidates)))
+    result = call_llm(candidates)
+    by_id = {it['id']: it for it in items}
+    enriched_n = 0
+    for it in candidates:
+        row = result.get(it['id'])
+        if not row:
+            continue
+        target = by_id[it['id']]
+        if row.get('title_zh'):
+            target['title_zh'] = _clean(row.get('title_zh'), 220)
+        if row.get('summary_zh'):
+            target['summary_zh'] = _clean(row.get('summary_zh'), 420)
+        target['ai_analysis'] = {
+            'impact': _clean(row.get('impact') or (target.get('ai_analysis') or {}).get('impact'), 280),
+            'direction': row.get('direction') or (target.get('ai_analysis') or {}).get('direction') or 'watch',
+            'cross_domain': row.get('cross_domain') or (target.get('ai_analysis') or {}).get('cross_domain') or [],
+            'action': _clean(row.get('action') or (target.get('ai_analysis') or {}).get('action'), 220),
+        }
+        target['ai_enriched'] = True
+        enriched_n += 1
+    print('AI enrichment: 成功 %d 条' % enriched_n)
+    return items
+
+
+def write_archive(archive_dir, items, now):
+    os.makedirs(archive_dir, exist_ok=True)
+    buckets = {}
+    for it in items:
+        if it.get('retention') == 'permanent':
+            continue
+        t = _parse_date(it.get('published_at') or '') or now
+        month = t.strftime('%Y-%m')
+        buckets.setdefault(month, []).append(it)
+    written = []
+    for month, rows in buckets.items():
+        path = os.path.join(archive_dir, '%s.json' % month)
+        payload = {
+            'generated_at': iso_z(now),
+            'month': month,
+            'count': len(rows),
+            'items': sort_items(rows),
+        }
+        _dump_json(path, payload)
+        written.append(path)
+    # prune empty archive files older than 180 days; also drop expired months' empty files
+    cutoff = now - dt.timedelta(days=ARCHIVE_DAYS)
+    if os.path.isdir(archive_dir):
+        for fn in list(os.listdir(archive_dir)):
+            if not fn.endswith('.json'):
+                continue
+            path = os.path.join(archive_dir, fn)
+            month = fn[:-5]
+            data = _load_json(path, {})
+            rows = data.get('items') or []
+            # prune expired non-permanent inside file
+            kept = [it for it in rows if it.get('retention') == 'permanent' or not _older_than_days(it, now, ARCHIVE_DAYS)]
+            if len(kept) != len(rows):
+                data['items'] = sort_items(kept)
+                data['count'] = len(kept)
+                data['generated_at'] = iso_z(now)
+                _dump_json(path, data)
+                rows = kept
+            empty = len(rows) == 0
+            old = False
+            try:
+                month_dt = dt.datetime.strptime(month + '-01', '%Y-%m-%d')
+                # file older than 180 days if month start is before cutoff
+                old = month_dt < cutoff.replace(day=1)
+            except Exception:
+                old = False
+            if empty and old:
+                try:
+                    os.remove(path)
+                    print('删除过期空归档 %s' % fn)
+                except Exception:
+                    pass
+    return written
 
 
 def main():
     base_dir = os.path.dirname(os.path.abspath(__file__))
     out_dir = os.path.join(base_dir, 'data')
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, 'latest.json')
+    archive_dir = os.path.join(out_dir, 'archive')
+    os.makedirs(archive_dir, exist_ok=True)
+    latest_path = os.path.join(out_dir, 'latest.json')
+    timeline_path = os.path.join(out_dir, 'timeline.json')
 
-    prev = _load_previous(path)
-    items, errors, ok_sources = [], [], []
-    for key, name, url, base, hint in FEEDS:
-        t0 = time.time()
-        try:
-            got = fetch_one(key, name, url, base, hint)
-            items.extend(got)
-            ok_sources.append((name, len(got)))
-            print('%-20s %3d 条  %.1fs' % (name, len(got), time.time() - t0))
-        except Exception as e:
-            errors.append('%s: %s' % (name, str(e)[:100]))
-            print('%-20s 失败      %.1fs  %s' % (name, time.time() - t0, str(e)[:80]))
+    prev_latest = _load_json(latest_path, {})
+    prev_timeline = _load_json(timeline_path, {})
+    prev_items = []
+    prev_items.extend(prev_latest.get('items') or [])
+    prev_items.extend(prev_timeline.get('items') or [])
+    prev_items.extend(load_archive(archive_dir))
+    prev_index = index_by_id(prev_items)
+    previous_ids = set(prev_index.keys())
 
-    # 与上一次结果合并（本次抓到的优先），跨源按标题去重
-    merged, seen = [], set()
-    for it in items + prev:
-        k = re.sub(r'\s+', '', (it.get('title') or '').lower())[:60]
-        if not k or k in seen:
+    fresh, errors, ok_sources = [], [], []
+    print('开始抓取 %d 个源（每源 %ds 超时，失败隔离）' % (len(FEEDS), FETCH_TIMEOUT))
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futs = {pool.submit(fetch_one, feed): feed for feed in FEEDS}
+        results = []
+        for fut in as_completed(futs):
+            try:
+                results.append(fut.result())
+            except Exception as e:
+                feed = futs[fut]
+                results.append({
+                    'ok': False, 'name': feed[1], 'items': [], 'elapsed': 0,
+                    'error': '%s: %s' % (feed[1], str(e)[:100]), 'via': feed[2],
+                })
+    # stable log order
+    order = {feed[1]: i for i, feed in enumerate(FEEDS)}
+    results.sort(key=lambda r: order.get(r['name'], 999))
+    for r in results:
+        if r['ok']:
+            fresh.extend(r['items'])
+            ok_sources.append((r['name'], len(r['items'])))
+            print('%-24s %3d 条  %.1fs' % (r['name'], len(r['items']), r['elapsed']))
+        else:
+            errors.append(r['error'])
+            print('%-24s 失败      %.1fs  %s' % (r['name'], r['elapsed'], (r['error'] or '')[:80]))
+
+    now = utcnow()
+    merged_map = {}
+
+    def ingest(raw, is_fresh=False):
+        prev = prev_index.get(raw.get('id') or make_id(raw.get('url'), raw.get('title')))
+        title_low = (raw.get('title') or '').lower()
+        if any(s in title_low for s in SKIP_TITLE_SNIPPETS):
+            return
+        item = enrich_item(dict(raw), prev=prev)
+        iid = item['id']
+        existing = merged_map.get(iid)
+        if existing:
+            # keep AI cache
+            if existing.get('ai_enriched') and not item.get('ai_enriched'):
+                item['ai_enriched'] = True
+                for k in ('title_zh', 'summary_zh', 'ai_analysis'):
+                    if existing.get(k):
+                        item[k] = existing[k]
+            if is_fresh:
+                merged_map[iid] = item
+            return
+        merged_map[iid] = item
+
+    for it in fresh:
+        ingest(it, is_fresh=True)
+    for it in prev_items:
+        ingest(it, is_fresh=False)
+
+    # drop expired non-permanent
+    alive = []
+    for it in merged_map.values():
+        if it.get('retention') != 'permanent' and _older_than_days(it, now, ARCHIVE_DAYS):
             continue
-        seen.add(k)
-        merged.append(it)
-        if len(merged) >= 1200:
-            break
+        alive.append(it)
 
-    payload = {
-        'generated_at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-        'count': len(merged),
-        'fresh': len(items),
+    # AI on newly arrived un-enriched high/medium only; already-enriched items stay cached.
+    pending = []
+    for it in sort_items(alive):
+        prev = prev_index.get(it['id']) or {}
+        if it.get('ai_enriched') or prev.get('ai_enriched'):
+            it['ai_enriched'] = True
+            continue
+        if it['id'] in previous_ids and prev.get('ai_enriched'):
+            continue
+        if it.get('signal_level') not in ('high', 'medium'):
+            continue
+        if it['id'] in previous_ids:
+            # previously seen but never enriched: still eligible, after brand-new items
+            continue
+        pending.append(it)
+    # If budget remains, allow previously seen un-enriched high/medium items.
+    if len(pending) < AI_CAP:
+        for it in sort_items(alive):
+            if it in pending:
+                continue
+            prev = prev_index.get(it['id']) or {}
+            if it.get('ai_enriched') or prev.get('ai_enriched'):
+                continue
+            if it.get('signal_level') not in ('high', 'medium'):
+                continue
+            pending.append(it)
+            if len(pending) >= AI_CAP:
+                break
+    apply_ai(pending, previous_ids)
+
+    latest_items = [it for it in alive if _within_hours(it, now, MAX_AGE_HOURS)]
+    latest_items = sort_items(latest_items)[:LATEST_CAP]
+
+    # permanent timeline: never auto-delete
+    timeline_map = {}
+    for it in (prev_timeline.get('items') or []):
+        enriched = enrich_item(dict(it), prev=prev_index.get(it.get('id')))
+        if enriched.get('retention') == 'permanent' or it.get('retention') == 'permanent':
+            enriched['retention'] = 'permanent'
+            enriched['expires_at'] = None
+            timeline_map[enriched['id']] = enriched
+    for it in alive:
+        if it.get('retention') == 'permanent':
+            timeline_map[it['id']] = it
+    timeline_items = sort_items(list(timeline_map.values()))
+
+    archive_items = [it for it in alive if it.get('retention') != 'permanent']
+
+    latest_payload = {
+        'generated_at': iso_z(now),
+        'count': len(latest_items),
+        'fresh': len(fresh),
         'ok_sources': len(ok_sources),
         'errors': errors,
-        'items': merged,
+        'items': latest_items,
     }
-    with open(path, 'w', encoding='utf-8') as f:
-        json.dump(payload, f, ensure_ascii=False, indent=1)
+    timeline_payload = {
+        'generated_at': iso_z(now),
+        'count': len(timeline_items),
+        'items': timeline_items,
+    }
+    _dump_json(latest_path, latest_payload)
+    _dump_json(timeline_path, timeline_payload)
+    write_archive(archive_dir, archive_items, now)
 
-    print('=' * 50)
-    print('本次抓取 %d 条，合并后 %d 条；成功源 %d/%d，失败 %d' % (
-        len(items), len(merged), len(ok_sources), len(FEEDS), len(errors)))
-    print('写入 %s' % path)
-    # v2：始终成功退出（部分源失效不应让工作流变红）
+    print('=' * 56)
+    print('本次抓取 %d 条，48h 窗口 %d 条；永久时间线 %d 条；成功源 %d/%d，失败 %d' % (
+        len(fresh), len(latest_items), len(timeline_items),
+        len(ok_sources), len(FEEDS), len(errors)))
+    print('写入 %s' % latest_path)
+    print('写入 %s' % timeline_path)
+    print('写入 %s' % archive_dir)
     return 0
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception:
+        traceback.print_exc()
+        sys.exit(1)

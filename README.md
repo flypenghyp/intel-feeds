@@ -1,1 +1,23 @@
 # intel-feeds
+
+九领域全球实时情报采集流水线，由 GitHub Actions 每 10 分钟运行一次。
+
+## 领域
+
+`cyber` · `military` · `ai` · `tech` · `finance` · `resources` · `weather` · `trade` · `supply`
+
+网络安全为优先焦点（CISA KEV / Advisories、The Hacker News、BleepingComputer、Krebs on Security）。
+
+## 输出
+
+- `data/latest.json`：最近 48 小时滚动条目（最多 1,200 条）
+- `data/timeline.json`：`retention == permanent` 的永久时间线，不会自动删除
+- `data/archive/YYYY-MM.json`：180 天留存条目；每次运行清理超过 180 天的非永久条目
+
+## 运行
+
+```bash
+python3 fetch_feeds.py
+```
+
+可选环境变量：`OPENAI_API_KEY`、`OPENAI_BASE_URL`、`AI_MODEL`。未配置密钥时跳过 LLM，写入确定性回退字段，工作流仍会成功完成。

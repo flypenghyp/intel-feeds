@@ -6,7 +6,8 @@ v3（2026-12-27）：
   * 每个源独立 try/except + 15s 超时；单源失败只记 warning，脚本始终成功退出
   * 条目补齐稳定 id、领域、信号等级、留存策略、地理坐标与金融资产映射
   * 三层存储：latest.json（48h）、timeline.json（永久）、archive/YYYY-MM.json（180 天）
-  * 可选增量 AI  enrichment：仅处理新到的 high/medium 且未 enrichment 条目
+  * 可选增量 AI enrichment：复用已翻译缓存，每轮最多翻译 40 条新条目，其中 18 条做完整分析
+  * latest.json 输出 sources_meta，列出全部配置源的状态、条数与主页
 
 运行位置：GitHub Actions（海外网络），每 10 分钟由 workflow 提交回仓库。
 """
@@ -24,6 +25,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from urllib.parse import urlparse
 
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/144.0 Safari/537.36')
@@ -143,6 +145,55 @@ FEEDS = [
      'https://www.supplychaindive.com/feeds/news/', 50, 'supply', 'rss', ()),
 ]
 
+# Clean site origins for dashboard source directory cards.
+HOMEPAGES = {
+    'gh_cisa_kev': 'https://www.cisa.gov',
+    'gh_cisa_adv': 'https://www.cisa.gov',
+    'gh_thn': 'https://thehackernews.com',
+    'gh_bleeping': 'https://www.bleepingcomputer.com',
+    'gh_krebs': 'https://krebsonsecurity.com',
+    'gh_defenseone': 'https://www.defenseone.com',
+    'gh_twz': 'https://www.twz.com',
+    'gh_breakingdef': 'https://breakingdefense.com',
+    'gh_bbc': 'https://www.bbc.com',
+    'gh_aljazeera': 'https://www.aljazeera.com',
+    'gh_nyt': 'https://www.nytimes.com',
+    'gh_techreview': 'https://www.technologyreview.com',
+    'gh_verge': 'https://www.theverge.com',
+    'gh_vb_ai': 'https://venturebeat.com',
+    'gh_techcrunch': 'https://techcrunch.com',
+    'gh_ars': 'https://arstechnica.com',
+    'gh_semiwiki': 'https://semiwiki.com',
+    'gh_semieng': 'https://semiengineering.com',
+    'gh_ieee': 'https://spectrum.ieee.org',
+    'gh_ft': 'https://www.ft.com',
+    'gh_yahoo': 'https://finance.yahoo.com',
+    'gh_investing': 'https://www.investing.com',
+    'gh_coindesk': 'https://www.coindesk.com',
+    'gh_wsj': 'https://www.wsj.com',
+    'gh_oilprice': 'https://oilprice.com',
+    'gh_mining': 'https://www.mining.com',
+    'gh_gdacs': 'https://www.gdacs.org',
+    'gh_reliefweb': 'https://reliefweb.int',
+    'gh_unnews': 'https://news.un.org',
+    'gh_noaa': 'https://www.noaa.gov',
+    'gh_nhc': 'https://www.nhc.noaa.gov',
+    'gh_scmp': 'https://www.scmp.com',
+    'gh_nikkei': 'https://asia.nikkei.com',
+    'gh_politico': 'https://www.politico.com',
+    'gh_guardian': 'https://www.theguardian.com',
+    'gh_dw': 'https://www.dw.com',
+    'gh_gcaptain': 'https://gcaptain.com',
+    'gh_splash': 'https://splash247.com',
+    'gh_scdive': 'https://www.supplychaindive.com',
+}
+
+DOMAIN_ZH = {
+    'cyber': '网络安全', 'military': '军事与地缘', 'ai': '人工智能',
+    'tech': '科技与半导体', 'finance': '金融市场', 'resources': '能源与关键矿产',
+    'weather': '极端天气与灾害', 'trade': '外贸与政策', 'supply': '全球供应链与海运',
+}
+
 CYBER_WORDS = (
     'ransomware', 'zero-day', 'zero day', '0-day', 'cve-', 'kev', 'exploit',
     'exploited', 'vulnerability', 'malware', 'backdoor', 'botnet', 'phishing',
@@ -200,7 +251,10 @@ MAX_AGE_HOURS = 48
 FETCH_LOOKBACK_HOURS = 168
 KEV_AGE_DAYS = 14
 LATEST_CAP = 1200
-AI_CAP = 15
+AI_TRANSLATE_CAP = 40
+AI_ANALYSIS_CAP = 18
+AI_BATCH_SIZE = 10
+AI_TIMEOUT = 60
 FETCH_TIMEOUT = 15
 WORKERS = 8
 ARCHIVE_DAYS = 180
@@ -697,12 +751,24 @@ def signal_for(item):
     return 'normal'
 
 
+def is_fallback_zh(item):
+    title_zh = (item.get('title_zh') or '').strip()
+    title = (item.get('title') or '').strip()
+    if not title_zh:
+        return True
+    if title and title_zh == title:
+        return True
+    if title_zh.startswith('[') and title and title in title_zh:
+        return True
+    return False
+
+
+def is_translated(item):
+    return not is_fallback_zh(item)
+
+
 def fallback_zh(item):
-    domain_zh = {
-        'cyber': '网络安全', 'military': '军事与地缘', 'ai': '人工智能',
-        'tech': '科技与半导体', 'finance': '金融市场', 'resources': '能源与关键矿产',
-        'weather': '极端天气与灾害', 'trade': '外贸与政策', 'supply': '全球供应链与海运',
-    }.get(item.get('domain'), '全球情报')
+    domain_zh = DOMAIN_ZH.get(item.get('domain'), '全球情报')
     title = item.get('title') or ''
     summary = item.get('summary') or title
     item['title_zh'] = item.get('title_zh') or ('[%s] %s' % (domain_zh, title))
@@ -726,15 +792,22 @@ def fallback_zh(item):
 
 def enrich_item(item, prev=None):
     prev = prev or {}
-    # Preserve prior AI cache.
-    for k in ('title_zh', 'summary_zh', 'ai_analysis', 'ai_enriched'):
-        if prev.get(k) not in (None, '', {}, False) and not item.get(k):
-            item[k] = prev.get(k)
-    if prev.get('ai_enriched'):
-        item['ai_enriched'] = True
-        for k in ('title_zh', 'summary_zh', 'ai_analysis'):
-            if prev.get(k):
+    # Preserve prior translation / analysis cache so already-billed items stay reused.
+    if is_translated(prev):
+        for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
+            if prev.get(k) not in (None, '', {}):
                 item[k] = prev.get(k)
+        if prev.get('ai_enriched'):
+            item['ai_enriched'] = True
+    else:
+        for k in ('title_zh', 'summary_zh', 'ai_analysis', 'ai_enriched'):
+            if prev.get(k) not in (None, '', {}, False) and not item.get(k):
+                item[k] = prev.get(k)
+        if prev.get('ai_enriched'):
+            item['ai_enriched'] = True
+            for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
+                if prev.get(k):
+                    item[k] = prev.get(k)
 
     item['id'] = item.get('id') or make_id(item.get('url'), item.get('title'))
     base, src_domain = _feed_meta(item.get('source'))
@@ -757,7 +830,10 @@ def enrich_item(item, prev=None):
             item['score_hint'] = min(95, item['score_hint'] + 12)
     item = score_item(item, extra_text=extra)
     item = extract_geo(item)
+    cached_impact = item.get('financial_impact') if (item.get('ai_enriched') or is_translated(item) or is_translated(prev)) else None
     item = financial_map(item)
+    if cached_impact:
+        item['financial_impact'] = cached_impact
     item['retention'] = retention_for(item)
     item['signal_level'] = signal_for(item)
     published = _parse_date(item.get('published_at') or '') or utcnow()
@@ -811,7 +887,10 @@ def fetch_one(feed):
                 raise RuntimeError('no usable items, trying fallback')
             return {
                 'ok': True,
+                'id': key,
                 'name': name,
+                'domain': domain,
+                'url': url,
                 'items': items,
                 'elapsed': time.time() - t0,
                 'error': None,
@@ -822,12 +901,48 @@ def fetch_one(feed):
             continue
     return {
         'ok': False,
+        'id': key,
         'name': name,
+        'domain': domain,
+        'url': url,
         'items': [],
         'elapsed': time.time() - t0,
         'error': '%s: %s' % (name, str(last_err)[:100] if last_err else 'unknown'),
         'via': url,
     }
+
+
+def homepage_for(source_id, feed_url):
+    if source_id in HOMEPAGES:
+        return HOMEPAGES[source_id]
+    parsed = urlparse(feed_url or '')
+    if parsed.scheme and parsed.netloc:
+        return '%s://%s' % (parsed.scheme, parsed.netloc)
+    return feed_url or ''
+
+
+def build_sources_meta(results):
+    by_id = {r.get('id'): r for r in results}
+    meta = []
+    for key, name, url, base, domain, kind, fallbacks in FEEDS:
+        r = by_id.get(key) or {}
+        ok = bool(r.get('ok'))
+        err = ''
+        if not ok:
+            raw_err = r.get('error') or 'unknown error'
+            # Keep the short cause, without repeating the source name prefix.
+            err = raw_err.split(': ', 1)[-1][:120]
+        meta.append({
+            'id': key,
+            'name': name,
+            'domain': domain,
+            'url': url,
+            'homepage': homepage_for(key, url),
+            'status': 'ok' if ok else 'error',
+            'count': len(r.get('items') or []) if ok else 0,
+            'error': err,
+        })
+    return meta
 
 
 def _load_json(path, default):
@@ -889,14 +1004,16 @@ def index_by_id(items):
             out[iid] = it
             continue
         # Prefer enriched / higher score / newer
-        if it.get('ai_enriched') and not prev.get('ai_enriched'):
-            out[iid] = it
+        if (it.get('ai_enriched') and not prev.get('ai_enriched')) or (is_translated(it) and not is_translated(prev)):
+            merged = dict(prev)
+            merged.update(it)
+            out[iid] = merged
         elif int(it.get('score_hint') or 0) > int(prev.get('score_hint') or 0):
             merged = dict(prev)
             merged.update(it)
-            if prev.get('ai_enriched'):
-                merged['ai_enriched'] = True
-                for k in ('title_zh', 'summary_zh', 'ai_analysis'):
+            if prev.get('ai_enriched') or is_translated(prev):
+                merged['ai_enriched'] = bool(prev.get('ai_enriched') or merged.get('ai_enriched'))
+                for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
                     if prev.get(k):
                         merged[k] = prev[k]
             out[iid] = merged
@@ -912,7 +1029,17 @@ def sort_items(items):
     return sorted(items, key=key, reverse=True)
 
 
-def call_llm(batch):
+def _parse_llm_json(content):
+    text = (content or '').strip()
+    if text.startswith('```'):
+        text = re.sub(r'^```(?:json)?\s*', '', text)
+        text = re.sub(r'\s*```$', '', text)
+    parsed = json.loads(text or '{}')
+    rows = parsed.get('items') if isinstance(parsed, dict) else parsed
+    return rows if isinstance(rows, list) else []
+
+
+def call_llm(batch, mode='full'):
     api_key = os.environ.get('OPENAI_API_KEY') or ''
     if not api_key or not batch:
         return {}
@@ -925,88 +1052,119 @@ def call_llm(batch):
         'summary': it.get('summary'),
         'place': it.get('place'),
         'financial_assets': it.get('financial_assets'),
+        'financial_impact': it.get('financial_impact'),
     } for it in batch]
+    if mode == 'translate':
+        system = (
+            'You are a translator. Return a JSON object {"items":[...]} with one object per input id. '
+            'Each object must have: id, title_zh, summary_zh. '
+            'title_zh and summary_zh must be clean Simplified Chinese. Do not add analysis fields.'
+        )
+    else:
+        system = (
+            'You are an intelligence analyst. Return a JSON object {"items":[...]} '
+            'with one object per input id. Each object must have: id, title_zh, summary_zh, '
+            'financial_impact, impact, direction (risk-up|risk-down|watch), '
+            'cross_domain (array of domain ids), action. '
+            'title_zh, summary_zh, financial_impact, impact and action must be Simplified Chinese. '
+            'Keep impact, financial_impact and action concise.'
+        )
     body = {
         'model': model,
         'temperature': 0.2,
         'response_format': {'type': 'json_object'},
         'messages': [
-            {'role': 'system', 'content': (
-                'You are an intelligence analyst. Return JSON object {"items":[...]} '
-                'with one object per input id. Each object must have: id, title_zh, summary_zh, '
-                'impact, direction (risk-up|risk-down|watch), cross_domain (array of domain ids), '
-                'action. title_zh and summary_zh must be Simplified Chinese. Keep impact and action concise.'
-            )},
+            {'role': 'system', 'content': system},
             {'role': 'user', 'content': json.dumps({'items': payload_items}, ensure_ascii=False)},
         ],
     }
-    req = urllib.request.Request(
-        base + '/chat/completions',
-        data=json.dumps(body).encode('utf-8'),
-        headers={
-            'Authorization': 'Bearer ' + api_key,
-            'Content-Type': 'application/json',
-            'User-Agent': UA,
-        },
-        method='POST',
-    )
+
+    def _post(payload):
+        req = urllib.request.Request(
+            base + '/chat/completions',
+            data=json.dumps(payload).encode('utf-8'),
+            headers={
+                'Authorization': 'Bearer ' + api_key,
+                'Content-Type': 'application/json',
+                'User-Agent': UA,
+            },
+            method='POST',
+        )
+        with urllib.request.urlopen(req, timeout=AI_TIMEOUT) as r:
+            return json.loads(r.read().decode('utf-8', 'replace'))
+
     try:
-        with urllib.request.urlopen(req, timeout=45) as r:
-            raw = json.loads(r.read().decode('utf-8', 'replace'))
+        try:
+            raw = _post(body)
+        except Exception:
+            # Some OpenAI-compatible providers reject response_format.
+            body.pop('response_format', None)
+            raw = _post(body)
         content = (((raw.get('choices') or [{}])[0].get('message') or {}).get('content')) or '{}'
-        parsed = json.loads(content)
-        rows = parsed.get('items') if isinstance(parsed, dict) else parsed
+        rows = _parse_llm_json(content)
         out = {}
-        if isinstance(rows, list):
-            for row in rows:
-                if isinstance(row, dict) and row.get('id'):
-                    out[row['id']] = row
+        for idx, row in enumerate(rows):
+            if not isinstance(row, dict):
+                continue
+            rid = row.get('id') or (batch[idx]['id'] if idx < len(batch) else None)
+            if rid:
+                out[rid] = row
         return out
     except Exception as e:
         print('AI enrichment skipped this batch: %s' % str(e)[:160])
         return {}
 
 
-def apply_ai(items, previous_ids):
+def _apply_llm_row(target, row, full=False):
+    if row.get('title_zh'):
+        target['title_zh'] = _clean(row.get('title_zh'), 220)
+    if row.get('summary_zh'):
+        target['summary_zh'] = _clean(row.get('summary_zh'), 420)
+    if not full:
+        return is_translated(target)
+    if row.get('financial_impact'):
+        target['financial_impact'] = _clean(row.get('financial_impact'), 280)
+    target['ai_analysis'] = {
+        'impact': _clean(row.get('impact') or (target.get('ai_analysis') or {}).get('impact'), 280),
+        'direction': row.get('direction') or (target.get('ai_analysis') or {}).get('direction') or 'watch',
+        'cross_domain': row.get('cross_domain') or (target.get('ai_analysis') or {}).get('cross_domain') or [],
+        'action': _clean(row.get('action') or (target.get('ai_analysis') or {}).get('action'), 220),
+    }
+    if row.get('financial_impact') or row.get('impact'):
+        target['ai_enriched'] = True
+    return is_translated(target)
+
+
+def apply_ai(translate_items, analysis_items):
     api_key = os.environ.get('OPENAI_API_KEY') or ''
     if not api_key:
         print('OPENAI_API_KEY 未配置，跳过 LLM，使用确定性回退字段')
-        return items
-    candidates = []
-    for it in items:
-        if it.get('ai_enriched'):
-            continue
-        if it.get('signal_level') not in ('high', 'medium'):
-            continue
-        candidates.append(it)
-        if len(candidates) >= AI_CAP:
-            break
-    if not candidates:
-        print('AI enrichment: 无待处理 high/medium 新条目')
-        return items
-    print('AI enrichment: 本轮最多 %d 条，实际候选 %d' % (AI_CAP, len(candidates)))
-    result = call_llm(candidates)
-    by_id = {it['id']: it for it in items}
-    enriched_n = 0
-    for it in candidates:
-        row = result.get(it['id'])
-        if not row:
-            continue
-        target = by_id[it['id']]
-        if row.get('title_zh'):
-            target['title_zh'] = _clean(row.get('title_zh'), 220)
-        if row.get('summary_zh'):
-            target['summary_zh'] = _clean(row.get('summary_zh'), 420)
-        target['ai_analysis'] = {
-            'impact': _clean(row.get('impact') or (target.get('ai_analysis') or {}).get('impact'), 280),
-            'direction': row.get('direction') or (target.get('ai_analysis') or {}).get('direction') or 'watch',
-            'cross_domain': row.get('cross_domain') or (target.get('ai_analysis') or {}).get('cross_domain') or [],
-            'action': _clean(row.get('action') or (target.get('ai_analysis') or {}).get('action'), 220),
-        }
-        target['ai_enriched'] = True
-        enriched_n += 1
-    print('AI enrichment: 成功 %d 条' % enriched_n)
-    return items
+        return
+    analysis_ids = {it['id'] for it in analysis_items}
+    translate_only = [it for it in translate_items if it['id'] not in analysis_ids]
+    if not analysis_items and not translate_only:
+        print('AI enrichment: 无待翻译新条目（已翻译缓存全部复用）')
+        return
+    print('AI enrichment: 完整分析 %d 条，仅翻译 %d 条（上限 %d/%d）' % (
+        len(analysis_items), len(translate_only), AI_ANALYSIS_CAP, AI_TRANSLATE_CAP))
+
+    def run_batches(batch_items, mode):
+        done = 0
+        for i in range(0, len(batch_items), AI_BATCH_SIZE):
+            chunk = batch_items[i:i + AI_BATCH_SIZE]
+            result = call_llm(chunk, mode=mode)
+            by_id = {it['id']: it for it in chunk}
+            for it in chunk:
+                row = result.get(it['id'])
+                if not row:
+                    continue
+                if _apply_llm_row(by_id[it['id']], row, full=(mode == 'full')):
+                    done += 1
+        return done
+
+    analyzed = run_batches(analysis_items, 'full') if analysis_items else 0
+    translated = run_batches(translate_only, 'translate') if translate_only else 0
+    print('AI enrichment: 完整分析成功 %d 条，翻译成功 %d 条' % (analyzed, translated))
 
 
 def write_archive(archive_dir, items, now):
@@ -1075,6 +1233,7 @@ def main():
     prev_latest = _load_json(latest_path, {})
     prev_timeline = _load_json(timeline_path, {})
     prev_items = []
+    # latest.json is the primary translation cache, then timeline/archive fill gaps.
     prev_items.extend(prev_latest.get('items') or [])
     prev_items.extend(prev_timeline.get('items') or [])
     prev_items.extend(load_archive(archive_dir))
@@ -1092,12 +1251,14 @@ def main():
             except Exception as e:
                 feed = futs[fut]
                 results.append({
-                    'ok': False, 'name': feed[1], 'items': [], 'elapsed': 0,
+                    'ok': False, 'id': feed[0], 'name': feed[1], 'domain': feed[4],
+                    'url': feed[2], 'items': [], 'elapsed': 0,
                     'error': '%s: %s' % (feed[1], str(e)[:100]), 'via': feed[2],
                 })
     # stable log order
-    order = {feed[1]: i for i, feed in enumerate(FEEDS)}
-    results.sort(key=lambda r: order.get(r['name'], 999))
+    order = {feed[0]: i for i, feed in enumerate(FEEDS)}
+    results.sort(key=lambda r: order.get(r.get('id'), 999))
+    sources_meta = build_sources_meta(results)
     for r in results:
         if r['ok']:
             fresh.extend(r['items'])
@@ -1120,9 +1281,9 @@ def main():
         existing = merged_map.get(iid)
         if existing:
             # keep AI cache
-            if existing.get('ai_enriched') and not item.get('ai_enriched'):
-                item['ai_enriched'] = True
-                for k in ('title_zh', 'summary_zh', 'ai_analysis'):
+            if (existing.get('ai_enriched') or is_translated(existing)) and not (item.get('ai_enriched') or is_translated(item)):
+                item['ai_enriched'] = bool(existing.get('ai_enriched'))
+                for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
                     if existing.get(k):
                         item[k] = existing[k]
             if is_fresh:
@@ -1142,35 +1303,22 @@ def main():
             continue
         alive.append(it)
 
-    # AI on newly arrived un-enriched high/medium only; already-enriched items stay cached.
+    # Reuse cached translations; only bill NEW untranslated items.
     pending = []
     for it in sort_items(alive):
         prev = prev_index.get(it['id']) or {}
-        if it.get('ai_enriched') or prev.get('ai_enriched'):
-            it['ai_enriched'] = True
-            continue
-        if it['id'] in previous_ids and prev.get('ai_enriched'):
-            continue
-        if it.get('signal_level') not in ('high', 'medium'):
-            continue
-        if it['id'] in previous_ids:
-            # previously seen but never enriched: still eligible, after brand-new items
+        if is_translated(it) or is_translated(prev) or it.get('ai_enriched') or prev.get('ai_enriched'):
+            if is_translated(prev) and not is_translated(it):
+                for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
+                    if prev.get(k):
+                        it[k] = prev[k]
+            if prev.get('ai_enriched'):
+                it['ai_enriched'] = True
             continue
         pending.append(it)
-    # If budget remains, allow previously seen un-enriched high/medium items.
-    if len(pending) < AI_CAP:
-        for it in sort_items(alive):
-            if it in pending:
-                continue
-            prev = prev_index.get(it['id']) or {}
-            if it.get('ai_enriched') or prev.get('ai_enriched'):
-                continue
-            if it.get('signal_level') not in ('high', 'medium'):
-                continue
-            pending.append(it)
-            if len(pending) >= AI_CAP:
-                break
-    apply_ai(pending, previous_ids)
+        if len(pending) >= AI_TRANSLATE_CAP:
+            break
+    apply_ai(pending, pending[:AI_ANALYSIS_CAP])
 
     latest_items = [it for it in alive if _within_hours(it, now, MAX_AGE_HOURS)]
     latest_items = sort_items(latest_items)[:LATEST_CAP]
@@ -1196,6 +1344,7 @@ def main():
         'fresh': len(fresh),
         'ok_sources': len(ok_sources),
         'errors': errors,
+        'sources_meta': sources_meta,
         'items': latest_items,
     }
     timeline_payload = {
@@ -1208,9 +1357,9 @@ def main():
     write_archive(archive_dir, archive_items, now)
 
     print('=' * 56)
-    print('本次抓取 %d 条，48h 窗口 %d 条；永久时间线 %d 条；成功源 %d/%d，失败 %d' % (
+    print('本次抓取 %d 条，48h 窗口 %d 条；永久时间线 %d 条；成功源 %d/%d，失败 %d；sources_meta %d' % (
         len(fresh), len(latest_items), len(timeline_items),
-        len(ok_sources), len(FEEDS), len(errors)))
+        len(ok_sources), len(FEEDS), len(errors), len(sources_meta)))
     print('写入 %s' % latest_path)
     print('写入 %s' % timeline_path)
     print('写入 %s' % archive_dir)

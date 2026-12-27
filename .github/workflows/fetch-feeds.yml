@@ -37,7 +37,7 @@ jobs:
         if: always()
         run: |
           if [ -f data/latest.json ]; then
-            python -c 'import json,os,glob;d=json.load(open("data/latest.json",encoding="utf-8"));t=json.load(open("data/timeline.json",encoding="utf-8")) if os.path.exists("data/timeline.json") else {};e=d.get("errors") or [];print("count=",d.get("count"),"fresh=",d.get("fresh"),"ok_sources=",d.get("ok_sources"),"errors=",len(e),"timeline=",t.get("count"),"archives=",len(glob.glob("data/archive/*.json")));print("\n".join(e[:12]))'
+            python -c 'import json,os,glob;d=json.load(open("data/latest.json",encoding="utf-8"));t=json.load(open("data/timeline.json",encoding="utf-8")) if os.path.exists("data/timeline.json") else {};e=d.get("errors") or [];m=d.get("sources_meta") or [];print("count=",d.get("count"),"fresh=",d.get("fresh"),"ok_sources=",d.get("ok_sources"),"errors=",len(e),"sources_meta=",len(m),"timeline=",t.get("count"),"archives=",len(glob.glob("data/archive/*.json")));print("\n".join(e[:12]))'
           else
             echo "no data/latest.json"
           fi
@@ -52,4 +52,6 @@ jobs:
           else
             git commit -m "chore: update feeds $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
+            curl -fsS "https://purge.jsdelivr.net/gh/flypenghyp/intel-feeds@main/data/latest.json" || true
+            curl -fsS "https://purge.jsdelivr.net/gh/flypenghyp/intel-feeds@main/data/timeline.json" || true
           fi

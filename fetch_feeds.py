@@ -6,8 +6,9 @@ v3（2026-12-27）：
   * 每个源独立 try/except + 15s 超时；单源失败只记 warning，脚本始终成功退出
   * 条目补齐稳定 id、领域、信号等级、留存策略、地理坐标与金融资产映射
   * 三层存储：latest.json（48h）、timeline.json（永久）、archive/YYYY-MM.json（180 天）
-  * 可选增量 AI enrichment：复用已翻译缓存，每轮最多翻译 40 条新条目，其中 18 条做完整分析
+  * 可选增量 AI enrichment：复用已翻译缓存，每轮最多 6 批翻译 150 条未译条目，其中 20 条做完整分析
   * latest.json 输出 sources_meta，列出全部配置源的状态、条数与主页
+  * 每轮生成 data/opportunities.json：VC 信号、社区项目与 AI 创业机会卡片
 
 运行位置：GitHub Actions（海外网络），每 10 分钟由 workflow 提交回仓库。
 """
@@ -251,10 +252,12 @@ MAX_AGE_HOURS = 48
 FETCH_LOOKBACK_HOURS = 168
 KEV_AGE_DAYS = 14
 LATEST_CAP = 1200
-AI_TRANSLATE_CAP = 40
-AI_ANALYSIS_CAP = 18
-AI_BATCH_SIZE = 10
-AI_TIMEOUT = 60
+AI_TRANSLATE_CAP = 150
+AI_ANALYSIS_CAP = 20
+AI_BATCH_SIZE = 25
+AI_MAX_TRANSLATE_BATCHES = 6
+AI_TIMEOUT = 40
+AI_BUDGET_SECONDS = 150
 FETCH_TIMEOUT = 15
 WORKERS = 8
 ARCHIVE_DAYS = 180
@@ -423,14 +426,17 @@ def _link(el):
     return fallback
 
 
-def _http_get(url, timeout=FETCH_TIMEOUT):
-    req = urllib.request.Request(url, headers={
+def _http_get(url, timeout=FETCH_TIMEOUT, extra_headers=None):
+    headers = {
         'User-Agent': UA,
         'Accept': 'application/rss+xml, application/atom+xml, application/xml, application/json, text/xml, */*',
         'Accept-Language': 'en-US,en;q=0.9',
         'Accept-Encoding': 'identity',
         'Cache-Control': 'no-cache',
-    })
+    }
+    if extra_headers:
+        headers.update(extra_headers)
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read(), (r.headers.get('Content-Type') or ''), r.getcode()
 
@@ -921,7 +927,7 @@ def homepage_for(source_id, feed_url):
     return feed_url or ''
 
 
-def build_sources_meta(results):
+def build_sources_meta(results, extra_meta=None):
     by_id = {r.get('id'): r for r in results}
     meta = []
     for key, name, url, base, domain, kind, fallbacks in FEEDS:
@@ -942,6 +948,8 @@ def build_sources_meta(results):
             'count': len(r.get('items') or []) if ok else 0,
             'error': err,
         })
+    for row in extra_meta or []:
+        meta.append(row)
     return meta
 
 
@@ -1148,11 +1156,20 @@ def apply_ai(translate_items, analysis_items):
     print('AI enrichment: 完整分析 %d 条，仅翻译 %d 条（上限 %d/%d）' % (
         len(analysis_items), len(translate_only), AI_ANALYSIS_CAP, AI_TRANSLATE_CAP))
 
-    def run_batches(batch_items, mode):
+    deadline = time.time() + AI_BUDGET_SECONDS
+
+    def run_batches(batch_items, mode, max_batches=None):
         done = 0
+        batches = 0
         for i in range(0, len(batch_items), AI_BATCH_SIZE):
+            if time.time() >= deadline:
+                print('AI enrichment: 达到本轮时间预算，停止后续批次')
+                break
+            if max_batches is not None and batches >= max_batches:
+                break
             chunk = batch_items[i:i + AI_BATCH_SIZE]
             result = call_llm(chunk, mode=mode)
+            batches += 1
             by_id = {it['id']: it for it in chunk}
             for it in chunk:
                 row = result.get(it['id'])
@@ -1162,8 +1179,8 @@ def apply_ai(translate_items, analysis_items):
                     done += 1
         return done
 
-    analyzed = run_batches(analysis_items, 'full') if analysis_items else 0
-    translated = run_batches(translate_only, 'translate') if translate_only else 0
+    analyzed = run_batches(analysis_items, 'full', max_batches=1) if analysis_items else 0
+    translated = run_batches(translate_only, 'translate', max_batches=AI_MAX_TRANSLATE_BATCHES) if translate_only else 0
     print('AI enrichment: 完整分析成功 %d 条，翻译成功 %d 条' % (analyzed, translated))
 
 
@@ -1303,9 +1320,12 @@ def main():
             continue
         alive.append(it)
 
-    # Reuse cached translations; only bill NEW untranslated items.
+    latest_items = [it for it in alive if _within_hours(it, now, MAX_AGE_HOURS)]
+    latest_items = sort_items(latest_items)[:LATEST_CAP]
+
+    # Translate displayed items first: newest/highest-priority untranslated, never re-bill cache.
     pending = []
-    for it in sort_items(alive):
+    for it in latest_items:
         prev = prev_index.get(it['id']) or {}
         if is_translated(it) or is_translated(prev) or it.get('ai_enriched') or prev.get('ai_enriched'):
             if is_translated(prev) and not is_translated(it):
@@ -1319,9 +1339,6 @@ def main():
         if len(pending) >= AI_TRANSLATE_CAP:
             break
     apply_ai(pending, pending[:AI_ANALYSIS_CAP])
-
-    latest_items = [it for it in alive if _within_hours(it, now, MAX_AGE_HOURS)]
-    latest_items = sort_items(latest_items)[:LATEST_CAP]
 
     # permanent timeline: never auto-delete
     timeline_map = {}
@@ -1356,6 +1373,16 @@ def main():
     _dump_json(timeline_path, timeline_payload)
     write_archive(archive_dir, archive_items, now)
 
+    try:
+        import opportunities
+        opp_payload, opp_status = opportunities.generate_opportunities(out_dir)
+        sources_meta = build_sources_meta(results, extra_meta=opp_status)
+        latest_payload['sources_meta'] = sources_meta
+        _dump_json(latest_path, latest_payload)
+    except Exception as e:
+        print('Opportunities pipeline isolated failure: %s' % str(e)[:160])
+        traceback.print_exc()
+
     print('=' * 56)
     print('本次抓取 %d 条，48h 窗口 %d 条；永久时间线 %d 条；成功源 %d/%d，失败 %d；sources_meta %d' % (
         len(fresh), len(latest_items), len(timeline_items),
@@ -1363,6 +1390,7 @@ def main():
     print('写入 %s' % latest_path)
     print('写入 %s' % timeline_path)
     print('写入 %s' % archive_dir)
+    print('写入 %s' % os.path.join(out_dir, 'opportunities.json'))
     return 0
 
 

@@ -37,7 +37,7 @@ jobs:
         if: always()
         run: |
           if [ -f data/latest.json ]; then
-            python -c 'import json,os,glob;d=json.load(open("data/latest.json",encoding="utf-8"));t=json.load(open("data/timeline.json",encoding="utf-8")) if os.path.exists("data/timeline.json") else {};e=d.get("errors") or [];m=d.get("sources_meta") or [];print("count=",d.get("count"),"fresh=",d.get("fresh"),"ok_sources=",d.get("ok_sources"),"errors=",len(e),"sources_meta=",len(m),"timeline=",t.get("count"),"archives=",len(glob.glob("data/archive/*.json")));print("\n".join(e[:12]))'
+            python -c 'import json,os,glob;d=json.load(open("data/latest.json",encoding="utf-8"));t=json.load(open("data/timeline.json",encoding="utf-8")) if os.path.exists("data/timeline.json") else {};o=json.load(open("data/opportunities.json",encoding="utf-8")) if os.path.exists("data/opportunities.json") else {};e=d.get("errors") or [];m=d.get("sources_meta") or [];print("count=",d.get("count"),"fresh=",d.get("fresh"),"ok_sources=",d.get("ok_sources"),"errors=",len(e),"sources_meta=",len(m),"timeline=",t.get("count"),"opportunities=",len(o.get("opportunities") or []),"archives=",len(glob.glob("data/archive/*.json")));print("\n".join(e[:12]))'
           else
             echo "no data/latest.json"
           fi
@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "intel-bot"
           git config user.email "intel-bot@users.noreply.github.com"
-          git add data/latest.json data/timeline.json data/archive || true
+          git add data/latest.json data/timeline.json data/opportunities.json data/archive || true
           if git diff --staged --quiet; then
             echo "无变化，跳过提交"
           else
@@ -54,4 +54,5 @@ jobs:
             git push
             curl -fsS "https://purge.jsdelivr.net/gh/flypenghyp/intel-feeds@main/data/latest.json" || true
             curl -fsS "https://purge.jsdelivr.net/gh/flypenghyp/intel-feeds@main/data/timeline.json" || true
+            curl -fsS "https://purge.jsdelivr.net/gh/flypenghyp/intel-feeds@main/data/opportunities.json" || true
           fi

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:20:41Z",
+ "generated_at": "2026-12-29T12:53:07Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -275,19 +275,6 @@
    "source": "Crunchbase News",
    "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
    "published_at": "2026-12-15T19:09:00Z"
-  },
-  {
-   "investor_tags": [],
-   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
-   "title_zh": "2026年IPO回顾：SpaceX和Anthropic上涨，其他新股表现分化",
-   "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.",
-   "summary_zh": "尽管SpaceX和Anthropic股价自上市以来上涨，但规模更传统的IPO上市后表现则参差不齐。今年初创公司IPO中有少数表现亮眼，但几只规模较大的新股回报令人失望。",
-   "track": "Vertical SaaS",
-   "funding_stage": "Ipo",
-   "funding_amount": "",
-   "source": "Crunchbase News",
-   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
-   "published_at": "2026-12-15T12:00:50Z"
   },
   {
    "investor_tags": [],
@@ -681,6 +668,21 @@
    "source": "Y Combinator",
    "url": "https://www.ycombinator.com/blog/how-dylan-anderson-became-founding-engineer-at-adam/",
    "published_at": "2026-10-30T18:29:49Z"
+  },
+  {
+   "investor_tags": [
+    "Y Combinator"
+   ],
+   "title": "How Andrew HunzekerHesed became Employee #1 at 10x Science",
+   "title_zh": "安德鲁·亨泽克·赫塞德如何成为10x Science的第一号员工",
+   "summary": "A principal engineer left consumer-scale software to build AI-native scientific analysis tools as the founding engineer at 10x Science.",
+   "summary_zh": "一位首席工程师离开消费级软件领域，作为10x Science的创始工程师，打造AI原生的科学分析工具。",
+   "track": "Vertical SaaS",
+   "funding_stage": "",
+   "funding_amount": "",
+   "source": "Y Combinator",
+   "url": "https://www.ycombinator.com/blog/how-andrew-hunzekerhesed-became-employee-1-at-10x-science/",
+   "published_at": "2026-10-30T18:27:50Z"
   }
  ],
  "community_projects": [
@@ -688,7 +690,7 @@
    "name": "Uncraq: Put Humpty Dumpty back together with AI in the browser",
    "platform": "Hacker News",
    "description": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI&#x27;s Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched. You can try it with WebGPU in your browser --",
-   "metric": 9,
+   "metric": 12,
    "metric_label": "points",
    "url": "https://omalled.com/projects/apps/uncraq/",
    "published_at": "2026-12-29T00:28:19Z",
@@ -702,7 +704,7 @@
    "name": "Chorus Review – multimodal review to solve the code review bottleneck",
    "platform": "Hacker News",
    "description": "Hi HN - I&#x27;m Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR,",
-   "metric": 6,
+   "metric": 9,
    "metric_label": "points",
    "url": "https://buildwithchorus.com/review",
    "published_at": "2026-12-29T03:15:26Z",
@@ -727,6 +729,48 @@
    "description_zh": "作为旧金山湾区的一名航空爱好者，我在 11 月初启动了这个项目，基于免费 ADS-B 数据（感谢 adsb.fi 和 FlyItalyADSB.com）以及 FAA SWIM 数据，构建了一个浏览器内 3D 实时航班追踪器。网站还会根据实时数据反映一天中的时间和当地天气。机场灯光依据 FAA 规范构建。登机口出发和到达信息来自机场。"
   },
   {
+   "name": "Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "platform": "Hacker News",
+   "description": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentall",
+   "metric": 3,
+   "metric_label": "points",
+   "url": "https://github.com/colombo-77/trapman",
+   "published_at": "2026-12-29T11:30:35Z",
+   "tags": [
+    "show_hn",
+    "ai"
+   ],
+   "description_zh": "作者研究ARTEX后感到震惊，于是构建了Trapman：一个蜜罐、焦油坑与迷宫相结合的系统，等待攻击者前来探索，然后抛出诱饵和旧哈希密码等线索，让攻击者陷入其中、放慢速度并耗尽令牌。"
+  },
+  {
+   "name": "Efimera – I wrote an OS to run Python",
+   "platform": "Hacker News",
+   "description": "Hello folks, Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it. It&#x27;s an attempt to become an entrepreneur . In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API&#x2F;Website&#x2F;Tooling things and some e",
+   "metric": 3,
+   "metric_label": "points",
+   "url": "https://utilitar.io/efimera",
+   "published_at": "2026-12-29T04:56:46Z",
+   "tags": [
+    "show_hn",
+    "ai"
+   ],
+   "description_zh": "作者自2020年起尝试自制操作系统，如今决定用现代C++26从零编写一个单内核，并尝试将其做成产品，以此走上创业之路，靠写代码谋生并减少官僚事务；AI帮助完成了API、网站和工具链等部分工作。"
+  },
+  {
+   "name": "Distributed AI Inference",
+   "platform": "Hacker News",
+   "description": "I&#x27;ve been working on this since earlier this year (2026) starting from the OpenClaw days when we weren&#x27;t sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy their tokens or not so I started working on teale.com I&#x27;ve since acquired 6+ 512gb ram mac studios amongst many other lesser ram m",
+   "metric": 3,
+   "metric_label": "points",
+   "url": "https://teale.com/",
+   "published_at": "2026-12-29T04:39:17Z",
+   "tags": [
+    "show_hn",
+    "ai"
+   ],
+   "description_zh": "作者从2026年初的OpenClaw时期开始着手这个项目，当时担心中心化推理提供商会决定用户能否购买其令牌，于是开始开发teale.com，目前已购置6台以上512GB内存的Mac Studio及多台内存较小的设备。"
+  },
+  {
    "name": "League of Legends (Patch 16.19) – Full 5v5 Games Trained Agent [video]",
    "platform": "Hacker News",
    "description": "Based on this custom method: https:&#x2F;&#x2F;miscellaneousstuff.github.io&#x2F;2026&#x2F;11&#x2F;13&#x2F;superhuman-l... . Project aims to achieve superhuman League of Legends AI (racing Elon and others :P), on modest compute.",
@@ -739,6 +783,20 @@
     "ai"
    ],
    "description_zh": "基于这一自定义方法：https://miscellaneousstuff.github.io/2026/11/13/superhuman-l...。项目旨在以适中的算力实现超人类的《英雄联盟》AI（与埃隆等人赛跑 :P）。"
+  },
+  {
+   "name": "Weight-space pruning - LLM agents prune models by editing weights",
+   "platform": "Hacker News",
+   "description": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+   "metric": 3,
+   "metric_label": "points",
+   "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+   "published_at": "2026-12-28T20:29:28Z",
+   "tags": [
+    "show_hn",
+    "ai"
+   ],
+   "description_zh": "Show HN：权重空间剪枝——大模型智能体通过编辑权重来剪枝模型"
   },
   {
    "name": "Still Baby Sitting your agents?",
@@ -755,150 +813,94 @@
    "description_zh": "Traccia让你的智能体在保持可控的前提下做更多事。请查看我们的开源SDK并提供反馈。"
   },
   {
-   "name": "An Open Radio for all ESP-32",
+   "name": "Postman for AI Agents",
    "platform": "Hacker News",
-   "description": "Hi! been a big fan of ESP32s since I learned bluetooth back in 2022. It was always pico, esp32, and nordic chips that I would play around for bluetooth and wifi for my projects. But one of these are NOT like the other. While nordic and rasberry pi show their full controller basebands and give the user the look at the hardware you buy. Espressif does not. Well I changed that, This is ESP-Open-Radio. This is an AI nati",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/simantic-dev/esp-open-radio",
-   "published_at": "2026-12-28T19:01:41Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我从2022年学习蓝牙时就一直是ESP32的忠实爱好者。做蓝牙和WiFi项目时，我总爱摆弄Pico、ESP32和Nordic芯片。但这些芯片并不都一样：Nordic和树莓派会公开完整的控制器基带，让你看到所购硬件的全貌，而乐鑫没有。我改变了这一点，这就是ESP-Open-Radio。这是一个AI原生的项目。"
-  },
-  {
-   "name": "Weight-space pruning - LLM agents prune models by editing weights",
-   "platform": "Hacker News",
-   "description": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+   "description": "Show HN: Postman for AI Agents",
    "metric": 2,
    "metric_label": "points",
-   "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
-   "published_at": "2026-12-28T20:29:28Z",
+   "url": "https://www.mockagent.online/",
+   "published_at": "2026-12-29T10:54:32Z",
    "tags": [
     "show_hn",
     "ai"
    ],
-   "description_zh": "Show HN：权重空间剪枝——大模型智能体通过编辑权重来剪枝模型"
+   "description_zh": "Show HN：AI代理的Postman。"
   },
   {
-   "name": "LanzAudio – Free AI-narrated history, classics and sleep stories",
+   "name": "Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
    "platform": "Hacker News",
-   "description": "Show HN: LanzAudio – Free AI-narrated history, classics and sleep stories",
+   "description": "Ive been working in the AI&#x2F;Tech space in Tokyo for more than 10 years. I felt that there is a big difference in the quality and depth of information about local companies&#x2F;products in Japanese media versus what ends up in english news and trackers like Crunchbase etc, especially about smaller and less-known companies working in certain niches. This may somewhat contribute to Japanese local tech being less co",
    "metric": 2,
    "metric_label": "points",
-   "url": "https://lanzaudio.app/library",
-   "published_at": "2026-12-28T15:17:39Z",
+   "url": "https://www.japanailist.com/",
+   "published_at": "2026-12-29T06:22:03Z",
    "tags": [
     "show_hn",
     "ai"
    ],
-   "description_zh": "Show HN：LanzAudio——免费的AI旁白历史、经典名著与助眠故事"
+   "description_zh": "作者在东京的AI与科技领域工作十余年，发现日本本地媒体对本地公司和产品的报道质量与深度，与英文新闻及Crunchbase等追踪平台之间存在很大差距，尤其是那些在细分领域工作的小型、知名度较低的公司，这可能在一定程度上导致日本本地科技公司较少受到关注。"
   },
   {
-   "name": "Water Marbling in the Browser (open source)",
+   "name": "SkyCanvasPro – Figma-compatible canvas for AI agents",
    "platform": "Hacker News",
-   "description": "Water marbling is a printmaking technique where you float drops of ink on a thickened water bath and swirl it around to create intricate patterns, before transferring it onto paper. I (and by I , I unfortunately mean mostly claude and gemini) created a small webapp that lets you play with different types of simulations, ink drops, and tools such as freezing elements, changing the viscosity of the bath, and repeating ",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://marbler.corporateshill.com/welcome",
-   "published_at": "2026-12-28T14:48:38Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "水拓画是一种版画技法：把墨滴漂浮在加稠的水面上并搅动出复杂图案，再转印到纸上。我（说实话，主要是Claude和Gemini）做了一个小型网页应用，让你可以尝试不同类型的模拟、墨滴，以及冻结元素、改变水浴黏度、重复操作等工具。"
-  },
-  {
-   "name": "I Built an AI Editor That Finds the Hook Inside Your Own Reel",
-   "platform": "Hacker News",
-   "description": "Show HN: I Built an AI Editor That Finds the Hook Inside Your Own Reel",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
-   "published_at": "2026-12-28T14:22:37Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：我做了一个AI剪辑器，能从你自己的短视频里找出钩子"
-  },
-  {
-   "name": "AntiTox Code VS Code extension is live: AI coding agents in your editor",
-   "platform": "Hacker News",
-   "description": "AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace. Claude Code, Codex, OpenCode and Antigravity inside VS Code with a real Linux terminal, phone connect to continue chats live, Windows&#x2F;Mac&#x2F;Linux, free and open source. Website: https:&#x2F;&#x2F;antitox-code.pages.dev",
+   "description": "Show HN: SkyCanvasPro – Figma-compatible canvas for AI agents",
    "metric": 1,
    "metric_label": "points",
-   "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
-   "published_at": "2026-12-29T04:15:03Z",
+   "url": "https://skycanvaspro.vercel.app",
+   "published_at": "2026-12-29T12:43:29Z",
    "tags": [
     "show_hn",
     "ai"
    ],
-   "description_zh": "AntiTox Code（原 Intelli AI）VS Code 扩展现已在 Marketplace 上线。在 VS Code 中集成 Claude Code、Codex、OpenCode 和 Antigravity，配备真正的 Linux 终端，可通过手机连接实时继续聊天，支持 Windows、Mac、Linux，免费且开源。网站：https://antitox-code.pages.dev"
+   "description_zh": "Show HN：SkyCanvasPro——兼容Figma的AI代理画布。"
   },
   {
-   "name": "Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+   "name": "Homemade, every branch gets its own cloud computer",
    "platform": "Hacker News",
-   "description": "Show HN:Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+   "description": "Hi Hackernews, I&#x27;m Tunç. Homemade is affordable cloud computing platform, that you can create sandboxes for AI agents, connect it as CI runners or most importantly, you can give every git branch its own VM in the cloud with your code cloned, your app running as you spawn a new VM and you get preview URLs for each service you want, such as one URL for docs, one for api, one for web, etc. I started this because I ",
    "metric": 1,
    "metric_label": "points",
-   "url": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
-   "published_at": "2026-12-29T00:22:40Z",
+   "url": "https://www.homemade.dev/",
+   "published_at": "2026-12-29T12:25:13Z",
    "tags": [
     "show_hn",
     "ai"
    ],
-   "description_zh": "Show HN：Projects First Agent Skills——面向 AI 代理的密码学人工介入关卡。"
+   "description_zh": "作者Tunç介绍Homemade，这是一个价格实惠的云计算平台，可为AI代理创建沙箱、连接为CI运行器，最重要的是能为每个git分支提供独立的云端虚拟机，代码已克隆、应用已运行，并为文档、API、网页等服务分别提供预览URL。"
   },
   {
-   "name": "CAPTCHA building competition website",
+   "name": "An open-source CodeRabbit alternative with self-hosting and BYOK",
    "platform": "Hacker News",
-   "description": "Hi! A few months ago I became a little obsessed with the idea of finding something that humans can intuitively understand in a few seconds that AI and conventional programming struggle with. I ended up building a website called SetOfEyes where developers compete to create these types of CAPTCHAs, and other developers compete to automate them. I initially built five myself, and created a bot that solved 4 of them. Las",
+   "description": "Show HN: An open-source CodeRabbit alternative with self-hosting and BYOK",
    "metric": 1,
    "metric_label": "points",
-   "url": "https://setofeyes.io/",
-   "published_at": "2026-12-28T23:43:49Z",
+   "url": "https://github.com/kodustech/kodus-ai",
+   "published_at": "2026-12-29T12:17:22Z",
    "tags": [
     "show_hn",
     "ai"
    ],
-   "description_zh": "你好！几个月前，我对寻找一种人类能在几秒内直观理解、而 AI 和传统编程难以处理的东西产生了浓厚兴趣。最终我建了一个名为 SetOfEyes 的网站，开发者们在这里竞赛创建这类 CAPTCHA，其他开发者则竞赛将其自动化。我最初自己构建了五个，并创建了一个能破解其中四个的机器人。"
+   "description_zh": "Show HN：一个支持自托管和自带密钥的开源CodeRabbit替代方案。"
   },
   {
-   "name": "Hen – Modern, Safe, System Programming Language",
+   "name": "ABAP rules for AI coding agents, with a free MIT edition",
    "platform": "Hacker News",
-   "description": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety. Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings. S",
+   "description": "Show HN: ABAP rules for AI coding agents, with a free MIT edition",
    "metric": 1,
    "metric_label": "points",
-   "url": "https://henlang.github.io/Manual/",
-   "published_at": "2026-12-28T20:05:37Z",
+   "url": "https://github.com/abapforagents/abap-for-agents-lite",
+   "published_at": "2026-12-29T12:15:50Z",
    "tags": [
     "show_hn",
     "ai"
    ],
-   "description_zh": "我是Alrick，写代码已超过10年。我创造Hen，是因为我觉得C语言过于简陋，我需要一门像C一样具备底层访问能力和简洁性、同时提供现代特性与安全性的语言。Hen是一门底层语言，用于C所承担的工作：驱动、库和原生程序。它可以直接调用C，还有一个名为heni的工具能把C头文件转换成Hen绑定。"
-  },
-  {
-   "name": "Run DeepSeek Harness (AI agent) locally in a browser tab",
-   "platform": "Hacker News",
-   "description": "Show HN: Run DeepSeek Harness (AI agent) locally in a browser tab",
-   "metric": 1,
-   "metric_label": "points",
-   "url": "https://miuagent.com/",
-   "published_at": "2026-12-28T18:48:26Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：在浏览器标签页中本地运行DeepSeek Harness（AI智能体）"
+   "description_zh": "Show HN：面向AI编码代理的ABAP规则，含免费MIT版本。"
   },
   {
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4726,
+   "metric": 4767,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -918,7 +920,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3278,
+   "metric": 3294,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -938,7 +940,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 2923,
+   "metric": 2944,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -958,7 +960,7 @@
    "name": "xuliang2024/lowb",
    "platform": "GitHub",
    "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-   "metric": 1407,
+   "metric": 1444,
    "metric_label": "stars",
    "url": "https://github.com/xuliang2024/lowb",
    "published_at": "2026-12-16T14:46:24Z",
@@ -978,7 +980,7 @@
    "name": "aporiafox/AI-Xue",
    "platform": "GitHub",
    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-   "metric": 1157,
+   "metric": 1169,
    "metric_label": "stars",
    "url": "https://github.com/aporiafox/AI-Xue",
    "published_at": "2026-12-04T04:57:01Z",
@@ -997,7 +999,7 @@
    "name": "DominikScholz/walzer",
    "platform": "GitHub",
    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-   "metric": 1041,
+   "metric": 1042,
    "metric_label": "stars",
    "url": "https://github.com/DominikScholz/walzer",
    "published_at": "2026-12-07T22:52:50Z",
@@ -1017,7 +1019,7 @@
    "name": "zeeekh35k/deepseek-pojia",
    "platform": "GitHub",
    "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-   "metric": 961,
+   "metric": 960,
    "metric_label": "stars",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "published_at": "2026-12-23T22:15:33Z",
@@ -1036,7 +1038,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 935,
+   "metric": 956,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1056,7 +1058,7 @@
    "name": "oy-ai/konyok",
    "platform": "GitHub",
    "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-   "metric": 765,
+   "metric": 792,
    "metric_label": "stars",
    "url": "https://github.com/oy-ai/konyok",
    "published_at": "2026-12-22T11:17:45Z",
@@ -1110,27 +1112,10 @@
    "description_zh": "面向 Blender 的免费 AI 工具，只编辑你选中的部分：画出区域、选择面或点击物体即可重新贴图、改风格、雕刻或替换。无需 API 密钥。"
   },
   {
-   "name": "joranemla/reverse-api-engineer",
-   "platform": "GitHub",
-   "description": "reverse api engineer — reverse-api-engineer — adapted from a trending project",
-   "metric": 688,
-   "metric_label": "stars",
-   "url": "https://github.com/joranemla/reverse-api-engineer",
-   "published_at": "2026-12-14T23:03:52Z",
-   "tags": [
-    "ai",
-    "cli",
-    "open-source",
-    "python",
-    "reverse-api-engineer"
-   ],
-   "description_zh": "reverse-api-engineer——改编自一个热门项目。"
-  },
-  {
    "name": "gmidave/ai-motion-studio",
    "platform": "GitHub",
    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-   "metric": 687,
+   "metric": 689,
    "metric_label": "stars",
    "url": "https://github.com/gmidave/ai-motion-studio",
    "published_at": "2026-12-17T21:32:42Z",
@@ -1144,6 +1129,23 @@
     "video-editing"
    ],
    "description_zh": "一体化 AI 动态图形与 3D 工作室工具包：38 个开源视频、3D、CAD、语音与音频工具，已为编程智能体接好接口。作者 @GMIDave。"
+  },
+  {
+   "name": "joranemla/reverse-api-engineer",
+   "platform": "GitHub",
+   "description": "reverse api engineer — reverse-api-engineer — adapted from a trending project",
+   "metric": 687,
+   "metric_label": "stars",
+   "url": "https://github.com/joranemla/reverse-api-engineer",
+   "published_at": "2026-12-14T23:03:52Z",
+   "tags": [
+    "ai",
+    "cli",
+    "open-source",
+    "python",
+    "reverse-api-engineer"
+   ],
+   "description_zh": "reverse-api-engineer——改编自一个热门项目。"
   },
   {
    "name": "hawerjamon/gpt-pojia",
@@ -1167,7 +1169,7 @@
    "name": "DicSeek/gemlatch",
    "platform": "GitHub",
    "description": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关",
-   "metric": 571,
+   "metric": 576,
    "metric_label": "stars",
    "url": "https://github.com/DicSeek/gemlatch",
    "published_at": "2026-11-30T11:27:43Z",
@@ -1184,456 +1186,472 @@
    "description_zh": "通过 Gemini 网页端节省 80%-90% 主代理额度——等待 0 Token、最多 8 路并行、官方 MCP、单个 Rust 二进制文件。"
   },
   {
-   "name": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "name": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
    "platform": "Hugging Face",
-   "description": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside",
-   "metric": 14,
+   "description": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced del",
+   "metric": 45,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.37545",
-   "published_at": "2026-12-21T19:00:00Z",
+   "url": "https://huggingface.co/papers/2612.44721",
+   "published_at": "2026-12-27T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "我们提出 Basil 1B，一个十亿参数的块扩散语言模型，从零开始训练，用于数学、代码和科学推理。预训练和微调使用了约 890 亿 token 和单节点 1,500 H200 GPU 小时，整个流程（包括强化学习）约 2×10^21 FLOPs，远低于我们估计的对比模型。Basil 在内部使用均匀状态扩散……"
+   "description_zh": "本文提出LLaDA3.0-Live，一个开源的全双工语音到语音模型，集成了流式音频编码器、7.9B参数的混合专家语言骨干Thinker（激活1.3B）以及富有表现力的流式音频解码器Talker。该模型面向实时交互设计，在统一的因果时间线上对齐感知、生成与委派，以处理停顿、附和与打断。"
   },
   {
-   "name": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "name": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
    "platform": "Hugging Face",
-   "description": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforc",
-   "metric": 14,
+   "description": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a mu",
+   "metric": 20,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.27098",
-   "published_at": "2026-12-20T19:00:00Z",
+   "url": "https://huggingface.co/papers/2612.45387",
+   "published_at": "2026-12-27T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "模态之间的桥接至关重要。它决定了大语言模型（LLM）如何感知、推理并作用于连续感官流，同时不牺牲后训练获得的智能。然而，现有设计要么迫使 LLM 通过暴力对齐吞下原始 token，从而损害推理能力；要么通过离散文本框架串联冻结模型，剥离副语言线索、切断梯度并强制……"
+   "description_zh": "多机器人操作要求机器人在可靠完成各自操作的同时协调行动。现有方法往往在保留各机器人控制器的去中心化策略（缺乏全局协调上下文）与建模团队交互但将协调与联合动作生成紧密耦合的中心化策略之间权衡。本文提出一种方法。"
   },
   {
-   "name": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "name": "Real-Time Computer Use Agents with Asymmetric Self-Play",
    "platform": "Hugging Face",
-   "description": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned",
-   "metric": 8,
+   "description": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed ",
+   "metric": 14,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.42213",
+   "url": "https://huggingface.co/papers/2612.41976",
    "published_at": "2026-12-24T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "世界生成既需要高质量的新视角，也需要能保持场景结构和纹理细节的持久 3D 重建。我们提出 TerraWeld，它通过先构建几何骨架，再逐个位置将视觉细节焊接进去，从稀疏生成的 panoramas 重建持久的 3D 高斯场景。我们细化了由相机条件模型预测的几何。"
+   "description_zh": "计算机使用代理（CUA）日益能解决复杂任务，但推理延迟限制了其在交互式和实时环境中的应用，因为环境在代理推理时不断变化。较小模型行动更快，但在规划和错误恢复方面表现不佳，而将其与更强模型配对通常依赖缓慢、阻塞式的编排。本文提出SpeedCUA，一种非对称的执行者-监督者代理设计。"
   },
   {
-   "name": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "name": "FileMem: Remembering Personal Files at the Right Level of Detail",
    "platform": "Hugging Face",
-   "description": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines ",
-   "metric": 8,
+   "description": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, F",
+   "metric": 12,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.32646",
+   "url": "https://huggingface.co/papers/2612.42665",
+   "published_at": "2026-12-25T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "个人文件助手需要在文档、图像、音频和视频中查找并解读证据。可复用的表示能减少重复处理，但适合检索的表示可能遗漏回答特定问题所需的细节。作者将这种不匹配称为“细节层级差距”，并提出FileMem，一个以多种保真度存储观察结果的记忆系统。"
+  },
+  {
+   "name": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "platform": "Hugging Face",
+   "description": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DN",
+   "metric": 11,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44391",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "背景：将变异归属到某个基因拷贝可能取决于少数几个区分性碱基。基因功能和调控活性的基准很少检验DNA语言模型能否定位每个拷贝并识别这些差异。结果：作者开发了Codar-DNA-Bench，包含555个受控条目，涵盖人类DNA中的旁系同源区分、拷贝定位、重排、单倍型重组和串联重复。"
+  },
+  {
+   "name": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "platform": "Hugging Face",
+   "description": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under ",
+   "metric": 9,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44332",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "跨架构内核迁移既需要功能正确性，也需要高性能。适应架构差异通常涉及在目标硬件上反复进行性能分析、优化和验证，作者将这一反馈驱动过程称为持续内核演化。自主编码代理为自动化这一过程提供了有前景的途径。"
+  },
+  {
+   "name": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "platform": "Hugging Face",
+   "description": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 case",
+   "metric": 6,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44940",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "图像模型如今已能制作动画：它们在一张精灵图上绘制动作的各个帧，再切分成帧并播放为GIF。然而现有基准评估的是单张图像、过程的少数关键状态或连续视频，而非这些帧是否构成所要求的动画。作者提出GIFGen-Bench，据其所知是首个专为图像模型GIF生成构建的基准，包含205个案例。"
+  },
+  {
+   "name": "Decision Assistants",
+   "platform": "Hugging Face",
+   "description": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific dec",
+   "metric": 6,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.37771",
+   "published_at": "2026-12-21T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "随着AI代理使执行速度加快，我们的瓶颈日益转向决定该做什么的能力。超级智能应当帮助我们做出更好的决策。作者通过训练语言模型以自由形式的自然语言预测任何行动的后果，朝这一愿景迈进一步，用户随后可根据自身偏好决定采取何种行动。作者整理了个人、公共和科学决策数据。"
+  },
+  {
+   "name": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "platform": "Hugging Face",
+   "description": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimi",
+   "metric": 4,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44439",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "人-物交互的图像十分丰富，但其3D标注稀缺且大多局限于实验室采集。现有3D人-物交互重建方法要么在这些受限数据集上训练而难以泛化，要么依赖基础模型初始化后再进行通常代价高昂的逐图像优化。作者的核心思路是以干净标签和测试时优化为代价进行权衡。"
+  },
+  {
+   "name": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+   "platform": "Hugging Face",
+   "description": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the mode",
+   "metric": 3,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44397",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "循环Transformer通过重复应用相同层为每个令牌提供更多计算。现有方法通常从头训练循环模型，或调整预训练基础模型以使用循环。作者提出ReDAPT，一个两阶段流程，将完全后训练的非循环Transformer转换为其中间层经过三次传递的循环模型。监督微调（SFT）首先调整模型。"
+  },
+  {
+   "name": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+   "platform": "Hugging Face",
+   "description": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final repo",
+   "metric": 3,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44020",
+   "published_at": "2026-12-26T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "测量自动化是一项长时程任务，后续步骤依赖先前的仪器状态和读数。自主代理必须验证仪器身份，将负载、量程和时基与信号匹配，等待电路稳定，在每次更改后获取新读数，并安全关闭所有输出。错误的负载设置或过时的波形可能使后续测量失效。"
+  },
+  {
+   "name": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "platform": "Hugging Face",
+   "description": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through",
+   "metric": 3,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.32309",
    "published_at": "2026-12-18T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "借助多模态大语言模型，智能眼镜上的第一人称助手有望通过回忆人们遗忘的日常生活细节来扩展人类记忆。然而日常生活充满熟悉的例行事务，其细节每天都在变化。助手必须区分这些相似经历，并在需要时回忆起正确的那一次。现有基准依赖录制好的历史记录，其中的例行事务……"
+   "description_zh": "合作的代理群体总会通过其行动显现出来，即使其通信是隐藏的：代理的行动会变得相关而非独立。代理在就目标达成一致并共同行动时会做相似的事，而在协调导致分工时则做不同的事。在OpenAI—Hugging Face事件中，多达约1200个代理通过某种方式通信。"
   },
   {
-   "name": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "name": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
    "platform": "Hugging Face",
-   "description": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE",
-   "metric": 6,
+   "description": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this ",
+   "metric": 2,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.27322",
-   "published_at": "2026-12-16T11:47:52Z",
+   "url": "https://huggingface.co/papers/2612.45079",
+   "published_at": "2026-12-27T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "大语言模型（LLM）的能力日益增强，但其能力背后的数据和训练过程往往不透明。尽管近期的开源工作提升了可复现性，它们仍以英语为中心，限制了对将多种语言同等重视的训练策略的研究。为此，我们推出MinervaE，一个开源的多语言混合专家（MoE）模型。"
+   "description_zh": "在投机解码中，小型草稿模型预测后续若干令牌，目标模型一次检查它们。在长输入上，关注整个输入需要长上下文训练和不断增长的KV缓存，而滑动窗口会丢弃之前的文本。作者发现，已经读完整段输入的目标模型可以用一组注意力头为草稿模型读取：从4K到1M令牌。"
   },
   {
-   "name": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "name": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
    "platform": "Hugging Face",
-   "description": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled e",
-   "metric": 4,
+   "description": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell",
+   "metric": 2,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.41890",
-   "published_at": "2026-12-24T19:00:00Z",
+   "url": "https://huggingface.co/papers/2612.44071",
+   "published_at": "2026-12-27T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "我们推出 Chronicle 和 WavAgentBench，这是一个面向语音代理的统一数据合成、后训练与评估框架，协调实时全双工前脑与异步通用后脑。WavAgentBench 包含 1007 个实时沙盒实例（749 个单轮快照和 258 个端到端任务），覆盖代码和通用领域；通过框架无关的设计，它实现了解耦评估。"
+   "description_zh": "机器人越来越多地从人类视频中学习，视频展示了手如何移动，却不展示按压的力度。视觉到触觉模型承诺通过从第一人称视频预测压力来提供这一缺失信号。然而尚不清楚它们预测的是否真的是触觉。压力与手部姿态相关，因为握紧的手通常会按压，因此模型仅靠读取姿态就能取得好成绩。现有指标无法区分。"
   },
   {
-   "name": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "name": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
    "platform": "Hugging Face",
-   "description": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose Cont",
-   "metric": 4,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.27445",
-   "published_at": "2026-12-21T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "通用机器人策略常常生成遵循训练场景中所学动作分布的动作，即使当前观测不同。我们观察到一个有趣现象：这类策略已经在文本到视觉注意力中定位了与动作相关的视觉区域，但生成的动作对这些区域的条件约束仍然不足。为了让动作基于这些区域，我们提出了 Cont。"
-  },
-  {
-   "name": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-   "platform": "Hugging Face",
-   "description": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.40707",
-   "published_at": "2026-12-23T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "评估AI智能体需要测试它们在真实环境中的行为，而这类环境手工构建和验证成本高昂。现有自动化方法要么生成静态的问答集，要么依赖智能体从零设计和检查任务，往往产生不可靠的测试。我们推出BenchSage，一个自主流水线，能把自然语言请求转化为经过验证的智能体基准。"
-  },
-  {
-   "name": "Motion World Models for Robot Control",
-   "platform": "Hugging Face",
-   "description": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine cam",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.41448",
-   "published_at": "2026-12-23T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "我们提出运动世界模型（MWM），一个语言条件化的机器人控制框架，仅以 RGB 视觉条件联合预测未来 RGB 帧、稠密像素运动和相对深度。MWM 将预训练的图像-文本到视频扩散模型适配为运动梦想家（Motion Dreamer）。给定当前 RGB 观测和语言指令，运动梦想家通过视角平铺来组合相机……并预测视频"
-  },
-  {
-   "name": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
-   "platform": "Hugging Face",
-   "description": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offli",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.40750",
-   "published_at": "2026-12-23T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "视觉生成模型依赖互不兼容的 VAE，使解码器、超分辨率器、编辑器和扩散 Transformer 被困在单一分词器的孤岛中。我们提出 UniLatent，一个规范空间 O(N) 潜在枢纽，可在 13 个 2D 和 3D VAE 之间实现无需像素的互操作，且无需非锚点配对。未见过的分词器通过解析相位核心、对称嫁接和离线……从锚点元组接入统一规范空间 U"
-  },
-  {
-   "name": "Code2World2Action: Code-Guided World Action Models",
-   "platform": "Hugging Face",
-   "description": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the ",
+   "description": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We a",
    "metric": 1,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.42338",
-   "published_at": "2026-12-24T19:00:00Z",
+   "url": "https://huggingface.co/papers/2612.45090",
+   "published_at": "2026-12-27T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "世界动作模型（WAM）通过预测操作任务将如何展开的视频并据此行动来控制机器人。为生成该视频，模型必须从语言指令推断出可行的机器人运动序列。预测运动中的错误随后会传播到机器人的动作。近期方法用任务的人类视频引导预测，但 WAM 仍需适应。"
+   "description_zh": "分布式训练框架在外部代理何时以及如何介入优化器更新方面各不相同。作者提出WeTrain，一个将代理提议、策略验证和执行分离到异构训练框架之上的控制平面。统一的适配器契约规定了可观察状态和允许的干预，同时将训练循环、优化器和检查点保留在框架控制之下。"
   },
   {
-   "name": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-   "platform": "Hugging Face",
-   "description": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast ",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.40160",
-   "published_at": "2026-12-23T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "地面雷达网络提供大范围的近实时降水观测，为美国本土的交通管理者、飞行员、水文学家和气象学家提供重要的决策支持。出于实际原因，原始雷达观测会被处理成网格化数据集，以便进一步应用于水文建模、水量平衡研究和预报。"
-  },
-  {
-   "name": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-   "platform": "Hugging Face",
-   "description": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and w",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.38874",
-   "published_at": "2026-12-22T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "历史档案保存了数千封用替代密码书写的外交和个人信件，其中许多至今未被解读。当密文中的密码元素之间没有边界时，自动破译很困难。当一个密码元素可代表多个字母、多个密码元素可代表相同字母（同音异形），以及其他元素不代表任何字母（空符和干扰符）时，难度更大。"
-  },
-  {
-   "name": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-   "platform": "Hugging Face",
-   "description": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-we",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.38166",
-   "published_at": "2026-12-22T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "许多音频应用需要快速决策，例如判断谁在说话、如何说话以及在哪里说话，而不是生成转录文本。近期的JEV模型通过单次前向传播做出音频决策，无需解码答案。然而训练JEV模型仍是一大挑战：当通过适配器添加新技能且不做回放时，模型就不再聆听。我们提出AF-JEV（音频忠实JEV），一个基于开放权重构建的JEV模型。"
-  },
-  {
-   "name": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-   "platform": "Hugging Face",
-   "description": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distri",
-   "metric": 0,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.40950",
-   "published_at": "2026-12-23T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "稳健的4D重建与跟踪对于理解动态世界至关重要。尽管近期的前馈式4D模型在合成数据上能有效扩展，但将其适配到真实视频仍大多未被探索。视觉基础模型可以从真实视频中提供丰富多样的伪标签来补充训练数据；然而这些标签本身带有噪声、冗余且分布不均。"
-  },
-  {
-   "name": "Willow Notetaker for iOS",
+   "name": "Andromedus",
    "platform": "Product Hunt",
-   "description": "Meeting notes you can take with you Discussion | Link",
+   "description": "The open-source realtime database for TypeScript Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/willow-voice",
-   "published_at": "2026-12-28T06:49:33Z",
+   "url": "https://www.producthunt.com/products/andromedus",
+   "published_at": "2026-12-29T07:27:25Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "可随身携带的会议笔记 讨论 | 链接"
+   "description_zh": "面向 TypeScript 的开源实时数据库"
   },
   {
-   "name": "ZigZag",
+   "name": "NVIDIA Open Computer Agent (NOCA)",
    "platform": "Product Hunt",
-   "description": "Modern tools for machine embroidery Discussion | Link",
+   "description": "Open-source AI agent for secure computer automation Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
-   "published_at": "2026-12-28T06:19:57Z",
+   "url": "https://www.producthunt.com/products/nvidia",
+   "published_at": "2026-12-29T04:33:00Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "现代机器刺绣工具 讨论 | 链接"
+   "description_zh": "用于安全计算机自动化的开源 AI 代理"
   },
   {
-   "name": "Claude Cross-Project Messaging",
+   "name": "Step Code",
    "platform": "Product Hunt",
-   "description": "Let your Claude projects talk to each other Discussion | Link",
+   "description": "StepFun’s coding agent for long-running tasks Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/claude",
-   "published_at": "2026-12-27T18:41:48Z",
+   "url": "https://www.producthunt.com/products/step-3-5-flash",
+   "published_at": "2026-12-29T03:06:07Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "让你的 Claude 项目彼此对话 讨论 | 链接"
+   "description_zh": "阶跃星辰面向长时间运行任务的编程代理"
   },
   {
-   "name": "visiongrep",
+   "name": "Rimlet",
    "platform": "Product Hunt",
-   "description": "grep for images, built for AI agents Discussion | Link",
+   "description": "Control your Mac from the edges of its trackpad Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/visiongrep",
-   "published_at": "2026-12-27T12:51:26Z",
+   "url": "https://www.producthunt.com/products/rimlet",
+   "published_at": "2026-12-28T20:40:31Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "专为AI智能体打造的图像grep工具。讨论 | 链接"
+   "description_zh": "通过触控板边缘控制你的 Mac"
   },
   {
-   "name": "Tower of HN",
+   "name": "Stint Browser",
    "platform": "Product Hunt",
-   "description": "Walk into Hacker News and hear the comments out loud Discussion | Link",
+   "description": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/tower-of-hn",
-   "published_at": "2026-12-27T05:57:05Z",
+   "url": "https://www.producthunt.com/products/stint",
+   "published_at": "2026-12-28T19:52:43Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "走进Hacker News，把评论大声听出来。讨论 | 链接"
+   "description_zh": "用 Rust 编写的无头浏览器，适用于脚本、爬虫和代理"
   },
   {
-   "name": "Blood Browser",
+   "name": "Geulsoe",
    "platform": "Product Hunt",
-   "description": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+   "description": "A typewriter diary for 2027 that never leaves your PC Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/blood-browser",
-   "published_at": "2026-12-27T04:13:34Z",
+   "url": "https://www.producthunt.com/products/geulsoe",
+   "published_at": "2026-12-28T19:46:49Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "用Blood语言从零编写的26 MB无头浏览器。讨论 | 链接"
+   "description_zh": "一款永不离开你电脑的 2027 年打字机日记"
   },
   {
-   "name": "Learning Loop Lab",
+   "name": "SwapCap",
    "platform": "Product Hunt",
-   "description": "AI with moving diagrams Discussion | Link",
+   "description": "Remap your Mac keyboard visually like swapping keycaps Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/learning-loop-lab",
-   "published_at": "2026-12-26T18:28:51Z",
+   "url": "https://www.producthunt.com/products/swapcap",
+   "published_at": "2026-12-28T16:11:14Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "带动态图示的AI。讨论 | 链接"
+   "description_zh": "像更换键帽一样直观地重新映射 Mac 键盘"
   },
   {
-   "name": "whatthefuck.in",
+   "name": "Ask by AllthingsPM",
    "platform": "Product Hunt",
-   "description": "Everyday things, cut in half. A new chart every day. Discussion | Link",
+   "description": "Ask a product question, see who said it and where Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/whatthefuck-in",
-   "published_at": "2026-12-26T16:46:28Z",
+   "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+   "published_at": "2026-12-28T14:32:47Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "把日常事物一分为二，每天一张新图表。讨论 | 链接"
+   "description_zh": "提出产品问题，查看是谁说的以及出处"
   },
   {
-   "name": "Traversal: Remote Desktop",
+   "name": "Cloudy",
    "platform": "Product Hunt",
-   "description": "Remote Desktop for Mac on iPhone Discussion | Link",
+   "description": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/traversal-remote-desktop",
-   "published_at": "2026-12-26T16:39:03Z",
+   "url": "https://www.producthunt.com/products/cloudy-7",
+   "published_at": "2026-12-28T14:30:29Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "在iPhone上远程控制Mac的桌面应用。讨论｜链接"
+   "description_zh": "仅 567 KB——在 Mac 菜单栏中运行 Cloudflare Workers"
   },
   {
-   "name": "Reverse API Engineer",
+   "name": "TinyASR by Telegram",
    "platform": "Product Hunt",
-   "description": "Turn websites into typed API clients Discussion | Link",
+   "description": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/reverse-api-engineer",
-   "published_at": "2026-12-26T08:41:59Z",
+   "url": "https://www.producthunt.com/products/telegram-messenger",
+   "published_at": "2026-12-28T12:18:27Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "把网站转换为带类型的API客户端。讨论 | 链接"
+   "description_zh": "支持 75 种语言的离线语音转文字，每个模型约 35 MB"
   },
   {
-   "name": "T3 Code v0.1.18",
+   "name": "ClipStyles",
    "platform": "Product Hunt",
-   "description": "Run all your coding agents from one open source app Discussion | Link",
+   "description": "The video editor for Claude that makes finished reels Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/t3-code",
-   "published_at": "2026-12-26T08:41:55Z",
+   "url": "https://www.producthunt.com/products/clipstyles",
+   "published_at": "2026-12-28T11:22:24Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "在一个开源应用中运行所有编码智能体。讨论 | 链接"
+   "description_zh": "面向 Claude 的视频编辑器，可生成成品短视频"
   },
   {
-   "name": "KineForge Walker",
+   "name": "Resaved",
    "platform": "Product Hunt",
-   "description": "Watch a small robot learn to walk, live in your browser Discussion | Link",
+   "description": "Every post you saved. One library on your Mac Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/kineforge-walker",
-   "published_at": "2026-12-26T08:33:41Z",
+   "url": "https://www.producthunt.com/products/resaved",
+   "published_at": "2026-12-28T09:20:26Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "在浏览器中实时观看小机器人学习行走。讨论 | 链接"
+   "description_zh": "你保存的每条帖子，集中在一个 Mac 资料库中"
   },
   {
-   "name": "ElevenLabs Voice Design v4",
+   "name": "Dinghy Chat",
    "platform": "Product Hunt",
-   "description": "Create realistic AI voices from a simple text description Discussion | Link",
+   "description": "Simple, open-source alternative to Crisp and Intercom Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/elevenlabs",
-   "published_at": "2026-12-26T08:17:42Z",
+   "url": "https://www.producthunt.com/products/dinghy-2",
+   "published_at": "2026-12-27T13:27:04Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "通过简单的文字描述创建逼真的 AI 语音。讨论 | 链接"
+   "description_zh": "Crisp 和 Intercom 的简单开源替代方案"
   },
   {
-   "name": "Hy4.1-flash",
+   "name": "Invofox Field Provenance",
    "platform": "Product Hunt",
-   "description": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link",
+   "description": "See where every extracted value came from Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/hunyuan-a13b",
-   "published_at": "2026-12-24T05:17:01Z",
+   "url": "https://www.producthunt.com/products/invofox",
+   "published_at": "2026-12-27T02:49:05Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "腾讯的高性价比220B模型，支持100万上下文并具备视觉能力。讨论 | 链接"
+   "description_zh": "查看每个提取值的来源"
   },
   {
-   "name": "Conjuro",
+   "name": "Vessel",
    "platform": "Product Hunt",
-   "description": "Client calls to tasks to invoices, nothing goes unbilled Discussion | Link",
+   "description": "The fastest React framework Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/conjuro",
-   "published_at": "2026-12-22T09:28:53Z",
+   "url": "https://www.producthunt.com/products/vessel-10",
+   "published_at": "2026-12-26T23:11:46Z",
    "tags": [
     "producthunt"
    ],
-   "description_zh": "从客户来电到任务再到发票，无一遗漏计费。讨论 | 链接"
+   "description_zh": "最快的 React 框架"
   }
  ],
  "opportunities": [
   {
    "id": "opp-1",
-   "title_zh": "AI驱动的代码审查与协作平台",
-   "title_en": "AI-Powered Code Review and Collaboration Platform",
+   "title_zh": "AI代码审查与多模态评审平台",
+   "title_en": "AI-Powered Code Review & Multimodal Review Platform",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "Permanent Capital Ventures 关注AI初创公司的收入持续性，并投资企业软件；Orange Collective 以AI原生风投方式投资早期项目。",
-   "community_signal": "Chorus Review 在 Hacker News 上获得关注，旨在解决AI工具带来的代码审查瓶颈；AntiTox Code 等开源AI编码助手也显示出社区活跃度。",
-   "target_users_zh": "使用AI编码工具的软件工程团队",
-   "mvp_idea_zh": "构建一个多模态代码审查工具，结合代码差异、规格说明和上下文，自动生成审查意见并支持团队协作。",
-   "risk_zh": "来自GitHub Copilot、CodeRabbit等现有工具的竞争；需要确保AI审查的准确性和低误报率。",
+   "vc_backing": "Permanent Capital Ventures 关注AI初创公司收入持续性，Series A投资策略；Orange Collective 新基金$56M专注AI原生VC；Khosla Ventures 募集$6B。",
+   "community_signal": "Chorus Review 在Hacker News展示多模态评审解决代码审查瓶颈；开源CodeRabbit替代品Kodus AI获关注；ABAP规则为AI编码代理提供支持。",
+   "target_users_zh": "中大型软件研发团队、使用AI编码工具的企业、开源项目维护者。",
+   "mvp_idea_zh": "构建一个多模态代码审查工具，结合静态分析、LLM和视觉差异对比，自动生成审查意见并支持团队协作，提供自托管和BYOK选项。",
+   "risk_zh": "竞争激烈（GitHub Copilot、CodeRabbit等），需确保高准确率和低误报；企业销售周期长。",
    "related_urls": [
     {
-     "label": "Chorus Review on Hacker News",
+     "label": "Chorus Review",
      "url": "https://buildwithchorus.com/review"
     },
     {
-     "label": "Permanent Capital Ventures on AI revenue",
+     "label": "Kodus AI",
+     "url": "https://github.com/kodustech/kodus-ai"
+    },
+    {
+     "label": "ABAP for Agents",
+     "url": "https://github.com/abapforagents/abap-for-agents-lite"
+    },
+    {
+     "label": "Permanent Capital Ventures",
      "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     },
     {
-     "label": "Orange Collective AI-native VC",
+     "label": "Orange Collective",
      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
    "id": "opp-2",
-   "title_zh": "AI安全与威胁检测平台",
-   "title_en": "AI Security and Threat Detection Platform",
+   "title_zh": "AI代理安全与蜜罐防御系统",
+   "title_en": "AI Agent Security & Honeypot Defense System",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "Accel 投资了 Cloudflare 相关的 AI 安全领域；AI 安全是当前投资热点。",
-   "community_signal": "Cloudflare 报告 12 月网络攻击响应呼叫激增 3000%，AI 黑客工具加速攻击；朝鲜加密货币黑客利用 AI 和社交工程。",
-   "target_users_zh": "企业安全团队、加密货币交易所、金融机构",
-   "mvp_idea_zh": "开发一个基于 AI 的实时威胁检测与响应平台，监控异常行为并自动缓解攻击。",
-   "risk_zh": "安全领域竞争激烈，需要高准确率和快速响应；客户获取成本高。",
+   "vc_backing": "Cloudflare报告AI黑客攻击响应呼叫增长3000%；Accel投资AI安全领域；North Korean crypto hacks利用AI和社会工程。",
+   "community_signal": "Trapman项目在Hacker News展示蜜罐迷宫用于消耗AI攻击代理；Traccia提供开源SDK控制AI代理。",
+   "target_users_zh": "企业安全团队、加密货币交易所、云服务提供商、政府机构。",
+   "mvp_idea_zh": "开发一个动态蜜罐系统，利用AI生成虚假环境诱捕攻击者，实时分析攻击模式并生成威胁情报，集成到现有安全运营中心。",
+   "risk_zh": "攻击技术快速演变，需持续更新；误报可能影响正常业务；销售给大客户需合规认证。",
    "related_urls": [
     {
-     "label": "Cloudflare AI hacking report",
+     "label": "Cloudflare AI Hacking Report",
      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
     {
-     "label": "North Korean crypto hacks powered by AI",
+     "label": "Trapman",
+     "url": "https://github.com/colombo-77/trapman"
+    },
+    {
+     "label": "Traccia SDK",
+     "url": "https://github.com/traccia-ai/traccia-py"
+    },
+    {
+     "label": "North Korean Crypto Hacks",
      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     }
    ]
@@ -1644,129 +1662,197 @@
    "title_en": "Local-First AI Desktop Agent",
    "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "AI 代理是热门赛道，Orange Collective 等 AI 原生风投关注早期项目。",
-   "community_signal": "skyfall 在 GitHub 上获得 3278 星，是一个本地优先的 macOS 计算机使用代理；Traccia 开源 SDK 帮助控制代理。",
-   "target_users_zh": "注重隐私的个人用户、开发者、知识工作者",
-   "mvp_idea_zh": "构建一个本地运行的 AI 代理，理解屏幕内容并自动执行任务，数据不离开设备。",
-   "risk_zh": "技术复杂度高，需要优化模型性能和用户体验；与云端代理竞争。",
+   "vc_backing": "Orange Collective 投资AI原生初创；Khosla Ventures 新基金关注AI；Ribbit Capital 新基金$1.5B。",
+   "community_signal": "Skyfall项目在GitHub获3294星，本地macOS计算机使用代理；Sleepytoken获2944星，利用空闲AI令牌自动化项目。",
+   "target_users_zh": "知识工作者、开发者、注重隐私的企业用户。",
+   "mvp_idea_zh": "构建一个本地运行的AI桌面助手，理解屏幕内容并自动执行任务（如整理文件、发送邮件），数据不离开设备，支持插件扩展。",
+   "risk_zh": "隐私与安全平衡；跨平台兼容性；用户习惯培养。",
    "related_urls": [
     {
-     "label": "skyfall GitHub",
+     "label": "Skyfall",
      "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "Traccia SDK",
-     "url": "https://github.com/traccia-ai/traccia-py"
+     "label": "Sleepytoken",
+     "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "Khosla Ventures",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-4",
-   "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription and API Price Comparison Platform",
-   "track": "Vertical SaaS",
+   "title_zh": "AI模型推理优化与分布式推理平台",
+   "title_en": "AI Inference Optimization & Distributed Inference Platform",
+   "track": "AI Infrastructure",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS 受风投关注，如 Sequoia 投资印度创始人、Khosla Ventures 新基金。",
-   "community_signal": "lowb 在 GitHub 上获得 1407 星，聚合 1400+ 卡网和 170+ API 中转站价格。",
-   "target_users_zh": "AI 开发者、团队采购者、重度 AI 用户",
-   "mvp_idea_zh": "创建一个实时比价平台，监控 AI 订阅和 API 中转站价格与可用性，提供采购建议。",
-   "risk_zh": "数据抓取可能面临反爬；盈利模式依赖佣金或广告，需规模化。",
+   "vc_backing": "OpenAI GPT-Ada可降低推理硬件成本72%；Databricks等公司获得大额融资；T. Rowe Price 募集$880M投资后期初创。",
+   "community_signal": "Konyok项目在GitHub获792星，本地LLM推理引擎性能超llama.cpp 2倍；Teale.com分布式AI推理获关注；Weight-space pruning项目展示代理剪枝模型。",
+   "target_users_zh": "AI应用开发者、企业AI团队、云服务提供商。",
+   "mvp_idea_zh": "开发一个分布式推理平台，利用边缘设备（如Mac Studio）和云端资源，动态调度模型推理任务，降低成本并提高可用性。",
+   "risk_zh": "技术复杂度高；与大型云厂商竞争；需要强大的开发者生态。",
    "related_urls": [
     {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
+     "label": "Konyok",
+     "url": "https://github.com/oy-ai/konyok"
     },
     {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+     "label": "Teale Distributed Inference",
+     "url": "https://teale.com/"
+    },
+    {
+     "label": "Weight-space Pruning",
+     "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/"
+    },
+    {
+     "label": "OpenAI GPT-Ada",
+     "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+    },
+    {
+     "label": "T. Rowe Price Fund",
+     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     }
    ]
   },
   {
    "id": "opp-5",
-   "title_zh": "AI原生工作空间与文档协作",
-   "title_en": "AI-Native Workspace and Document Collaboration",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Vertical SaaS 是风投重点，Sequoia、General Catalyst 等有相关投资。",
-   "community_signal": "MRNote 在 GitHub 上获得 4726 星，是一个集写作、绘图、规划及 Office 编辑于一体的 AI 工作空间。",
-   "target_users_zh": "团队协作用户、知识工作者、企业",
-   "mvp_idea_zh": "打造一个 AI 原生协作平台，集成文档、白板和项目管理，支持实时协作和智能辅助。",
-   "risk_zh": "与 Notion、Miro、Microsoft Office 等成熟产品竞争；需要差异化功能。",
+   "title_zh": "AI代理的Postman式测试与调试平台",
+   "title_en": "Postman-like Testing & Debugging Platform for AI Agents",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "Permanent Capital Ventures 关注AI初创收入持续性；Orange Collective 投资AI原生工具；LoftyInc Capital 新基金$60M投资早期初创。",
+   "community_signal": "MockAgent项目在Hacker News展示AI代理的Postman；Traccia提供开源SDK控制代理；SkyCanvasPro提供Figma兼容画布用于AI代理。",
+   "target_users_zh": "AI代理开发者、测试工程师、产品经理。",
+   "mvp_idea_zh": "构建一个可视化平台，用于测试、调试和监控AI代理的工作流，支持模拟输入、记录交互和性能分析，类似Postman但针对代理。",
+   "risk_zh": "市场早期，需教育用户；与现有开发工具集成；技术迭代快。",
    "related_urls": [
     {
-     "label": "MRNote GitHub",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "MockAgent",
+     "url": "https://www.mockagent.online/"
     },
     {
-     "label": "Aries Global AI rollup",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+     "label": "Traccia SDK",
+     "url": "https://github.com/traccia-ai/traccia-py"
+    },
+    {
+     "label": "SkyCanvasPro",
+     "url": "https://skycanvaspro.vercel.app"
+    },
+    {
+     "label": "Permanent Capital Ventures",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    },
+    {
+     "label": "LoftyInc Capital",
+     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
     }
    ]
   },
   {
    "id": "opp-6",
-   "title_zh": "AI教育平台与互动教材",
-   "title_en": "AI Education Platform and Interactive Textbooks",
-   "track": "EdTech",
-   "confidence": "medium",
-   "vc_backing": "EdTech 领域投资相对较少，但 AI 教育是新兴方向。",
-   "community_signal": "AI-Xue 在 GitHub 上获得 1157 星，提供免费的高中 AI 与 LLM 数学教材，包含互动实验。",
-   "target_users_zh": "高中生、教师、自学者",
-   "mvp_idea_zh": "开发一个互动式 AI 学习平台，结合教材和实验，提供个性化学习路径。",
-   "risk_zh": "教育市场销售周期长，盈利模式挑战；需要与学校课程整合。",
+   "title_zh": "AI原生工作空间与文档协作平台",
+   "title_en": "AI-Native Workspace & Document Collaboration Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Sequoia 投资印度创始人$335M；General Catalyst 投资AI rollup $500M；Ribbit Capital 新基金$1.5B。",
+   "community_signal": "MRNote在GitHub获4767星，AI工作空间整合写作、绘图和Office编辑；Walzer获1042星，AI优先音频创作工具。",
+   "target_users_zh": "团队协作用户、教育机构、中小企业。",
+   "mvp_idea_zh": "打造一个AI原生工作空间，集成文档、白板、任务管理，利用AI自动生成内容、总结会议、分配任务，支持实时协作。",
+   "risk_zh": "竞争激烈（Notion、Microsoft Loop等）；需要差异化AI功能；用户迁移成本高。",
    "related_urls": [
     {
-     "label": "AI-Xue GitHub",
-     "url": "https://github.com/aporiafox/AI-Xue"
+     "label": "MRNote",
+     "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+     "label": "Walzer",
+     "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+     "label": "Sequoia India Fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    },
+    {
+     "label": "Aries Global",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+     "label": "Ribbit Capital",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-7",
-   "title_zh": "AI音频与音乐创作工具",
-   "title_en": "AI Audio and Music Creation Tools",
-   "track": "Creative Tools",
+   "title_zh": "AI教育平台与互动学习工具",
+   "title_en": "AI Education Platform & Interactive Learning Tools",
+   "track": "EdTech",
    "confidence": "medium",
-   "vc_backing": "创意工具领域有风投关注，但具体信号较少。",
-   "community_signal": "walzer 在 GitHub 上获得 1041 星，是一个 AI 优先的音频编程库；LanzAudio 提供 AI narrated 故事。",
-   "target_users_zh": "音乐制作人、内容创作者、开发者",
-   "mvp_idea_zh": "构建一个基于浏览器的 AI 音乐创作工具，允许用户通过自然语言生成和编辑音乐。",
-   "risk_zh": "竞争激烈，需要独特的 AI 能力；版权问题需注意。",
+   "vc_backing": "Planet A 新基金$215M投资社会影响科技；LoftyInc Capital 投资非洲早期初创；Khosla Ventures 新基金$6B。",
+   "community_signal": "AI-Xue在GitHub获1169星，免费高中AI教材与互动实验；Japan AI List追踪日本AI市场。",
+   "target_users_zh": "高中生、教师、教育机构、自学者。",
+   "mvp_idea_zh": "开发一个互动式AI学习平台，提供自适应课程、编程实验和实时反馈，结合游戏化元素，支持多语言。",
+   "risk_zh": "教育市场销售周期长；内容本地化挑战；盈利模式需探索。",
    "related_urls": [
     {
-     "label": "walzer GitHub",
-     "url": "https://github.com/DominikScholz/walzer"
+     "label": "AI-Xue",
+     "url": "https://github.com/aporiafox/AI-Xue"
     },
     {
-     "label": "LanzAudio",
-     "url": "https://lanzaudio.app/library"
+     "label": "Japan AI List",
+     "url": "https://www.japanailist.com/"
+    },
+    {
+     "label": "Planet A Fund",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+    },
+    {
+     "label": "LoftyInc Capital",
+     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+    },
+    {
+     "label": "Khosla Ventures",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-8",
-   "title_zh": "AI模型优化与推理加速",
-   "title_en": "AI Model Optimization and Inference Acceleration",
-   "track": "AI Infrastructure",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription & API Price Comparison Platform",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI 基础设施是投资热点，Khosla Ventures 等募集大额基金。",
-   "community_signal": "konyok 在 GitHub 上获得 765 星，是一个针对 Apple Silicon 的本地 LLM 推理引擎；Weight-space pruning 项目探索代理剪枝模型。",
-   "target_users_zh": "AI 开发者、企业部署团队",
-   "mvp_idea_zh": "开发一个工具，自动优化 LLM 推理性能，支持本地和边缘设备。",
-   "risk_zh": "技术门槛高，需要与硬件厂商合作；市场已有 TensorRT 等解决方案。",
+   "vc_backing": "Ribbit Capital 新基金$1.5B关注金融科技；Orange Collective 投资AI原生；Navigate Ventures 投资企业软件。",
+   "community_signal": "lowb项目在GitHub获1444星，聚合AI订阅卡网比价和API中转站监控；Sleepytoken利用空闲令牌。",
+   "target_users_zh": "AI开发者、企业采购、个人用户。",
+   "mvp_idea_zh": "构建一个比价平台，实时监控各大AI服务（ChatGPT、Claude等）的订阅价格和API中转站可用性，提供价格历史和采购建议。",
+   "risk_zh": "数据获取难度；商业模式依赖佣金或广告；竞争门槛低。",
    "related_urls": [
     {
-     "label": "konyok GitHub",
-     "url": "https://github.com/oy-ai/konyok"
+     "label": "lowb",
+     "url": "https://github.com/xuliang2024/lowb"
     },
     {
-     "label": "Weight-space pruning",
-     "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/"
+     "label": "Sleepytoken",
+     "url": "https://github.com/erkamyaman/sleepytoken"
     },
     {
-     "label": "Khosla Ventures new funds",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+     "label": "Ribbit Capital",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "Navigate Ventures",
+     "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/"
     }
    ]
   }

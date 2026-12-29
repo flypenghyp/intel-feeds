@@ -1,11 +1,13 @@
 {
- "generated_at": "2026-12-29T18:01:07Z",
+ "generated_at": "2026-12-29T18:31:08Z",
  "count": 1200,
- "fresh": 681,
- "ok_sources": 37,
+ "fresh": 654,
+ "ok_sources": 35,
  "errors": [
   "GDACS: The read operation timed out",
-  "UN News: not well-formed (invalid token): line 1, column 0"
+  "ReliefWeb: empty body HTTP 202",
+  "UN News: not well-formed (invalid token): line 1, column 0",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -75,7 +77,7 @@
    "url": "https://www.twz.com/feed",
    "homepage": "https://www.twz.com",
    "status": "ok",
-   "count": 12,
+   "count": 11,
    "error": ""
   },
   {
@@ -205,7 +207,7 @@
    "url": "https://www.ft.com/rss/home",
    "homepage": "https://www.ft.com",
    "status": "ok",
-   "count": 9,
+   "count": 12,
    "error": ""
   },
   {
@@ -284,9 +286,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -384,9 +386,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -395,7 +397,7 @@
    "url": "https://www.supplychaindive.com/feeds/news/",
    "homepage": "https://www.supplychaindive.com",
    "status": "ok",
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -511,86 +513,12 @@
  ],
  "items": [
   {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
-   "url": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
-   "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These losses are far higher in some regions than others, particularly ",
-   "published_at": "2026-12-29T18:00:00Z",
-   "category_hint": "resources",
-   "score_hint": 59,
-   "domain": "resources",
-   "id": "77f1040f1248",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指",
-    "关键矿产"
-   ],
-   "financial_impact": "能源与矿产变化可能影响原油、工业金属与通胀预期；关注原油与能源、外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:00:00Z",
-   "title_zh": "[能源与关键矿产] The Trillion-Dollar Race to Fix the World’s Power Grids",
-   "summary_zh": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These losses are far higher in some regions than others, particularly ",
-   "ai_analysis": {
-    "impact": "能源与矿产变化可能影响原油、工业金属与通胀预期；关注原油与能源、外汇市场、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-   "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html?.tsrc=rss",
-   "summary": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
-   "published_at": "2026-12-29T17:58:55Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "id": "c1341445e9dc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T17:58:55Z",
-   "title_zh": "[金融市场] Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-   "summary_zh": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
    "source": "gh_nyt",
    "source_name": "NYT World",
    "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
-   "published_at": "2026-12-29T17:57:48Z",
+   "published_at": "2026-12-29T18:25:25Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
@@ -619,7 +547,736 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-27T17:57:48Z"
+   "expires_at": "2027-06-27T18:25:25Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "German police identify suspect in building collapse that killed 2",
+   "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2",
+   "summary": "German police suspect that a resident may have triggered a deadly explosion and subsequent collapse of a four-storey residential building in the western city of Leverkusen, police said on Tuesday. At least two people were killed in the explosion and subsequent collapse in the early hours of Monday, and rescuers are still searching for six missing people in t",
+   "published_at": "2026-12-29T18:21:34Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "ae0f37813efd",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "属地方性突发事件，对跨境贸易与资本流动影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:21:34Z",
+   "title_zh": "德国警方确认勒沃库森住宅楼倒塌事故嫌疑人",
+   "summary_zh": "德国警方怀疑一名居民可能引发勒沃库森一栋四层住宅楼爆炸并倒塌，事故已致至少2人死亡，仍有6人失踪。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注后续调查与地方安全监管变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Here’s the latest.",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+   "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+   "published_at": "2026-12-29T18:18:23Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "特朗普打击古巴遭多方批评",
+   "summary_zh": "特朗普因美国打击古巴面临世界领导人批评，包括拉美右翼盟友。",
+   "ai_analysis": {
+    "impact": "外交摩擦加剧。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注事态升级对避险资产的影响。"
+   },
+   "financial_impact": "地缘风险溢价上升。",
+   "ai_enriched": true,
+   "id": "c52f1871188b",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:18:23Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Russia and China condemn US strikes on Cuba",
+   "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+   "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
+   "published_at": "2026-12-29T18:18:13Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "title_zh": "世界各国领导人加强对美国打击古巴的谴责",
+   "summary_zh": "英国外交大臣埃德·米利班德表示，英国未看到证据“在国际法上证明这一军事行动正当”。",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（United Kingdom）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（United Kingdom）。",
+   "id": "0dbcecb1b302",
+   "place": "Russia",
+   "region": "Europe",
+   "lat": 61.524,
+   "lng": 105.3188,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:18:13Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "STOXX 600 closes flat but marks longest winning streak in 19 months",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795",
+   "summary": "",
+   "published_at": "2026-12-29T18:13:26Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "5434a292a5b9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "欧股情绪偏暖，或支撑全球风险资产与欧元。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:13:26Z",
+   "title_zh": "STOXX 600收平但创19个月最长连涨纪录",
+   "summary_zh": "欧洲斯托克600指数收盘持平，但延续19个月来最长连涨走势。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪欧股连涨持续性及利率预期。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Factbox-Airlines suspend flights to Cuba following US military strikes",
+   "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5105872",
+   "summary": "",
+   "published_at": "2026-12-29T18:13:15Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "ca53ed5c7043",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "加勒比航线中断，或推升区域运价与避险情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:13:15Z",
+   "title_zh": "多家航空公司因美军打击暂停飞往古巴航班",
+   "summary_zh": "美国对古巴军事打击后，多家航空公司暂停古巴航线。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military",
+     "supply"
+    ],
+    "action": "关注航线恢复与古巴局势升级风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "US CDC reports 23rd measles-related death in 2026",
+   "url": "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
+   "summary": "",
+   "published_at": "2026-12-29T18:12:58Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "c013ec28ecb4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "公共卫生风险上升，或影响消费与医疗支出预期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:12:58Z",
+   "title_zh": "美国CDC报告2026年第23例麻疹相关死亡",
+   "summary_zh": "美国疾病控制与预防中心报告2026年第23例麻疹相关死亡病例。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "health"
+    ],
+    "action": "跟踪疫情扩散与疫苗政策动向。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Brazil posts narrower-than-expected primary deficit in November",
+   "url": "https://www.investing.com/news/economic-indicators/brazil-posts-narrowerthanexpected-primary-deficit-in-november-5106356",
+   "summary": "",
+   "published_at": "2026-12-29T18:12:41Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "c6d7c2c65efe",
+   "place": "Brazil",
+   "region": "Americas",
+   "lat": -14.235,
+   "lng": -51.9253,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "利好巴西雷亚尔与主权债，或缓解新兴市场风险溢价。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:12:41Z",
+   "title_zh": "巴西11月基本财政赤字收窄且好于预期",
+   "summary_zh": "巴西11月基本财政赤字低于市场预期，财政状况边际改善。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注巴西财政改革与评级展望。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ars",
+   "source_name": "Ars Technica",
+   "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+   "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+   "published_at": "2026-12-29T18:10:01Z",
+   "category_hint": "tech",
+   "score_hint": 46,
+   "domain": "tech",
+   "id": "0c5099981d85",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "financial_impact": "新材料技术进展，短期对市场影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:10:01Z",
+   "title_zh": "水凝胶海绵使鸡蛋从13米坠落仍完好",
+   "summary_zh": "实验显示，浸水凝胶的海绵缓冲后，六次测试中五次鸡蛋（含蛋黄）保持完整。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "tech"
+    ],
+    "action": "关注材料技术商业化与包装物流应用。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Quantum Computing Stocks Are Rising After a Brutal 2026. Is the Sell-Off Finally Over?",
+   "url": "https://www.fool.com/investing/2026/12/29/quantum-computing-stocks-are-rising-after-a-brutal-2026-is-the-sell-off-finally-over/?.tsrc=rss",
+   "summary": "IonQ is joining a major stock index, and Rigetti just delivered India's largest quantum computer, but the group is still losing far more money than it brings in.",
+   "published_at": "2026-12-29T18:09:07Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "4781ea9b3c4c",
+   "place": "India",
+   "region": "South Asia",
+   "lat": 20.5937,
+   "lng": 78.9629,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "量子概念股波动加大，或带动AI与半导体板块情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:09:07Z",
+   "title_zh": "量子计算股在2026年重挫后反弹，抛售是否结束？",
+   "summary_zh": "IonQ将纳入主要股指，Rigetti交付印度最大量子计算机，但行业仍大幅亏损。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "tech"
+    ],
+    "action": "警惕估值泡沫与盈利兑现风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case",
+   "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243",
+   "summary": "",
+   "published_at": "2026-12-29T18:06:22Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "Moderna上诉获胜，避免支付13亿美元Arbutus专利和解金",
+   "summary_zh": "Moderna在美国上诉中获胜，无需就Arbutus专利和解支付13亿美元。",
+   "ai_analysis": {
+    "impact": "法律风险缓解，利好Moderna现金流。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注Moderna后续专利诉讼进展。"
+   },
+   "financial_impact": "减少13亿美元现金支出，改善资产负债表。",
+   "ai_enriched": true,
+   "id": "74408d0ecba9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:06:22Z"
+  },
+  {
+   "source": "gh_scdive",
+   "source_name": "SupplyChainDive",
+   "title": "UniUni winding down business, owes Gofo over $34M",
+   "url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+   "summary": "The parcel carrier has already ceased U.S. operations as competitor Gofo works to retrieve and deliver stranded packages.",
+   "published_at": "2026-12-29T18:06:00Z",
+   "category_hint": "supply",
+   "score_hint": 50,
+   "domain": "supply",
+   "id": "2b189410675e",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "美国末端配送中断，或推升运价并影响交付周期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:06:00Z",
+   "title_zh": "UniUni停业并欠Gofo逾3400万美元",
+   "summary_zh": "包裹承运商UniUni已停止美国业务，竞争对手Gofo正处理滞留包裹。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "supply",
+     "finance"
+    ],
+    "action": "关注滞留包裹处置与物流运价变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+   "summary": "",
+   "published_at": "2026-12-29T18:04:14Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "title_zh": "美股开盘涨跌互现，道指上涨、标普下跌，受古巴与中国芯片担忧影响",
+   "summary_zh": "古巴局势与中国芯片出口管制担忧令美股开盘分化，道指上涨、标普500下跌。",
+   "ai_analysis": {
+    "impact": "地缘与芯片管制担忧压制风险偏好。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade",
+     "tech"
+    ],
+    "action": "关注芯片出口管制进展与半导体板块波动。"
+   },
+   "financial_impact": "或加剧股指分化与半导体板块波动。",
+   "ai_enriched": true,
+   "id": "e514baa77852",
+   "place": "Wall Street",
+   "region": "North America",
+   "lat": 40.7074,
+   "lng": -74.0113,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:04:14Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+   "summary": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
+   "published_at": "2026-12-29T18:01:22Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "69edb6f15863",
+   "place": "Canada",
+   "region": "North America",
+   "lat": 56.1304,
+   "lng": -106.3468,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘紧张或推升黄金避险需求并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:01:22Z",
+   "title_zh": "巴西、加拿大、墨西哥联合谴责美国袭击古巴",
+   "summary_zh": "三国外长联合声明谴责美国对古巴的打击，显示在不确定性上升背景下关系加深。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance",
+     "resources"
+    ],
+    "action": "关注拉美外交反应与避险资产走势。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353",
+   "summary": "",
+   "published_at": "2026-12-29T18:00:57Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "99c3e5923f73",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "卫星互联网扩张预期升温，利好航天与通信产业链。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:00:57Z",
+   "title_zh": "SpaceX股价上涨，因向FCC申请605颗卫星的Lunarlink网络",
+   "summary_zh": "SpaceX提交FCC申请，拟建设605颗卫星的Lunarlink网络，股价走高。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance",
+     "tech"
+    ],
+    "action": "跟踪FCC审批与卫星发射进度。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+   "summary": "",
+   "published_at": "2026-12-29T18:00:50Z",
+   "category_hint": "finance",
+   "score_hint": 50,
+   "domain": "finance",
+   "title_zh": "美国众议院小组将于2月与主要AI高管举行听证会",
+   "summary_zh": "美国众议院小组计划2月就人工智能议题与领先AI企业高管举行听证。",
+   "ai_analysis": {
+    "impact": "政策不确定性上升，关注监管口径。",
+    "direction": "watch",
+    "cross_domain": [
+     "ai",
+     "finance"
+    ],
+    "action": "关注听证会时间与监管表态。"
+   },
+   "financial_impact": "AI监管预期或影响科技股估值。",
+   "ai_enriched": true,
+   "id": "98b31887c587",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:00:50Z"
+  },
+  {
+   "source": "gh_semiwiki",
+   "source_name": "SemiWiki",
+   "title": "Executive Interview with Christophe Lacroix of Motul",
+   "url": "https://semiwiki.com/ceo-interviews/377477-377477/",
+   "summary": "Christophe Lacroix is Chief Innovation and Sustainability Officer at Motul. His focus now is to draw the pathway of an established and recognized brand with a historical heritage towards the energy transition and all the associated impacts both from a technical standpoint but also from a culture point of view. Christophe was &#8230; Read More The post Execut",
+   "published_at": "2026-12-29T18:00:43Z",
+   "category_hint": "tech",
+   "score_hint": 60,
+   "domain": "tech",
+   "id": "0568fac8e26c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "financial_impact": "企业转型表态，短期市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:00:43Z",
+   "title_zh": "Motul高管访谈：创新与可持续发展路径",
+   "summary_zh": "Motul首席创新与可持续发展官Christophe Lacroix谈品牌能源转型的技术与文化路径。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "tech",
+     "resources"
+    ],
+    "action": "关注润滑油行业能源转型进展。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+   "url": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+   "summary": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+   "published_at": "2026-12-29T18:00:09Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "d22c32c047fb",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "政策不确定性延续，或维持避险与能源风险溢价。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:00:09Z",
+   "title_zh": "民主党难以迅速叫停特朗普古巴行动",
+   "summary_zh": "分析人士称，反对派多数在3月中旬预算对决前缺乏可靠手段阻止打击。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military"
+    ],
+    "action": "关注3月预算谈判与古巴局势。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_oilprice",
+   "source_name": "OilPrice",
+   "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+   "url": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
+   "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid. These losses are far higher in some regions than others, particularly ",
+   "published_at": "2026-12-29T18:00:00Z",
+   "category_hint": "resources",
+   "score_hint": 59,
+   "domain": "resources",
+   "title_zh": "万亿美元级全球电网改造竞赛",
+   "summary_zh": "全球电网因低效与投资不足导致输电损耗高企，部分地区尤为严重。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-down",
+    "cross_domain": [
+     "resources",
+     "finance"
+    ],
+    "action": "关注电网投资计划与关键矿产价格。"
+   },
+   "id": "77f1040f1248",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指",
+    "关键矿产"
+   ],
+   "financial_impact": "电网投资或拉动铜等关键矿产与能源设备需求。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:00:00Z",
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "AI CapEx, Corporate Earnings Help US Benchmark Equity Indexes Post Single-Digit Gains in 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-corporate-earnings-help-175904711.html?.tsrc=rss",
+   "summary": "The US equity indexes rose this year as artificial intelligence capital expenditure and corporate ea",
+   "published_at": "2026-12-29T17:59:04Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "5de46f7508c1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市",
+    "AI 与半导体"
+   ],
+   "financial_impact": "利好成长股与AI半导体板块，支撑风险偏好。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:59:04Z",
+   "title_zh": "AI资本开支与企业盈利推动美股2026年录得个位数涨幅",
+   "summary_zh": "人工智能资本支出与企业盈利支撑美国主要股指年内上涨。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance",
+     "tech"
+    ],
+    "action": "跟踪AI资本开支兑现与盈利指引。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+   "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html?.tsrc=rss",
+   "summary": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
+   "published_at": "2026-12-29T17:58:55Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "title_zh": "Cracker Barrel挺过标志之争，2026年跑赢英伟达",
+   "summary_zh": "连锁餐饮股年内表现远好于英伟达，投资者愿意支付更高估值。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注消费股估值与资金轮动。"
+   },
+   "id": "c1341445e9dc",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "消费板块轮动信号，或影响成长股资金配置。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:58:55Z",
+   "ai_enriched": true
   },
   {
    "source": "gh_nyt",
@@ -660,6 +1317,78 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "US FDA issues third warning to Medline over manufacturing quality violations",
+   "url": "https://www.investing.com/news/stock-market-news/us-fda-issues-third-warning-to-medline-over-manufacturing-quality-violations-5106349",
+   "summary": "",
+   "published_at": "2026-12-29T17:54:40Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "394aedb779d4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "医疗器械供应链合规风险上升，或影响相关企业估值。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:54:40Z",
+   "title_zh": "美国FDA第三次警告Medline生产质量问题",
+   "summary_zh": "美国FDA就生产质量违规第三次向Medline发出警告。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "health"
+    ],
+    "action": "关注整改结果与召回风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "For most Cubans, day-to-day survival remains the priority",
+   "url": "https://www.investing.com/news/economy-news/for-most-cubans-daytoday-survival-remains-the-priority-5106348",
+   "summary": "",
+   "published_at": "2026-12-29T17:54:22Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "d0694fe8ca3c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "古巴民生压力加大，或加剧移民与区域经济风险。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:54:22Z",
+   "title_zh": "多数古巴人仍以日常生存为首要任务",
+   "summary_zh": "对多数古巴民众而言，日常生存仍是首要关切。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注古巴物资短缺与人道局势。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -669,6 +1398,16 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
+   "title_zh": "11岁男孩成为蒙古最高佛教领袖",
+   "summary_zh": "达赖喇嘛2023年公开认定该儿童为博克多 lineage 最新转世。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注中蒙关系与宗教政治反应。"
+   },
    "id": "f2fe9601ca70",
    "place": null,
    "region": null,
@@ -679,60 +1418,120 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+   "financial_impact": "地缘宗教议题，短期市场影响有限。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:54:00Z",
-   "title_zh": "[军事与地缘] Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "summary_zh": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Moderna Is Having the Best Year of Any S&P 500 Stock This Century",
+   "url": "https://app.moby.co/home/news/news-moderna-is-having-the-best-year-of-any-sp-500-stock-this-century?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "summary": "Moderna shares surged more than 6% Tuesday after a federal appeals court handed the company a major legal win, putting its 750% annual rally back on record pace.",
+   "published_at": "2026-12-29T17:51:14Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "e7d663d11249",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "生物科技板块情绪升温，或带动医疗成长股。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:51:14Z",
+   "title_zh": "Moderna创本世纪标普500成分股最佳年度表现",
+   "summary_zh": "联邦上诉法院重大法律胜利后，Moderna股价周二涨超6%，年内涨幅约750%。",
    "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+    "impact": "中",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance",
+     "health"
+    ],
+    "action": "关注诉讼进展与疫苗需求前景。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+   "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+   "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+   "published_at": "2026-12-29T17:50:04Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "07021ec40c86",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "AI合规与数据安全监管风险上升，或影响AI板块情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T17:50:04Z",
+   "title_zh": "Anthropic因间谍软件指控关闭隐藏Claude欺诈测试",
+   "summary_zh": "12月测试旨在识别批量创建虚假账户并转售至中国等受限地区的用户，因间谍软件指控被关闭。",
+   "ai_analysis": {
+    "impact": "中",
     "direction": "risk-up",
     "cross_domain": [
-     "military",
-     "resources",
+     "finance",
+     "tech"
+    ],
+    "action": "关注AI平台合规审查与跨境监管。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Why did the US really attack Cuba?",
+   "url": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+   "summary": "Washington says Havana posed a security threat. Experts aren’t so sure.",
+   "published_at": "2026-12-29T17:49:12Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "2b2e89cd5450",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Washington）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T17:49:12Z",
+   "title_zh": "[金融市场] Why did the US really attack Cuba?",
+   "summary_zh": "Washington says Havana posed a security threat. Experts aren’t so sure.",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Washington）。",
+    "direction": "risk-up",
+    "cross_domain": [
      "finance"
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
    "ai_enriched": false
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Here’s the latest.",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-   "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
-   "published_at": "2026-12-29T17:52:11Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "特朗普打击古巴遭多方批评",
-   "summary_zh": "特朗普因美国打击古巴面临世界领导人批评，包括拉美右翼盟友。",
-   "ai_analysis": {
-    "impact": "外交摩擦加剧。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注事态升级对避险资产的影响。"
-   },
-   "financial_impact": "地缘风险溢价上升。",
-   "ai_enriched": true,
-   "id": "c52f1871188b",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T17:52:11Z"
   },
   {
    "source": "gh_investing",
@@ -782,6 +1581,18 @@
    "category_hint": "military",
    "score_hint": 56,
    "domain": "military",
+   "title_zh": "[军事与地缘] Hawaii volcano breaks record with 59th eruption since 2024",
+   "summary_zh": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+   "ai_analysis": {
+    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "c7b9de548cef",
    "place": null,
    "region": null,
@@ -796,18 +1607,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:48:33Z",
-   "title_zh": "[军事与地缘] Hawaii volcano breaks record with 59th eruption since 2024",
-   "summary_zh": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -855,6 +1654,17 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
+   "title_zh": "[外贸与政策] World powers urge US to halt Cuba strikes at emergency UN Security Council session",
+   "summary_zh": "World powers urged the United States on Tuesday to hold off from further attacks against Cuba, as US President Donald Trump’s administration insisted that the “failed” communist state poses a military threat. Havana residents voiced anxiety in the wake of Monday’s bombing by US jets of a naval shipyard in the capital. The first direct military attack on Cuba",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United States）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "c5e806191fe5",
    "place": "United States",
    "region": "North America",
@@ -868,17 +1678,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:48:20Z",
-   "title_zh": "[外贸与政策] World powers urge US to halt Cuba strikes at emergency UN Security Council session",
-   "summary_zh": "World powers urged the United States on Tuesday to hold off from further attacks against Cuba, as US President Donald Trump’s administration insisted that the “failed” communist state poses a military threat. Havana residents voiced anxiety in the wake of Monday’s bombing by US jets of a naval shipyard in the capital. The first direct military attack on Cuba",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（United States）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -891,6 +1690,16 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
+   "title_zh": "[金融市场] SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
+   "summary_zh": "SanDisk has nearly tripled this year, yet it still trades far below its peak and at a fraction of the market's earnings multiple. What would it take for a stock priced for a profit collapse to climb again in 2027?",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "a309f8e3acbc",
    "place": null,
    "region": null,
@@ -904,11 +1713,76 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T17:47:38Z",
-   "title_zh": "[金融市场] SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
-   "summary_zh": "SanDisk has nearly tripled this year, yet it still trades far below its peak and at a fraction of the market's earnings multiple. What would it take for a stock priced for a profit collapse to climb again in 2027?",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+   "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+   "published_at": "2026-12-29T17:43:02Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "f87369e0c66b",
+   "place": "Russia",
+   "region": "Europe",
+   "lat": 61.524,
+   "lng": 105.3188,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Russia）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T17:43:02Z",
+   "title_zh": "[军事与地缘] UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+   "summary_zh": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
+    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Russia）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Trump’s reckless trifecta of wars of choice",
+   "url": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+   "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+   "published_at": "2026-12-29T17:40:36Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "b604f7ba50a6",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Beijing）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T17:40:36Z",
+   "title_zh": "[金融市场] Trump’s reckless trifecta of wars of choice",
+   "summary_zh": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Beijing）。",
+    "direction": "risk-up",
     "cross_domain": [
      "finance"
     ],
@@ -961,6 +1835,16 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
+   "title_zh": "[金融市场] Inflation Pressures Impair Regal Rexnord (RRX) Share Price Despite Intact Thesis",
+   "summary_zh": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "e01b40fc7a74",
    "place": null,
    "region": null,
@@ -975,16 +1859,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T17:35:36Z",
-   "title_zh": "[金融市场] Inflation Pressures Impair Regal Rexnord (RRX) Share Price Despite Intact Thesis",
-   "summary_zh": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -997,6 +1871,16 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
+   "title_zh": "[金融市场] Valuation Consolidation Pulled Back Allegro MicroSystems (ALGM) Following H1 Rerating",
+   "summary_zh": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "f9595d5d3f4c",
    "place": null,
    "region": null,
@@ -1010,16 +1894,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T17:33:51Z",
-   "title_zh": "[金融市场] Valuation Consolidation Pulled Back Allegro MicroSystems (ALGM) Following H1 Rerating",
-   "summary_zh": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -1032,6 +1906,18 @@
    "category_hint": "trade",
    "score_hint": 61,
    "domain": "trade",
+   "title_zh": "[外贸与政策] Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+   "summary_zh": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Lebanon）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "a92928864c00",
    "place": "Lebanon",
    "region": "Middle East",
@@ -1047,18 +1933,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:33:00Z",
-   "title_zh": "[外贸与政策] Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-   "summary_zh": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Lebanon）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -1071,6 +1945,16 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
+   "title_zh": "[金融市场] TTM Technologies (TTMI) Retained After Record Quarterly Execution",
+   "summary_zh": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "a1a1d25dcf2f",
    "place": null,
    "region": null,
@@ -1084,16 +1968,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T17:32:19Z",
-   "title_zh": "[金融市场] TTM Technologies (TTMI) Retained After Record Quarterly Execution",
-   "summary_zh": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -1106,6 +1980,18 @@
    "category_hint": "military",
    "score_hint": 70,
    "domain": "military",
+   "title_zh": "[军事与地缘] Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "summary_zh": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+   "ai_analysis": {
+    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注原油与能源、海运运价、黄金与避险（United States）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "0e13583fc097",
    "place": "United States",
    "region": "North America",
@@ -1121,18 +2007,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:31:00Z",
-   "title_zh": "[军事与地缘] Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "summary_zh": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注原油与能源、海运运价、黄金与避险（United States）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -1145,6 +2019,17 @@
    "category_hint": "finance",
    "score_hint": 62,
    "domain": "finance",
+   "title_zh": "[金融市场] Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
+   "summary_zh": "Mansoor Gandhi’s business is servicing ships idled off the Singapore coast. For years, that has included tankers carrying Iranian oil.",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注原油与能源、黄金与避险、外汇市场（Singapore）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "46d2b1086bcf",
    "place": "Singapore",
    "region": "Southeast Asia",
@@ -1161,17 +2046,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:31:00Z",
-   "title_zh": "[金融市场] Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
-   "summary_zh": "Mansoor Gandhi’s business is servicing ships idled off the Singapore coast. For years, that has included tankers carrying Iranian oil.",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注原油与能源、黄金与避险、外汇市场（Singapore）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -1249,43 +2123,6 @@
    "ai_enriched": false
   },
   {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-   "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
-   "summary": "",
-   "published_at": "2026-12-29T17:24:20Z",
-   "category_hint": "finance",
-   "score_hint": 50,
-   "domain": "finance",
-   "title_zh": "美国众议院小组将于2月与主要AI高管举行听证会",
-   "summary_zh": "美国众议院小组计划2月就人工智能议题与领先AI企业高管举行听证。",
-   "ai_analysis": {
-    "impact": "政策不确定性上升，关注监管口径。",
-    "direction": "watch",
-    "cross_domain": [
-     "ai",
-     "finance"
-    ],
-    "action": "关注听证会时间与监管表态。"
-   },
-   "financial_impact": "AI监管预期或影响科技股估值。",
-   "ai_enriched": true,
-   "id": "98b31887c587",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T17:24:20Z"
-  },
-  {
    "source": "gh_guardian",
    "source_name": "Guardian World",
    "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
@@ -1335,6 +2172,17 @@
    "category_hint": "trade",
    "score_hint": 46,
    "domain": "trade",
+   "title_zh": "[外贸与政策] More than just doner: 65 years of Turkish cuisine in Germany",
+   "summary_zh": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Germany）。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "ba4f310e54d9",
    "place": "Germany",
    "region": "Europe",
@@ -1348,17 +2196,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T17:19:00Z",
-   "title_zh": "[外贸与政策] More than just doner: 65 years of Turkish cuisine in Germany",
-   "summary_zh": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Germany）。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -2392,43 +3229,6 @@
    "expires_at": null
   },
   {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Putin joins world leaders in condemning US strikes on Cuba",
-   "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-   "summary": "British Prime Minister Andy Burnham says London ‘can’t support’ attack",
-   "published_at": "2026-12-29T16:47:23Z",
-   "category_hint": "finance",
-   "score_hint": 69,
-   "domain": "finance",
-   "title_zh": "世界各国领导人加强对美国打击古巴的谴责",
-   "summary_zh": "英国外交大臣埃德·米利班德表示，英国未看到证据“在国际法上证明这一军事行动正当”。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（United Kingdom）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（United Kingdom）。",
-   "id": "0dbcecb1b302",
-   "place": "London",
-   "region": "Europe",
-   "lat": 51.5074,
-   "lng": -0.1278,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T16:47:23Z",
-   "ai_enriched": false
-  },
-  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Why is Trump doubling down on the Monroe Doctrine now?",
@@ -2895,41 +3695,6 @@
     "action": "关注AI与半导体板块及数据中心相关风险。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Moderna wins US appeal, avoids $1.3 billion payment in Arbutus patent settlement",
-   "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243",
-   "summary": "",
-   "published_at": "2026-12-29T16:36:30Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "Moderna上诉获胜，避免支付13亿美元Arbutus专利和解金",
-   "summary_zh": "Moderna在美国上诉中获胜，无需就Arbutus专利和解支付13亿美元。",
-   "ai_analysis": {
-    "impact": "法律风险缓解，利好Moderna现金流。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注Moderna后续专利诉讼进展。"
-   },
-   "financial_impact": "减少13亿美元现金支出，改善资产负债表。",
-   "ai_enriched": true,
-   "id": "74408d0ecba9",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T16:36:30Z"
   },
   {
    "source": "gh_investing",
@@ -4022,44 +4787,6 @@
     "action": "跟踪可转债后续交割与资金用途。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-   "summary": "",
-   "published_at": "2026-12-29T16:03:26Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "title_zh": "美股开盘涨跌互现，道指上涨、标普下跌，受古巴与中国芯片担忧影响",
-   "summary_zh": "古巴局势与中国芯片出口管制担忧令美股开盘分化，道指上涨、标普500下跌。",
-   "ai_analysis": {
-    "impact": "地缘与芯片管制担忧压制风险偏好。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade",
-     "tech"
-    ],
-    "action": "关注芯片出口管制进展与半导体板块波动。"
-   },
-   "financial_impact": "或加剧股指分化与半导体板块波动。",
-   "ai_enriched": true,
-   "id": "e514baa77852",
-   "place": "Wall Street",
-   "region": "North America",
-   "lat": 40.7074,
-   "lng": -74.0113,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T16:03:26Z"
   },
   {
    "source": "gh_semiwiki",
@@ -21126,6 +21853,151 @@
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
     "direction": "watch",
     "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_kev",
+   "source_name": "CISA KEV",
+   "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "published_at": "2026-12-29T00:00:00Z",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "id": "49398ddc2ee2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指"
+   ],
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "[网络安全] CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "summary_zh": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_kev",
+   "source_name": "CISA KEV",
+   "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a s",
+   "published_at": "2026-12-29T00:00:00Z",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "id": "19901030835b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "[网络安全] CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "summary_zh": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a s",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_kev",
+   "source_name": "CISA KEV",
+   "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administra",
+   "published_at": "2026-12-29T00:00:00Z",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "id": "01c7af025eb2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指"
+   ],
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "[网络安全] CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "summary_zh": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administra",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_kev",
+   "source_name": "CISA KEV",
+   "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and ",
+   "published_at": "2026-12-29T00:00:00Z",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "id": "c0ece4e61169",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指"
+   ],
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "[网络安全] CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "summary_zh": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and ",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
      "finance"
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
@@ -42795,302 +43667,6 @@
    "expires_at": "2027-06-25T18:34:35Z"
   },
   {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Hezbollah warns Israel’s killing of commander will have ‘dangerous consequences’",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
-   "summary": "Hezbollah warned Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against government efforts to disarm it. Hezbollah’s backer Iran called Saturday’s deadly strike on commander Mohammad Ali Sharaf a “terrorist act”, while Lebanon’s president condemned the lat",
-   "published_at": "2026-12-27T18:26:19Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "真主党警告指挥官被杀将带来“危险后果”",
-   "summary_zh": "以色列击杀真主党军事指挥官，真主党警告将产生危险后果，伊朗称其为恐怖行为，黎巴嫩局势紧张。",
-   "ai_analysis": {
-    "impact": "中东冲突升级风险，关注黄金与原油。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "military",
-     "finance"
-    ],
-    "action": "增配避险资产，跟踪中东局势与油价。"
-   },
-   "financial_impact": "或推升避险与油价波动。",
-   "ai_enriched": true,
-   "id": "0631ec818cc2",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:26:19Z"
-  },
-  {
-   "source": "gh_gcaptain",
-   "source_name": "gCaptain",
-   "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-   "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
-   "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
-   "published_at": "2026-12-27T18:21:24Z",
-   "category_hint": "supply",
-   "score_hint": 69,
-   "domain": "supply",
-   "title_zh": "沙特主导联盟再袭四艘被指为胡塞武装补给的船只",
-   "summary_zh": "沙特主导的也门军事联盟在红海拉斯伊萨港附近袭击四艘被指走私补给给胡塞武装的船只。",
-   "ai_analysis": {
-    "impact": "红海航运风险上升，运价与能源价格承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "supply",
-     "military",
-     "finance"
-    ],
-    "action": "关注红海航线运价与原油价格，评估供应链绕行成本。"
-   },
-   "financial_impact": "或推升海运运价与油价。",
-   "ai_enriched": true,
-   "id": "8bb38a7ef9ef",
-   "place": "Red Sea",
-   "region": "Middle East",
-   "lat": 20.0,
-   "lng": 38.0,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-   "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrik",
-   "published_at": "2026-12-27T18:18:58Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "以色列空袭黎巴嫩真主党目标，军事行动升级",
-   "summary_zh": "官员称贝卡地区一处武器库为袭击目标之一，此前一天真主党军事指挥官被击杀。以色列在真主党据点黎巴嫩东部贝卡地区发动一波空袭，这是自本月早些时候加迪·艾森科特出任总理以来以色列在黎巴嫩军事行动的进一步升级。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Lebanon）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Lebanon）。",
-   "id": "d2a11d8dc79d",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:18:58Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_gcaptain",
-   "source_name": "gCaptain",
-   "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
-   "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
-   "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
-   "published_at": "2026-12-27T18:17:16Z",
-   "category_hint": "supply",
-   "score_hint": 69,
-   "domain": "supply",
-   "title_zh": "圣诞期间致命航运袭击使海湾海事危机事件超过250起",
-   "summary_zh": "圣诞假期针对商船的袭击持续不断，阿曼附近一艘油轮上两名海员死亡、三人受伤，波斯湾各地又发生新的袭击。",
-   "ai_analysis": {
-    "impact": "航运与供应链中断可能推升运价并影响交付周期；关注海运运价、原油与能源（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "supply",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "航运与供应链中断可能推升运价并影响交付周期；关注海运运价、原油与能源（全球）。",
-   "id": "f0790b6cb4d1",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:17:16Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-   "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-   "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the H",
-   "published_at": "2026-12-27T18:09:21Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "宝莱坞大片因印度教民族主义者抗议删减场景",
-   "summary_zh": "沙鲁克·汗主演《King》因抗议删除涉及女神杜尔迦形象的打斗场景。",
-   "ai_analysis": {
-    "impact": "低，属文化与消费事件。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注印度娱乐消费与相关上市公司表现。"
-   },
-   "financial_impact": "或影响影片票房与印度娱乐板块情绪，间接影响股指。",
-   "ai_enriched": true,
-   "id": "a067c715208b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-25T18:09:21Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-   "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
-   "published_at": "2026-12-27T18:07:13Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "乌克兰称使用国产弹道导弹实施打击是里程碑",
-   "summary_zh": "对俄罗斯一处工厂的袭击发生之际，乌克兰正大力研发本国弹道导弹，以缩小与俄罗斯的差距。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Ukraine）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Ukraine）。",
-   "id": "3fe667f46d8e",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:07:13Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-   "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-   "published_at": "2026-12-27T18:04:36Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "埃塞俄比亚坚称“快速支援部队未从埃塞领土发动袭击”",
-   "summary_zh": "埃塞俄比亚东非事务部长顾问否认快速支援部队从埃塞俄比亚领土发动袭击。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-   "id": "33c7c6815726",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:04:36Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Ebola cases soar to 14,000 in DR Congo",
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "summary": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
-   "published_at": "2026-12-27T18:01:45Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "刚果（金）埃博拉病例激增至1.4万例",
-   "summary_zh": "病例数较前一日大幅激增，这是该国增长最快的埃博拉疫情的最新情况。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-   "id": "06e7932c5a51",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:01:45Z",
-   "ai_enriched": false
-  },
-  {
    "source": "gh_cisa_adv",
    "source_name": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -44148,602 +44724,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 81,
-   "id": "47874d2a5762",
-   "domain": "trade",
-   "place": "Japan",
-   "region": "East Asia",
-   "lat": 36.2048,
-   "lng": 138.2529,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "AI 与半导体",
-    "外汇市场"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（Japan）。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "title_zh": "CrowdStrike首席执行官称日本是人工智能网络攻击激增下的关键市场",
-   "summary_zh": "CrowdStrike首席执行官表示，在人工智能驱动的网络攻击激增的背景下，日本是关键市场。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（Japan）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions ",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 78,
-   "domain": "cyber",
-   "title_zh": "西门子 WIBU CodeMeter Runtime",
-   "summary_zh": "查看CSAF摘要。WIBU Systems发布了关于CodeMeter Runtime多个漏洞及相应修复版本的信息，该产品由WIBU Systems提供，用于多款西门子工业产品。西门子已为多款受影响产品发布新版本，建议更新至最新版本。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "66f9073e55af",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected produc",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 78,
-   "domain": "cyber",
-   "title_zh": "西门子 Tecnomatix Plant Simulation",
-   "summary_zh": "查看CSAF摘要。西门子Tecnomatix Plant Simulation包含两个文件解析漏洞，在应用程序读取SPP格式文件时可能被触发。若诱使用户打开恶意文件，可能导致应用程序崩溃或任意代码执行。西门子已为受影响产品发布新版本。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "c36d7b0e99ef",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Cyberattacks disrupt Bangladesh banks amid digital finance boom",
-   "url": "https://asia.nikkei.com/spotlight/cybersecurity/cyberattacks-disrupt-bangladesh-banks-amid-digital-finance-boom",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 72,
-   "id": "80a775c87464",
-   "domain": "trade",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "title_zh": "数字金融蓬勃发展之际，网络攻击扰乱孟加拉国银行业",
-   "summary_zh": "数字金融蓬勃发展之际，网络攻击扰乱孟加拉国银行业。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "US strike on Cuba tests China's support, raises Taiwan questions",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 67,
-   "domain": "trade",
-   "title_zh": "美国打击古巴考验中国支持并引发台湾问题",
-   "summary_zh": "美国对古巴的打击考验中国的支持立场，并引发有关台湾的问题。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Taiwan）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Taiwan）。",
-   "id": "06082aa550d9",
-   "place": "Taiwan",
-   "region": "East Asia",
-   "lat": 25.033,
-   "lng": 121.5654,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
-   "url": "https://asia.nikkei.com/spotlight/supply-chain/japan-s-aeon-mall-to-bulk-up-cambodia-warehouse-amid-supply-chain-shift",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 67,
-   "id": "07461ba0b1db",
-   "domain": "trade",
-   "place": "Japan",
-   "region": "East Asia",
-   "lat": 36.2048,
-   "lng": 138.2529,
-   "financial_assets": [
-    "黄金与避险",
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、海运运价、原油与能源（Japan）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "title_zh": "供应链转移之际，日本永旺梦乐城将扩大柬埔寨仓储规模",
-   "summary_zh": "供应链转移之际，日本永旺梦乐城将扩大柬埔寨仓储规模。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、海运运价、原油与能源（Japan）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Asian tech stocks slump as US passes AI chip export control bill",
-   "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 66,
-   "id": "3c6ce2cefabc",
-   "domain": "trade",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源",
-    "外汇市场"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、海运运价（全球）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "title_zh": "美国通过人工智能芯片出口管制法案，亚洲科技股下挫",
-   "summary_zh": "美国通过人工智能芯片出口管制法案，亚洲科技股下挫。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、海运运价（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
-   "url": "https://asia.nikkei.com/spotlight/society/crime/sri-lankan-navy-confirms-island-s-rise-as-indian-ocean-drug-hub",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "斯里兰卡海军确认该国成为印度洋毒品枢纽",
-   "summary_zh": "斯里兰卡海军确认该国作为印度洋毒品枢纽的地位上升。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-   "id": "7cb49b273b68",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "US attack on Cuba draws criticism from France to Russia",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "美国袭击古巴遭法国至俄罗斯等多方批评",
-   "summary_zh": "美国对古巴的袭击遭到从法国到俄罗斯等多方批评。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Russia）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Russia）。",
-   "id": "daa43f4d1c0b",
-   "place": "Russia",
-   "region": "Europe",
-   "lat": 61.524,
-   "lng": 105.3188,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Trump calls US strike on Cuba military facilities 'complete success'",
-   "url": "https://asia.nikkei.com/spotlight/trump-administration/trump-calls-us-strike-on-cuba-military-facilities-complete-success",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "特朗普称美国打击古巴军事设施“完全成功”",
-   "summary_zh": "特朗普称美国对古巴军事设施的打击“完全成功”。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Cuba）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Cuba）。",
-   "id": "9564b72b5bec",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "US goods trade deficit hits record on AI-led imports surge",
-   "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "美国商品贸易逆差因AI带动进口激增创纪录",
-   "summary_zh": "受人工智能相关进口激增推动，美国商品贸易逆差创下纪录。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（全球）。",
-   "id": "acd46df5e482",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
-   "url": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "被罢免的孟加拉国前总理哈西娜回国企图受挫",
-   "summary_zh": "被罢免的孟加拉国前总理哈西娜试图回国但未能成功。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（全球）。",
-   "id": "04a68fe57b22",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "US popularity among Japanese falls to record low amid Iran war",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "伊朗战争背景下，日本对美国的支持率降至历史低点",
-   "summary_zh": "伊朗战争背景下，日本对美国的支持率降至历史低点。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Iran）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Iran）。",
-   "id": "ae15168dc998",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "title_zh": "聚焦：最新停火一年后的泰柬边境",
-   "summary_zh": "聚焦：最新停火一年后的泰柬边境。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-   "id": "a798b5c26987",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "US strikes Cuba, Trump says, targeting military facilities",
-   "url": "https://asia.nikkei.com/spotlight/trump-administration/us-strikes-cuba-trump-says-targeting-military-facilities",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "domain": "trade",
-   "id": "09510c7f2099",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Cuba）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "title_zh": "特朗普称美国打击古巴军事设施",
-   "summary_zh": "特朗普表示美国对古巴发动打击，目标是军事设施。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Cuba）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nikkei",
-   "source_name": "Nikkei Asia",
-   "title": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
-   "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
-   "summary": "",
-   "published_at": "",
-   "category_hint": "trade",
-   "score_hint": 62,
-   "id": "dbb6698542c9",
-   "domain": "trade",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Ukraine）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:07Z",
-   "title_zh": "东南亚人被虚假招聘诱骗赴俄参与乌克兰战争",
-   "summary_zh": "东南亚人被虚假招聘诱骗赴俄参与乌克兰战争。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Ukraine）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   }
  ]

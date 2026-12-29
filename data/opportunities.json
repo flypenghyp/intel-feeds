@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:31:39Z",
+ "generated_at": "2026-12-29T19:01:53Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -900,7 +900,7 @@
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4805,
+   "metric": 4806,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -920,7 +920,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3311,
+   "metric": 3314,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -1019,7 +1019,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 966,
+   "metric": 967,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1095,7 +1095,7 @@
    "name": "onuncapca1973/patchmind-free-api-for-blender",
    "platform": "GitHub",
    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-   "metric": 720,
+   "metric": 721,
    "metric_label": "stars",
    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
    "published_at": "2026-12-07T11:16:52Z",
@@ -1594,18 +1594,18 @@
  "opportunities": [
   {
    "id": "opp-1",
-   "title_zh": "AI代理安全蜜罐与攻击诱捕系统",
-   "title_en": "AI Agent Honeypot & Attack Tarpit",
+   "title_zh": "AI驱动的安全防御平台",
+   "title_en": "AI-Powered Security Defense Platform",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "Cloudflare报告AI攻击响应电话激增3000%，Accel投资AI安全；朝鲜黑客利用AI和社会工程攻击加密交易所",
-   "community_signal": "Trapman项目在Hacker News展示，用于消耗AI攻击代理的token；awesome-abliterated-security提供开源安全技能",
-   "target_users_zh": "企业安全团队、云服务提供商、加密货币交易所",
-   "mvp_idea_zh": "部署可动态演变的蜜罐网络，模拟漏洞和虚假凭据，诱捕并拖延AI攻击代理，消耗其计算资源，同时收集攻击情报",
-   "risk_zh": "攻击者可能识别蜜罐并绕过；需持续更新诱饵以保持真实性；企业采购周期长",
+   "vc_backing": "Accel投资了Cloudflare，显示对AI安全领域的关注；Khosla Ventures筹集超60亿美元新基金，可能关注安全赛道。",
+   "community_signal": "Hacker News上多个相关项目：Trapman（蜜罐迷宫）、RedactLatch（本地秘密脱敏）、Aperture（AI代理PR门禁）、免费AI代理安全技能，显示社区对AI安全的强烈兴趣。",
+   "target_users_zh": "企业安全团队、AI开发团队、云服务提供商",
+   "mvp_idea_zh": "构建一个AI驱动的威胁检测与响应平台，利用蜜罐和主动防御机制（类似Trapman）来诱捕和减缓AI攻击者，同时提供实时监控和自动化响应。",
+   "risk_zh": "技术复杂度高，需要持续对抗AI攻击的演进；企业销售周期长；竞争激烈，已有Cloudflare等大玩家。",
    "related_urls": [
     {
-     "label": "Cloudflare AI攻击报告",
+     "label": "Cloudflare AI安全报告",
      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
     {
@@ -1613,51 +1613,169 @@
      "url": "https://github.com/colombo-77/trapman"
     },
     {
-     "label": "开源安全技能",
+     "label": "RedactLatch项目",
+     "url": "https://redactlatch.llmcosthub.com/"
+    },
+    {
+     "label": "Aperture项目",
+     "url": "https://github.com/Hankaws/aperture"
+    },
+    {
+     "label": "免费AI代理安全技能",
      "url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security"
     }
    ]
   },
   {
    "id": "opp-2",
-   "title_zh": "AI代码库可读性映射与反AI垃圾代码工具",
-   "title_en": "AI Codebase Plain-Language Map & Anti-Slop Tool",
+   "title_zh": "AI代理开发与运维工具链",
+   "title_en": "AI Agent Development & Operations Toolchain",
    "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "Permanent Capital Ventures关注AI初创收入持续性；Orange Collective以AI原生风投方式投资早期项目",
-   "community_signal": "Yamori项目在Hacker News展示，帮助开发者将代码库可视化为通俗语言地图，防止AI生成低质代码",
-   "target_users_zh": "软件开发者、技术负责人、代码审查团队",
-   "mvp_idea_zh": "开发工具自动分析代码库，生成通俗语言架构图，标记AI生成的冗余或低质代码，并提供重构建议",
-   "risk_zh": "代码分析准确性挑战；开发者习惯难以改变；市场竞争激烈",
+   "confidence": "high",
+   "vc_backing": "General Catalyst投资5亿美元给Aries Global（AI rollup）；Ribbit Capital筹集15亿美元；Orange Collective筹集5600万美元用于AI原生风投；Permanent Capital Ventures关注AI初创收入持续性。",
+   "community_signal": "Hacker News上多个AI代理相关项目：Postman for AI Agents、Open-source rubric and MCP index auditing 1,473 APIs、Aperture（AI代理PR门禁）、Unified Brain（ReAct循环替代方案），显示开发者对AI代理工具的需求。",
+   "target_users_zh": "AI开发者、DevOps团队、企业IT部门",
+   "mvp_idea_zh": "打造一个AI代理的“Postman”，提供API测试、调试、监控和协作功能，支持MCP协议，并集成安全审计（如Aperture）和性能优化（如Unified Brain）。",
+   "risk_zh": "市场分散，工具链碎片化；需要快速迭代以跟上AI模型发展；可能面临大厂集成竞争。",
    "related_urls": [
     {
-     "label": "Yamori项目",
-     "url": "https://try-yamori.dev/"
+     "label": "Aries Global融资",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+     "label": "Ribbit Capital新基金",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+     "label": "Orange Collective新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     },
     {
      "label": "Permanent Capital Ventures策略",
      "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     },
     {
-     "label": "Orange Collective AI风投",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+     "label": "Postman for AI Agents",
+     "url": "https://www.mockagent.online/"
+    },
+    {
+     "label": "MCP索引审计",
+     "url": "https://agentnativeregistry.com/"
+    },
+    {
+     "label": "Aperture项目",
+     "url": "https://github.com/Hankaws/aperture"
+    },
+    {
+     "label": "Unified Brain项目",
+     "url": "https://github.com/DevLoops-ai/unified-brain"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI代理API审计与MCP索引平台",
-   "title_en": "AI Agent API Audit & MCP Index Platform",
-   "track": "DevTools",
+   "title_zh": "本地优先的AI桌面助手",
+   "title_en": "Local-First AI Desktop Assistant",
+   "track": "AI Productivity",
    "confidence": "medium",
-   "vc_backing": "Khosla Ventures募集超60亿美元新基金；LoftyInc Capital 6000万美元基金支持早期初创",
-   "community_signal": "AgentNativeRegistry开源项目审计1473个API供AI代理使用，提供评分标准和MCP索引",
-   "target_users_zh": "AI代理开发者、API提供商、企业集成团队",
-   "mvp_idea_zh": "构建API审计平台，评估API对AI代理的友好性、安全性和可靠性，提供标准化MCP索引和认证",
-   "risk_zh": "标准尚未统一；API提供商配合度低；商业模式需探索",
+   "vc_backing": "Sequoia对Stripe的巨额基金显示对成熟企业的关注，但本地AI助手领域暂无直接VC信号；Khosla Ventures新基金可能关注AI应用。",
+   "community_signal": "GitHub上skyfall项目（本地macOS计算机使用代理）获得3314星；Hacker News上Malleable browser项目（可塑浏览器）和Ouro Linux（AI原生Linux发行版）显示对本地AI和可定制软件的 interest。",
+   "target_users_zh": "知识工作者、开发者、隐私敏感用户",
+   "mvp_idea_zh": "开发一个本地运行的AI桌面助手，理解屏幕内容并提议操作，无需云端，支持自定义工作流和隐私保护，类似skyfall但跨平台。",
+   "risk_zh": "技术挑战大（本地模型性能、隐私与便利平衡）；用户习惯培养；大厂可能推出类似功能。",
    "related_urls": [
     {
-     "label": "AgentNativeRegistry",
+     "label": "skyfall项目",
+     "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "Malleable browser项目",
+     "url": "https://github.com/MorganDavid/describe-browser"
+    },
+    {
+     "label": "Ouro Linux项目",
+     "url": "https://github.com/haelan-ai/ouro-linux"
+    },
+    {
+     "label": "Khosla Ventures新基金",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    }
+   ]
+  },
+  {
+   "id": "opp-4",
+   "title_zh": "AI代码库理解与文档工具",
+   "title_en": "AI Codebase Understanding & Documentation Tool",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools赛道受关注：Aries Global获5亿美元，Permanent Capital Ventures关注AI初创收入持续性，Orange Collective投资AI原生初创。",
+   "community_signal": "Hacker News上Yamori项目（将代码库可视化为 plain-language map）获得4分；GitHub上MRNote（AI工作区）获得4806星，显示对代码理解和文档工具的需求。",
+   "target_users_zh": "软件开发者、技术文档工程师、开源维护者",
+   "mvp_idea_zh": "构建一个工具，利用AI将代码库转换为易于理解的 plain-language 地图和文档，支持实时更新和协作，帮助开发者快速上手和减少AI生成的“slop”。",
+   "risk_zh": "准确性挑战（AI可能误解代码）；竞争激烈（GitHub Copilot等）；需要与现有IDE集成。",
+   "related_urls": [
+    {
+     "label": "Yamori项目",
+     "url": "https://try-yamori.dev/"
+    },
+    {
+     "label": "MRNote项目",
+     "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+     "label": "Aries Global融资",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+     "label": "Permanent Capital Ventures策略",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    }
+   ]
+  },
+  {
+   "id": "opp-5",
+   "title_zh": "AI音频与音乐创作工具",
+   "title_en": "AI Audio & Music Creation Tools",
+   "track": "AI Creative",
+   "confidence": "medium",
+   "vc_backing": "暂无直接VC信号，但AI创意工具受关注（如Orange Collective投资AI原生初创）。",
+   "community_signal": "Hacker News上Spillover项目（音乐源分离应用）获得3分；GitHub上walzer项目（音频的three.js，AI优先）获得1045星，显示社区对AI音频工具的兴趣。",
+   "target_users_zh": "音乐制作人、音频工程师、内容创作者",
+   "mvp_idea_zh": "开发一个基于AI的音频分离和音乐创作平台，提供易用的源分离（如Stem Fission）和实时编码音乐功能（如walzer），支持跨平台和开源。",
+   "risk_zh": "版权问题；技术门槛（音频处理质量）；市场小众但增长。",
+   "related_urls": [
+    {
+     "label": "Spillover项目",
+     "url": "https://spillover.igerman.cc/"
+    },
+    {
+     "label": "walzer项目",
+     "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+     "label": "Orange Collective新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    }
+   ]
+  },
+  {
+   "id": "opp-6",
+   "title_zh": "AI模型评估与基准测试平台",
+   "title_en": "AI Model Evaluation & Benchmarking Platform",
+   "track": "AI Infrastructure",
+   "confidence": "medium",
+   "vc_backing": "Khosla Ventures新基金可能关注AI基础设施；T. Rowe Price筹集8.8亿美元投资晚期初创，包括AI公司。",
+   "community_signal": "GitHub上WorldAAKit项目（世界模型统一评估工具包）获得967星；Hacker News上Open-source rubric and MCP index auditing APIs项目，显示对AI评估工具的需求。",
+   "target_users_zh": "AI研究人员、企业AI团队、模型开发者",
+   "mvp_idea_zh": "构建一个统一的AI模型评估平台，支持多种模型（语言、视觉、世界模型）的基准测试、性能监控和比较，提供可定制的评估指标和自动化报告。",
+   "risk_zh": "评估标准快速变化；需要持续更新基准；可能面临开源替代。",
+   "related_urls": [
+    {
+     "label": "WorldAAKit项目",
+     "url": "https://github.com/MassLab-SII/WorldAAKit"
+    },
+    {
+     "label": "MCP索引审计",
      "url": "https://agentnativeregistry.com/"
     },
     {
@@ -1665,118 +1783,60 @@
      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     },
     {
-     "label": "LoftyInc Capital基金",
-     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
-    }
-   ]
-  },
-  {
-   "id": "opp-4",
-   "title_zh": "本地化AI聊天秘密信息脱敏工具",
-   "title_en": "Local Zero-Network Secret Redactor for AI Chats",
-   "track": "AI Security",
-   "confidence": "medium",
-   "vc_backing": "Ribbit Capital募集15亿美元新基金；AI安全领域受关注",
-   "community_signal": "RedactLatch项目在Hacker News展示，提供本地零网络秘密信息脱敏，保护AI聊天中的敏感数据",
-   "target_users_zh": "企业员工、开发者、隐私敏感用户",
-   "mvp_idea_zh": "开发本地运行的浏览器插件或桌面应用，在用户与AI聊天时自动检测并脱敏密码、API密钥等敏感信息，无需网络传输",
-   "risk_zh": "脱敏准确性可能影响AI响应质量；用户安装意愿；与AI平台兼容性",
-   "related_urls": [
-    {
-     "label": "RedactLatch项目",
-     "url": "https://redactlatch.llmcosthub.com/"
-    },
-    {
-     "label": "Ribbit Capital新基金",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI代理PR零LLM门禁与测试保护工具",
-   "title_en": "Zero-LLM Gate for AI Agent PRs (Catches Weakened Tests)",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "General Catalyst向AI rollup初创Aries Global提供5亿美元非稀释性资金；DevTools赛道活跃",
-   "community_signal": "Aperture项目在Hacker News展示，作为零LLM门禁检测AI代理提交的PR中弱化的测试",
-   "target_users_zh": "开发团队、CI/CD管理员、开源项目维护者",
-   "mvp_idea_zh": "构建CI集成工具，在AI代理提交代码时自动检测测试是否被弱化或绕过，无需调用LLM，确保代码质量",
-   "risk_zh": "误报率控制；与现有CI工具集成；开发者接受度",
-   "related_urls": [
-    {
-     "label": "Aperture项目",
-     "url": "https://github.com/Hankaws/aperture"
-    },
-    {
-     "label": "Aries Global融资",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    }
-   ]
-  },
-  {
-   "id": "opp-6",
-   "title_zh": "AI代理模拟测试平台（Postman for AI Agents）",
-   "title_en": "Postman for AI Agents",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "Sequoia前投资人募集3.35亿美元投资印度创始人；Vertical SaaS受关注",
-   "community_signal": "MockAgent项目在Hacker News展示，提供AI代理的模拟测试环境，类似Postman",
-   "target_users_zh": "AI代理开发者、测试工程师、产品经理",
-   "mvp_idea_zh": "开发可视化平台，允许开发者模拟AI代理的请求和响应，进行调试、测试和性能评估，支持多种代理框架",
-   "risk_zh": "代理框架多样性导致适配复杂；市场竞争；开发者工具变现难",
-   "related_urls": [
-    {
-     "label": "MockAgent项目",
-     "url": "https://www.mockagent.online/"
-    },
-    {
-     "label": "Sequoia前投资人新基金",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+     "label": "T. Rowe Price新基金",
+     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     }
    ]
   },
   {
    "id": "opp-7",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Databricks、Ramp等领衔大规模融资；T. Rowe Price募集8.8亿美元投资后期初创",
-   "community_signal": "MRNote项目在GitHub获4805星，提供AI工作空间，集成写作、绘图、规划及Office文件编辑",
-   "target_users_zh": "知识工作者、团队协作者、企业",
-   "mvp_idea_zh": "构建AI原生协作平台，融合文档、白板、项目管理，支持实时协作和AI辅助内容生成，兼容Office格式",
-   "risk_zh": "竞争激烈（Notion、Miro等）；企业迁移成本高；AI功能差异化难",
+   "title_zh": "AI订阅与API成本优化平台",
+   "title_en": "AI Subscription & API Cost Optimization Platform",
+   "track": "FinOps",
+   "confidence": "medium",
+   "vc_backing": "Ribbit Capital筹集15亿美元，关注金融科技；General Catalyst投资AI rollup，可能关注成本优化。",
+   "community_signal": "GitHub上lowb项目（AI订阅卡网比价、API中转站监控）获得1453星；sleepytoken项目（利用剩余AI token）获得2955星，显示对AI成本管理的需求。",
+   "target_users_zh": "AI开发团队、企业采购、个人开发者",
+   "mvp_idea_zh": "开发一个平台，聚合AI订阅和API价格，提供比价、监控和自动采购功能，帮助用户优化AI支出，并利用闲置token（如sleepytoken）进行自动化任务。",
+   "risk_zh": "价格数据获取难度；市场教育；可能面临支付和合规问题。",
    "related_urls": [
     {
-     "label": "MRNote项目",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "lowb项目",
+     "url": "https://github.com/xuliang2024/lowb"
     },
     {
-     "label": "T. Rowe Price后期基金",
-     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+     "label": "sleepytoken项目",
+     "url": "https://github.com/erkamyaman/sleepytoken"
     },
     {
-     "label": "本周最大融资轮",
-     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+     "label": "Ribbit Capital新基金",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+     "label": "General Catalyst投资Aries",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
    ]
   },
   {
    "id": "opp-8",
-   "title_zh": "本地优先的macOS计算机使用代理",
-   "title_en": "Local-First macOS Computer-Use Agent",
-   "track": "DevTools",
+   "title_zh": "AI教育与人机交互原型工具",
+   "title_en": "AI Education & UX Prototyping Tools",
+   "track": "EdTech",
    "confidence": "medium",
-   "vc_backing": "Planet A 2.15亿美元基金投资早期欧洲初创；AI代理赛道热度高",
-   "community_signal": "skyfall项目在GitHub获3311星，基于Gemma和Apple Core AI的本地macOS代理，理解屏幕并提议操作，数据不传云",
-   "target_users_zh": "macOS用户、隐私敏感专业人士、自动化爱好者",
-   "mvp_idea_zh": "开发本地运行的桌面代理，利用设备端AI理解屏幕内容，自动执行重复任务（如数据录入、文件整理），确保数据隐私",
-   "risk_zh": "本地AI性能限制；任务泛化能力；用户信任与安全",
+   "vc_backing": "暂无直接VC信号，但AI教育受关注（如Planet A新基金关注社会效益科技）。",
+   "community_signal": "GitHub上AI-Xue项目（高中AI教材）获得1177星；Hacker News上UXWoz项目（AI扮演绿野仙踪UX原型中的巫师）获得1分，显示对AI教育和原型工具的兴趣。",
+   "target_users_zh": "教育工作者、学生、UX设计师、产品经理",
+   "mvp_idea_zh": "构建一个AI驱动的教育平台，提供交互式AI教材（如AI-Xue）和UX原型工具（如UXWoz），让用户通过AI模拟快速测试设计概念。",
+   "risk_zh": "教育市场销售周期长；原型工具竞争激烈；需要高质量内容。",
    "related_urls": [
     {
-     "label": "skyfall项目",
-     "url": "https://github.com/PycKamil/skyfall"
+     "label": "AI-Xue项目",
+     "url": "https://github.com/aporiafox/AI-Xue"
+    },
+    {
+     "label": "UXWoz项目",
+     "url": "https://app.uxwoz.com/"
     },
     {
      "label": "Planet A新基金",

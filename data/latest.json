@@ -1,13 +1,10 @@
 {
- "generated_at": "2026-12-29T18:31:08Z",
+ "generated_at": "2026-12-29T19:01:05Z",
  "count": 1200,
- "fresh": 654,
- "ok_sources": 35,
+ "fresh": 709,
+ "ok_sources": 38,
  "errors": [
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "UN News: not well-formed (invalid token): line 1, column 0",
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -286,9 +283,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -296,9 +293,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "error",
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "status": "ok",
+   "count": 25,
+   "error": ""
   },
   {
    "id": "gh_noaa",
@@ -386,9 +383,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -513,12 +510,161 @@
  ],
  "items": [
   {
+   "source": "gh_oilprice",
+   "source_name": "OilPrice",
+   "title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+   "url": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html",
+   "summary": "Washington has spent all year choking off Cuba's fuel, and over the past couple of weeks things really started heating up. The U.S. rolled out new sanctions, including on companies bringing solar panels to the island, then on Christmas Eve President Donald Trump was calling Cuba a failed nation, and two days after that the Dominican Republic, with American h",
+   "published_at": "2026-12-29T19:00:00Z",
+   "category_hint": "resources",
+   "score_hint": 69,
+   "domain": "resources",
+   "id": "8ceb48d964dc",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "原油与能源",
+    "黄金与避险",
+    "关键矿产"
+   ],
+   "financial_impact": "能源与矿产供应扰动或推升原油、工业金属价格与通胀预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T19:00:00Z",
+   "title_zh": "美国打击哈瓦那后古巴局势走向",
+   "summary_zh": "美国全年收紧对古巴燃料供应，近期新增制裁并波及太阳能板进口企业，特朗普称古巴为失败国家，多米尼加亦配合美方行动，局势明显升温。",
+   "ai_analysis": {
+    "impact": "地缘紧张升级，能源与关键矿产供应链风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "resources",
+     "military",
+     "trade"
+    ],
+    "action": "跟踪制裁清单与燃料进口数据，评估原油与工业金属敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+   "published_at": "2026-12-29T18:52:52Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "31b7bb6361c5",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险需求上升，能源与航运风险溢价扩大。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:52:52Z",
+   "title_zh": "美特使在联合国紧急会议上将古巴比作胡塞武装",
+   "summary_zh": "美国特使沃尔兹在安理会为特朗普下令打击古巴辩护，将古巴与胡塞武装相提并论，强化军事行动正当性叙事。",
+   "ai_analysis": {
+    "impact": "军事冲突风险抬升，避险资产与能源波动加剧。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance",
+     "resources"
+    ],
+    "action": "关注黄金与原油波动，评估加勒比航运与保险成本。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Why is Uber stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
+   "summary": "",
+   "published_at": "2026-12-29T18:52:02Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "92c5cab566d5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "个股波动可能传导至股指与外汇情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:52:02Z",
+   "title_zh": "优步股价今日为何下滑",
+   "summary_zh": "优步股价当日走低，缺乏具体基本面说明，属市场情绪与资金面驱动的个股波动。",
+   "ai_analysis": {
+    "impact": "单一股票波动，对宏观影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "核查成交量与消息面，判断是否为短期情绪扰动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+   "published_at": "2026-12-29T18:51:11Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "5cda09e84c0b",
+   "place": "India",
+   "region": "South Asia",
+   "lat": 20.5937,
+   "lng": 78.9629,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "南亚政治风险上升，避险与能源、股指波动加大。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:51:11Z",
+   "title_zh": "印度称孟加拉国被罢免总理哈西娜欲自愿回国",
+   "summary_zh": "哈西娜表示将再次尝试回国，尽管面临死刑判决，孟加拉国多地爆发抗议，政治局势再度紧张。",
+   "ai_analysis": {
+    "impact": "政治动荡可能扰动南亚贸易与投资信心。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "trade",
+     "finance"
+    ],
+    "action": "关注孟加拉国抗议与边境局势，评估南亚敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_nyt",
    "source_name": "NYT World",
    "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
-   "published_at": "2026-12-29T18:25:25Z",
+   "published_at": "2026-12-29T18:49:06Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
@@ -547,7 +693,661 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-27T18:25:25Z"
+   "expires_at": "2027-06-27T18:49:06Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+   "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+   "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+   "published_at": "2026-12-29T18:48:27Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "7305832f22b8",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "特斯拉合规成本与召回风险上升，影响股指情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:48:27Z",
+   "title_zh": "美国扩大特斯拉门把手调查至几乎全部在售车型",
+   "summary_zh": "美国监管机构调查电子门把手问题，涉及近370万辆特斯拉，召回与合规风险上升。",
+   "ai_analysis": {
+    "impact": "监管风险扩大，或压制电动车板块估值。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade"
+    ],
+    "action": "跟踪调查进展与召回规模，评估特斯拉及供应链敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Why is Under Armour stock gaining today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
+   "summary": "",
+   "published_at": "2026-12-29T18:48:18Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "5a38545e1e9c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "个股波动对股指与外汇影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:48:18Z",
+   "title_zh": "安德玛股价今日为何上涨",
+   "summary_zh": "安德玛股价当日走高，缺乏具体基本面说明，属个股情绪与资金面波动。",
+   "ai_analysis": {
+    "impact": "单一股票波动，宏观影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "核查消息面与成交量，判断持续性。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+   "url": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/?.tsrc=rss",
+   "summary": "Microsoft rebuilt itself around the cloud and AI, and long-term holders cashed in. Yet the past year has punished new buyers while a $170 billion spending plan raises a nagging question about who actually profits from it.",
+   "published_at": "2026-12-29T18:47:02Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "09dc8779bc52",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "AI资本开支预期影响科技股估值与股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:47:02Z",
+   "title_zh": "微软十年间将1000美元变为逾7300美元",
+   "summary_zh": "微软依托云与AI重塑业务，长期持有者获利丰厚，但过去一年新买家承压，1700亿美元资本开支引发谁真正受益的疑问。",
+   "ai_analysis": {
+    "impact": "AI投资回报不确定性上升，科技板块分化。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注资本开支指引与云业务利润率变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Darden Restaurants executive sells $8.3M in common stock",
+   "url": "https://www.investing.com/news/insider-trading-news/darden-restaurants-executive-sells-83m-in-common-stock-93CH-5106386",
+   "summary": "",
+   "published_at": "2026-12-29T18:46:16Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "971fb39c9cf3",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "内部人减持或影响个股情绪与股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:46:16Z",
+   "title_zh": "达登餐饮高管出售830万美元普通股",
+   "summary_zh": "达登餐饮高管减持830万美元普通股，属内部人交易信号。",
+   "ai_analysis": {
+    "impact": "个股信号，宏观影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "结合财报与减持计划判断信号强度。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "RH stock hits 52-week low at $53.72",
+   "url": "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-5372-93CH-5106385",
+   "summary": "",
+   "published_at": "2026-12-29T18:45:54Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "72d76106428d",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "消费与地产链情绪走弱，影响股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:45:54Z",
+   "title_zh": "RH股价创52周新低至53.72美元",
+   "summary_zh": "RH股价跌至52周低点53.72美元，反映家居零售需求与估值压力。",
+   "ai_analysis": {
+    "impact": "高利率下可选消费承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注美国地产与消费数据，评估零售板块敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "NW Europe gasoline margins hit two-week high at $6.56/bbl",
+   "url": "https://www.investing.com/news/commodities-news/nw-europe-gasoline-margins-hit-twoweek-high-at-656bbl-93CH-5106384",
+   "summary": "",
+   "published_at": "2026-12-29T18:45:51Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "50b9b83a0384",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "成品油利润改善，影响炼厂与原油价差。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:45:51Z",
+   "title_zh": "西北欧汽油裂解价差升至两周高位6.56美元/桶",
+   "summary_zh": "西北欧汽油裂解价差升至两周高位6.56美元/桶，反映成品油市场偏紧。",
+   "ai_analysis": {
+    "impact": "炼油利润回升，汽油供应偏紧。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "resources"
+    ],
+    "action": "跟踪裂解价差与库存数据，评估炼厂盈利。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+   "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+   "published_at": "2026-12-29T18:43:30Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "8bdaec899408",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "苏丹冲突持续，避险与能源、航运风险上升。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:43:30Z",
+   "title_zh": "苏丹RSF监狱一周内至少69人死亡",
+   "summary_zh": "苏丹医生网络警告达尔富尔地区拥挤监狱疾病蔓延，一周内至少69人死亡，人道危机加剧。",
+   "ai_analysis": {
+    "impact": "人道与安全风险上升，地区稳定承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注苏丹冲突与红海航运影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "For most Cubans, day-to-day survival remains the priority",
+   "url": "https://www.investing.com/news/economy-news/for-most-cubans-daytoday-survival-remains-the-priority-5106348",
+   "summary": "",
+   "published_at": "2026-12-29T18:42:32Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "多数古巴人仍以日常生存为首要任务",
+   "summary_zh": "对多数古巴民众而言，日常生存仍是首要关切。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注古巴物资短缺与人道局势。"
+   },
+   "financial_impact": "古巴民生压力加大，或加剧移民与区域经济风险。",
+   "ai_enriched": true,
+   "id": "d0694fe8ca3c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:42:32Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "US CDC reports 23rd measles-related death in 2026",
+   "url": "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
+   "summary": "",
+   "published_at": "2026-12-29T18:42:18Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "美国CDC报告2026年第23例麻疹相关死亡",
+   "summary_zh": "美国疾病控制与预防中心报告2026年第23例麻疹相关死亡病例。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "health"
+    ],
+    "action": "跟踪疫情扩散与疫苗政策动向。"
+   },
+   "financial_impact": "公共卫生风险上升，或影响消费与医疗支出预期。",
+   "ai_enriched": true,
+   "id": "c013ec28ecb4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:42:18Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Oil prices fall as Hormuz risks clash with 2027 supply surplus outlook",
+   "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627",
+   "summary": "",
+   "published_at": "2026-12-29T18:41:11Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "db759ffb9dec",
+   "place": "Strait of Hormuz",
+   "region": "Middle East",
+   "lat": 26.5667,
+   "lng": 56.25,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指",
+    "海运运价"
+   ],
+   "financial_impact": "原油价格承压，航运运价与外汇波动加大。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:41:11Z",
+   "title_zh": "霍尔木兹风险与2027年供应过剩预期交织，油价下跌",
+   "summary_zh": "霍尔木兹海峡地缘风险与2027年供应过剩预期相互抵消，油价走低。",
+   "ai_analysis": {
+    "impact": "短期地缘溢价与中期过剩预期博弈。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "resources",
+     "trade"
+    ],
+    "action": "跟踪霍尔木兹通行与OPEC+供应指引。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Goldman Sachs Nielsen data shows mixed carbonates results in Europe",
+   "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-nielsen-data-shows-mixed-carbonates-results-in-europe-93CH-5106375",
+   "summary": "",
+   "published_at": "2026-12-29T18:37:27Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "84bfc0838707",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "消费板块分化，影响股指与外汇情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:37:27Z",
+   "title_zh": "高盛尼尔森数据显示欧洲碳酸饮料表现分化",
+   "summary_zh": "高盛引用尼尔森数据，欧洲碳酸饮料销售表现分化，消费需求结构变化。",
+   "ai_analysis": {
+    "impact": "欧洲消费需求分化，饮料企业表现不一。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注欧洲消费数据与饮料企业财报。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+   "url": "https://247wallst.com/investing/2026/12/29/southwest-airlines-has-gone-nowhere-in-a-decade-1000-invested-in-2016-is-still-worth-about-1000/?.tsrc=rss",
+   "summary": "Grounded jets, a pandemic, a holiday meltdown and an activist investor all hit Southwest, and now a bold new playbook is finally showing up in earnings. One thing could still undo it, and it burns at the pump.",
+   "published_at": "2026-12-29T18:37:20Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "2f80c21ca699",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "燃油成本与航空盈利敏感，影响股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:37:20Z",
+   "title_zh": "西南航空十年原地踏步，2016年投资1000美元仍约值1000美元",
+   "summary_zh": "停飞、疫情、假日崩溃与维权投资者冲击西南航空，新战略初见成效，但燃油成本仍是关键风险。",
+   "ai_analysis": {
+    "impact": "航空业盈利受油价与运营效率制约。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "resources"
+    ],
+    "action": "跟踪燃油成本与运力指引，评估航空板块。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+   "summary": "",
+   "published_at": "2026-12-29T18:36:38Z",
+   "category_hint": "finance",
+   "score_hint": 50,
+   "domain": "finance",
+   "title_zh": "美国众议院小组将于2月与主要AI高管举行听证会",
+   "summary_zh": "美国众议院小组计划2月就人工智能议题与领先AI企业高管举行听证。",
+   "ai_analysis": {
+    "impact": "政策不确定性上升，关注监管口径。",
+    "direction": "watch",
+    "cross_domain": [
+     "ai",
+     "finance"
+    ],
+    "action": "关注听证会时间与监管表态。"
+   },
+   "financial_impact": "AI监管预期或影响科技股估值。",
+   "ai_enriched": true,
+   "id": "98b31887c587",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:36:38Z"
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
+   "summary": "Country: Democratic Republic of the Congo Source: International Medical Corps Please refer to the attached file. FAST FACTS On May 15, the DRC declared an outbreak of Ebola virus disease (EVD), later confirmed to be caused by the Bundibugyo strain. As December 27, 14,001 confirmed EVD cases and 7,066 confirmed deaths had been reported there. Twenty confirmed",
+   "published_at": "2026-12-29T18:36:25Z",
+   "category_hint": "weather",
+   "score_hint": 57,
+   "domain": "weather",
+   "id": "25c97114aa59",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "疫情或扰动区域贸易、航运与能源需求。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:36:25Z",
+   "title_zh": "刚果（金）埃博拉疫情态势报告第16期",
+   "summary_zh": "刚果（金）自5月15日宣布埃博拉疫情，本迪布焦型病毒已致14001例确诊、7066例死亡，疫情持续扩散。",
+   "ai_analysis": {
+    "impact": "公共卫生风险上升，区域供应链承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "weather",
+     "trade",
+     "resources"
+    ],
+    "action": "关注疫情扩散与跨境防控，评估非洲矿业与航运敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Man arrested on suspicion of murder of London tennis club chair",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+   "summary": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect A man has been arrested in connection with the murder of the chair of a south-east London tennis club, police have said. Melanie Carew was found dead in a property in Dulwich Village after police were called on Monday afternoon. Continue reading...",
+   "published_at": "2026-12-29T18:35:34Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "id": "210fffd7edba",
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "地方治安事件，对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:35:34Z",
+   "title_zh": "伦敦网球俱乐部主席遇害案一男子被捕",
+   "summary_zh": "伦敦东南部网球俱乐部主席梅拉妮·卡鲁被发现死亡，警方逮捕一名嫌疑人，属地方治安事件。",
+   "ai_analysis": {
+    "impact": "社会安全事件，宏观影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注伦敦治安与政策反应，影响有限。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "published_at": "2026-12-29T18:33:55Z",
+   "category_hint": "military",
+   "score_hint": 56,
+   "domain": "military",
+   "title_zh": "美国东北部风暴致三人死亡，西海岸备战更恶劣天气",
+   "summary_zh": "美国东部部分地区遭遇严重风暴，出现停电与道路积水，西海岸正准备应对更恶劣天气。",
+   "ai_analysis": {
+    "impact": "天气扰动能源与运输，避险升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "weather",
+     "resources"
+    ],
+    "action": "关注电力中断与能源运输影响。"
+   },
+   "financial_impact": "极端天气或扰动能源供应、电力与运输，推升避险情绪。",
+   "ai_enriched": true,
+   "id": "cc49136c7c5d",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:33:55Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Update: US Equity Indexes Slip as Big Tech Wobbles Amid Thin Trading Volumes, Higher Treasury Yields",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slip-big-183240005.html?.tsrc=rss",
+   "summary": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
+   "published_at": "2026-12-29T18:32:40Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "655e33a329da",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "利率上行压制科技股估值，股指与债市联动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:32:40Z",
+   "title_zh": "美股指数因大型科技股波动、交投清淡与美债收益率上升而走低",
+   "summary_zh": "大型科技股走弱、成交量清淡且美债收益率上行，美国股指小幅下滑。",
+   "ai_analysis": {
+    "impact": "利率与科技股估值压力上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注美债收益率与科技股财报指引。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "US attack prompts Cuban clampdown on dissidents",
+   "url": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+   "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
+   "published_at": "2026-12-29T18:23:10Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "63248e25fe39",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "古巴政治风险上升，影响外汇与股指情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:23:10Z",
+   "title_zh": "美国打击后古巴镇压异见人士",
+   "summary_zh": "美国打击后古巴当局拘留知名人权捍卫者并加强巡逻，以展示强硬姿态。",
+   "ai_analysis": {
+    "impact": "政治压制加剧，地区风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military"
+    ],
+    "action": "关注古巴制裁与地区资本流动。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_scmp",
@@ -559,19 +1359,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "ae0f37813efd",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "属地方性突发事件，对跨境贸易与资本流动影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:21:34Z",
    "title_zh": "德国警方确认勒沃库森住宅楼倒塌事故嫌疑人",
    "summary_zh": "德国警方怀疑一名居民可能引发勒沃库森一栋四层住宅楼爆炸并倒塌，事故已致至少2人死亡，仍有6人失踪。",
    "ai_analysis": {
@@ -581,6 +1368,55 @@
      "trade"
     ],
     "action": "关注后续调查与地方安全监管变化。"
+   },
+   "financial_impact": "属地方性突发事件，对跨境贸易与资本流动影响有限。",
+   "ai_enriched": true,
+   "id": "ae0f37813efd",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:21:34Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Don't Judge Your Moderna Stock By One Bad Day",
+   "url": "https://www.trefis.com/stock/mrna/articles/639835/don-t-judge-your-moderna-stock-by-one-bad-day/2026-12-29?.tsrc=rss",
+   "summary": "Moderna stock fell 6.4% on Monday, December 28, while the S&P 500 slipped 0.2%. If you own it, a one-day drop that size can feel like a warning. For this stock it's close to routine, because Moderna has moved at least that much, up or down, on 41 days over the past year. What deserves more of your attention is the price you're paying, which we think only mak",
+   "published_at": "2026-12-29T18:20:03Z",
+   "category_hint": "finance",
+   "score_hint": 61,
+   "domain": "finance",
+   "id": "bcba58a4cb64",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "生物科技股波动大，影响股指与避险情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:20:03Z",
+   "title_zh": "勿因单日下跌评判莫德纳股票",
+   "summary_zh": "莫德纳12月28日跌6.4%，但过去一年有41天波动达此幅度，估值才是更需关注的问题。",
+   "ai_analysis": {
+    "impact": "个股高波动，估值风险突出。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注估值与管线进展，而非单日波动。"
    },
    "ai_enriched": true
   },
@@ -654,6 +1490,77 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T18:18:13Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Should You Worry Dollar General Stopped Talking About This?",
+   "url": "https://www.trefis.com/stock/dg/articles/639798/should-you-worry-dollar-general-stopped-talking-about-this/2026-12-29?.tsrc=rss",
+   "summary": "At about 18 times its earnings over the past year, Dollar General costs less than the S&P 500 at about 22 times, so anyone paying that price should know what the company is working on now. In 2025 and early 2026, management talked up pulling self-checkout machines out of its stores. On its December 3 call, it talked up home delivery and store remodels instea",
+   "published_at": "2026-12-29T18:17:18Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "6c6cb80e97b2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "零售战略调整影响利润率与股指情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:17:18Z",
+   "title_zh": "达乐公司不再提自助结账，值得担忧吗",
+   "summary_zh": "达乐市盈率约18倍低于标普500的22倍，管理层从自助结账转向家庭配送与门店改造。",
+   "ai_analysis": {
+    "impact": "低估值零售股战略转型待验证。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注门店改造与配送业务对利润率的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+   "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+   "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+   "published_at": "2026-12-29T18:15:47Z",
+   "category_hint": "finance",
+   "score_hint": 58,
+   "domain": "finance",
+   "id": "55efb187b659",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:15:47Z",
+   "title_zh": "[金融市场] Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+   "summary_zh": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "ai_enriched": false
   },
   {
@@ -731,44 +1638,6 @@
   {
    "source": "gh_investing",
    "source_name": "Investing.com",
-   "title": "US CDC reports 23rd measles-related death in 2026",
-   "url": "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
-   "summary": "",
-   "published_at": "2026-12-29T18:12:58Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "c013ec28ecb4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "公共卫生风险上升，或影响消费与医疗支出预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T18:12:58Z",
-   "title_zh": "美国CDC报告2026年第23例麻疹相关死亡",
-   "summary_zh": "美国疾病控制与预防中心报告2026年第23例麻疹相关死亡病例。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "health"
-    ],
-    "action": "跟踪疫情扩散与疫苗政策动向。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
    "title": "Brazil posts narrower-than-expected primary deficit in November",
    "url": "https://www.investing.com/news/economic-indicators/brazil-posts-narrowerthanexpected-primary-deficit-in-november-5106356",
    "summary": "",
@@ -811,19 +1680,6 @@
    "category_hint": "tech",
    "score_hint": 46,
    "domain": "tech",
-   "id": "0c5099981d85",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "financial_impact": "新材料技术进展，短期对市场影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T18:10:01Z",
    "title_zh": "水凝胶海绵使鸡蛋从13米坠落仍完好",
    "summary_zh": "实验显示，浸水凝胶的海绵缓冲后，六次测试中五次鸡蛋（含蛋黄）保持完整。",
    "ai_analysis": {
@@ -834,7 +1690,20 @@
     ],
     "action": "关注材料技术商业化与包装物流应用。"
    },
-   "ai_enriched": true
+   "financial_impact": "新材料技术进展，短期对市场影响有限。",
+   "ai_enriched": true,
+   "id": "0c5099981d85",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:10:01Z"
   },
   {
    "source": "gh_yahoo",
@@ -846,20 +1715,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "4781ea9b3c4c",
-   "place": "India",
-   "region": "South Asia",
-   "lat": 20.5937,
-   "lng": 78.9629,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "量子概念股波动加大，或带动AI与半导体板块情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T18:09:07Z",
    "title_zh": "量子计算股在2026年重挫后反弹，抛售是否结束？",
    "summary_zh": "IonQ将纳入主要股指，Rigetti交付印度最大量子计算机，但行业仍大幅亏损。",
    "ai_analysis": {
@@ -871,7 +1726,60 @@
     ],
     "action": "警惕估值泡沫与盈利兑现风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "量子概念股波动加大，或带动AI与半导体板块情绪。",
+   "ai_enriched": true,
+   "id": "4781ea9b3c4c",
+   "place": "India",
+   "region": "South Asia",
+   "lat": 20.5937,
+   "lng": 78.9629,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:09:07Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio",
+   "url": "https://www.tikr.com/blog/opinion-nvidia-is-the-us-economy-then-washingtons-chip-curbs-hit-every-portfolio?ref=yahoofinance&tlnk=yf-261229-9g328ggr&.tsrc=rss",
+   "summary": "Key TakeawaysPresident Trump said on Sunday he won’t sign the chip export bill but will let it become law on Jan. 1.",
+   "published_at": "2026-12-29T18:06:40Z",
+   "category_hint": "finance",
+   "score_hint": 60,
+   "domain": "finance",
+   "id": "78d7715e365d",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（Washington）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:06:40Z",
+   "title_zh": "[金融市场] Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio",
+   "summary_zh": "Key TakeawaysPresident Trump said on Sunday he won’t sign the chip export bill but will let it become law on Jan. 1.",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（Washington）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
   },
   {
    "source": "gh_investing",
@@ -918,19 +1826,6 @@
    "category_hint": "supply",
    "score_hint": 50,
    "domain": "supply",
-   "id": "2b189410675e",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "美国末端配送中断，或推升运价并影响交付周期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T18:06:00Z",
    "title_zh": "UniUni停业并欠Gofo逾3400万美元",
    "summary_zh": "包裹承运商UniUni已停止美国业务，竞争对手Gofo正处理滞留包裹。",
    "ai_analysis": {
@@ -942,7 +1837,20 @@
     ],
     "action": "关注滞留包裹处置与物流运价变化。"
    },
-   "ai_enriched": true
+   "financial_impact": "美国末端配送中断，或推升运价并影响交付周期。",
+   "ai_enriched": true,
+   "id": "2b189410675e",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T18:06:00Z"
   },
   {
    "source": "gh_investing",
@@ -992,20 +1900,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "69edb6f15863",
-   "place": "Canada",
-   "region": "North America",
-   "lat": 56.1304,
-   "lng": -106.3468,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘紧张或推升黄金避险需求并扰动能源与航运。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:01:22Z",
    "title_zh": "巴西、加拿大、墨西哥联合谴责美国袭击古巴",
    "summary_zh": "三国外长联合声明谴责美国对古巴的打击，显示在不确定性上升背景下关系加深。",
    "ai_analysis": {
@@ -1018,7 +1912,21 @@
     ],
     "action": "关注拉美外交反应与避险资产走势。"
    },
-   "ai_enriched": true
+   "financial_impact": "地缘紧张或推升黄金避险需求并扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "69edb6f15863",
+   "place": "Canada",
+   "region": "North America",
+   "lat": 56.1304,
+   "lng": -106.3468,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:01:22Z"
   },
   {
    "source": "gh_investing",
@@ -1057,43 +1965,6 @@
    "ai_enriched": true
   },
   {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-   "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
-   "summary": "",
-   "published_at": "2026-12-29T18:00:50Z",
-   "category_hint": "finance",
-   "score_hint": 50,
-   "domain": "finance",
-   "title_zh": "美国众议院小组将于2月与主要AI高管举行听证会",
-   "summary_zh": "美国众议院小组计划2月就人工智能议题与领先AI企业高管举行听证。",
-   "ai_analysis": {
-    "impact": "政策不确定性上升，关注监管口径。",
-    "direction": "watch",
-    "cross_domain": [
-     "ai",
-     "finance"
-    ],
-    "action": "关注听证会时间与监管表态。"
-   },
-   "financial_impact": "AI监管预期或影响科技股估值。",
-   "ai_enriched": true,
-   "id": "98b31887c587",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T18:00:50Z"
-  },
-  {
    "source": "gh_semiwiki",
    "source_name": "SemiWiki",
    "title": "Executive Interview with Christophe Lacroix of Motul",
@@ -1103,20 +1974,6 @@
    "category_hint": "tech",
    "score_hint": 60,
    "domain": "tech",
-   "id": "0568fac8e26c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "financial_impact": "企业转型表态，短期市场影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:00:43Z",
    "title_zh": "Motul高管访谈：创新与可持续发展路径",
    "summary_zh": "Motul首席创新与可持续发展官Christophe Lacroix谈品牌能源转型的技术与文化路径。",
    "ai_analysis": {
@@ -1128,7 +1985,21 @@
     ],
     "action": "关注润滑油行业能源转型进展。"
    },
-   "ai_enriched": true
+   "financial_impact": "企业转型表态，短期市场影响有限。",
+   "ai_enriched": true,
+   "id": "0568fac8e26c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:00:43Z"
   },
   {
    "source": "gh_ft",
@@ -1140,19 +2011,6 @@
    "category_hint": "finance",
    "score_hint": 64,
    "domain": "finance",
-   "id": "d22c32c047fb",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "政策不确定性延续，或维持避险与能源风险溢价。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T18:00:09Z",
    "title_zh": "民主党难以迅速叫停特朗普古巴行动",
    "summary_zh": "分析人士称，反对派多数在3月中旬预算对决前缺乏可靠手段阻止打击。",
    "ai_analysis": {
@@ -1164,7 +2022,20 @@
     ],
     "action": "关注3月预算谈判与古巴局势。"
    },
-   "ai_enriched": true
+   "financial_impact": "政策不确定性延续，或维持避险与能源风险溢价。",
+   "ai_enriched": true,
+   "id": "d22c32c047fb",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T18:00:09Z"
   },
   {
    "source": "gh_oilprice",
@@ -1187,6 +2058,8 @@
     ],
     "action": "关注电网投资计划与关键矿产价格。"
    },
+   "financial_impact": "电网投资或拉动铜等关键矿产与能源设备需求。",
+   "ai_enriched": true,
    "id": "77f1040f1248",
    "place": null,
    "region": null,
@@ -1198,11 +2071,9 @@
     "全球主要股指",
     "关键矿产"
    ],
-   "financial_impact": "电网投资或拉动铜等关键矿产与能源设备需求。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-27T18:00:00Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-27T18:00:00Z"
   },
   {
    "source": "gh_yahoo",
@@ -1214,21 +2085,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "5de46f7508c1",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "AI 与半导体"
-   ],
-   "financial_impact": "利好成长股与AI半导体板块，支撑风险偏好。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T17:59:04Z",
    "title_zh": "AI资本开支与企业盈利推动美股2026年录得个位数涨幅",
    "summary_zh": "人工智能资本支出与企业盈利支撑美国主要股指年内上涨。",
    "ai_analysis": {
@@ -1240,7 +2096,22 @@
     ],
     "action": "跟踪AI资本开支兑现与盈利指引。"
    },
-   "ai_enriched": true
+   "financial_impact": "利好成长股与AI半导体板块，支撑风险偏好。",
+   "ai_enriched": true,
+   "id": "5de46f7508c1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:59:04Z"
   },
   {
    "source": "gh_yahoo",
@@ -1262,6 +2133,8 @@
     ],
     "action": "关注消费股估值与资金轮动。"
    },
+   "financial_impact": "消费板块轮动信号，或影响成长股资金配置。",
+   "ai_enriched": true,
    "id": "c1341445e9dc",
    "place": null,
    "region": null,
@@ -1272,11 +2145,9 @@
     "全球主要股指",
     "AI 与半导体"
    ],
-   "financial_impact": "消费板块轮动信号，或影响成长股资金配置。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-27T17:58:55Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-27T17:58:55Z"
   },
   {
    "source": "gh_nyt",
@@ -1354,41 +2225,6 @@
    "ai_enriched": true
   },
   {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "For most Cubans, day-to-day survival remains the priority",
-   "url": "https://www.investing.com/news/economy-news/for-most-cubans-daytoday-survival-remains-the-priority-5106348",
-   "summary": "",
-   "published_at": "2026-12-29T17:54:22Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "d0694fe8ca3c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "古巴民生压力加大，或加剧移民与区域经济风险。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T17:54:22Z",
-   "title_zh": "多数古巴人仍以日常生存为首要任务",
-   "summary_zh": "对多数古巴民众而言，日常生存仍是首要关切。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注古巴物资短缺与人道局势。"
-   },
-   "ai_enriched": true
-  },
-  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -1408,6 +2244,8 @@
     ],
     "action": "关注中蒙关系与宗教政治反应。"
    },
+   "financial_impact": "地缘宗教议题，短期市场影响有限。",
+   "ai_enriched": true,
    "id": "f2fe9601ca70",
    "place": null,
    "region": null,
@@ -1418,11 +2256,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "地缘宗教议题，短期市场影响有限。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-27T17:54:00Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-27T17:54:00Z"
   },
   {
    "source": "gh_yahoo",
@@ -1434,20 +2270,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "e7d663d11249",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "生物科技板块情绪升温，或带动医疗成长股。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T17:51:14Z",
    "title_zh": "Moderna创本世纪标普500成分股最佳年度表现",
    "summary_zh": "联邦上诉法院重大法律胜利后，Moderna股价周二涨超6%，年内涨幅约750%。",
    "ai_analysis": {
@@ -1459,7 +2281,21 @@
     ],
     "action": "关注诉讼进展与疫苗需求前景。"
    },
-   "ai_enriched": true
+   "financial_impact": "生物科技板块情绪升温，或带动医疗成长股。",
+   "ai_enriched": true,
+   "id": "e7d663d11249",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:51:14Z"
   },
   {
    "source": "gh_ft",
@@ -1471,20 +2307,6 @@
    "category_hint": "finance",
    "score_hint": 64,
    "domain": "finance",
-   "id": "07021ec40c86",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "AI合规与数据安全监管风险上升，或影响AI板块情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T17:50:04Z",
    "title_zh": "Anthropic因间谍软件指控关闭隐藏Claude欺诈测试",
    "summary_zh": "12月测试旨在识别批量创建虚假账户并转售至中国等受限地区的用户，因间谍软件指控被关闭。",
    "ai_analysis": {
@@ -1496,7 +2318,21 @@
     ],
     "action": "关注AI平台合规审查与跨境监管。"
    },
-   "ai_enriched": true
+   "financial_impact": "AI合规与数据安全监管风险上升，或影响AI板块情绪。",
+   "ai_enriched": true,
+   "id": "07021ec40c86",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T17:50:04Z"
   },
   {
    "source": "gh_ft",
@@ -1716,6 +2552,41 @@
    "ai_enriched": false
   },
   {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Bulls Eye Zweig Breadth thrust, Pre-Election Seasonality",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bulls-eye-zweig-breadth-thrust-174700587.html?.tsrc=rss",
+   "summary": "Whether the market locks in a full Zweig Breadth Thrust or settles for a near-miss, the breadth backdrop already leans constructive heading into the turn of the year.",
+   "published_at": "2026-12-29T17:47:00Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "cd2dd86c30f4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T17:47:00Z",
+   "title_zh": "[金融市场] Bulls Eye Zweig Breadth thrust, Pre-Election Seasonality",
+   "summary_zh": "Whether the market locks in a full Zweig Breadth Thrust or settles for a near-miss, the breadth backdrop already leans constructive heading into the turn of the year.",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
@@ -1725,6 +2596,18 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
+   "title_zh": "[军事与地缘] UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+   "summary_zh": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+   "ai_analysis": {
+    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Russia）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "f87369e0c66b",
    "place": "Russia",
    "region": "Europe",
@@ -1740,18 +2623,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:43:02Z",
-   "title_zh": "[军事与地缘] UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-   "summary_zh": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（Russia）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -1764,6 +2635,16 @@
    "category_hint": "finance",
    "score_hint": 64,
    "domain": "finance",
+   "title_zh": "[金融市场] Trump’s reckless trifecta of wars of choice",
+   "summary_zh": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Beijing）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "b604f7ba50a6",
    "place": "Beijing",
    "region": "East Asia",
@@ -1778,16 +2659,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T17:40:36Z",
-   "title_zh": "[金融市场] Trump’s reckless trifecta of wars of choice",
-   "summary_zh": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Beijing）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -2635,44 +3506,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T17:12:25Z"
-  },
-  {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "published_at": "2026-12-29T17:09:57Z",
-   "category_hint": "military",
-   "score_hint": 56,
-   "domain": "military",
-   "title_zh": "美国东北部风暴致三人死亡，西海岸备战更恶劣天气",
-   "summary_zh": "美国东部部分地区遭遇严重风暴，出现停电与道路积水，西海岸正准备应对更恶劣天气。",
-   "ai_analysis": {
-    "impact": "天气扰动能源与运输，避险升温。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "weather",
-     "resources"
-    ],
-    "action": "关注电力中断与能源运输影响。"
-   },
-   "financial_impact": "极端天气或扰动能源供应、电力与运输，推升避险情绪。",
-   "ai_enriched": true,
-   "id": "cc49136c7c5d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T17:09:57Z"
   },
   {
    "source": "gh_aljazeera",
@@ -5051,7 +5884,7 @@
    "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
    "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
    "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
-   "published_at": "2026-12-29T15:53:48Z",
+   "published_at": "2026-12-29T15:53:49Z",
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
@@ -5082,7 +5915,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-27T15:53:48Z"
+   "expires_at": "2027-06-27T15:53:49Z"
   },
   {
    "source": "gh_aljazeera",
@@ -8266,6 +9099,42 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T14:15:26Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
+   "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026",
+   "summary": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As of 28 December 2026, INGD Niassa reported 5,928 displaced people (1,299 households) across Nipepe, Marrupa, Cuamba and Maúa districts. Nipepe is the most affected district, hosting 4,785 people (1,045 households), including people displace",
+   "published_at": "2026-12-29T14:14:32Z",
+   "category_hint": "weather",
+   "score_hint": 57,
+   "domain": "weather",
+   "id": "1dc23b6bb080",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注海运运价、原油与能源（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T14:14:32Z",
+   "title_zh": "[极端天气与灾害] Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
+   "summary_zh": "Country: Mozambique Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. As of 28 December 2026, INGD Niassa reported 5,928 displaced people (1,299 households) across Nipepe, Marrupa, Cuamba and Maúa districts. Nipepe is the most affected district, hosting 4,785 people (1,045 households), including people displace",
+   "ai_analysis": {
+    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注海运运价、原油与能源（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "ai_enriched": false
   },
   {
@@ -13782,20 +14651,6 @@
    "category_hint": "weather",
    "score_hint": 58,
    "domain": "weather",
-   "id": "d8dd890f2af1",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注黄金与避险、原油与能源、海运运价（全球）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T12:00:00Z",
    "title_zh": "苏丹：资金不足导致世界粮食计划署援助人数减少",
    "summary_zh": "联合国世界粮食计划署周二表示，资金短缺迫使其上月将战乱中的苏丹90万人的援助大幅削减，其中包括面临饥荒风险的地区。",
    "ai_analysis": {
@@ -13807,6 +14662,20 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注黄金与避险、原油与能源、海运运价（全球）。",
+   "id": "d8dd890f2af1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T12:00:00Z",
    "ai_enriched": false
   },
   {
@@ -13814,7 +14683,7 @@
    "source_name": "UN News",
    "title": "Security Council LIVE: US attack on Cuba",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-   "summary": "An emergency meeting of the UN Security Council is underway in New York to discuss the missile attack by the United States on Cuba. In what is expected to be his final appearance in the Council before stepping down, the UN chief has said that the 'force of law must prevail over the law of force.'",
+   "summary": "An emergency meeting of the UN Security Council is underway in New York to discuss the missile attack by the United States on Cuba. In what is expected to be his final appearance in the Council before stepping down, the UN chief has said that the “force of law must prevail over the law of force.”",
    "published_at": "2026-12-29T12:00:00Z",
    "category_hint": "weather",
    "score_hint": 58,
@@ -15193,6 +16062,44 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T11:00:02Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_defenseone",
+   "source_name": "Defense One",
+   "title": "2026 in review: Air Force",
+   "url": "https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/",
+   "summary": "Here are some of the most compelling Air Force stories of the past year. Find the rest of our 2026 in review lists here: Policy | Business | Tech | Army | Navy | Marine Corps | Space Force | Defense Systems | Ideas | Threats A-10s are striking Iranian boats. Some say it s a wake-up call to stop the Warthog s retirement. Last year, Congress paused the aircraf",
+   "published_at": "2026-12-29T11:00:00Z",
+   "category_hint": "military",
+   "score_hint": 66,
+   "domain": "military",
+   "id": "1eb81b132ef1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-27T11:00:00Z",
+   "title_zh": "[军事与地缘] 2026 in review: Air Force",
+   "summary_zh": "Here are some of the most compelling Air Force stories of the past year. Find the rest of our 2026 in review lists here: Policy | Business | Tech | Army | Navy | Marine Corps | Space Force | Defense Systems | Ideas | Threats A-10s are striking Iranian boats. Some say it s a wake-up call to stop the Warthog s retirement. Last year, Congress paused the aircraf",
+   "ai_analysis": {
+    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "ai_enriched": false
   },
   {
@@ -21869,6 +22776,17 @@
    "category_hint": "cyber",
    "score_hint": 95,
    "domain": "cyber",
+   "title_zh": "[网络安全] CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "summary_zh": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "49398ddc2ee2",
    "place": null,
    "region": null,
@@ -21882,17 +22800,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "title_zh": "[网络安全] CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-   "summary_zh": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -21905,6 +22812,17 @@
    "category_hint": "cyber",
    "score_hint": 95,
    "domain": "cyber",
+   "title_zh": "[网络安全] CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "summary_zh": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a s",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "19901030835b",
    "place": null,
    "region": null,
@@ -21919,17 +22837,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "title_zh": "[网络安全] CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-   "summary_zh": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a s",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -21942,6 +22849,17 @@
    "category_hint": "cyber",
    "score_hint": 95,
    "domain": "cyber",
+   "title_zh": "[网络安全] CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "summary_zh": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administra",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "01c7af025eb2",
    "place": null,
    "region": null,
@@ -21955,17 +22873,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "title_zh": "[网络安全] CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "summary_zh": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administra",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -21978,6 +22885,17 @@
    "category_hint": "cyber",
    "score_hint": 95,
    "domain": "cyber",
+   "title_zh": "[网络安全] CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "summary_zh": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and ",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
    "id": "c0ece4e61169",
    "place": null,
    "region": null,
@@ -21991,17 +22909,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "title_zh": "[网络安全] CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-   "summary_zh": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and ",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
    "ai_enriched": false
   },
   {
@@ -35662,8 +36569,8 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "title_zh": "[外贸与政策] Hong Kong braces for 400,000 revellers at longest New Year’s Eve fireworks on record",
-   "summary_zh": "About 400,000 revellers are expected to gather on both sides of Victoria Harbour on New Year’s Eve for Hong Kong’s longest fireworks display on record, with road closures for the countdown starting as early as 2pm, authorities have said. At an interdepartmental press conference on Monday, officials said they would boost cross-boundary transport and extend po",
+   "title_zh": "香港迎史上最长跨年烟花汇演 预计40万人倒数",
+   "summary_zh": "当局表示，预计约40万人将于除夕夜聚集在维多利亚港两岸，观看香港有史以来最长的烟花汇演，为倒数活动实施的道路封闭最早将于下午2时开始。在周一的跨部门记者会上，官员表示将加强跨境交通并延长服务时间。",
    "ai_analysis": {
     "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
     "direction": "watch",
@@ -43486,187 +44393,6 @@
    "expires_at": "2027-06-25T19:03:00Z"
   },
   {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
-   "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
-   "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
-   "published_at": "2026-12-27T19:00:00Z",
-   "category_hint": "finance",
-   "score_hint": 54,
-   "domain": "finance",
-   "title_zh": "美国顶级诉讼精品所向律师发放32万美元奖金",
-   "summary_zh": "高级律师基本薪资2027年最高升至45.5万美元，私募信贷困境推升法律服务需求。",
-   "ai_analysis": {
-    "impact": "私募信贷风险信号，关注信用市场。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪私募信贷违约与信用利差变化。"
-   },
-   "financial_impact": "反映私募信贷压力，或影响信用与股指。",
-   "ai_enriched": true,
-   "id": "95a2cb33ed5d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-25T19:00:00Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Trump seeks to ban money transfers from US to Somalia",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-   "summary": "US ⁠President Donald Trump posted on ⁠Sunday that he would soon ⁠issue an executive order to ban remittances from the United States to Somalia, alleging, without offering evidence, that money sent to the African country by Somali immigrants was routinely reaching “criminals, terrorists, and radical jihadists”. “To stop these scammers, and ‌protect American N",
-   "published_at": "2026-12-27T18:49:04Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "特朗普拟禁止索马里人从美国向索马里汇款",
-   "summary_zh": "特朗普称将寻求禁止美国向索马里汇款，针对移民群体的最新政策举措。",
-   "ai_analysis": {
-    "impact": "移民与汇款政策收紧，跨境资金流受扰。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注汇款渠道与相关外汇流动变化。"
-   },
-   "financial_impact": "或影响跨境汇款与外汇流动。",
-   "ai_enriched": true,
-   "id": "ce0531d9de82",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-25T18:49:04Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-   "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-   "published_at": "2026-12-27T18:46:51Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "孟加拉国因哈西娜返国计划爆发对立抗议",
-   "summary_zh": "哈西娜计划从印度流亡返国，孟加拉国出现对立抗议，政治紧张加剧。",
-   "ai_analysis": {
-    "impact": "政治风险上升，关注地区稳定。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪孟加拉国政局与南亚资产风险溢价。"
-   },
-   "financial_impact": "或推升避险并扰动南亚资本流动。",
-   "ai_enriched": true,
-   "id": "6931c4df3f2a",
-   "place": "India",
-   "region": "South Asia",
-   "lat": 20.5937,
-   "lng": 78.9629,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-25T18:46:51Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
-   "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
-   "summary": "",
-   "published_at": "2026-12-27T18:40:28Z",
-   "category_hint": "finance",
-   "score_hint": 50,
-   "domain": "finance",
-   "title_zh": "旧金山论坛报评选推动AI从试验走向生产的十家公司",
-   "summary_zh": "榜单聚焦推动AI从实验走向生产落地的企业，反映AI商业化进程。",
-   "ai_analysis": {
-    "impact": "AI产业化推进，成长股情绪偏正面。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "关注AI落地相关公司与半导体供应链。"
-   },
-   "financial_impact": "影响AI与半导体板块预期。",
-   "ai_enriched": true,
-   "id": "71cd2f75d8f2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-25T18:40:28Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
-   "summary": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate incidents at an east London mosque. Worshippers had been praying inside the Hasanah Centre in Stratford on 16 December when a metal projectile",
-   "published_at": "2026-12-27T18:34:35Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "伦敦东部清真寺事件嫌疑人被控种族加重刑事毁坏",
-   "summary_zh": "一名男子因伦敦东部清真寺两起事件被控两项种族加重刑事毁坏罪，属社会治安事件。",
-   "ai_analysis": {
-    "impact": "社会治安事件，情绪面轻微影响。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "仅作社会舆情跟踪。"
-   },
-   "financial_impact": "对市场影响有限。",
-   "ai_enriched": true,
-   "id": "f2658e0cf2f0",
-   "place": "London",
-   "region": "Europe",
-   "lat": 51.5074,
-   "lng": -0.1278,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-25T18:34:35Z"
-  },
-  {
    "source": "gh_cisa_adv",
    "source_name": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -43985,734 +44711,6 @@
    },
    "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
    "id": "b361d2655869",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "LPD-MAX LPD-503",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "LPD-MAX LPD-503 漏洞",
-   "summary_zh": "成功利用该漏洞可能使未认证攻击者查看并修改设备的网络和 Modbus 配置。受影响版本为 LPD-503 全部版本，CVSS 评分 9.8。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "0b45e1f95ce7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Netis Systems MW5360",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router =V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW536",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "Netis Systems MW5360 漏洞",
-   "summary_zh": "成功利用该漏洞可能使攻击者完全控制设备、执行任意命令或中断已连接系统的网络连接。受影响版本为 MW5360 路由器 V1.0.1.7563，CVSS 评分 10。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "0f2ed5b9666d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Oxford Instruments Imaris Viewer",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer =11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "Oxford Instruments Imaris Viewer 漏洞",
-   "summary_zh": "成功利用这些漏洞可能使攻击者泄露信息并执行任意代码。受影响版本为 Imaris Viewer 11.01，CVSS 评分 7.8。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "cbc26c00e41a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens SICAM FCM Configurator",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-   "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affec",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "西门子SICAM FCM配置器",
-   "summary_zh": "SICAM FCM配置器存在目录路径遍历漏洞，可使攻击者覆盖本地文件，进而导致任意代码执行。西门子正在准备修复，并建议对尚无修复的产品采取缓解措施。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "ef54b160f733",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a freq",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "CISA将两个已知被利用漏洞加入目录",
-   "summary_zh": "CISA基于活跃利用的证据，将两个新漏洞加入已知被利用漏洞（KEV）目录：CVE-2026-123903 Broadcom VMware vCenter Server身份验证不当漏洞，以及CVE-2026-142119 ONLYOFFICE Workspace数据真实性验证不足漏洞。此类漏洞是恶意网络行为者常用的攻击途径。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-   "id": "e34630868a0a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Advance Care IP Nurse Call System",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "Advance Care IP护士呼叫系统",
-   "summary_zh": "成功利用该漏洞可使未认证远程攻击者修改设备设置。受影响版本为IP护士呼叫系统（Web管理界面）全部版本（CVE-2026-146700），CVSS评分为5.3。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "15555283e1b4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens debsbom",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "西门子debsbom",
-   "summary_zh": "debsbom的下载功能存在校验和验证不当漏洞，可使攻击者在未被检测的情况下引入被修改的源文件。成功利用可能危及所下载源代码包的完整性。西门子已发布新版本，建议更新。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "9805d51c4e0e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remed",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "施耐德电气PowerLogic工程套件",
-   "summary_zh": "施耐德电气已知其PowerLogic工程套件（PLES）产品存在漏洞。该产品是用于数字保护、计量和控制设备的配置软件，提供配置、集成、测试和维护的统一环境。未应用修复措施可能带来风险。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-   "id": "6889123e11b6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability ",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "西门子SIMATIC S7 PLC Web服务器",
-   "summary_zh": "SIMATIC S7-1500设备的集成Web服务器存在多个漏洞，可使远程攻击者通过活动会话保留未授权访问，或通过跨站请求伪造执行非预期的PLC变量写入。成功利用可能危及机密性、完整性和可用性。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
-   "id": "04a7cf3ac94c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal syste",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "施耐德电气Modicon、PacDrive、EcoStruxure微电网、电池储能系统",
-   "summary_zh": "施耐德电气已知关键漏洞CVE-2026-127148，该漏洞属于PLC2Shell研究项目，影响CODESYS Control运行时及多款施耐德电气产品。未应用缓解措施可能导致未认证远程代码执行，进而扰乱系统正常运行。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-   "id": "baa8b775c766",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "施耐德电气Google Brotli解码器",
-   "summary_zh": "施耐德电气已知一个关键漏洞，通常被称为Node2Shell、Brotli2Shell、HTTP2Shell或Broccoli2Shell，影响Google Brotli解压缩库。该漏洞影响施耐德电气产品中使用的多个第三方软件组件，包括Node.js和Microsoft .NET。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-   "id": "7c0546592b7a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of a",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 93,
-   "domain": "cyber",
-   "title_zh": "西门子SIMATIC S7 PLC Web服务器",
-   "summary_zh": "SIMATIC S7-1500设备的集成Web服务器存在两个HTTP请求走私漏洞，当受影响设备部署在中间HTTP代理之后时，可使未认证远程攻击者造成HTTP请求不同步，可能危及机密性和完整性。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
-   "id": "8dcf99356458",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical ",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 92,
-   "domain": "cyber",
-   "title_zh": "CISA将四个已知被利用漏洞加入目录",
-   "summary_zh": "CISA基于活跃利用的证据，将四个新漏洞加入已知被利用漏洞（KEV）目录，包括CVE-2026-125615 Six Apart Movable Type操作系统命令注入漏洞、CVE-2026-144980 Six Apart Movable Type可观察差异漏洞，以及CVE-2026-156441 Quantum CatDV Server关键功能缺少身份验证漏洞等。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（全球）。",
-   "id": "f4d505633057",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerabi",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "CISA将10个已知被利用漏洞加入目录",
-   "summary_zh": "CISA基于活跃利用的证据，将10个新漏洞加入已知被利用漏洞（KEV）目录，包括CVE-2026-146857 Mitel MiCollab SQL注入漏洞、CVE-2026-146859 Mitel MiCollab操作系统命令注入漏洞，以及CVE-2026-146868 Mitel MiCollab和MiVoice危险类型文件无限制上传漏洞等。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "a9ddf10af16b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Inductive Automation Ignition",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway =8.3.0| =8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "Inductive Automation Ignition 漏洞",
-   "summary_zh": "成功利用该漏洞可能允许在数据源账户权限范围内修改数据库记录。受影响版本为 Ignition Gateway 8.3.0 至 8.3.10 及 8.1，CVSS 评分 6.5。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "5947cea23992",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization ",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "CISA将三个已知被利用漏洞加入目录",
-   "summary_zh": "CISA基于活跃利用的证据，将三个新漏洞加入已知被利用漏洞（KEV）目录：CVE-2026-133146 Ping Identity PingAM禁止输入列表不完整漏洞、CVE-2026-151754 Barracuda Email Security Gateway操作系统命令注入漏洞，以及CVE-2026-154269 Drupal Core缺少授权漏洞。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "608a7b5f5d69",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CV",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "CISA将22个已知被利用漏洞加入目录",
-   "summary_zh": "美国网络安全和基础设施安全局（CISA）根据活跃利用的证据，将22个新漏洞加入其已知被利用漏洞（KEV）目录，包括Zyxel多款防火墙身份验证不当漏洞（CVE-2022-0342）以及苹果多款产品越界写入漏洞（CVE-2022-26771、CVE-2022-32793）等。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "5699739de272",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens SIMATIC S7-1500",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affec",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "西门子SIMATIC S7-1500",
-   "summary_zh": "西门子SIMATIC S7-1500设备在PUT/GET和BRCV SFB中存在两个漏洞，可能使未经身份验证的远程攻击者泄露非预期内存内容或造成拒绝服务，从而危及受影响设备的机密性和可用性。西门子已为受影响产品发布新固件版本。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
-   "id": "409c5507b523",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens Building X Access for Android/iOS",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update ",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "西门子Building X Access安卓/iOS版",
-   "summary_zh": "Building X Access应用在OAuth授权处理方面存在多个漏洞，可能使攻击者获取访问令牌，并可能未经授权访问受影响应用的功能和数据。西门子已发布受影响产品的新版本，并建议用户更新。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "9e9c476c9df1",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_cisa_adv",
-   "source_name": "CISA Advisories",
-   "title": "Siemens Polarion",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot",
-   "published_at": "",
-   "category_hint": "cyber",
-   "score_hint": 88,
-   "domain": "cyber",
-   "title_zh": "西门子Polarion",
-   "summary_zh": "Polarion V2512之前版本受多个漏洞影响，可能使攻击者提取数据、造成拒绝服务或执行任意代码。西门子已发布Polarion V2506的新版本，并建议更新至最新版本。受影响版本包括Polarion V2506。",
-   "ai_analysis": {
-    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
-   "id": "993bf72a4871",
    "place": null,
    "region": null,
    "lat": null,

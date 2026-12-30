@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:31:21Z",
+ "generated_at": "2026-12-30T00:01:43Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -76,17 +76,17 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "http://www.meteor.com",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
    "homepage": "https://news.ycombinator.com",
-   "status": "ok",
-   "count": 25,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "opp_github",
    "name": "GitHub Rising AI Repos",
    "domain": "ai",
-   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-11-29&sort=stars&order=desc&per_page=20",
+   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-11-30&sort=stars&order=desc&per_page=20",
    "homepage": "https://github.com",
    "status": "ok",
    "count": 20,
@@ -687,216 +687,6 @@
  ],
  "community_projects": [
   {
-   "name": "Yamori – Stop AI slop, see your codebase as a plain-language map",
-   "platform": "Hacker News",
-   "description": "Show HN: Yamori – Stop AI slop, see your codebase as a plain-language map",
-   "metric": 4,
-   "metric_label": "points",
-   "url": "https://try-yamori.dev/",
-   "published_at": "2026-12-29T13:50:54Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Yamori：告别AI垃圾代码，以通俗语言地图查看你的代码库"
-  },
-  {
-   "name": "Self-hosted archive for all your AI chats, instantly searchable",
-   "platform": "Hacker News",
-   "description": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable. It supports all major formats of data exports, including Anthropic (both Claude Code and Desktop), OpenAI (+Codex), and many more. You can easily self host it as a docker container, or use the pre-built home-assistant app to i",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/ameesme/fiche",
-   "published_at": "2026-12-29T19:53:18Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "为了实现跨大语言模型服务商的数据可移植性，并防止它们长期保留我多年的对话记录，我构建了一个存放所有聊天记录并便于搜索的工具。它支持主流数据导出格式，包括Anthropic（Claude Code和桌面版）、OpenAI（含Codex）等。你可以轻松以Docker容器方式自托管，或使用预构建的Home Assistant应用。"
-  },
-  {
-   "name": "Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-   "platform": "Hacker News",
-   "description": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0). My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really d",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/Ixway-Labs/ixway",
-   "published_at": "2026-12-29T19:07:27Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我们想分享一个过去几个月一直在做的项目，最近正式开源（AGPL-3.0）。我和同事反复讨论AI可见性、治理和成本控制的问题，于是尝试了LiteLLM、Bifrost、OpenRouter等现有方案，但都不太理想。"
-  },
-  {
-   "name": "Spillover, an app for music source separation based on Stem Fission",
-   "platform": "Hacker News",
-   "description": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and easy to use. The app is open-source, MIT and runs on Windows, macOS and Linux. It&#x27;s a full Rust rewrite of the original ( https:&#x2F;&#x2",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://spillover.igerman.cc/",
-   "published_at": "2026-12-29T15:43:17Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我是一名刚毕业的音响工程师。看到最近关于Stem Fission的帖子并听说效果很好后，我和一个AI代理一起开发了一个独立应用，让Stem Fission更便携、更易用。该应用开源（MIT许可），支持Windows、macOS和Linux，是用Rust对原版的完整重写。"
-  },
-  {
-   "name": "Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
-   "platform": "Hacker News",
-   "description": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://agentnativeregistry.com/",
-   "published_at": "2026-12-29T15:25:29Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "开源评分标准与MCP索引，审计了1473个面向AI代理的API"
-  },
-  {
-   "name": "A malleable browser. GPUI-shell powers a new era of desktop apps",
-   "platform": "Hacker News",
-   "description": "Malleable software - A malleable piece of software is able to be moulded around a user’s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it has zero malleability. You get what you get. Then think about Notion, you can make it what you want it to be if you spend enough time learning how to customize it. We’re seeing more and more people vibe coding software for",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/MorganDavid/describe-browser",
-   "published_at": "2026-12-29T14:26:54Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "可塑软件——可塑软件能够围绕用户的特定偏好进行塑造，而不是为大众吸引力而构建。比如Windows记事本毫无可塑性，你得到的就是固定的东西；而Notion只要花时间学习定制，就能变成你想要的样子。我们看到越来越多人用氛围编程为……"
-  },
-  {
-   "name": "RedactLatch – Local, zero-network secret redactor for AI chats",
-   "platform": "Hacker News",
-   "description": "Show HN: RedactLatch – Local, zero-network secret redactor for AI chats",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://redactlatch.llmcosthub.com/",
-   "published_at": "2026-12-29T13:51:38Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "RedactLatch：本地、零网络的AI聊天密钥脱敏工具"
-  },
-  {
-   "name": "SpreadRadar – the scanner found a real spread and traded it itself",
-   "platform": "Hacker News",
-   "description": "Show HN: SpreadRadar – the scanner found a real spread and traded it itself",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/ai-studio-labs/spreadradar",
-   "published_at": "2026-12-29T22:20:16Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：SpreadRadar——扫描器发现真实价差并自行完成交易"
-  },
-  {
-   "name": "Signup-free AI Editor for your writing",
-   "platform": "Hacker News",
-   "description": "Share a Google Doc with review [at] owleditor.com, get margin comments, fact check, and actually good writing feedback. I don&#x27;t like using AI to write for me but I do find it useful as an editor - catches my mistakes, makes my prose more readable, etc. Finally was able to build it into Google Docs native UI, wasn&#x27;t possible until a couple months ago.",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://news.ycombinator.com/item?id=51110923",
-   "published_at": "2026-12-29T22:10:22Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "将 Google 文档分享至 review [at] owleditor.com，即可获得页边批注、事实核查以及真正有用的写作反馈。我不喜欢用 AI 替我写作，但发现它作为编辑器很有用——能发现我的错误、让文字更易读等。最终我把它做进了 Google 文档的原生界面，这在几个月前还做不到。"
-  },
-  {
-   "name": "Pinin – Photo restoration, colorization and repair",
-   "platform": "Hacker News",
-   "description": "Choose between 7 automatic photo restoration modes or manual photo restoration. The first photo is free, no watermark, no trial and credit card needed.",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://pinin.ai/",
-   "published_at": "2026-12-29T21:59:14Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "可在7种自动照片修复模式或手动照片修复之间选择。首张照片免费，无水印，无需试用或信用卡。"
-  },
-  {
-   "name": "Inzuapp – AI assistant for restaurant pricing and profitability",
-   "platform": "Hacker News",
-   "description": "Hi HN: I&#x27;m Israel Cauich, I&#x27;ve been working with AI since 2015 and have founded 2 startups. My girlfriend opened a coffee shop and I saw her struggling to keep up with inventory, costs and pricing to protect her margins. She had a POS, but it wasn&#x27;t enough, so she complemented it with a spreadsheet. I built Inzuapp for her to automate all the manual spreadsheet work. Now, 30 restaurants of all sizes in",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://inzuapp.com/en",
-   "published_at": "2026-12-29T21:16:45Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "HN 上的自我介绍：我是 Israel Cauich，自2015年起从事AI工作，创办过两家初创公司。我女朋友开了一家咖啡店，我看到她在库存、成本和定价方面苦苦挣扎，以保护利润率。她有POS系统，但不够用，于是又用电子表格补充。我为她开发了Inzuapp，以自动化所有手动电子表格工作。现在，已有30家各种规模的餐厅在使用。"
-  },
-  {
-   "name": "Couldn't buy a Christmas Tree so I vibe-coded one",
-   "platform": "Hacker News",
-   "description": "I have a projector and wanted to project a Christmas Tree on a wall, as I cannot have a real one. So I got this pretty simple idea to vibe code the tree and a snowy landscape with a couple of cool effects. Then along the way I got more ideas, so I added Santa Claus, a Grinch copycat, weather effects, day&#x2F;night cycle and so on. To make it configurable I added a control panel and ability to control settings using ",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://new-year.lokenlow.com/",
-   "published_at": "2026-12-29T19:05:56Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我有一台投影仪，想把它投到墙上当圣诞树，因为我没法拥有真的树。于是我有了这个简单的想法：用氛围编程做一棵树和雪景，加上一些酷炫效果。后来想法越来越多，我加了圣诞老人、一个模仿格林奇的家伙、天气效果、昼夜循环等等。为了便于配置，我还加了控制面板，并支持用……控制设置。"
-  },
-  {
-   "name": "CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
-   "platform": "Hacker News",
-   "description": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
-   "metric": 1,
-   "metric_label": "points",
-   "url": "https://cursormesh.app/",
-   "published_at": "2026-12-29T23:09:46Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：CursorMesh——适用于真实Chrome和Edge浏览器的可见多智能体AI光标"
-  },
-  {
-   "name": "Kalamus – AI ePub translator that preserves original layout",
-   "platform": "Hacker News",
-   "description": "Show HN: Kalamus – AI ePub translator that preserves original layout",
-   "metric": 1,
-   "metric_label": "points",
-   "url": "https://kalamus.app/en",
-   "published_at": "2026-12-29T22:55:54Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Hacker News 展示：Kalamus——保留原始版式的AI ePub翻译工具"
-  },
-  {
-   "name": "Give Me Back My Data (remove your info from AI training across sites)",
-   "platform": "Hacker News",
-   "description": "Howdy HN! I got tired of chasing down how to remove my and my customers&#x27; information from various AI tools so I wrote it down and decided to make it public. I&#x27;ll try to keep it updated as best I can. If it&#x27;s easier, I can surely open-source the little bit of markdown etc. that runs the site. The transition of everything to opt-out, rather than opt-in, has driven me mad over the years. Until we figure o",
-   "metric": 1,
-   "metric_label": "points",
-   "url": "https://givemebackmydata.com/",
-   "published_at": "2026-12-29T21:49:35Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "你好，HN！我厌倦了四处查找如何从各种AI工具中移除我和客户的信息，于是把方法写下来并决定公开。我会尽量保持更新。如果更方便，我也可以把运行该网站的那点Markdown等内容开源。多年来，一切都从选择加入变成选择退出，这让我很抓狂。直到我们弄清楚……"
-  },
-  {
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
@@ -920,7 +710,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3337,
+   "metric": 3339,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -940,7 +730,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 2957,
+   "metric": 2959,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -1039,7 +829,7 @@
    "name": "zeeekh35k/deepseek-pojia",
    "platform": "GitHub",
    "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-   "metric": 962,
+   "metric": 963,
    "metric_label": "stars",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "published_at": "2026-12-23T22:15:33Z",
@@ -1058,7 +848,7 @@
    "name": "oy-ai/konyok",
    "platform": "GitHub",
    "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-   "metric": 803,
+   "metric": 804,
    "metric_label": "stars",
    "url": "https://github.com/oy-ai/konyok",
    "published_at": "2026-12-22T11:17:45Z",
@@ -1166,24 +956,21 @@
    "description_zh": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包与回归集、一键部署/回滚，v4.2.0，自测 100% 通过，实时最新版与内测版（免费）。"
   },
   {
-   "name": "DicSeek/gemlatch",
+   "name": "binkljinokef/strix",
    "platform": "GitHub",
-   "description": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关",
-   "metric": 579,
+   "description": "strix — adapted from a trending project",
+   "metric": 573,
    "metric_label": "stars",
-   "url": "https://github.com/DicSeek/gemlatch",
-   "published_at": "2026-11-30T11:27:43Z",
+   "url": "https://github.com/binkljinokef/strix",
+   "published_at": "2026-12-18T20:07:48Z",
    "tags": [
     "ai",
-    "ai-coding",
-    "antigravity",
-    "claude-code",
-    "cloudflare-tunnel",
-    "coding-agent",
-    "cursor",
-    "gemini"
+    "cli",
+    "open-source",
+    "python",
+    "strix"
    ],
-   "description_zh": "通过 Gemini 网页端节省 80%-90% 主代理额度——等待 0 Token、最多 8 路并行、官方 MCP、单个 Rust 二进制文件。"
+   "description_zh": "strix——改编自一个热门项目"
   },
   {
    "name": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
@@ -1594,173 +1381,173 @@
  "opportunities": [
   {
    "id": "opp-1",
-   "title_zh": "AI代码库可视化与文档生成工具",
-   "title_en": "AI Codebase Visualization & Documentation Tool",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "a16z、Accel等顶级风投持续加注AI开发者工具；Khosla Ventures新基金超60亿美元，关注AI基础设施。",
-   "community_signal": "Hacker News上Yamori项目获4分，展示将代码库转化为自然语言地图的需求；GitHub上MRNote获4815星，显示AI工作区热度。",
-   "target_users_zh": "软件开发团队、技术负责人、开源项目维护者",
-   "mvp_idea_zh": "开发一个工具，利用LLM自动分析代码库，生成可交互的架构图和自然语言文档，支持实时更新和团队协作。",
-   "risk_zh": "技术门槛高，需处理多种编程语言和框架；市场竞争激烈，已有GitHub Copilot等巨头布局。",
+   "title_zh": "AI原生工作空间：整合文档、绘图与办公套件",
+   "title_en": "AI-Native Workspace: Unifying Docs, Whiteboards, and Office Suite",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Sequoia、General Catalyst等顶级风投近期募集大规模基金，关注垂直SaaS和AI应用。",
+   "community_signal": "MRNote在GitHub获得4815星，显示社区对AI工作空间的强烈兴趣。",
+   "target_users_zh": "知识工作者、团队协作人员、企业办公人员",
+   "mvp_idea_zh": "基于开源编辑器构建AI增强的协作工作空间，支持实时协作、智能写作辅助、绘图和Office文件编辑。",
+   "risk_zh": "面临Notion、Microsoft等巨头的竞争，需要差异化AI功能和用户体验。",
    "related_urls": [
     {
-     "label": "Yamori",
-     "url": "https://try-yamori.dev/"
+     "label": "MRNote GitHub",
+     "url": "https://github.com/mrnote-ai/MRNote"
     },
     {
-     "label": "MRNote",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "Sequoia印度基金",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     }
    ]
   },
   {
    "id": "opp-2",
-   "title_zh": "AI聊天记录自托管与搜索平台",
-   "title_en": "Self-hosted AI Chat Archive & Search",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "数据隐私和AI治理受关注，Ribbit Capital新基金15亿美元瞄准金融科技，但隐私工具亦有潜力。",
-   "community_signal": "Hacker News上fiche项目获3分，支持多种AI聊天格式导出和搜索；RedactLatch项目获3分，显示对AI聊天隐私的需求。",
-   "target_users_zh": "个人AI用户、企业合规团队、注重数据隐私的开发者",
-   "mvp_idea_zh": "构建一个自托管的Docker应用，导入主流AI聊天记录（Claude、OpenAI等），提供全文搜索、标签分类和本地加密存储。",
-   "risk_zh": "用户获取成本高，需教育市场；大厂可能推出类似功能，竞争激烈。",
+   "title_zh": "本地优先的AI电脑使用代理",
+   "title_en": "Local-First AI Computer-Use Agent",
+   "track": "DevTools",
+   "confidence": "high",
+   "vc_backing": "a16z等风投对AI代理和本地AI持续关注，Orange Collective新基金专注AI原生投资。",
+   "community_signal": "skyfall在GitHub获得3339星，表明本地AI代理需求旺盛。",
+   "target_users_zh": "开发者、隐私敏感用户、Mac用户",
+   "mvp_idea_zh": "开发本地运行的AI代理，理解屏幕内容并提议操作，无需云端，保障隐私。",
+   "risk_zh": "技术复杂度高，需优化模型性能和兼容性；面临大厂竞争。",
    "related_urls": [
     {
-     "label": "fiche",
-     "url": "https://github.com/ameesme/fiche"
+     "label": "skyfall GitHub",
+     "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "RedactLatch",
-     "url": "https://redactlatch.llmcosthub.com/"
+     "label": "Orange Collective新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI代理API治理与成本控制网关",
-   "title_en": "AI Agent API Governance & Cost Control Gateway",
-   "track": "DevTools",
-   "confidence": "high",
-   "vc_backing": "DevTools赛道受风投青睐，Permanent Capital Ventures关注AI收入持续性；Orange Collective新基金5600万美元聚焦AI原生投资。",
-   "community_signal": "Hacker News上Ixway项目获3分，提供AI网关治理和成本控制；AgentNativeRegistry审计1473个API，显示AI代理生态治理需求。",
-   "target_users_zh": "企业AI团队、开发者、AI应用运维人员",
-   "mvp_idea_zh": "开发一个开源AI网关，支持多模型路由、API调用监控、成本分析和访问控制，提供可视化仪表盘和告警。",
-   "risk_zh": "开源商业模式变现难；需持续跟进快速变化的AI模型API。",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription & API Price Comparison Platform",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Ribbit Capital等金融科技风投关注垂直SaaS，但该方向暂无直接VC信号。",
+   "community_signal": "lowb在GitHub获得1453星，显示开发者对AI成本优化的需求。",
+   "target_users_zh": "开发者、AI团队、企业采购",
+   "mvp_idea_zh": "聚合AI订阅和API中转站价格，提供比价、历史价格和可用率监控，内置采购CLI。",
+   "risk_zh": "数据获取和更新难度大，商业模式依赖广告或佣金，竞争激烈。",
    "related_urls": [
     {
-     "label": "Ixway",
-     "url": "https://github.com/Ixway-Labs/ixway"
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
     },
     {
-     "label": "AgentNativeRegistry",
-     "url": "https://agentnativeregistry.com/"
+     "label": "Ribbit Capital新基金",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-4",
-   "title_zh": "本地化AI桌面代理与自动化工具",
-   "title_en": "Local-first AI Desktop Agent & Automation",
-   "track": "DevTools",
-   "confidence": "high",
-   "vc_backing": "AI代理和桌面自动化是热点，a16z的Martin Casado全力投入AI；Khosla Ventures新基金超60亿美元，关注AI应用。",
-   "community_signal": "GitHub上skyfall项目获3337星，是本地macOS计算机使用代理；CursorMesh项目获1分，提供多代理可视化光标。",
-   "target_users_zh": "知识工作者、开发者、企业IT部门",
-   "mvp_idea_zh": "构建一个本地运行的AI代理，理解屏幕内容并自动执行任务（如数据录入、文件整理），强调隐私和离线能力。",
-   "risk_zh": "技术复杂度高，需兼容多种操作系统和应用；用户信任和安全性挑战。",
-   "related_urls": [
-    {
-     "label": "skyfall",
-     "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-     "label": "CursorMesh",
-     "url": "https://cursormesh.app/"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "垂直SaaS受关注，Sequoia新基金3350亿美元押注印度创始人；但价格比较工具可能被视为小众。",
-   "community_signal": "GitHub上lowb项目获1453星，聚合1400+卡网和39500+商品报价，监控API中转站可用率。",
-   "target_users_zh": "AI开发者、企业采购、AI重度用户",
-   "mvp_idea_zh": "创建一个比价平台，实时追踪主流AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供历史趋势和采购建议。",
-   "risk_zh": "数据抓取可能涉及法律风险；盈利模式依赖广告或佣金，规模效应要求高。",
-   "related_urls": [
-    {
-     "label": "lowb",
-     "url": "https://github.com/xuliang2024/lowb"
-    }
-   ]
-  },
-  {
-   "id": "opp-6",
    "title_zh": "AI驱动的网络安全防御平台",
-   "title_en": "AI-powered Cybersecurity Defense Platform",
+   "title_en": "AI-Powered Cybersecurity Defense Platform",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "AI安全赛道受资本关注，Accel投资了Cloudflare相关领域；网络安全需求激增，Cloudflare报告AI攻击响应呼叫增长3000%。",
-   "community_signal": "Hacker News上RedactLatch项目获3分，显示对AI聊天隐私保护的需求；但直接安全项目较少，市场教育需加强。",
-   "target_users_zh": "企业安全团队、CISO、政府机构",
-   "mvp_idea_zh": "开发一个AI安全平台，实时检测和阻断AI驱动的网络攻击（如社交工程、自动化漏洞利用），提供威胁情报和自动响应。",
-   "risk_zh": "安全领域信任门槛高，销售周期长；需持续对抗AI攻击技术演进。",
+   "vc_backing": "Accel投资了Cloudflare等安全公司，AI安全赛道受关注。",
+   "community_signal": "Cloudflare报告AI攻击响应呼叫增长3000%，显示安全需求激增。",
+   "target_users_zh": "企业安全团队、云服务提供商、金融机构",
+   "mvp_idea_zh": "构建AI驱动的威胁检测和响应平台，自动化分析攻击模式并实时缓解。",
+   "risk_zh": "安全领域竞争激烈，需要高准确率和低误报，合规要求高。",
    "related_urls": [
     {
-     "label": "Cloudflare AI hacking report",
+     "label": "Cloudflare AI攻击报告",
      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
     {
-     "label": "North Korean crypto hacks",
+     "label": "朝鲜AI黑客攻击",
      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     }
    ]
   },
   {
-   "id": "opp-7",
-   "title_zh": "AI原生工作区与文档协作平台",
-   "title_en": "AI-native Workspace & Document Collaboration",
-   "track": "Vertical SaaS",
+   "id": "opp-5",
+   "title_zh": "AI代码迁移与内核优化工具",
+   "title_en": "AI Code Migration & Kernel Optimization Tool",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "垂直SaaS持续吸金，Sequoia、General Catalyst等活跃；AI rollup公司Aries Global获5亿美元非稀释融资，显示AI改造传统软件的潜力。",
-   "community_signal": "GitHub上MRNote项目获4815星，是下一代AI工作区，集成写作、绘图和Office编辑；Hacker News上Owleditor提供无注册AI写作编辑。",
-   "target_users_zh": "团队协作用户、企业、教育机构",
-   "mvp_idea_zh": "打造一个AI原生工作区，集成文档、白板和项目管理，利用AI自动生成内容、总结会议和优化工作流。",
-   "risk_zh": "竞争激烈，Notion、微软等巨头已布局；用户迁移成本高。",
+   "vc_backing": "Permanent Capital Ventures关注AI初创收入持续性，DevTools赛道有投资潜力。",
+   "community_signal": "Hugging Face论文C2A-Kernel-Bench显示CUDA到Ascend迁移的自动化需求。",
+   "target_users_zh": "AI开发者、芯片公司、高性能计算团队",
+   "mvp_idea_zh": "利用AI代理自动化跨架构内核迁移，通过硬件反馈持续优化性能。",
+   "risk_zh": "技术门槛高，需与硬件厂商合作，市场相对小众。",
    "related_urls": [
     {
-     "label": "MRNote",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "C2A-Kernel-Bench论文",
+     "url": "https://huggingface.co/papers/2612.44332"
     },
     {
-     "label": "Owleditor",
-     "url": "https://news.ycombinator.com/item?id=51110923"
+     "label": "Permanent Capital Ventures策略",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    }
+   ]
+  },
+  {
+   "id": "opp-6",
+   "title_zh": "AI驱动的农业物联网平台",
+   "title_en": "AI-Powered Agricultural IoT Platform",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Halter获2.55亿美元融资，农业科技虽整体下滑但头部公司受资本青睐。",
+   "community_signal": "Halter的AI牛项圈获得大额融资，显示农业AI应用潜力。",
+   "target_users_zh": "牧场主、农业企业、食品供应链公司",
+   "mvp_idea_zh": "开发智能项圈和AI分析平台，监测牲畜健康、位置和繁殖状态，提升牧场管理效率。",
+   "risk_zh": "农业科技投资整体下降，硬件部署成本高，市场教育周期长。",
+   "related_urls": [
+    {
+     "label": "Halter融资新闻",
+     "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/"
+    }
+   ]
+  },
+  {
+   "id": "opp-7",
+   "title_zh": "AI音乐与音频创作平台",
+   "title_en": "AI Music & Audio Creation Platform",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Khosla Ventures募集60亿美元新基金，关注AI和创意工具。",
+   "community_signal": "walzer在GitHub获得1047星，显示开发者对AI音频工具的兴趣。",
+   "target_users_zh": "音乐制作人、游戏开发者、内容创作者",
+   "mvp_idea_zh": "提供基于JavaScript的实时音乐编程环境，集成AI辅助作曲和音效生成，支持WASM引擎。",
+   "risk_zh": "音乐创作工具竞争激烈，需要平衡易用性和专业性，版权问题需注意。",
+   "related_urls": [
+    {
+     "label": "walzer GitHub",
+     "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+     "label": "Khosla Ventures新基金",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-8",
-   "title_zh": "AI音频与音乐生成工具",
-   "title_en": "AI Audio & Music Generation Tool",
-   "track": "Vertical SaaS",
+   "title_zh": "AI代理原生训练控制平面",
+   "title_en": "Agent-Native Training Control Plane",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "AI生成内容赛道火热，但音乐生成领域风投信号较少；Planet A新基金2.15亿美元关注社会影响力科技，可能包括创意工具。",
-   "community_signal": "GitHub上walzer项目获1047星，提供AI优先的音频编程库；Hacker News上Spillover项目获3分，是基于Stem Fission的音乐分离应用。",
-   "target_users_zh": "音乐制作人、内容创作者、游戏开发者",
-   "mvp_idea_zh": "开发一个AI音乐生成平台，允许用户通过自然语言描述生成音乐片段，并提供分轨分离和编辑功能。",
-   "risk_zh": "版权问题复杂；技术门槛高，需高质量模型；市场竞争激烈。",
+   "vc_backing": "General Catalyst投资AI rollup公司Aries Global，显示对AI基础设施的关注。",
+   "community_signal": "Hugging Face论文WeTrain提出解耦代理原生训练控制平面，获得关注。",
+   "target_users_zh": "AI研究人员、机器学习工程师、分布式训练团队",
+   "mvp_idea_zh": "构建控制平面，允许外部代理干预训练过程，统一适配不同训练框架，提供策略验证和执行。",
+   "risk_zh": "技术复杂，需与主流训练框架集成，市场接受度待验证。",
    "related_urls": [
     {
-     "label": "walzer",
-     "url": "https://github.com/DominikScholz/walzer"
+     "label": "WeTrain论文",
+     "url": "https://huggingface.co/papers/2612.45090"
     },
     {
-     "label": "Spillover",
-     "url": "https://spillover.igerman.cc/"
+     "label": "Aries Global融资",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
    ]
   }

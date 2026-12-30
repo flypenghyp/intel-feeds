@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-30T03:01:05Z",
+ "generated_at": "2026-12-30T03:31:03Z",
  "count": 1200,
- "fresh": 689,
- "ok_sources": 37,
+ "fresh": 669,
+ "ok_sources": 36,
  "errors": [
   "GDACS: The read operation timed out",
+  "ReliefWeb: empty body HTTP 202",
   "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
@@ -284,9 +285,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -511,48 +512,12 @@
  ],
  "items": [
   {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
-   "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
-   "summary": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that all buyers of pure electric and plug-in hy",
-   "published_at": "2026-12-30T03:00:16Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "id": "c788d1c4bcf0",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "补贴政策或提振汽车销量与相关产业链，影响跨境资本流动与关税预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T03:00:16Z",
-   "title_zh": "中国向首次购车者提供12%电动车补贴以提振车市",
-   "summary_zh": "中国扩大购车补贴以刺激疲软汽车市场，首次购买纯电及插混车型最高可享2万元（约2980美元）优惠，发改委与财政部联合发文。",
-   "ai_analysis": {
-    "impact": "利好新能源车需求，但或加剧价格竞争与财政支出压力。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪补贴细则与月度销量数据，评估车企盈利影响。"
-   },
-   "ai_enriched": true
-  },
-  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "published_at": "2026-12-30T02:58:57Z",
+   "published_at": "2026-12-30T03:24:29Z",
    "category_hint": "military",
    "score_hint": 64,
    "domain": "military",
@@ -582,7 +547,451 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-28T02:58:57Z"
+   "expires_at": "2027-06-28T03:24:29Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
+   "url": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
+   "summary": "Catch up on SCMP’s stories of the big names that died this year. If you would like to see more of our reporting, please consider subscribing. 1. Tung Chee-hwa’s rise to first Hong Kong chief executive and elder statesman A shipping tycoon who was thrust onto the international stage as Hong Kong’s first chief executive and went on to become an elder statesman",
+   "published_at": "2026-12-30T03:20:08Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "id": "441682ef7fd1",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T03:20:08Z",
+   "title_zh": "[外贸与政策] From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
+   "summary_zh": "Catch up on SCMP’s stories of the big names that died this year. If you would like to see more of our reporting, please consider subscribing. 1. Tung Chee-hwa’s rise to first Hong Kong chief executive and elder statesman A shipping tycoon who was thrust onto the international stage as Hong Kong’s first chief executive and went on to become an elder statesman",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+   "published_at": "2026-12-30T03:15:14Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "古巴袭击后各国领导人权衡回应，联合国准备开会",
+   "summary_zh": "美国盟友对特朗普政府打击古巴行动批评有所克制，但质疑其理由；联合国安理会计划周二召开紧急会议讨论。",
+   "ai_analysis": {
+    "impact": "地缘冲突升级，避险情绪升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注安理会进展，增配黄金等避险资产。"
+   },
+   "financial_impact": "避险资产与能源价格或受扰动。",
+   "ai_enriched": true,
+   "id": "869dbddf8736",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T03:15:14Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+   "summary": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
+   "published_at": "2026-12-30T03:15:13Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "古巴遭袭海军设施一名保安受伤后好转",
+   "summary_zh": "哈瓦那港遭袭海军设施的一名保安右腿受伤，住院一天后情况好转。",
+   "ai_analysis": {
+    "impact": "古巴军事设施遇袭，冲突风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注黄金、原油及航运运价波动。"
+   },
+   "financial_impact": "地缘冲突或推升避险情绪并扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "e77490077908",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T03:15:13Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
+   "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?.tsrc=rss",
+   "summary": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.",
+   "published_at": "2026-12-30T03:11:02Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "db3042d96933",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T03:11:02Z",
+   "title_zh": "[金融市场] Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
+   "summary_zh": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+   "summary": "",
+   "published_at": "2026-12-30T03:06:25Z",
+   "category_hint": "finance",
+   "score_hint": 50,
+   "domain": "finance",
+   "title_zh": "美国众议院小组将于2月与主要AI高管举行听证会",
+   "summary_zh": "美国众议院小组计划2月就人工智能议题与领先AI企业高管举行听证。",
+   "ai_analysis": {
+    "impact": "政策不确定性上升，关注监管口径。",
+    "direction": "watch",
+    "cross_domain": [
+     "ai",
+     "finance"
+    ],
+    "action": "关注听证会时间与监管表态。"
+   },
+   "financial_impact": "AI监管预期或影响科技股估值。",
+   "ai_enriched": true,
+   "id": "98b31887c587",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T03:06:25Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+   "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+   "summary": "",
+   "published_at": "2026-12-30T03:06:12Z",
+   "category_hint": "finance",
+   "score_hint": 50,
+   "domain": "finance",
+   "id": "90c54bb987c2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T03:06:12Z",
+   "title_zh": "[金融市场] Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+   "summary_zh": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+   "url": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
+   "summary": "",
+   "published_at": "2026-12-30T03:00:23Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "title_zh": "军事打击后FAA延长美国航空公司古巴空域禁令",
+   "summary_zh": "无摘要信息。",
+   "ai_analysis": {
+    "impact": "古巴空域限制延长，航空运营成本上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military"
+    ],
+    "action": "关注受影响航司成本与航线调整公告。"
+   },
+   "financial_impact": "空域禁令或增加航空公司绕飞成本与航线调整压力。",
+   "ai_enriched": true,
+   "id": "a9213814a8e4",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T03:00:23Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+   "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+   "summary": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that all buyers of pure electric and plug-in hy",
+   "published_at": "2026-12-30T03:00:16Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "title_zh": "中国向首次购车者提供12%电动车补贴以提振车市",
+   "summary_zh": "中国扩大购车补贴以刺激疲软汽车市场，首次购买纯电及插混车型最高可享2万元（约2980美元）优惠，发改委与财政部联合发文。",
+   "ai_analysis": {
+    "impact": "利好新能源车需求，但或加剧价格竞争与财政支出压力。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "跟踪补贴细则与月度销量数据，评估车企盈利影响。"
+   },
+   "financial_impact": "补贴政策或提振汽车销量与相关产业链，影响跨境资本流动与关税预期。",
+   "ai_enriched": true,
+   "id": "c788d1c4bcf0",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T03:00:16Z"
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+   "url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+   "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
+   "published_at": "2026-12-30T03:00:00Z",
+   "category_hint": "finance",
+   "score_hint": 67,
+   "domain": "finance",
+   "id": "2677f4673928",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（United States）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T03:00:00Z",
+   "title_zh": "[金融市场] The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+   "summary_zh": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（United States）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+   "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+   "published_at": "2026-12-30T02:59:33Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "4e5d66c85795",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Cuba）。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T02:59:33Z",
+   "title_zh": "[军事与地缘] Trump says Rubio holding daily talks with Cuba after US strikes",
+   "summary_zh": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+   "ai_analysis": {
+    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Cuba）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "resources",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+   "published_at": "2026-12-30T02:59:05Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "各国领导人谴责美国打击古巴但缺乏制止意愿",
+   "summary_zh": "特朗普政府指控哈瓦那积累进攻性武器，古巴否认威胁，国际社会批评但反应有限。",
+   "ai_analysis": {
+    "impact": "避险情绪升温，油价与黄金受关注。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注冲突升级与避险资产配置。"
+   },
+   "financial_impact": "地缘冲突推升避险需求，扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "bf12c15f7536",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T02:59:05Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI’s jalapeño chips, the Information reports",
+   "url": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+   "summary": "",
+   "published_at": "2026-12-30T02:54:19Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "b23fe02e1bd4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:54:19Z",
+   "title_zh": "[金融市场] Oracle borrowing up to $16 billion to buy OpenAI’s jalapeño chips, the Information reports",
+   "summary_zh": "Oracle borrowing up to $16 billion to buy OpenAI’s jalapeño chips, the Information reports",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "resources"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "ai_enriched": false
   },
   {
    "source": "gh_scmp",
@@ -594,21 +1003,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "010d25cd54cd",
-   "place": "South Korea",
-   "region": "East Asia",
-   "lat": 35.9078,
-   "lng": 127.7669,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "国防订单利好韩华航空航天，或影响韩国防务出口与相关股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T02:52:23Z",
    "title_zh": "韩国首款国产直升机反坦克导弹接近部署",
    "summary_zh": "韩华航空航天开始交付首款国产反坦克导弹，用于轻型攻击直升机，降低对外国技术依赖。",
    "ai_analysis": {
@@ -620,7 +1014,22 @@
     ],
     "action": "关注后续量产订单与出口合同进展。"
    },
-   "ai_enriched": true
+   "financial_impact": "国防订单利好韩华航空航天，或影响韩国防务出口与相关股指。",
+   "ai_enriched": true,
+   "id": "010d25cd54cd",
+   "place": "South Korea",
+   "region": "East Asia",
+   "lat": 35.9078,
+   "lng": 127.7669,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T02:52:23Z"
   },
   {
    "source": "gh_investing",
@@ -632,19 +1041,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "deb8cf12a97f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模极小，对股价影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:45:57Z",
    "title_zh": "Expensify首席执行官出售4105美元股票以缴税",
    "summary_zh": "Expensify首席执行官出售少量股票用于缴税，属常规税务性减持。",
    "ai_analysis": {
@@ -655,7 +1051,20 @@
     ],
     "action": "无需特别行动，关注后续内部人交易汇总。"
    },
-   "ai_enriched": true
+   "financial_impact": "减持规模极小，对股价影响有限。",
+   "ai_enriched": true,
+   "id": "deb8cf12a97f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:45:57Z"
   },
   {
    "source": "gh_investing",
@@ -667,19 +1076,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "757fe1e0d36e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模小，对市场影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:45:56Z",
    "title_zh": "Expensify董事Daniel Vidal出售11101美元普通股",
    "summary_zh": "Expensify董事Daniel Vidal减持11101美元普通股。",
    "ai_analysis": {
@@ -690,7 +1086,20 @@
     ],
     "action": "纳入内部人交易监测。"
    },
-   "ai_enriched": true
+   "financial_impact": "减持规模小，对市场影响有限。",
+   "ai_enriched": true,
+   "id": "757fe1e0d36e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:45:56Z"
   },
   {
    "source": "gh_investing",
@@ -702,19 +1111,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "3a728bbaccaf",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模小，对股价影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:45:56Z",
    "title_zh": "Expensify董事Jason Mills出售11766美元公司股票",
    "summary_zh": "Expensify董事Jason Mills减持11766美元公司股票。",
    "ai_analysis": {
@@ -725,7 +1121,20 @@
     ],
     "action": "纳入内部人交易监测。"
    },
-   "ai_enriched": true
+   "financial_impact": "减持规模小，对股价影响有限。",
+   "ai_enriched": true,
+   "id": "3a728bbaccaf",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:45:56Z"
   },
   {
    "source": "gh_investing",
@@ -737,19 +1146,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "6bb6956280e9",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模小，对市场影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:45:56Z",
    "title_zh": "Expensify董事出售13968美元普通股",
    "summary_zh": "Expensify一名董事减持13968美元普通股。",
    "ai_analysis": {
@@ -760,7 +1156,20 @@
     ],
     "action": "纳入内部人交易监测。"
    },
-   "ai_enriched": true
+   "financial_impact": "减持规模小，对市场影响有限。",
+   "ai_enriched": true,
+   "id": "6bb6956280e9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:45:56Z"
   },
   {
    "source": "gh_investing",
@@ -772,19 +1181,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "04fe3d78577f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模小，对市场影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:45:54Z",
    "title_zh": "Expensify首席财务官Ryan Schaffer出售5445美元公司股票",
    "summary_zh": "Expensify首席财务官Ryan Schaffer减持5445美元公司股票。",
    "ai_analysis": {
@@ -795,7 +1191,20 @@
     ],
     "action": "纳入内部人交易监测。"
    },
-   "ai_enriched": true
+   "financial_impact": "减持规模小，对市场影响有限。",
+   "ai_enriched": true,
+   "id": "04fe3d78577f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:45:54Z"
   },
   {
    "source": "gh_investing",
@@ -807,19 +1216,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "7b5e45d557e8",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模相对较大但仍有限，或引发短期关注。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:45:42Z",
    "title_zh": "Expensify董事出售28900美元公司股票",
    "summary_zh": "Expensify一名董事减持28900美元公司股票，为近期多笔减持中规模较大者。",
    "ai_analysis": {
@@ -830,7 +1226,20 @@
     ],
     "action": "汇总近期内部人减持总额，评估管理层信心。"
    },
-   "ai_enriched": true
+   "financial_impact": "减持规模相对较大但仍有限，或引发短期关注。",
+   "ai_enriched": true,
+   "id": "7b5e45d557e8",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:45:42Z"
   },
   {
    "source": "gh_investing",
@@ -870,41 +1279,41 @@
    "ai_enriched": true
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
-   "published_at": "2026-12-30T02:35:28Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "古巴袭击后各国领导人权衡回应，联合国准备开会",
-   "summary_zh": "美国盟友对特朗普政府打击古巴行动批评有所克制，但质疑其理由；联合国安理会计划周二召开紧急会议讨论。",
+   "source": "gh_thn",
+   "source_name": "The Hacker News",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors ",
+   "published_at": "2026-12-30T02:38:42Z",
+   "category_hint": "cyber",
+   "score_hint": 80,
+   "domain": "cyber",
+   "id": "00f96adf4335",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险"
+   ],
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "[网络安全] Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "summary_zh": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors ",
    "ai_analysis": {
-    "impact": "地缘冲突升级，避险情绪升温。",
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
     "direction": "risk-up",
     "cross_domain": [
-     "military",
+     "cyber",
      "finance"
     ],
-    "action": "关注安理会进展，增配黄金等避险资产。"
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
-   "financial_impact": "避险资产与能源价格或受扰动。",
-   "ai_enriched": true,
-   "id": "869dbddf8736",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T02:35:28Z"
+   "ai_enriched": false
   },
   {
    "source": "gh_investing",
@@ -951,21 +1360,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "478d159f6d7d",
-   "place": "Red Sea",
-   "region": "Middle East",
-   "lat": 20.0,
-   "lng": 38.0,
-   "financial_assets": [
-    "黄金与避险",
-    "海运运价",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "或推升油价与海运运价，增强黄金避险需求。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "也门胡塞武装称袭击沙特能源设施并警告红海港口",
    "summary_zh": "沙特主导联军称已打击也门境内胡塞导弹与无人机车间，胡塞武装宣称袭击沙特能源设施并警告红海港口。",
    "ai_analysis": {
@@ -978,7 +1372,22 @@
     ],
     "action": "监测红海航线运价、油价与避险资产走势。"
    },
-   "ai_enriched": true
+   "financial_impact": "或推升油价与海运运价，增强黄金避险需求。",
+   "ai_enriched": true,
+   "id": "478d159f6d7d",
+   "place": "Red Sea",
+   "region": "Middle East",
+   "lat": 20.0,
+   "lng": 38.0,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_investing",
@@ -1063,20 +1472,6 @@
    "category_hint": "trade",
    "score_hint": 52,
    "domain": "trade",
-   "id": "76d271862036",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "利好港股半导体板块与跨境资本流入预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:27:23Z",
    "title_zh": "中国芯片企业CVA与XTX港股首日大涨，香港IPO日程收官",
    "summary_zh": "两家中国芯片公司周三在港交所首日表现强劲，为香港年内IPO日程收官，此前另有两家公司临时推迟上市。",
    "ai_analysis": {
@@ -1088,7 +1483,21 @@
     ],
     "action": "关注后续IPO推迟原因与半导体板块表现。"
    },
-   "ai_enriched": true
+   "financial_impact": "利好港股半导体板块与跨境资本流入预期。",
+   "ai_enriched": true,
+   "id": "76d271862036",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:27:23Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1100,20 +1509,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "4d0dfe98346c",
-   "place": "Nigeria",
-   "region": "Africa",
-   "lat": 9.082,
-   "lng": 8.6753,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "燃油补贴恢复或加大财政压力，影响原油需求与尼日利亚资产。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T02:19:40Z",
    "title_zh": "尼日利亚总统候选人承诺恢复燃油补贴",
    "summary_zh": "尼日利亚总统候选人Atiku Abubakar承诺简化税制、设立州警察并加强安全，同时恢复燃油补贴。",
    "ai_analysis": {
@@ -1125,7 +1520,21 @@
     ],
     "action": "跟踪尼日利亚选举民调与财政政策表态。"
    },
-   "ai_enriched": true
+   "financial_impact": "燃油补贴恢复或加大财政压力，影响原油需求与尼日利亚资产。",
+   "ai_enriched": true,
+   "id": "4d0dfe98346c",
+   "place": "Nigeria",
+   "region": "Africa",
+   "lat": 9.082,
+   "lng": 8.6753,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T02:19:40Z"
   },
   {
    "source": "gh_scmp",
@@ -1137,19 +1546,6 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "4c5e3fa33db4",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对金融市场影响有限，或影响教育相关声誉。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:17:14Z",
    "title_zh": "香港大学考试试卷网上以1500元售卖实为假货",
    "summary_zh": "南华早报调查发现，网上声称出售香港多所大学考试试卷的卖家实为售卖假货，部分院校否认员工泄题。",
    "ai_analysis": {
@@ -1160,7 +1556,20 @@
     ],
     "action": "无需特别行动，关注后续监管回应。"
    },
-   "ai_enriched": true
+   "financial_impact": "对金融市场影响有限，或影响教育相关声誉。",
+   "ai_enriched": true,
+   "id": "4c5e3fa33db4",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:17:14Z"
   },
   {
    "source": "gh_investing",
@@ -1198,43 +1607,6 @@
    "ai_enriched": true
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-   "summary": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
-   "published_at": "2026-12-30T02:12:43Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "古巴遭袭海军设施一名保安受伤后好转",
-   "summary_zh": "哈瓦那港遭袭海军设施的一名保安右腿受伤，住院一天后情况好转。",
-   "ai_analysis": {
-    "impact": "古巴军事设施遇袭，冲突风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注黄金、原油及航运运价波动。"
-   },
-   "financial_impact": "地缘冲突或推升避险情绪并扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "e77490077908",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T02:12:43Z"
-  },
-  {
    "source": "gh_scmp",
    "source_name": "SCMP",
    "title": "Hong Kong youth turn technology into climate solutions for the communities that need them most",
@@ -1244,19 +1616,6 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "43f72682b9bb",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对金融市场影响有限，或利好绿色科技与ESG主题。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:12:07Z",
    "title_zh": "香港青年将科技转化为社区气候解决方案",
    "summary_zh": "Future Ecopreneur Programme邀请非营利组织阐述气候变化影响，并鼓励青年团队提出解决方案。",
    "ai_analysis": {
@@ -1268,7 +1627,20 @@
     ],
     "action": "关注绿色科技项目后续融资与政策支持。"
    },
-   "ai_enriched": true
+   "financial_impact": "对金融市场影响有限，或利好绿色科技与ESG主题。",
+   "ai_enriched": true,
+   "id": "43f72682b9bb",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:12:07Z"
   },
   {
    "source": "gh_investing",
@@ -1463,19 +1835,6 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "de1df3920d72",
-   "place": "Shanghai",
-   "region": "East Asia",
-   "lat": 31.2304,
-   "lng": 121.4737,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "或推动数据隐私监管趋严，影响相关科技企业合规成本。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:01:56Z",
    "title_zh": "智能工牌引发中国职场监控与隐私争议",
    "summary_zh": "可记录对话并追踪位置的智能工牌在中国职场扩散，引发隐私与控制担忧，上海一名员工发帖后引发关注。",
    "ai_analysis": {
@@ -1487,7 +1846,20 @@
     ],
     "action": "关注数据隐私监管政策与相关企业合规动态。"
    },
-   "ai_enriched": true
+   "financial_impact": "或推动数据隐私监管趋严，影响相关科技企业合规成本。",
+   "ai_enriched": true,
+   "id": "de1df3920d72",
+   "place": "Shanghai",
+   "region": "East Asia",
+   "lat": 31.2304,
+   "lng": 121.4737,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T02:01:56Z"
   },
   {
    "source": "gh_scmp",
@@ -1940,19 +2312,6 @@
    "category_hint": "finance",
    "score_hint": 59,
    "domain": "finance",
-   "id": "1214c806dceb",
-   "place": "Tokyo",
-   "region": "East Asia",
-   "lat": 35.6762,
-   "lng": 139.6503,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "或反映日本资本市场融资活跃度下降，影响相关股指情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T01:36:40Z",
    "title_zh": "日本股市IPO数量创十余年最差年份",
    "summary_zh": "东京证券交易所主板年内无公司上市，整体IPO数量为2013年以来最低。",
    "ai_analysis": {
@@ -1963,7 +2322,20 @@
     ],
     "action": "关注日本IPO市场复苏信号与监管改革动向。"
    },
-   "ai_enriched": true
+   "financial_impact": "或反映日本资本市场融资活跃度下降，影响相关股指情绪。",
+   "ai_enriched": true,
+   "id": "1214c806dceb",
+   "place": "Tokyo",
+   "region": "East Asia",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-28T01:36:40Z"
   },
   {
    "source": "gh_investing",
@@ -2273,6 +2645,8 @@
     ],
     "action": "关注美委关系进展与原油供应影响。"
    },
+   "financial_impact": "或加剧美委紧张关系，扰动原油供应预期与避险资产。",
+   "ai_enriched": true,
    "id": "fba7125b2db3",
    "place": "Venezuela",
    "region": "Americas",
@@ -2283,11 +2657,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "或加剧美委紧张关系，扰动原油供应预期与避险资产。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-28T01:13:25Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-28T01:13:25Z"
   },
   {
    "source": "gh_nyt",
@@ -2326,42 +2698,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-28T01:13:03Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-   "url": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
-   "summary": "",
-   "published_at": "2026-12-30T01:12:39Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "title_zh": "军事打击后FAA延长美国航空公司古巴空域禁令",
-   "summary_zh": "无摘要信息。",
-   "ai_analysis": {
-    "impact": "古巴空域限制延长，航空运营成本上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "military"
-    ],
-    "action": "关注受影响航司成本与航线调整公告。"
-   },
-   "financial_impact": "空域禁令或增加航空公司绕飞成本与航线调整压力。",
-   "ai_enriched": true,
-   "id": "a9213814a8e4",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T01:12:39Z"
   },
   {
    "source": "gh_investing",
@@ -6447,9 +6783,9 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+   "title": "Musk’s SpaceX plans moon internet network with hundreds of satellites",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379734/spacex-seeks-us-approval-lunarlink-satellite-network-around-moon",
-   "summary": "SpaceX ⁠said it was ⁠seeking US approval for 605 ⁠satellites to relay communications to and from the moon, as the United States and China work to return humans to the moon. The proposed Lunarlink communications network would include 288 satellites ‌orbiting the moon to serve the surface and 317 in the space between the Earth and the moon, for crews on Starsh",
+   "summary": "Elon Musk’s space company SpaceX plans to build a satellite internet network on the moon modelled on its Starlink system. “Humanity is ready to establish a permanent presence on the Moon, and we’re developing Lunarlink to connect with future explorers and self-growing cities,” the company posted on X on Tuesday. The Lunarlink network is to comprise 605 satel",
    "published_at": "2026-12-29T22:21:41Z",
    "category_hint": "trade",
    "score_hint": 48,
@@ -6468,10 +6804,10 @@
    "financial_impact": "商业航天与卫星通信产业链或获政策与订单催化。",
    "ai_enriched": true,
    "id": "28874d7c9afb",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
    "financial_assets": [
     "外汇市场",
     "全球主要股指"
@@ -6593,41 +6929,6 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html?.tsrc=rss",
-   "summary": "In the latest trading session, Nucor (NUE) closed at $283.85, marking a +1.86% move from the previous day.",
-   "published_at": "2026-12-29T22:15:03Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "纽柯钢铁（NUE）逆市上涨：你需要了解的情况",
-   "summary_zh": "在最近一个交易日，纽柯钢铁（NUE）收于283.85美元，较前一日上涨1.86%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "id": "018b2560552a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:15:03Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
    "title": "Lyft (LYFT) Dips More Than Broader Market: What You Should Know",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lyft-lyft-dips-more-broader-221503105.html?.tsrc=rss",
    "summary": "In the closing of the recent trading day, Lyft (LYFT) stood at $15.65, denoting a -2.13% move from the preceding trading day.",
@@ -6647,6 +6948,41 @@
    },
    "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "id": "b9ceb0f6c08b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-27T22:15:03Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html?.tsrc=rss",
+   "summary": "In the latest trading session, Nucor (NUE) closed at $283.85, marking a +1.86% move from the previous day.",
+   "published_at": "2026-12-29T22:15:03Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "纽柯钢铁（NUE）逆市上涨：你需要了解的情况",
+   "summary_zh": "在最近一个交易日，纽柯钢铁（NUE）收于283.85美元，较前一日上涨1.86%。",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+   "id": "018b2560552a",
    "place": null,
    "region": null,
    "lat": null,
@@ -7601,43 +7937,6 @@
    "expires_at": null
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.",
-   "published_at": "2026-12-29T21:59:24Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "各国领导人谴责美国打击古巴但缺乏制止意愿",
-   "summary_zh": "特朗普政府指控哈瓦那积累进攻性武器，古巴否认威胁，国际社会批评但反应有限。",
-   "ai_analysis": {
-    "impact": "避险情绪升温，油价与黄金受关注。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注冲突升级与避险资产配置。"
-   },
-   "financial_impact": "地缘冲突推升避险需求，扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "bf12c15f7536",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T21:59:24Z"
-  },
-  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
@@ -8319,43 +8618,6 @@
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
    "ai_enriched": false
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
-   "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
-   "summary": "",
-   "published_at": "2026-12-29T21:48:52Z",
-   "category_hint": "finance",
-   "score_hint": 50,
-   "domain": "finance",
-   "title_zh": "美国众议院小组将于2月与主要AI高管举行听证会",
-   "summary_zh": "美国众议院小组计划2月就人工智能议题与领先AI企业高管举行听证。",
-   "ai_analysis": {
-    "impact": "政策不确定性上升，关注监管口径。",
-    "direction": "watch",
-    "cross_domain": [
-     "ai",
-     "finance"
-    ],
-    "action": "关注听证会时间与监管表态。"
-   },
-   "financial_impact": "AI监管预期或影响科技股估值。",
-   "ai_enriched": true,
-   "id": "98b31887c587",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:48:52Z"
   },
   {
    "source": "gh_yahoo",
@@ -16157,7 +16419,7 @@
    "source_name": "SCMP",
    "title": "Admiralty MTR flashes ‘station closed’ and fire alert, but trains run as normal",
    "url": "https://www.scmp.com/news/hong-kong/transport/article/3379723/admiralty-mtr-flashes-station-closed-and-fire-alert-trains-run-normal",
-   "summary": "Hong Kong’s Admiralty MTR station displayed “station closed” signs late on Tuesday night and broadcast a fire alarm alert, though train services appeared to continue normally. A South China Morning Post reporter observed platform display screens reading “station closed” at 11.35pm, telling passengers to “follow the flashing exit sign to leave the station”. A",
+   "summary": "Hong Kong’s Admiralty MTR station briefly flashed “station closed” notices and sounded a fire alarm late on Tuesday night, though train services appeared to run as normal in what turned out to be a display system malfunction. A South China Morning Post reporter observed platform display screens reading “station closed” at 11.35pm, telling passengers to “foll",
    "published_at": "2026-12-29T16:52:30Z",
    "category_hint": "trade",
    "score_hint": 53,
@@ -44257,263 +44519,6 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-   "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-   "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions. The arrest last",
-   "published_at": "2026-12-28T13:02:52Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "以色列法院维持对巴勒斯坦和平活动人士的无审判拘留",
-   "summary_zh": "民间社会团体批评逮捕迈赫迪·图恩西，他将在恶劣条件下继续被关押。以色列法官驳回推翻六个月行政拘留令的尝试，允许其在无指控、无审判情况下继续被拘留。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Israel）。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Israel）。",
-   "id": "6e018c628c1f",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T13:02:52Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_reliefweb",
-   "source_name": "ReliefWeb",
-   "title": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 30 septembre 2026",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-30-septembre-2026",
-   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-   "published_at": "2026-12-28T13:00:57Z",
-   "category_hint": "weather",
-   "score_hint": 52,
-   "domain": "weather",
-   "id": "795fdedfb4d3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T13:00:57Z",
-   "title_zh": "刚果民主共和国：人道主义响应行动方在MVE受影响地区的行动存在情况——截至2026年9月30日",
-   "summary_zh": "刚果民主共和国，联合国人道主义事务协调厅发布，详见附图。",
-   "ai_analysis": {
-    "impact": "极端天气与灾害可能扰动能源、农业与航运；关注原油与能源、海运运价（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "weather",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_ars",
-   "source_name": "Ars Technica",
-   "title": "2026 was the year that AI changed security forever",
-   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "published_at": "2026-12-28T13:00:38Z",
-   "category_hint": "tech",
-   "score_hint": 50,
-   "domain": "tech",
-   "title_zh": "2026年：人工智能永久改变了安全格局",
-   "summary_zh": "人工智能在当今安全体系中作用的好、坏与炒作。",
-   "ai_analysis": {
-    "impact": "科技与半导体动态可能影响成长股与供应链预期；关注AI 与半导体、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "tech",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "科技与半导体动态可能影响成长股与供应链预期；关注AI 与半导体、全球主要股指（全球）。",
-   "id": "c31255950974",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T13:00:38Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-   "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-   "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Se",
-   "published_at": "2026-12-28T13:00:20Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "“从未结束”：前帝国列强被指延续殖民主义",
-   "summary_zh": "一本新书认为，前殖民者通过国际债务体系继续从压迫较贫穷国家中获益。殖民主义并未随独立而终结，而是通过国际债务和经济关系延续。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
-   "id": "30359e614c7f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T13:00:20Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
-   "url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
-   "summary": "Chinese scholars say the country should rally its universities and think tanks, while also soliciting the support of Europe, in response to Washington’s “all-out assault” in the artificial intelligence race, as sweeping US chip-control legislation targeting China is set to become law. “This is already a life-and-death struggle, a critical moment of survival,",
-   "published_at": "2026-12-28T13:00:05Z",
-   "category_hint": "trade",
-   "score_hint": 57,
-   "domain": "trade",
-   "title_zh": "学者称北京应联合高校与欧洲应对美国全面AI芯片限制",
-   "summary_zh": "中国学者表示，面对华盛顿在人工智能竞赛中的“全面攻势”，中国应联合高校和智库，并争取欧洲支持。针对中国的全面美国芯片管制立法即将成为法律。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指、AI 与半导体（Washington）。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "id": "7d90c977810b",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指、AI 与半导体（Washington）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T13:00:05Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_verge",
-   "source_name": "The Verge",
-   "title": "I’m ready to hand my inbox over to AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
-   "published_at": "2026-12-28T13:00:00Z",
-   "category_hint": "ai",
-   "score_hint": 50,
-   "domain": "ai",
-   "title_zh": "我准备把收件箱交给人工智能管理",
-   "summary_zh": "作者表示再也不想直接面对电子邮件收件箱，删除的邮件次日又回来，退订后又被重新订阅，管理收件箱费时费力，认为交给AI的时机已近。",
-   "ai_analysis": {
-    "impact": "人工智能进展可能重定价科技与半导体资产；关注AI 与半导体、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "ai",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "人工智能进展可能重定价科技与半导体资产；关注AI 与半导体、全球主要股指（全球）。",
-   "id": "a99654489733",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T13:00:00Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Hong Kong restaurants, retailers get Christmas boost as tourist numbers surge",
-   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379583/hong-kong-restaurants-retailers-get-christmas-boost-tourist-numbers-surge",
-   "summary": "Hong Kong’s restaurants and retailers enjoyed a boost over the Christmas holiday as more tourists visited the city and more residents stayed to celebrate. Samme Cheng Pak-man, chairman of the Institute of Dining Professionals, which represents about 5,000 licensed restaurants, said the dining sector fared better this Christmas than last year, with turnover u",
-   "published_at": "2026-12-28T12:51:08Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "游客激增带动香港餐饮零售业圣诞消费",
-   "summary_zh": "香港餐饮和零售业在圣诞假期获得提振，更多游客到访且更多居民留港庆祝。代表约5000家持牌餐厅的餐饮专业人士协会主席表示，今年圣诞餐饮业表现好于去年，营业额上升。",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（Hong Kong）。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "id": "26686a59d010",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（Hong Kong）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-26T12:51:08Z",
    "ai_enriched": false
   }
  ]

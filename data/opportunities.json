@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:31:29Z",
+ "generated_at": "2026-12-30T01:36:52Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -900,7 +900,7 @@
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4820,
+   "metric": 4821,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -960,7 +960,7 @@
    "name": "xuliang2024/lowb",
    "platform": "GitHub",
    "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-   "metric": 1458,
+   "metric": 1459,
    "metric_label": "stars",
    "url": "https://github.com/xuliang2024/lowb",
    "published_at": "2026-12-16T14:46:24Z",
@@ -1186,7 +1186,7 @@
    "name": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
    "platform": "Hugging Face",
    "description": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through n",
-   "metric": 17,
+   "metric": 18,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.45136",
    "published_at": "2026-12-27T19:00:00Z",
@@ -1590,16 +1590,16 @@
  ],
  "opportunities": [
   {
-   "id": "opp-001",
-   "title_zh": "AI 对话归档与搜索工具",
-   "title_en": "AI Chat Archive & Search",
-   "track": "AI Productivity",
+   "id": "opp-1",
+   "title_zh": "AI 聊天记录自托管归档与搜索",
+   "title_en": "Self-hosted AI chat archive and search",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "无直接 VC 信号，但 AI 生产力工具受关注",
-   "community_signal": "Hacker News 项目 fiche 获 3 分，解决数据可移植性痛点",
-   "target_users_zh": "重度使用多个 AI 助手的个人用户、注重隐私的团队",
-   "mvp_idea_zh": "开发自托管的 AI 对话归档工具，支持导入主流 AI 平台导出数据，提供即时搜索和标签管理，可 Docker 部署。",
-   "risk_zh": "用户习惯难以改变；大厂可能推出原生归档功能；自托管部署有技术门槛。",
+   "vc_backing": "a16z 的 Martin Casado 强调 AI 安全与数据隐私，但未直接提及此方向；社区项目 fiche 获得关注。",
+   "community_signal": "Hacker News 上 fiche 项目获得 3 分，支持多种 AI 聊天格式的自托管归档。",
+   "target_users_zh": "注重数据隐私的 AI 重度用户、开发者、企业团队",
+   "mvp_idea_zh": "开发一个 Docker 容器，支持导入主流 AI 聊天导出文件（OpenAI、Anthropic 等），提供全文搜索和本地存储，确保数据可移植且不滞留云端。",
+   "risk_zh": "大厂可能推出官方数据导出与搜索功能；自托管部署有一定技术门槛，需简化安装流程。",
    "related_urls": [
     {
      "label": "fiche GitHub",
@@ -1608,34 +1608,42 @@
    ]
   },
   {
-   "id": "opp-002",
-   "title_zh": "AI 编程代理网关与治理平台",
-   "title_en": "AI Coding Agent Gateway & Governance",
+   "id": "opp-2",
+   "title_zh": "AI 编码代理网关与成本治理",
+   "title_en": "AI coding agent gateway and cost governance",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "DevTools 赛道活跃，Ribbit Capital 等 fintech VC 关注",
-   "community_signal": "Ixway 开源项目获 Hacker News 展示，解决 AI 可见性、治理和成本控制",
-   "target_users_zh": "使用 AI 编程代理的开发团队、平台工程团队",
-   "mvp_idea_zh": "构建开源 AI 网关，统一接入多个编程代理（如 Claude Code、Codex），提供用量监控、成本控制、权限管理和审计日志。",
-   "risk_zh": "开源竞品多（LiteLLM、OpenRouter）；企业销售周期长；需持续跟进代理协议变化。",
+   "vc_backing": "Ribbit Capital 募集 15 亿美元关注金融科技与开发工具；Orange Collective 以 AI 原生风投方式投资早期项目。",
+   "community_signal": "Ixway 在 Hacker News 展示，是一个用 Elixir 编写的开源 AI 网关，支持编码代理、应用和团队的可见性、治理与成本控制。",
+   "target_users_zh": "使用多个 AI 编码代理的开发团队、平台工程团队",
+   "mvp_idea_zh": "构建一个开源 AI 网关，统一接入 OpenAI、Anthropic 等模型，提供使用量监控、成本控制、访问策略和审计日志，支持自托管。",
+   "risk_zh": "LiteLLM 等现有开源方案竞争激烈；需要持续跟进各模型 API 变化。",
    "related_urls": [
     {
      "label": "Ixway GitHub",
      "url": "https://github.com/Ixway-Labs/ixway"
+    },
+    {
+     "label": "Ribbit Capital 融资新闻",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+     "label": "Orange Collective 新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
-   "id": "opp-003",
+   "id": "opp-3",
    "title_zh": "本地优先的 macOS 计算机使用代理",
-   "title_en": "Local-First macOS Computer-Use Agent",
-   "track": "AI Agents",
+   "title_en": "Local-first macOS computer-use agent",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z 等投资机构关注 AI 代理，但无直接对应投资",
-   "community_signal": "GitHub 项目 skyfall 获 3342 星，强调本地隐私和 Apple 芯片优化",
-   "target_users_zh": "注重隐私的 Mac 用户、需要自动化桌面任务的个人和小团队",
-   "mvp_idea_zh": "基于 Gemma 和 Apple Core AI 的本地代理，理解屏幕内容并提议操作，数据不上云，支持常见桌面自动化任务。",
-   "risk_zh": "本地模型能力有限；苹果生态政策变化；用户对自动化信任度低。",
+   "vc_backing": "a16z 的 Martin Casado 对 AI 安全持乐观态度，但未直接评论此项目；社区项目 skyfall 获得高关注。",
+   "community_signal": "GitHub 上 skyfall 项目获得 3342 星，是一个基于 Gemma 和 Apple Core AI 的本地优先 macOS 计算机使用代理，无需云端。",
+   "target_users_zh": "macOS 用户、注重隐私的自动化爱好者、开发者",
+   "mvp_idea_zh": "利用 Apple Silicon 的本地 AI 能力，开发一个桌面代理，理解屏幕内容并提议操作，所有数据处理在本地完成，提供可定制的工作流。",
+   "risk_zh": "苹果可能推出类似系统级功能；本地模型性能与兼容性需持续优化。",
    "related_urls": [
     {
      "label": "skyfall GitHub",
@@ -1644,16 +1652,38 @@
    ]
   },
   {
-   "id": "opp-004",
-   "title_zh": "AI 订阅与 API 中转比价平台",
-   "title_en": "AI Subscription & API Relay Price Comparison",
-   "track": "AI Infrastructure",
+   "id": "opp-4",
+   "title_zh": "AI 代理的 API 与 MCP 索引审计",
+   "title_en": "API and MCP index auditing for AI agents",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "无直接 VC 信号，但 AI 成本优化是热点",
-   "community_signal": "GitHub 项目 lowb 获 1458 星，聚合 1400+ 卡网和 170+ API 中转站数据",
-   "target_users_zh": "AI 开发者、重度 AI 用户、采购决策者",
-   "mvp_idea_zh": "构建比价平台，实时监控各 AI 订阅和 API 中转站价格与可用性，提供价格历史、库存预警和采购 CLI。",
-   "risk_zh": "数据抓取合规风险；价格波动大；商业模式依赖广告或佣金，可能影响中立性。",
+   "vc_backing": "Permanent Capital Ventures 关注 AI 初创公司收入可持续性，强调企业销售能力。",
+   "community_signal": "Hacker News 上 agentnativeregistry.com 项目展示了一个开源评分标准和 MCP 索引，审计了 1473 个 API。",
+   "target_users_zh": "AI 代理开发者、平台团队、API 提供商",
+   "mvp_idea_zh": "建立一个开放的 API 和 MCP 服务器索引，提供标准化评分、可用性监控和安全审计，帮助 AI 代理选择可靠的工具。",
+   "risk_zh": "索引维护需要大量自动化与社区贡献；商业模式可能依赖企业版审计服务。",
+   "related_urls": [
+    {
+     "label": "Agent Native Registry",
+     "url": "https://agentnativeregistry.com/"
+    },
+    {
+     "label": "Permanent Capital Ventures 投资策略",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    }
+   ]
+  },
+  {
+   "id": "opp-5",
+   "title_zh": "AI 订阅与 API 中转价格监控",
+   "title_en": "AI subscription and API relay price tracker",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Ribbit Capital 新基金关注金融科技，可能对价格比较类产品有兴趣；但无直接背书。",
+   "community_signal": "GitHub 上 lowb 项目获得 1459 星，聚合 1400+ 卡网/发卡站 39500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini 等最低价，监控 170+ API 中转站可用率。",
+   "target_users_zh": "AI 重度用户、开发者、小型团队采购者",
+   "mvp_idea_zh": "开发一个价格比较与监控平台，实时追踪主流 AI 订阅和 API 中转站的价格与可用性，提供历史价格和采购建议，内置 CLI 工具。",
+   "risk_zh": "数据抓取可能面临反爬和法律风险；价格波动频繁，需保证数据准确性。",
    "related_urls": [
     {
      "label": "lowb GitHub",
@@ -1662,74 +1692,68 @@
    ]
   },
   {
-   "id": "opp-005",
-   "title_zh": "AI 原生工作区与文档协作",
-   "title_en": "AI-Native Workspace & Document Collaboration",
+   "id": "opp-6",
+   "title_zh": "AI 原生工作空间与文档编辑",
+   "title_en": "AI-native workspace and document editing",
    "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Vertical SaaS 受 VC 关注，Sequoia 等有布局",
-   "community_signal": "GitHub 项目 MRNote 获 4820 星，集成写作、绘图、规划及 Office 编辑",
-   "target_users_zh": "知识工作者、团队协作用户、教育机构",
-   "mvp_idea_zh": "基于开源编辑器构建 AI 原生工作区，支持实时协作、多格式文档编辑和 AI 辅助写作/绘图。",
-   "risk_zh": "Notion、Miro 等巨头竞争激烈；用户迁移成本高；功能复杂度高。",
+   "confidence": "high",
+   "vc_backing": "Khosla Ventures 募集 60 亿美元新基金，关注早期和成长阶段；a16z 的 Martin Casado 对 AI 应用有浓厚兴趣。",
+   "community_signal": "GitHub 上 MRNote 项目获得 4821 星，是一个下一代 AI 工作空间，集写作、绘图、规划及真实 Word、Excel、PowerPoint 和 PDF 编辑于一体，基于开源编辑器，支持协作。",
+   "target_users_zh": "知识工作者、团队、企业",
+   "mvp_idea_zh": "构建一个集成 AI 助手的协作工作空间，支持多种文档格式的实时编辑，利用开源编辑器内核，提供智能排版、内容生成和数据分析功能。",
+   "risk_zh": "Notion、Microsoft Office 等巨头竞争激烈；需要差异化 AI 功能并确保格式兼容性。",
    "related_urls": [
     {
      "label": "MRNote GitHub",
      "url": "https://github.com/mrnote-ai/MRNote"
-    }
-   ]
-  },
-  {
-   "id": "opp-006",
-   "title_zh": "AI 代理的 MCP 索引与 API 审计",
-   "title_en": "MCP Index & API Auditing for AI Agents",
-   "track": "AI Security",
-   "confidence": "medium",
-   "vc_backing": "a16z 关注 AI 安全，但认为不是 apocalypse",
-   "community_signal": "Hacker News 项目 agentnativeregistry 审计 1473 个 API，提供开源评分标准",
-   "target_users_zh": "AI 代理开发者、企业安全团队、API 提供商",
-   "mvp_idea_zh": "构建 MCP 索引和 API 审计平台，评估 API 对 AI 代理的友好性和安全性，提供评分和认证。",
-   "risk_zh": "标准尚未统一；企业采纳慢；安全审计责任重大。",
-   "related_urls": [
+    },
     {
-     "label": "Agent Native Registry",
-     "url": "https://agentnativeregistry.com/"
+     "label": "Khosla Ventures 新基金",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
-   "id": "opp-007",
-   "title_zh": "AI 驱动的餐厅定价与利润管理",
-   "title_en": "AI-Powered Restaurant Pricing & Profitability",
+   "id": "opp-7",
+   "title_zh": "AI 驱动的餐厅定价与利润优化",
+   "title_en": "AI-powered restaurant pricing and profitability",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS 受 VC 关注，但无直接对应投资",
-   "community_signal": "Hacker News 项目 Inzuapp 已服务 30 家餐厅，解决库存、成本和定价问题",
-   "target_users_zh": "中小餐厅老板、咖啡店、餐饮连锁管理者",
-   "mvp_idea_zh": "开发 AI 助手，连接 POS 系统，自动分析库存、成本和定价，提供利润优化建议和预警。",
-   "risk_zh": "餐饮行业数字化程度低；客户获取成本高；需要与多种 POS 集成。",
+   "vc_backing": "General Catalyst 向 AI rollup 初创公司 Aries Global 投资 5 亿美元，显示对传统行业 AI 改造的兴趣。",
+   "community_signal": "Hacker News 上 Inzuapp 项目展示，是一个 AI 助手，帮助餐厅自动化库存、成本和定价，已有 30 家餐厅使用。",
+   "target_users_zh": "中小餐厅老板、餐饮管理者",
+   "mvp_idea_zh": "开发一个 SaaS 工具，连接餐厅 POS 系统，利用 AI 分析销售、库存和成本数据，自动建议定价和采购计划，保护利润率。",
+   "risk_zh": "餐饮行业数字化程度低，销售周期长；需要与多种 POS 系统集成。",
    "related_urls": [
     {
      "label": "Inzuapp",
      "url": "https://inzuapp.com/en"
+    },
+    {
+     "label": "Aries Global 融资新闻",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
    ]
   },
   {
-   "id": "opp-008",
+   "id": "opp-8",
    "title_zh": "AI 代理的 Figma 设计读写工具",
-   "title_en": "Figma Read/Write MCP for AI Agents",
+   "title_en": "Figma read/write MCP for AI agents",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "DevTools 赛道活跃，Orange Collective 等新基金关注",
-   "community_signal": "Hacker News 项目 OpenFigma MCP 获 2 分，让 AI 代理读取和编辑 Figma 设计",
+   "vc_backing": "Orange Collective 以 AI 原生风投方式投资早期项目，可能关注开发者工具。",
+   "community_signal": "Hacker News 上 OpenFigma MCP 项目展示，允许任何 AI 代理读取和编辑 Figma 设计，获得 2 分。",
    "target_users_zh": "设计师、产品经理、前端开发者",
-   "mvp_idea_zh": "构建 MCP 服务器，允许 AI 代理读取和编辑 Figma 设计，自动化设计系统更新、内容填充和协作。",
-   "risk_zh": "Figma 官方可能推出类似功能；设计文件格式复杂；用户对 AI 编辑设计信任度低。",
+   "mvp_idea_zh": "构建一个 MCP 服务器，让 AI 代理能够解析 Figma 文件、提取设计规范并生成代码或修改设计，提升设计与开发协作效率。",
+   "risk_zh": "Figma 官方可能推出类似功能；需要处理复杂的 Figma 文件结构和权限。",
    "related_urls": [
     {
      "label": "OpenFigma MCP GitHub",
      "url": "https://github.com/mishafyi/OpenFigma-MCP"
+    },
+    {
+     "label": "Orange Collective 新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   }

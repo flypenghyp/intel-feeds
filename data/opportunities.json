@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:01:40Z",
+ "generated_at": "2026-12-31T22:31:36Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -900,7 +900,7 @@
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4992,
+   "metric": 4993,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -1590,21 +1590,17 @@
  ],
  "opportunities": [
   {
-   "id": "opp-1",
+   "id": "opp-001",
    "title_zh": "AI代理安全与验证网关",
    "title_en": "AI Agent Security & Verification Gateway",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在争议但投资活跃。",
-   "community_signal": "Hacker News上多个相关项目获得关注，如Realdetector MCP（3分）、MCP Bridge（3分），显示开发者对AI代理安全的需求。",
-   "target_users_zh": "企业AI开发团队、AI代理平台运营商、安全合规负责人",
-   "mvp_idea_zh": "提供一个即插即用的MCP服务器，对AI代理的敏感操作（如退款、审批）进行实时验证和注入攻击防护，支持自定义策略和审计日志。",
-   "risk_zh": "技术门槛高，需持续对抗新型攻击；大厂可能内置类似功能；企业采购周期长。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管有投资人认为无需过度担忧，但安全需求真实存在。",
+   "community_signal": "Hacker News上出现多个相关项目，如Realdetector MCP（AI代理的注入防火墙）和MCP Bridge（限制AI代理访问网站），显示开发者对代理安全的关注。",
+   "target_users_zh": "部署自主AI代理的企业、AI应用开发者、安全团队",
+   "mvp_idea_zh": "提供一个即插即用的安全网关，对AI代理的敏感操作（如退款、审批）进行实时验证和注入攻击防护，支持主流代理框架。",
+   "risk_zh": "技术门槛高，需持续对抗新型攻击；大厂可能内置安全功能，挤压独立产品空间。",
    "related_urls": [
-    {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    },
     {
      "label": "Realdetector MCP",
      "url": "https://realdetector.ai/agents"
@@ -1612,94 +1608,94 @@
     {
      "label": "MCP Bridge",
      "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+    },
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-2",
-   "title_zh": "AI代理浏览器权限管理",
-   "title_en": "AI Agent Browser Permission Manager",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域风投活跃，如Ribbit Capital新基金、Orange Collective的AI-native VC策略。",
-   "community_signal": "MCP Bridge项目在Hacker News展示，允许AI代理仅访问用户允许的网站，获得3分。",
-   "target_users_zh": "使用AI代理进行网页自动化的开发者、企业IT管理员",
-   "mvp_idea_zh": "开发一个浏览器扩展，让用户精细控制AI代理可以访问的网站和操作（如点击、填写表单），并提供实时监控和日志。",
-   "risk_zh": "浏览器厂商可能推出原生解决方案；用户习惯培养需要时间；安全性要求极高。",
-   "related_urls": [
-    {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
-    },
-    {
-     "label": "Ribbit Capital fund",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    },
-    {
-     "label": "Orange Collective",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-    }
-   ]
-  },
-  {
-   "id": "opp-3",
+   "id": "opp-002",
    "title_zh": "AI代理成本监控与优化平台",
    "title_en": "AI Agent Cost Monitoring & Optimization Platform",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "DevTools和AI基础设施是风投热点，如Khosla Ventures新基金、T. Rowe Price late-stage基金。",
-   "community_signal": "GitHub项目repobankroll.com可估算GitHub仓库的AI token成本，获得3分；lowb项目监控AI订阅价格，获得1520星。",
-   "target_users_zh": "AI应用开发团队、CTO/工程经理、FinOps团队",
-   "mvp_idea_zh": "提供一个仪表盘，实时追踪AI代理的token消耗和API调用成本，设置预算告警，并提供优化建议（如缓存、模型选择）。",
-   "risk_zh": "竞争激烈，云厂商可能提供类似工具；需要集成多种AI服务商；定价模式需探索。",
+   "vc_backing": "DevTools领域持续获得风投关注，如Permanent Capital Ventures关注AI初创公司的收入持续性，Orange Collective募集5600万美元专注于AI原生投资。",
+   "community_signal": "GitHub上repobankroll.com项目可估算GitHub仓库的AI token成本，获得Hacker News关注；sleepytoken项目利用闲置token，显示成本优化需求。",
+   "target_users_zh": "使用AI编码代理的开发团队、AI应用运维人员、CTO/工程经理",
+   "mvp_idea_zh": "开发一个监控平台，实时追踪AI代理的token消耗和API调用成本，提供优化建议（如缓存、模型切换），并支持预算告警。",
+   "risk_zh": "市场竞争激烈，需与云厂商监控工具差异化；数据隐私和集成复杂性可能影响 adoption。",
    "related_urls": [
     {
      "label": "Repobankroll",
      "url": "https://repobankroll.com/"
     },
     {
-     "label": "lowb",
-     "url": "https://github.com/xuliang2024/lowb"
+     "label": "Sleepytoken",
+     "url": "https://github.com/erkamyaman/sleepytoken"
     },
     {
-     "label": "Khosla Ventures",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+     "label": "Permanent Capital Ventures strategy",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     }
    ]
   },
   {
-   "id": "opp-4",
-   "title_zh": "本地优先的AI电脑使用代理",
-   "title_en": "Local-First AI Computer-Use Agent",
+   "id": "opp-003",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
    "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "AI代理是投资热点，a16z等持续布局；本地AI符合隐私趋势。",
-   "community_signal": "GitHub项目skyfall（3441星）是一个本地优先的macOS电脑使用代理，使用Gemma和Apple Core AI，数据不离开设备。",
+   "vc_backing": "AI代理是热门赛道，a16z等机构积极布局，但本地优先的隐私保护方向可能吸引关注数据安全的投资者。",
+   "community_signal": "GitHub上skyfall项目（本地macOS计算机使用代理）获得3441星，强调数据不离开设备；Hacker News上也有相关讨论。",
    "target_users_zh": "注重隐私的个人用户、中小企业、特定行业（如医疗、金融）的合规团队",
-   "mvp_idea_zh": "构建一个桌面应用，利用本地LLM理解屏幕内容并自动执行任务（如整理文件、填写表单），所有数据处理在设备端完成。",
-   "risk_zh": "本地模型性能有限；跨平台支持复杂；用户对自动化信任度低。",
+   "mvp_idea_zh": "构建一个本地运行的桌面AI代理，能理解屏幕内容并自动执行任务（如填写表单、整理文件），所有数据处理在设备端完成，支持插件扩展。",
+   "risk_zh": "技术挑战大（需高效本地模型），用户习惯培养需要时间；与云代理相比功能可能受限。",
    "related_urls": [
     {
-     "label": "skyfall",
+     "label": "Skyfall",
      "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "a16z AI",
+     "label": "a16z's Martin Casado on AI",
      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     }
    ]
   },
   {
-   "id": "opp-5",
-   "title_zh": "AI代理协作与审批工作台",
-   "title_en": "AI Agent Collaboration & Approval Workspace",
+   "id": "opp-004",
+   "title_zh": "AI驱动的科学文献发现平台",
+   "title_en": "AI-Powered Scientific Literature Discovery Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投青睐，如Sequoia印度基金、Planet A新基金。",
-   "community_signal": "GitHub项目BeeHerd（2分）提供一个看板，让AI代理讨论，人类审批风险操作；Spark（2分）是自托管的人机协作工作坊。",
-   "target_users_zh": "需要多AI代理协作的企业团队、项目管理办公室",
-   "mvp_idea_zh": "开发一个可视化工作台，展示多个AI代理的对话和任务进展，人类可以审批敏感操作，并设置代理间的协作规则。",
-   "risk_zh": "市场教育成本高；与现有协作工具（如Slack、Teams）集成挑战；代理可靠性问题。",
+   "vc_backing": "Vertical SaaS受风投青睐，如Sequoia前投资人募集3.35亿美元专注印度创始人，但科学文献细分领域暂无直接信号。",
+   "community_signal": "Hacker News上Science Signals项目每日筛选5篇最重要科学论文，获得关注；显示研究人员对高效文献筛选的需求。",
+   "target_users_zh": "科研人员、研究生、企业研发部门、学术图书馆",
+   "mvp_idea_zh": "利用AI每日分析数千篇新论文，根据用户研究领域个性化推荐最重要的5篇，并提供摘要和趋势分析。",
+   "risk_zh": "学术市场付费意愿有限，需证明能显著提升研究效率；与现有学术数据库（如Google Scholar）竞争。",
+   "related_urls": [
+    {
+     "label": "Science Signals",
+     "url": "https://sciencesignals.com/"
+    },
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
+   "title_zh": "AI代理编排与审批工作台",
+   "title_en": "AI Agent Orchestration & Approval Workbench",
+   "track": "AI Agents",
+   "confidence": "medium",
+   "vc_backing": "AI代理编排是新兴方向，Orange Collective等AI原生风投可能关注，但暂无直接大额融资信号。",
+   "community_signal": "GitHub上BeeHerd项目（AI代理讨论板，人工审批风险操作）和Spark项目（自托管的人机协作工坊）均获得关注，显示对可控代理工作流的需求。",
+   "target_users_zh": "需要管理多个AI代理的团队、自动化流程负责人、AI运维工程师",
+   "mvp_idea_zh": "提供一个可视化工作台，让多个AI代理协作完成任务，关键操作需人工审批，并记录完整审计日志。",
+   "risk_zh": "市场尚早，需教育用户；与现有RPA和低代码平台竞争。",
    "related_urls": [
     {
      "label": "BeeHerd",
@@ -1710,74 +1706,74 @@
      "url": "https://github.com/sime443/Spark"
     },
     {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
-   "id": "opp-6",
-   "title_zh": "AI原生文档与知识库",
-   "title_en": "AI-Native Document & Knowledge Base",
+   "id": "opp-006",
+   "title_zh": "AI订阅与API价格比价平台",
+   "title_en": "AI Subscription & API Price Comparison Platform",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Vertical SaaS领域持续有资金注入，但比价平台模式可能不被风投看好，需验证规模化能力。",
+   "community_signal": "GitHub上lowb项目聚合1400+卡网和170+API中转站价格，获得1520星，显示开发者对成本敏感和比价需求。",
+   "target_users_zh": "AI开发者、初创公司、需要采购AI服务的企业",
+   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供采购建议和告警。",
+   "risk_zh": "数据抓取可能面临法律风险；盈利模式依赖佣金或广告，可能难以规模化。",
+   "related_urls": [
+    {
+     "label": "Lowb",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Vertical SaaS funding",
+     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+    }
+   ]
+  },
+  {
+   "id": "opp-007",
+   "title_zh": "AI原生文档协作工作区",
+   "title_en": "AI-Native Document Collaboration Workspace",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "Vertical SaaS和AI应用是风投重点，如General Catalyst的AI rollup策略。",
-   "community_signal": "GitHub项目MRNote（4992星）是一个下一代AI工作区，集成了写作、绘图、规划及Office文件编辑，基于开源编辑器构建。",
-   "target_users_zh": "知识工作者、团队协作场景、教育机构",
-   "mvp_idea_zh": "打造一个AI原生的工作区，支持实时协作、智能内容生成（如自动总结、翻译）、以及无缝编辑Word/Excel/PPT文件。",
-   "risk_zh": "竞争激烈（Notion、Microsoft等）；用户迁移成本高；AI功能需深度集成。",
+   "vc_backing": "Vertical SaaS是风投重点赛道，Sequoia、General Catalyst等持续加注，AI原生办公工具可能吸引投资。",
+   "community_signal": "GitHub上MRNote项目（AI工作区，集成写作、绘图、Office编辑）获得4993星，显示对一体化AI协作工具的兴趣。",
+   "target_users_zh": "知识工作者、远程团队、教育机构、中小企业",
+   "mvp_idea_zh": "打造一个AI原生工作区，支持实时协作、智能内容生成、多格式文档编辑（Word、Excel、PPT），并内置AI助手。",
+   "risk_zh": "竞争激烈（Notion、Microsoft等），需差异化；用户迁移成本高。",
    "related_urls": [
     {
      "label": "MRNote",
      "url": "https://github.com/mrnote-ai/MRNote"
     },
     {
-     "label": "General Catalyst AI rollup",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+     "label": "Sequoia Stripe fund",
+     "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
     }
    ]
   },
   {
-   "id": "opp-7",
-   "title_zh": "AI代理的网站优化与审计工具",
+   "id": "opp-008",
+   "title_zh": "AI代理网站优化与审计工具",
    "title_en": "AI Agent Website Optimization & Audit Tool",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "DevTools领域投资活跃，如Permanent Capital Ventures关注AI startup收入持续性。",
-   "community_signal": "GitHub项目agent-web-ranker（3分）是一个零依赖工具，用于审计网站对AI爬虫、MCP、SEO和GEO的优化，帮助网站进入AI代理排名前1%。",
-   "target_users_zh": "网站运营者、SEO专家、数字营销团队",
-   "mvp_idea_zh": "提供一个CLI工具和在线仪表盘，分析网站对AI代理的友好度（如结构化数据、MCP支持），并给出优化建议和排名追踪。",
-   "risk_zh": "标准尚未统一；市场需求不确定；大厂可能免费提供类似功能。",
+   "vc_backing": "DevTools领域有风投关注，如Ribbit Capital募集15亿美元，但网站优化工具细分市场较小。",
+   "community_signal": "Hacker News上agent-web-ranker项目提供零依赖CLI审计网站对AI爬虫的友好度，获得关注，显示GEO（生成引擎优化）需求萌芽。",
+   "target_users_zh": "SEO专家、网站管理员、数字营销人员、开发者",
+   "mvp_idea_zh": "开发一个工具，审计网站对AI代理和爬虫的可访问性，提供优化建议（如结构化数据、MCP支持），并监控在AI搜索中的排名。",
+   "risk_zh": "市场教育成本高；标准未统一，可能依赖大厂生态。",
    "related_urls": [
     {
-     "label": "agent-web-ranker",
+     "label": "Agent Web Ranker",
      "url": "https://github.com/fritzpaz/agent-web-ranker"
     },
     {
-     "label": "Permanent Capital Ventures",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
-    }
-   ]
-  },
-  {
-   "id": "opp-8",
-   "title_zh": "AI驱动的科学论文重要性筛选",
-   "title_en": "AI-Powered Science Paper Importance Filter",
-   "track": "AI for Science",
-   "confidence": "medium",
-   "vc_backing": "AI for Science是新兴领域，风投关注度上升，如Planet A新基金关注社会效益科技。",
-   "community_signal": "Hacker News项目Science Signals（4分）每天分析数千篇论文，找出最重要的5篇，用户反馈积极。",
-   "target_users_zh": "科研人员、研究生、科技爱好者、研发团队",
-   "mvp_idea_zh": "构建一个每日摘要服务，利用LLM评估新发布科学论文的重要性，为用户提供个性化推荐和趋势分析。",
-   "risk_zh": "评估准确性挑战；学术数据库版权问题；用户付费意愿待验证。",
-   "related_urls": [
-    {
-     "label": "Science Signals",
-     "url": "https://sciencesignals.com/"
-    },
-    {
-     "label": "Planet A fund",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+     "label": "Ribbit Capital fund",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   }

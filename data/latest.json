@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-31T03:01:15Z",
+ "generated_at": "2026-12-31T03:31:12Z",
  "count": 1200,
- "fresh": 694,
- "ok_sources": 38,
+ "fresh": 664,
+ "ok_sources": 36,
  "errors": [
-  "GDACS: <urlopen error timed out>"
+  "GDACS: The read operation timed out",
+  "ReliefWeb: empty body HTTP 202",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -275,7 +277,7 @@
    "homepage": "https://www.gdacs.org",
    "status": "error",
    "count": 0,
-   "error": "<urlopen error timed out>"
+   "error": "The read operation timed out"
   },
   {
    "id": "gh_reliefweb",
@@ -283,9 +285,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -383,9 +385,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -471,11 +473,11 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
+   "url": "http://www.meteor.com",
    "homepage": "https://news.ycombinator.com",
-   "status": "error",
-   "count": 0,
-   "error": "The read operation timed out"
+   "status": "ok",
+   "count": 25,
+   "error": ""
   },
   {
    "id": "opp_github",
@@ -512,6 +514,227 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
+   "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
+   "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
+   "summary": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Odebrecht to secure public works contracts in the Central American country. Ten others, including four former ministers, were also convicted and sentenced in conne",
+   "published_at": "2026-12-31T03:24:37Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "id": "18248c60a425",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "或影响巴拿马公共工程招标与外资信心，关注外汇市场与全球主要股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:24:37Z",
+   "title_zh": "巴拿马前总统因贿赂丑闻获刑10年但免于入狱",
+   "summary_zh": "巴拿马法院裁定前总统里卡多·马蒂内利洗钱罪成立，判处10年监禁，涉及巴西建筑巨头奥德布雷希特为获取公共工程合同而支付的数百万美元贿赂；另有包括四名前部长在内的十人同案获刑。",
+   "ai_analysis": {
+    "impact": "拉美反腐执法强化，公共工程合同与跨境资本流动存在不确定性。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "跟踪巴拿马基建项目与奥德布雷希特相关合同风险敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "summary": "",
+   "published_at": "2026-12-31T03:13:39Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "b1c34f32f697",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源",
+    "关键矿产"
+   ],
+   "financial_impact": "推升铜价与下游制造成本，扰动海运运价与能源需求，关注关键矿产、海运运价、原油与能源。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:13:39Z",
+   "title_zh": "特朗普自1月1日起对精炼铜进口征收15%关税",
+   "summary_zh": "美国宣布自1月1日起对精炼铜进口加征15%关税，贸易保护措施升级。",
+   "ai_analysis": {
+    "impact": "铜贸易流向重构，美国进口成本上升，全球铜价与相关股指波动加大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance",
+     "commodities"
+    ],
+    "action": "评估铜相关产业链成本传导与库存对冲需求。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+   "summary": "",
+   "published_at": "2026-12-31T03:13:24Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "法官驳回谷歌、Meta、TikTok阻止加州青少年社交媒体法的请求",
+   "summary_zh": "法院拒绝科技巨头阻止加州青少年社交媒体监管法生效的申请，平台合规压力上升。",
+   "ai_analysis": {
+    "impact": "平台面临更严格内容与年龄验证义务，合规支出增加。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade"
+    ],
+    "action": "关注科技平台监管诉讼进展及合规成本。"
+   },
+   "financial_impact": "监管合规成本上升或压制科技股估值，关注全球主要股指与外汇市场。",
+   "ai_enriched": true,
+   "id": "475a1b310a89",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:13:24Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+   "summary": "",
+   "published_at": "2026-12-31T03:12:26Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "f0dd208f7248",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "压制中国车企出口预期，关注外汇市场与全球主要股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:12:26Z",
+   "title_zh": "特朗普签署法案至少至2042年禁止中国汽车",
+   "summary_zh": "美国立法禁止中国汽车进入市场，禁令至少持续至2042年。",
+   "ai_analysis": {
+    "impact": "中美汽车贸易壁垒长期化，中国车企海外布局与供应链承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance",
+     "auto"
+    ],
+    "action": "关注中国车企出口替代市场与北美供应链调整。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
+   "url": "https://www.fool.com/investing/2026/12/30/here-s-how-fast-you-could-get-usd100-000-with-the-s-and-p-500-vs-cash-savings-accounts/?.tsrc=rss",
+   "summary": "Based on recent high-yield savings account APYs and long-term stock market returns, the S&P 500 could help you get $100,000 of savings much faster.",
+   "published_at": "2026-12-31T03:05:02Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "bfbb943d9023",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "反映股债与现金收益率比较，关注全球主要股指、利率与债市。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:05:02Z",
+   "title_zh": "标普500与现金储蓄账户积累10万美元速度对比",
+   "summary_zh": "基于近期高收益储蓄账户年化利率与股市长期回报，标普500可更快积累至10万美元储蓄。",
+   "ai_analysis": {
+    "impact": "利率高位下现金吸引力仍存，但长期权益回报优势明显。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率路径对现金与权益配置比价的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
+   "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
+   "summary": "Rubio has been in the spotlight over the strike. Vance has avoided it.",
+   "published_at": "2026-12-31T03:03:00Z",
+   "category_hint": "finance",
+   "score_hint": 62,
+   "domain": "finance",
+   "title_zh": "美国打击古巴后万斯与卢比奥在2028年政治钢丝上行走",
+   "summary_zh": "美国对古巴发动打击后，卢比奥成为焦点，万斯则回避相关议题。",
+   "ai_analysis": {
+    "impact": "地缘政治与选举因素交织，市场关注政策走向。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪美国对古巴政策与选举动态。"
+   },
+   "financial_impact": "美国政治与外交不确定性可能影响外汇与股指情绪。",
+   "ai_enriched": true,
+   "id": "b320da616216",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:03:00Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
    "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
    "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
    "summary": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and into production. The December 22-23 event was hosted by the People’s Liberation Army National University of Defence Technology (NUDT) in the",
@@ -519,19 +742,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "ec74631e1b85",
-   "place": "Beijing",
-   "region": "East Asia",
-   "lat": 39.9042,
-   "lng": 116.4074,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "军民融合政策推进可能影响国防产业链与出口管制预期，关注外汇市场与全球主要股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T03:00:15Z",
    "title_zh": "中国推动军工科研成果转化，强化军民融合",
    "summary_zh": "国防科技大学举办首届成果转化会议，向潜在制造商和投资者展示100多项创新成果，旨在落实北京关于推动军事科研走出实验室、进入生产的要求。",
    "ai_analysis": {
@@ -543,7 +753,20 @@
     ],
     "action": "跟踪军民融合政策与国防科技转化进展，评估对相关产业链及出口管制的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "军民融合政策推进可能影响国防产业链与出口管制预期，关注外汇市场与全球主要股指。",
+   "ai_enriched": true,
+   "id": "ec74631e1b85",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:00:15Z"
   },
   {
    "source": "gh_investing",
@@ -664,20 +887,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "686b23e7f8dc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘冲突可能推升避险情绪并扰动能源与航运，关注黄金、原油与全球主要股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:33:12Z",
    "title_zh": "印尼巴布亚暴力冲突持续，至少62人死亡",
    "summary_zh": "巴布亚领导人呼吁和平谈判，此前骚乱造成至少62人死亡，冲突可追溯至殖民统治结束时期。",
    "ai_analysis": {
@@ -688,7 +897,21 @@
     ],
     "action": "关注冲突升级与和平谈判进展，评估对区域能源与航运的扰动。"
    },
-   "ai_enriched": true
+   "financial_impact": "地缘冲突可能推升避险情绪并扰动能源与航运，关注黄金、原油与全球主要股指。",
+   "ai_enriched": true,
+   "id": "686b23e7f8dc",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:33:12Z"
   },
   {
    "source": "gh_investing",
@@ -781,20 +1004,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "1497b9879a6f",
-   "place": "Brazil",
-   "region": "Americas",
-   "lat": -14.235,
-   "lng": -51.9253,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "政治不确定性可能影响巴西资产与避险情绪，关注黄金、原油与全球主要股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:27:02Z",
    "title_zh": "巴西最高法院法官驳回博索纳罗减刑请求",
    "summary_zh": "法官亚历山大·德莫赖斯拒绝依据新法将刑期从27年减至22年的请求。",
    "ai_analysis": {
@@ -805,7 +1014,21 @@
     ],
     "action": "跟踪巴西政治与司法进展，评估对当地资产与避险情绪的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "政治不确定性可能影响巴西资产与避险情绪，关注黄金、原油与全球主要股指。",
+   "ai_enriched": true,
+   "id": "1497b9879a6f",
+   "place": "Brazil",
+   "region": "Americas",
+   "lat": -14.235,
+   "lng": -51.9253,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:27:02Z"
   },
   {
    "source": "gh_reliefweb",
@@ -853,6 +1076,18 @@
    "category_hint": "military",
    "score_hint": 55,
    "domain": "military",
+   "title_zh": "新报告披露爱泼斯坦在新墨西哥州牧场的不当行为",
+   "summary_zh": "新墨西哥州幸存者真相委员会批评执法部门失职，使爱泼斯坦得以逃避审查。",
+   "ai_analysis": {
+    "impact": "执法失职引发问责与声誉风险，社会关注度上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注后续调查与问责进展，评估对相关机构声誉的影响。"
+   },
+   "financial_impact": "事件主要影响社会与法律风险，对能源与航运影响有限，关注黄金与全球主要股指。",
+   "ai_enriched": true,
    "id": "bcb2dd2adc8e",
    "place": "Mexico",
    "region": "Americas",
@@ -864,21 +1099,9 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "事件主要影响社会与法律风险，对能源与航运影响有限，关注黄金与全球主要股指。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-29T02:26:07Z",
-   "title_zh": "新报告披露爱泼斯坦在新墨西哥州牧场的不当行为",
-   "summary_zh": "新墨西哥州幸存者真相委员会批评执法部门失职，使爱泼斯坦得以逃避审查。",
-   "ai_analysis": {
-    "impact": "执法失职引发问责与声誉风险，社会关注度上升。",
-    "direction": "watch",
-    "cross_domain": [
-     "military"
-    ],
-    "action": "关注后续调查与问责进展，评估对相关机构声誉的影响。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-29T02:26:07Z"
   },
   {
    "source": "gh_aljazeera",
@@ -890,20 +1113,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "84dd989fa8a5",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "停火可能缓和避险情绪并影响能源价格，关注黄金、原油与全球主要股指。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "俄乌换俘后短暂停火生效",
    "summary_zh": "俄乌在完成换俘后实施短暂停火。",
    "ai_analysis": {
@@ -914,7 +1123,21 @@
     ],
     "action": "跟踪停火持续性与后续谈判，评估对能源与避险资产的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "停火可能缓和避险情绪并影响能源价格，关注黄金、原油与全球主要股指。",
+   "ai_enriched": true,
+   "id": "84dd989fa8a5",
+   "place": "Ukraine",
+   "region": "Europe",
+   "lat": 48.3794,
+   "lng": 31.1656,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_investing",
@@ -1248,9 +1471,9 @@
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+   "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
    "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-   "summary": "Embattled retailer David Jones pauses gift card and reward point redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December, announcing that figure in an ASX update on New Year’s",
+   "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announcement to the ASX on New Year’s eve came as embattled retail",
    "published_at": "2026-12-31T02:08:58Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -1275,7 +1498,6 @@
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "黄金与避险",
     "外汇市场",
     "全球主要股指"
    ],
@@ -1545,42 +1767,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-   "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
-   "summary": "Rubio has been in the spotlight over the strike. Vance has avoided it.",
-   "published_at": "2026-12-31T02:00:00Z",
-   "category_hint": "finance",
-   "score_hint": 62,
-   "domain": "finance",
-   "title_zh": "美国打击古巴后万斯与卢比奥在2028年政治钢丝上行走",
-   "summary_zh": "美国对古巴发动打击后，卢比奥成为焦点，万斯则回避相关议题。",
-   "ai_analysis": {
-    "impact": "地缘政治与选举因素交织，市场关注政策走向。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪美国对古巴政策与选举动态。"
-   },
-   "financial_impact": "美国政治与外交不确定性可能影响外汇与股指情绪。",
-   "ai_enriched": true,
-   "id": "b320da616216",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:00:00Z"
   },
   {
    "source": "gh_reliefweb",
@@ -2899,42 +3085,6 @@
    "signal_level": "normal",
    "expires_at": "2027-06-29T00:24:41Z",
    "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-   "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
-   "summary": "",
-   "published_at": "2026-12-31T00:18:18Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "法官驳回谷歌、Meta、TikTok阻止加州青少年社交媒体法的请求",
-   "summary_zh": "法院拒绝科技巨头阻止加州青少年社交媒体监管法生效的申请，平台合规压力上升。",
-   "ai_analysis": {
-    "impact": "平台面临更严格内容与年龄验证义务，合规支出增加。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注科技平台监管诉讼进展及合规成本。"
-   },
-   "financial_impact": "监管合规成本上升或压制科技股估值，关注全球主要股指与外汇市场。",
-   "ai_enriched": true,
-   "id": "475a1b310a89",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:18:18Z"
   },
   {
    "source": "gh_reliefweb",
@@ -9828,7 +9978,7 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say",
+   "title": "Trump was briefed on Israeli intelligence about Cuba, sources tell Reuters",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
    "summary": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter. Two of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago residen",
    "published_at": "2026-12-30T20:31:34Z",
@@ -43969,150 +44119,6 @@
    "expires_at": "2027-06-27T21:50:05Z",
    "title_zh": "南方铜业（SCCO）跌幅大于大盘：值得注意的重要事实",
    "summary_zh": "最新交易日南方铜业（SCCO）收于140.91美元，较前收盘价下跌1.32%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "ON Semiconductor Corp. (ON) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-corp-sees-more-significant-215005115.html?.tsrc=rss",
-   "summary": "The latest trading day saw ON Semiconductor Corp. (ON) settling at $67.38, representing a -2.62% change from its previous close.",
-   "published_at": "2026-12-29T21:50:05Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "id": "2f3cf0969bdb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:05Z",
-   "title_zh": "安森美半导体（ON）跌幅大于大盘：需了解的一些事实",
-   "summary_zh": "最新交易日安森美半导体（ON）收于67.38美元，较前收盘价下跌2.62%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Western Digital (WDC) Suffers a Larger Drop Than the General Market: Key Insights",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-suffers-larger-215005373.html?.tsrc=rss",
-   "summary": "In the latest trading session, Western Digital (WDC) closed at $350.91, marking a -2.11% move from the previous day.",
-   "published_at": "2026-12-29T21:50:05Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "600a318ff625",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:05Z",
-   "title_zh": "西部数据（WDC）跌幅大于大盘：关键要点",
-   "summary_zh": "最新交易时段西部数据（WDC）收于350.91美元，较前一日下跌2.11%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Reddit Inc. (RDDT) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-inc-rddt-sees-more-215005355.html?.tsrc=rss",
-   "summary": "In the closing of the recent trading day, Reddit Inc. (RDDT) stood at $107.67, denoting a -3.93% move from the preceding trading day.",
-   "published_at": "2026-12-29T21:50:05Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "d8c010bc39dc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:05Z",
-   "title_zh": "Reddit公司（RDDT）跌幅大于大盘：需了解的一些事实",
-   "summary_zh": "最近一个交易日收盘时，Reddit公司（RDDT）报107.67美元，较前一交易日下跌3.93%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Blue Bird (BLBD) Registers a Bigger Fall Than the Market: Important Facts to Note",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-registers-bigger-215004617.html?.tsrc=rss",
-   "summary": "In the latest trading session, Blue Bird (BLBD) closed at $36.53, marking a -2.33% move from the previous day.",
-   "published_at": "2026-12-29T21:50:04Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "de4e097174e2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:04Z",
-   "title_zh": "Blue Bird（BLBD）跌幅大于大盘：值得注意的重要事实",
-   "summary_zh": "最新交易时段Blue Bird（BLBD）收于36.53美元，较前一日下跌2.33%。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
     "direction": "watch",

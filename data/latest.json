@@ -1,9 +1,12 @@
 {
- "generated_at": "2026-12-31T10:26:44Z",
+ "generated_at": "2026-12-31T10:31:01Z",
  "count": 1200,
- "fresh": 739,
- "ok_sources": 39,
- "errors": [],
+ "fresh": 675,
+ "ok_sources": 37,
+ "errors": [
+  "GDACS: The read operation timed out",
+  "UN News: not well-formed (invalid token): line 1, column 0"
+ ],
  "sources_meta": [
   {
    "id": "gh_cisa_kev",
@@ -271,9 +274,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "gh_reliefweb",
@@ -291,9 +294,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "ok",
-   "count": 24,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "id": "gh_noaa",
@@ -545,6 +548,46 @@
    "expires_at": "2027-06-29T10:26:02Z"
   },
   {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+   "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "published_at": "2026-12-31T10:23:25Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "dd53a94c9199",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘冲突风险可能推升避险需求并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T10:23:25Z",
+   "title_zh": "伊朗外长称伊朗“已做好战争准备”，美国正考虑军事打击",
+   "summary_zh": "伊朗外长阿拉格齐发表上述言论之前，有报道称特朗普总统正在考虑采取新的军事行动。",
+   "ai_analysis": {
+    "impact": "避险情绪升温，原油与海运运价波动加大，全球股指承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy",
+     "shipping",
+     "financial_markets"
+    ],
+    "action": "增配黄金等避险资产，关注原油与航运运价，控制股指风险敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_scmp",
    "source_name": "SCMP",
    "title": "More than 60 feared killed by avalanche in Indian Kashmir",
@@ -554,21 +597,6 @@
    "category_hint": "trade",
    "score_hint": 69,
    "domain": "trade",
-   "id": "c8df46bfa2b6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "区域灾害对全球能源与航运影响有限，但需关注南亚物流与保险赔付。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T10:23:12Z",
    "title_zh": "印控克什米尔雪崩恐致60余人死亡",
    "summary_zh": "印控克什米尔偏远村庄遭雪崩掩埋，恐逾60人遇难；该地区正经历半个多世纪以来最严重冬季风暴，自上周五起持续强降雪降雨。",
    "ai_analysis": {
@@ -580,7 +608,22 @@
     ],
     "action": "跟踪灾情与救援进展，评估南亚供应链扰动。"
    },
-   "ai_enriched": true
+   "financial_impact": "区域灾害对全球能源与航运影响有限，但需关注南亚物流与保险赔付。",
+   "ai_enriched": true,
+   "id": "c8df46bfa2b6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T10:23:12Z"
   },
   {
    "source": "gh_bbc",
@@ -706,20 +749,6 @@
    "category_hint": "finance",
    "score_hint": 50,
    "domain": "finance",
-   "id": "a049d0a0d4c6",
-   "place": "Shanghai",
-   "region": "East Asia",
-   "lat": 31.2304,
-   "lng": 121.4737,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "半导体融资活跃度提升，利好国产显示芯片产业链估值。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:12:59Z",
    "title_zh": "显示芯片设计商集创北方拟上海IPO募资7.5亿美元",
    "summary_zh": "中国显示驱动芯片设计企业集创北方寻求在上海上市，拟募资约7.5亿美元。",
    "ai_analysis": {
@@ -731,7 +760,21 @@
     ],
     "action": "关注IPO定价与募资用途，跟踪显示芯片板块。"
    },
-   "ai_enriched": true
+   "financial_impact": "半导体融资活跃度提升，利好国产显示芯片产业链估值。",
+   "ai_enriched": true,
+   "id": "a049d0a0d4c6",
+   "place": "Shanghai",
+   "region": "East Asia",
+   "lat": 31.2304,
+   "lng": 121.4737,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:12:59Z"
   },
   {
    "source": "gh_investing",
@@ -743,19 +786,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "b42ff8fd0181",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "耐克股价承压，消费与零售板块情绪偏弱。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:12:53Z",
    "title_zh": "Stifel维持耐克“持有”评级，担忧库存与盈利",
    "summary_zh": "Stifel重申耐克“持有”评级，理由为库存与盈利前景担忧。",
    "ai_analysis": {
@@ -767,7 +797,20 @@
     ],
     "action": "关注耐克库存去化与下季指引。"
    },
-   "ai_enriched": true
+   "financial_impact": "耐克股价承压，消费与零售板块情绪偏弱。",
+   "ai_enriched": true,
+   "id": "b42ff8fd0181",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:12:53Z"
   },
   {
    "source": "gh_investing",
@@ -779,20 +822,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "9112d0550cc7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "和解降低法律尾部风险，但监管与合规成本仍存。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:12:50Z",
    "title_zh": "B.Riley重申Snap评级，此前达成青少年安全和解",
    "summary_zh": "在Snap就青少年安全诉讼达成和解后，B.Riley重申其评级。",
    "ai_analysis": {
@@ -804,7 +833,21 @@
     ],
     "action": "跟踪和解金额与后续监管动向。"
    },
-   "ai_enriched": true
+   "financial_impact": "和解降低法律尾部风险，但监管与合规成本仍存。",
+   "ai_enriched": true,
+   "id": "9112d0550cc7",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:12:50Z"
   },
   {
    "source": "gh_bbc",
@@ -816,6 +859,18 @@
    "category_hint": "military",
    "score_hint": 55,
    "domain": "military",
+   "title_zh": "新墨西哥调查指英国女子被贩运至爱泼斯坦牧场",
+   "summary_zh": "针对爱泼斯坦新墨西哥牧场的调查报告披露一名英国女子被贩运，并称安德鲁·蒙巴顿-温莎曾到访。",
+   "ai_analysis": {
+    "impact": "声誉与法律风险事件。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注后续司法进展与相关机构合规影响。"
+   },
+   "financial_impact": "对金融市场直接影响有限，或加剧声誉与合规审查。",
+   "ai_enriched": true,
    "id": "d2b470348b1f",
    "place": "Mexico",
    "region": "Americas",
@@ -827,21 +882,9 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "对金融市场直接影响有限，或加剧声誉与合规审查。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-29T10:11:44Z",
-   "title_zh": "新墨西哥调查指英国女子被贩运至爱泼斯坦牧场",
-   "summary_zh": "针对爱泼斯坦新墨西哥牧场的调查报告披露一名英国女子被贩运，并称安德鲁·蒙巴顿-温莎曾到访。",
-   "ai_analysis": {
-    "impact": "声誉与法律风险事件。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注后续司法进展与相关机构合规影响。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-29T10:11:44Z"
   },
   {
    "source": "gh_splash",
@@ -853,21 +896,6 @@
    "category_hint": "supply",
    "score_hint": 61,
    "domain": "supply",
-   "id": "69c38733a666",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "造船订单反映运力扩张预期，或影响未来运价与航运股估值。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T10:07:46Z",
    "title_zh": "中远海运年末下单10亿美元集装箱船",
    "summary_zh": "中远海运批准通过全资子公司订造12艘6000TEU集装箱船，订单约10亿美元，由黄埔文冲承建。",
    "ai_analysis": {
@@ -879,7 +907,22 @@
     ],
     "action": "跟踪交付节奏与集装箱运价走势。"
    },
-   "ai_enriched": true
+   "financial_impact": "造船订单反映运力扩张预期，或影响未来运价与航运股估值。",
+   "ai_enriched": true,
+   "id": "69c38733a666",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T10:07:46Z"
   },
   {
    "source": "gh_investing",
@@ -891,19 +934,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "0184d79edc5a",
-   "place": "Singapore",
-   "region": "Southeast Asia",
-   "lat": 1.3521,
-   "lng": 103.8198,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "利好新加坡元与区域股指，强化东南亚增长预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:06:24Z",
    "title_zh": "新加坡总理称经济增速超预期",
    "summary_zh": "新加坡总理表示，尽管面临挑战，经济增速仍高于预期。",
    "ai_analysis": {
@@ -915,7 +945,20 @@
     ],
     "action": "关注新加坡GDP与货币政策表态。"
    },
-   "ai_enriched": true
+   "financial_impact": "利好新加坡元与区域股指，强化东南亚增长预期。",
+   "ai_enriched": true,
+   "id": "0184d79edc5a",
+   "place": "Singapore",
+   "region": "Southeast Asia",
+   "lat": 1.3521,
+   "lng": 103.8198,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:06:24Z"
   },
   {
    "source": "gh_scmp",
@@ -927,19 +970,6 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "15818022f3f0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对金融市场无直接影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:05:06Z",
    "title_zh": "退休法医无惧悬赏，将数十年经验写成畅销书",
    "summary_zh": "华中科技大学退休法医刘良称因直言真相遭悬赏，但表示无所畏惧，退休后出版首部著作。",
    "ai_analysis": {
@@ -950,7 +980,20 @@
     ],
     "action": "无需特别市场操作，关注舆情。"
    },
-   "ai_enriched": true
+   "financial_impact": "对金融市场无直接影响。",
+   "ai_enriched": true,
+   "id": "15818022f3f0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:05:06Z"
   },
   {
    "source": "gh_investing",
@@ -962,21 +1005,6 @@
    "category_hint": "finance",
    "score_hint": 50,
    "domain": "finance",
-   "id": "cdb07842a91b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体",
-    "关键矿产"
-   ],
-   "financial_impact": "交易规模小，反映加密挖矿资产估值与退出压力。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:04:29Z",
    "title_zh": "SOLAI拟80万美元出售埃塞俄比亚加密挖矿数据中心",
    "summary_zh": "SOLAI计划以80万美元出售其位于埃塞俄比亚的加密货币挖矿数据中心。",
    "ai_analysis": {
@@ -988,7 +1016,22 @@
     ],
     "action": "关注加密矿业资本开支与电力成本趋势。"
    },
-   "ai_enriched": true
+   "financial_impact": "交易规模小，反映加密挖矿资产估值与退出压力。",
+   "ai_enriched": true,
+   "id": "cdb07842a91b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:04:29Z"
   },
   {
    "source": "gh_investing",
@@ -1000,19 +1043,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "3d6b793d006c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "避免退市风险，但合股或稀释股东信心。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:04:28Z",
    "title_zh": "Gamehaus经合股后恢复纳斯达克报价合规",
    "summary_zh": "Gamehaus通过股份合并重新满足纳斯达克最低报价要求。",
    "ai_analysis": {
@@ -1023,7 +1053,20 @@
     ],
     "action": "关注合股后流动性与股价表现。"
    },
-   "ai_enriched": true
+   "financial_impact": "避免退市风险，但合股或稀释股东信心。",
+   "ai_enriched": true,
+   "id": "3d6b793d006c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:04:28Z"
   },
   {
    "source": "gh_reliefweb",
@@ -1035,6 +1078,19 @@
    "category_hint": "weather",
    "score_hint": 77,
    "domain": "weather",
+   "title_zh": "联合国难民署乌克兰行动更新（12月11日）",
+   "summary_zh": "11月俄罗斯持续对乌克兰能源、交通等关键基础设施发动大规模导弹与无人机袭击，造成重大伤亡。",
+   "ai_analysis": {
+    "impact": "冲突持续，能源与避险资产受支撑。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "supply"
+    ],
+    "action": "跟踪能源设施受损与欧洲天然气价格。"
+   },
+   "financial_impact": "能源基础设施受袭或推升欧洲能源价格与避险需求。",
+   "ai_enriched": true,
    "id": "71028cb694ae",
    "place": "Ukraine",
    "region": "Europe",
@@ -1047,22 +1103,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "能源基础设施受袭或推升欧洲能源价格与避险需求。",
    "retention": "permanent",
    "signal_level": "high",
-   "expires_at": null,
-   "title_zh": "联合国难民署乌克兰行动更新（12月11日）",
-   "summary_zh": "11月俄罗斯持续对乌克兰能源、交通等关键基础设施发动大规模导弹与无人机袭击，造成重大伤亡。",
-   "ai_analysis": {
-    "impact": "冲突持续，能源与避险资产受支撑。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "supply"
-    ],
-    "action": "跟踪能源设施受损与欧洲天然气价格。"
-   },
-   "ai_enriched": true
+   "expires_at": null
   },
   {
    "source": "gh_reliefweb",
@@ -1074,19 +1117,6 @@
    "category_hint": "weather",
    "score_hint": 52,
    "domain": "weather",
-   "id": "62bf9b189a3d",
-   "place": "Pakistan",
-   "region": "South Asia",
-   "lat": 30.3753,
-   "lng": 69.3451,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "边境流动与遣返或影响区域劳动力与贸易通道。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T10:03:22Z",
    "title_zh": "联合国难民署-国际移民组织巴基斯坦流动监测快报",
    "summary_zh": "巴基斯坦与阿富汗边境非法外国人遣返计划下的逮捕、拘留与流动监测数据更新。",
    "ai_analysis": {
@@ -1097,7 +1127,20 @@
     ],
     "action": "关注巴阿边境贸易与物流通行情况。"
    },
-   "ai_enriched": true
+   "financial_impact": "边境流动与遣返或影响区域劳动力与贸易通道。",
+   "ai_enriched": true,
+   "id": "62bf9b189a3d",
+   "place": "Pakistan",
+   "region": "South Asia",
+   "lat": 30.3753,
+   "lng": 69.3451,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T10:03:22Z"
   },
   {
    "source": "gh_nyt",
@@ -1109,20 +1152,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "a22a39f698fc",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "战局变化或影响避险资产与欧洲能源风险溢价。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T10:01:25Z",
    "title_zh": "乌克兰重回攻势之年",
    "summary_zh": "乌克兰多年来最大规模反攻“鲸鱼行动”显示战场势头不再有利于俄罗斯。",
    "ai_analysis": {
@@ -1134,7 +1163,21 @@
     ],
     "action": "跟踪战局进展与欧洲能源、黄金反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "战局变化或影响避险资产与欧洲能源风险溢价。",
+   "ai_enriched": true,
+   "id": "a22a39f698fc",
+   "place": "Ukraine",
+   "region": "Europe",
+   "lat": 48.3794,
+   "lng": 31.1656,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T10:01:25Z"
   },
   {
    "source": "gh_nyt",
@@ -1146,20 +1189,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "9e7bef1c5a23",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "对金融市场无直接影响。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T10:01:04Z",
    "title_zh": "加拿大农村社区将引入街道名称与门牌号",
    "summary_zh": "西北地区小型社区首次采用街道名称，以应对现代化压力。",
    "ai_analysis": {
@@ -1170,7 +1199,21 @@
     ],
     "action": "无需市场操作。"
    },
-   "ai_enriched": true
+   "financial_impact": "对金融市场无直接影响。",
+   "ai_enriched": true,
+   "id": "9e7bef1c5a23",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T10:01:04Z"
   },
   {
    "source": "gh_scmp",
@@ -1193,6 +1236,8 @@
     ],
     "action": "关注监管调查与地产开发商合规成本。"
    },
+   "financial_impact": "或推高建筑与地产合规成本，影响地产股与保险。",
+   "ai_enriched": true,
    "id": "0513604eb2f3",
    "place": "Hong Kong",
    "region": "East Asia",
@@ -1202,11 +1247,9 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "或推高建筑与地产合规成本，影响地产股与保险。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T10:00:18Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-29T10:00:18Z"
   },
   {
    "source": "gh_techreview",
@@ -1218,6 +1261,19 @@
    "category_hint": "ai",
    "score_hint": 65,
    "domain": "ai",
+   "title_zh": "哥本哈根探索清洁航运路径",
+   "summary_zh": "丹麦航运占其排放57%，哥本哈根正推动航运脱碳转型。",
+   "ai_analysis": {
+    "impact": "航运脱碳政策信号。",
+    "direction": "watch",
+    "cross_domain": [
+     "supply",
+     "trade"
+    ],
+    "action": "跟踪绿色燃料成本与航运运价传导。"
+   },
+   "financial_impact": "清洁航运转型或推高航运成本，影响运价与能源结构。",
+   "ai_enriched": true,
    "id": "75af85fa4dea",
    "place": null,
    "region": null,
@@ -1230,22 +1286,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "清洁航运转型或推高航运成本，影响运价与能源结构。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-29T10:00:00Z",
-   "title_zh": "哥本哈根探索清洁航运路径",
-   "summary_zh": "丹麦航运占其排放57%，哥本哈根正推动航运脱碳转型。",
-   "ai_analysis": {
-    "impact": "航运脱碳政策信号。",
-    "direction": "watch",
-    "cross_domain": [
-     "supply",
-     "trade"
-    ],
-    "action": "跟踪绿色燃料成本与航运运价传导。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-29T10:00:00Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1257,20 +1300,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "71a6bc4fbf0e",
-   "place": "Istanbul",
-   "region": "Europe",
-   "lat": 41.0082,
-   "lng": 28.9784,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "对市场影响有限，或加剧中东地缘情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T09:56:24Z",
    "title_zh": "伊斯坦布尔新年巴勒斯坦游行前升起Handala气球",
    "summary_zh": "伊斯坦布尔竖起18米Handala气球，迎接元旦巴勒斯坦游行。",
    "ai_analysis": {
@@ -1281,7 +1310,21 @@
     ],
     "action": "关注中东局势与避险资产反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "对市场影响有限，或加剧中东地缘情绪。",
+   "ai_enriched": true,
+   "id": "71a6bc4fbf0e",
+   "place": "Istanbul",
+   "region": "Europe",
+   "lat": 41.0082,
+   "lng": 28.9784,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T09:56:24Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1293,21 +1336,6 @@
    "category_hint": "military",
    "score_hint": 59,
    "domain": "military",
-   "id": "b5c05be538b6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "AI 与半导体",
-    "全球主要股指",
-    "黄金与避险"
-   ],
-   "financial_impact": "能源冲击与AI重定价或加大股指波动，避险与黄金受关注。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T09:56:11Z",
    "title_zh": "2027年全球经济展望",
    "summary_zh": "历史性石油冲击与AI热潮塑造2026年，生活成本上升与债务攀升为2027年前景蒙上阴影。",
    "ai_analysis": {
@@ -1320,7 +1348,22 @@
     ],
     "action": "关注油价、AI资本开支与全球债务风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "能源冲击与AI重定价或加大股指波动，避险与黄金受关注。",
+   "ai_enriched": true,
+   "id": "b5c05be538b6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "AI 与半导体",
+    "全球主要股指",
+    "黄金与避险"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T09:56:11Z"
   },
   {
    "source": "gh_investing",
@@ -1332,21 +1375,6 @@
    "category_hint": "finance",
    "score_hint": 66,
    "domain": "finance",
-   "id": "10b18c4edcc8",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指",
-    "海运运价"
-   ],
-   "financial_impact": "能源价格飙升推升通胀预期，利好能源股、压制股指与债市。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T09:54:47Z",
    "title_zh": "伊朗遇袭报道推动欧洲天然气跳涨，年涨幅达130%",
    "summary_zh": "新的伊朗遇袭报道推动欧洲天然气价格跳涨，全年累计涨幅达130%。",
    "ai_analysis": {
@@ -1358,7 +1386,22 @@
     ],
     "action": "跟踪伊朗局势与欧洲天然气、原油价格。"
    },
-   "ai_enriched": true
+   "financial_impact": "能源价格飙升推升通胀预期，利好能源股、压制股指与债市。",
+   "ai_enriched": true,
+   "id": "10b18c4edcc8",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T09:54:47Z"
   },
   {
    "source": "gh_investing",
@@ -1410,20 +1453,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "77b0856d9e2f",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "和平预期或降低中东风险溢价，影响油价与避险资产。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T09:51:41Z",
    "title_zh": "巴勒斯坦人期盼2027年迎来和平",
    "summary_zh": "经历三年多加沙战争后，巴勒斯坦人希望2027年带来和平与安全。",
    "ai_analysis": {
@@ -1435,7 +1464,21 @@
     ],
     "action": "跟踪停火谈判与油价、黄金反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "和平预期或降低中东风险溢价，影响油价与避险资产。",
+   "ai_enriched": true,
+   "id": "77b0856d9e2f",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T09:51:41Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1447,20 +1490,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "a90c4e8a5f42",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T09:50:37Z",
    "title_zh": "联合国难民署称2026年至少有4400人在海上死亡或失踪",
    "summary_zh": "联合国数据显示，地中海航线死亡或失踪人数上升15%，达到2233人。",
    "ai_analysis": {
@@ -1473,6 +1502,20 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+   "id": "a90c4e8a5f42",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T09:50:37Z",
    "ai_enriched": false
   },
   {
@@ -1533,6 +1576,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "id": "d6ecaac5e996",
    "place": null,
    "region": null,
@@ -1542,7 +1586,6 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T09:48:00Z",
@@ -1677,6 +1720,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、黄金与避险（Beijing）。",
    "id": "4ef662888106",
    "place": "Beijing",
    "region": "East Asia",
@@ -1690,7 +1734,6 @@
     "原油与能源",
     "外汇市场"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、黄金与避险（Beijing）。",
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
@@ -1753,6 +1796,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（Pyongyang）。",
    "id": "fdfb5a6c69e5",
    "place": "Pyongyang",
    "region": "East Asia",
@@ -1764,7 +1808,6 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（Pyongyang）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T09:29:00Z",
@@ -1865,6 +1908,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（全球）。",
    "id": "c9b6a98dc12d",
    "place": null,
    "region": null,
@@ -1876,7 +1920,6 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注海运运价、原油与能源、黄金与避险（全球）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T09:14:17Z",
@@ -1941,6 +1984,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
    "id": "5285df458d3a",
    "place": null,
    "region": null,
@@ -1951,7 +1995,6 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T09:13:16Z",
@@ -2013,6 +2056,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "id": "a44ae711cd71",
    "place": null,
    "region": null,
@@ -2022,7 +2066,6 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T09:10:02Z",
@@ -2049,6 +2092,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "id": "58cb47aa7a8f",
    "place": null,
    "region": null,
@@ -2058,7 +2102,6 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T09:08:50Z",
@@ -2269,6 +2312,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（India）。",
    "id": "d760c371cf62",
    "place": "India",
    "region": "South Asia",
@@ -2279,11 +2323,48 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（India）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T09:03:59Z",
    "ai_enriched": false
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Poland: Economic Inclusion Working Group - Meeting Minutes (30 July 2026)",
+   "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-30-july-2026",
+   "summary": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. INTRODUCTION This month's meeting focused on the economic inclusion and integration of women with forced migration experience in Poland, specifically examining their professional aspirations and entrepreneurial activities. The discussion highlighted the mu",
+   "published_at": "2026-12-31T09:03:20Z",
+   "category_hint": "weather",
+   "score_hint": 52,
+   "domain": "weather",
+   "id": "151152dc0dd7",
+   "place": "Ukraine",
+   "region": "Europe",
+   "lat": 48.3794,
+   "lng": 31.1656,
+   "financial_assets": [
+    "关键矿产",
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "对能源、矿产与航运的直接影响有限，主要涉及劳动力与社会融入议题。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T09:03:20Z",
+   "title_zh": "波兰：经济包容工作组会议纪要（2026年7月30日）",
+   "summary_zh": "联合国难民署发布会议纪要，聚焦波兰境内有被迫迁移经历女性的经济包容与融入，重点讨论其职业抱负与创业活动。",
+   "ai_analysis": {
+    "impact": "短期市场影响有限，需关注难民融入对波兰劳动力供给的潜在影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "labor",
+     "social_policy",
+     "demographics"
+    ],
+    "action": "持续跟踪波兰劳动力市场与难民融入政策进展。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_investing",
@@ -2343,6 +2424,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "id": "87b7955f920b",
    "place": null,
    "region": null,
@@ -2352,7 +2434,6 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T09:00:47Z",
@@ -4617,6 +4698,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
    "id": "ef9f4ac83fe9",
    "place": null,
    "region": null,
@@ -4627,7 +4709,6 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T06:48:52Z",
@@ -44106,78 +44187,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-   "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria&#039;s election.",
-   "published_at": "2026-12-30T02:19:40Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "尼日利亚总统候选人承诺恢复燃油补贴",
-   "summary_zh": "尼日利亚总统候选人Atiku Abubakar承诺简化税制、设立州警察并加强安全，同时恢复燃油补贴。",
-   "ai_analysis": {
-    "impact": "选举政策承诺或扰动能源补贴与财政预期。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪尼日利亚选举民调与财政政策表态。"
-   },
-   "financial_impact": "燃油补贴恢复或加大财政压力，影响原油需求与尼日利亚资产。",
-   "ai_enriched": true,
-   "id": "4d0dfe98346c",
-   "place": "Nigeria",
-   "region": "Africa",
-   "lat": 9.082,
-   "lng": 8.6753,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T02:19:40Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Online sellers peddle fake exam papers for universities in Hong Kong for 1,500 yuan",
-   "url": "https://www.scmp.com/news/hong-kong/education/article/3379744/fake-hong-kong-university-exam-papers-being-sold-online-1500-yuan",
-   "summary": "Online sellers claiming to offer examination papers of several Hong Kong universities for 1,500 yuan (US$220) were peddling fakes, a South China Morning Post investigation has found, with some academic institutions condemning unsubstantiated claims that staff had leaked any materials. The findings followed advertisements spotted on the mainland social media ",
-   "published_at": "2026-12-30T02:17:14Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "香港大学考试试卷网上以1500元售卖实为假货",
-   "summary_zh": "南华早报调查发现，网上声称出售香港多所大学考试试卷的卖家实为售卖假货，部分院校否认员工泄题。",
-   "ai_analysis": {
-    "impact": "社会舆情事件，影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "无需特别行动，关注后续监管回应。"
-   },
-   "financial_impact": "对金融市场影响有限，或影响教育相关声誉。",
-   "ai_enriched": true,
-   "id": "4c5e3fa33db4",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T02:17:14Z"
   }
  ]
 }

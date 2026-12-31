@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-31T06:01:07Z",
+ "generated_at": "2026-12-31T06:30:58Z",
  "count": 1200,
- "fresh": 696,
- "ok_sources": 38,
+ "fresh": 673,
+ "ok_sources": 37,
  "errors": [
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
   {
@@ -264,7 +265,7 @@
    "url": "https://www.mining.com/feed/",
    "homepage": "https://www.mining.com",
    "status": "ok",
-   "count": 16,
+   "count": 17,
    "error": ""
   },
   {
@@ -293,9 +294,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "ok",
-   "count": 24,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "id": "gh_noaa",
@@ -510,6 +511,602 @@
  ],
  "items": [
   {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Analysis-Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+   "url": "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468",
+   "summary": "",
+   "published_at": "2026-12-31T06:18:44Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "26f39b89602b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能推高金融机构合规与安全成本，扰动股指与外汇情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T06:18:44Z",
+   "title_zh": "分析：网络威胁加剧，亚洲金融机构牺牲速度与效率",
+   "summary_zh": "亚洲金融机构为应对日益增多的网络攻击，被迫收紧线上控制，牺牲业务速度与运营效率。",
+   "ai_analysis": {
+    "impact": "亚洲金融业网络安全风险上升，运营效率承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "technology"
+    ],
+    "action": "关注亚洲银行与券商网络安全投入及潜在运营中断。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+   "summary": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Turning Point has been disavowed by its new US leader, who claims there was never “",
+   "published_at": "2026-12-31T06:18:30Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "bb9e67362f9b",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "financial_impact": "政治组织变动对金融市场直接影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:18:30Z",
+   "title_zh": "美国转折点组织切断与澳大利亚分支关系",
+   "summary_zh": "美国右翼组织“转折点”新领导层否认澳大利亚分支的官方身份，双方就以色列议题互相指责。",
+   "ai_analysis": {
+    "impact": "政治组织内部纷争，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "politics"
+    ],
+    "action": "关注该组织政治活动对澳美关系的边际影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Factbox-Asian financial firms tighten online controls amid cyber threats over holidays",
+   "url": "https://www.investing.com/news/economy-news/factboxasian-financial-firms-tighten-online-controls-amid-cyber-threats-over-holidays-5108467",
+   "summary": "",
+   "published_at": "2026-12-31T06:18:26Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "967e066435f9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能增加金融基础设施安全支出，影响交易效率。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T06:18:26Z",
+   "title_zh": "事实框：亚洲金融机构在假期期间加强线上管控",
+   "summary_zh": "面对假期期间上升的网络威胁，亚洲金融机构收紧线上交易与账户控制措施。",
+   "ai_analysis": {
+    "impact": "假期网络攻击风险上升，金融机构加强防御。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "technology"
+    ],
+    "action": "关注假期期间金融系统稳定性与客户交易体验。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_mining",
+   "source_name": "Mining.com",
+   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "summary": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+   "published_at": "2026-12-31T06:18:25Z",
+   "category_hint": "resources",
+   "score_hint": 62,
+   "domain": "resources",
+   "id": "bbf7a0c0ea2a",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价",
+    "关键矿产"
+   ],
+   "financial_impact": "铜价与矿业股大涨，推升工业金属通胀预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:18:25Z",
+   "title_zh": "特朗普对精炼铜加征关税，纽约铜价飙升逾18%",
+   "summary_zh": "美国对精炼铜征收关税并计划2028年将税率翻倍至30%，纽约铜价大涨，Freeport-McMoRan与Southern Copper夜盘飙升。",
+   "ai_analysis": {
+    "impact": "铜关税推高金属价格，利好矿业股、利空下游制造业。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "resources",
+     "trade",
+     "finance"
+    ],
+    "action": "关注铜价波动、矿业股及下游成本传导。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+   "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "published_at": "2026-12-31T06:15:14Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "德黑兰秘密计划与关键失误如何重塑伊朗战争",
+   "summary_zh": "美以早期打击致哈梅内伊及高级军官身亡，伊朗政权转而启动“110计划”。",
+   "ai_analysis": {
+    "impact": "伊朗局势高度不确定，能源供应风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "增配黄金与能源对冲，关注原油与航运。"
+   },
+   "financial_impact": "中东冲突升级推升避险与油价，扰动航运与全球股指。",
+   "ai_enriched": true,
+   "id": "570a053cf0cf",
+   "place": "Tehran",
+   "region": "Middle East",
+   "lat": 35.6892,
+   "lng": 51.389,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Copper jumps after Trump imposes new tariff",
+   "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+   "summary": "15% levy on refined metal to take effect in January",
+   "published_at": "2026-12-31T06:15:06Z",
+   "category_hint": "finance",
+   "score_hint": 59,
+   "domain": "finance",
+   "title_zh": "特朗普加征新关税后铜价跳涨",
+   "summary_zh": "美国对精炼铜征收15%关税，将于1月生效，铜价应声上涨。",
+   "ai_analysis": {
+    "impact": "铜贸易流向重构，下游制造成本上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注铜价与关键矿产供应链，评估成本传导。"
+   },
+   "financial_impact": "关税推升铜价与通胀压力，影响关键矿产供应链。",
+   "ai_enriched": true,
+   "id": "32265794e9a6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:15:06Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Analysis-Wars, hacks and the AI race top investors’ 2027 geopolitical risk watchlist",
+   "url": "https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464",
+   "summary": "",
+   "published_at": "2026-12-31T06:12:43Z",
+   "category_hint": "finance",
+   "score_hint": 60,
+   "domain": "finance",
+   "id": "a46901cb95df",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "避险资产与AI半导体板块波动可能加大。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:12:43Z",
+   "title_zh": "分析：战争、黑客与AI竞赛居投资者2027年地缘风险清单首位",
+   "summary_zh": "投资者将战争、网络攻击与人工智能竞赛列为2027年主要地缘政治风险。",
+   "ai_analysis": {
+    "impact": "地缘与AI风险上升，避险情绪或增强。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military",
+     "technology"
+    ],
+    "action": "关注黄金、避险货币及AI半导体板块配置。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "summary": "",
+   "published_at": "2026-12-31T06:12:26Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "title_zh": "特朗普自1月1日起对精炼铜进口征收15%关税",
+   "summary_zh": "美国宣布自1月1日起对精炼铜进口加征15%关税，贸易保护措施升级。",
+   "ai_analysis": {
+    "impact": "铜贸易流向重构，美国进口成本上升，全球铜价与相关股指波动加大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance",
+     "commodities"
+    ],
+    "action": "评估铜相关产业链成本传导与库存对冲需求。"
+   },
+   "financial_impact": "推升铜价与下游制造成本，扰动海运运价与能源需求，关注关键矿产、海运运价、原油与能源。",
+   "ai_enriched": true,
+   "id": "b1c34f32f697",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T06:12:26Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Reaction to US imposing import tariffs on refined copper",
+   "url": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+   "summary": "",
+   "published_at": "2026-12-31T06:06:41Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "f4a880abe521",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源",
+    "关键矿产"
+   ],
+   "financial_impact": "铜关税扰动金属、航运与能源价格预期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T06:06:41Z",
+   "title_zh": "市场对美国对精炼铜加征进口关税的反应",
+   "summary_zh": "市场对美国精炼铜进口关税作出反应，铜价与相关矿业股走强，航运与能源市场受关注。",
+   "ai_analysis": {
+    "impact": "贸易政策引发大宗商品与航运市场波动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "resources",
+     "trade"
+    ],
+    "action": "关注铜、海运运价及能源价格联动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Oil rises on fears of fresh Iran attack",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+   "summary": "Trump reported to be seriously weighing return to major military strikes",
+   "published_at": "2026-12-31T06:06:35Z",
+   "category_hint": "finance",
+   "score_hint": 74,
+   "domain": "finance",
+   "title_zh": "伊朗遭袭担忧推动油价上涨",
+   "summary_zh": "有报道称特朗普正认真考虑恢复对伊朗的大规模军事打击，市场对新的伊朗袭击担忧升温，油价随之走高。",
+   "ai_analysis": {
+    "impact": "中东地缘风险溢价上升，能源与航运受扰动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注原油与避险资产，警惕航运运价波动。"
+   },
+   "financial_impact": "油价上行可能推升通胀预期并扰动全球股指与外汇。",
+   "ai_enriched": true,
+   "id": "19f65ede703a",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指",
+    "海运运价"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Philippines’ Sara Duterte urged to ‘accept the reality’ she’s no longer VP",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379909/philippines-sara-duterte-urged-accept-reality-shes-no-longer-vp",
+   "summary": "Sara Duterte has been urged to “accept the reality” and move on after insisting she remained the Philippine vice-president despite being convicted and ousted by the Senate impeachment court two weeks ago. President Ferdinand Marcos Jnr quickly named Vicente Sotto as Duterte’s replacement, ending political uncertainty stemming from a long-running feud with hi",
+   "published_at": "2026-12-31T06:06:06Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "id": "36c532695ad0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "政治不确定性缓解，对菲律宾比索与股市影响偏中性。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T06:06:06Z",
+   "title_zh": "菲律宾副总统莎拉·杜特尔特被敦促“接受现实”",
+   "summary_zh": "莎拉·杜特尔特被参议院弹劾法庭罢免后仍坚称在任，马科斯总统迅速任命索托接替，政治不确定性暂告缓解。",
+   "ai_analysis": {
+    "impact": "菲律宾政治纷争阶段性缓和。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "politics"
+    ],
+    "action": "关注菲律宾政局对汇率与股市的后续影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
+   "summary": "Three Hongkongers, including a four-year-old girl, have died and another has been seriously injured after a car crash in Japan. State news agency Xinhua on Thursday, citing the Chinese consulate in Niigata, said that four tourists from Hong Kong were involved in a traffic accident in the coastal Japanese city at around 9pm the previous day. Three of the Hong",
+   "published_at": "2026-12-31T06:04:46Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "b8ecd74e1948",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场无直接影响。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:04:46Z",
+   "title_zh": "三名香港人在日本新潟三车相撞事故中死亡",
+   "summary_zh": "四名香港游客在日本新潟发生交通事故，三人死亡，包括一名四岁女童，一人重伤。",
+   "ai_analysis": {
+    "impact": "旅游安全事件，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注赴日旅游安全提示与保险相关影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+   "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
+   "published_at": "2026-12-31T06:01:34Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "7d679721b22e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场无直接影响。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:01:34Z",
+   "title_zh": "诺里斯与奥运冠军入选英国新年荣誉名单",
+   "summary_zh": "F1冠军兰多·诺里斯因赛车运动与慈善贡献获颁MBE，多位奥运冠军同获表彰。",
+   "ai_analysis": {
+    "impact": "荣誉表彰事件，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "无需特别市场操作。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+   "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+   "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been",
+   "published_at": "2026-12-31T06:00:44Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "20ed6ef775f0",
+   "place": "South Africa",
+   "region": "Africa",
+   "lat": -30.5595,
+   "lng": 22.9375,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "financial_impact": "南非政治格局变化可能影响兰特汇率与主权债情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:00:44Z",
+   "title_zh": "执政30年后，非国大对南非政治的支配地位是否正在消退",
+   "summary_zh": "民生改善不力与腐败指控使非国大在近期地方选举中受挫，党内将于明年选举新领导人。",
+   "ai_analysis": {
+    "impact": "南非执政党影响力下降，政策不确定性上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "politics"
+    ],
+    "action": "关注南非兰特、主权债及矿业投资环境。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+   "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+   "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evide",
+   "published_at": "2026-12-31T06:00:43Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "79952f417817",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "政治丑闻可能影响希腊资产情绪与欧元区风险溢价。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:00:43Z",
+   "title_zh": "希腊禁止内阁部长在Predator间谍软件案中作证",
+   "summary_zh": "希腊政府以国家安全为由禁止内阁部长在涉及以色列制造间谍软件的审判中作证，议会选举前政治压力上升。",
+   "ai_analysis": {
+    "impact": "希腊政治与治理风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "politics",
+     "technology"
+    ],
+    "action": "关注希腊政治风险与欧元区情绪传导。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+   "summary": "Many who were forced to flee as masked men set their homes alight are still living in temporary accommodation “They broke out all the windows and the door, and then they started coming inside our house,” Ladislav Jakab said. “I had to leave it the moment it was attacked.” Jakab lived with his wife and daughter in the Shankill area of Belfast, until violence ",
+   "published_at": "2026-12-31T06:00:42Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "d9a5cbfd126a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场无直接影响。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:00:42Z",
+   "title_zh": "贝尔法斯特种族袭击后的余波",
+   "summary_zh": "六月贝尔法斯特种族袭击中房屋被焚毁的居民仍住在临时住所，社会紧张持续。",
+   "ai_analysis": {
+    "impact": "社会安全事件，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注英国社会稳定性与移民政策动向。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_scmp",
    "source_name": "SCMP",
    "title": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
@@ -519,20 +1116,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "0fb72f687614",
-   "place": "Taiwan Strait",
-   "region": "East Asia",
-   "lat": 24.0,
-   "lng": 119.5,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "台海紧张局势可能推升避险情绪，扰动外汇、债市与股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:00:14Z",
    "title_zh": "解放军展示搭载导弹的两栖“坦克杀手”，台海登陆力量视频曝光",
    "summary_zh": "解放军东部战区发布视频，展示一款配备12管导弹发射器的两栖“坦克杀手”车辆，显示其正加速发展潜在台海登陆作战所需的重型火力。",
    "ai_analysis": {
@@ -543,6 +1126,55 @@
      "trade"
     ],
     "action": "关注台海相关避险资产与外汇波动，控制风险敞口。"
+   },
+   "financial_impact": "台海紧张局势可能推升避险情绪，扰动外汇、债市与股指。",
+   "ai_enriched": true,
+   "id": "0fb72f687614",
+   "place": "Taiwan Strait",
+   "region": "East Asia",
+   "lat": 24.0,
+   "lng": 119.5,
+   "financial_assets": [
+    "利率与债市",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T06:00:14Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 0.60%",
+   "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
+   "summary": "",
+   "published_at": "2026-12-31T06:00:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "3ffd2ebe0f05",
+   "place": "Taiwan",
+   "region": "East Asia",
+   "lat": 25.033,
+   "lng": 121.5654,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "台股下跌，可能影响区域股市情绪与台币汇率。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T06:00:04Z",
+   "title_zh": "台湾股市收盘下跌，加权指数跌0.60%",
+   "summary_zh": "台湾加权指数收盘下跌0.60%。",
+   "ai_analysis": {
+    "impact": "台湾股市走弱，区域风险偏好承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注台股与半导体板块联动。"
    },
    "ai_enriched": true
   },
@@ -556,6 +1188,18 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
+   "title_zh": "马来西亚拟在东海岸铁路播放“严师”式礼仪视频",
+   "summary_zh": "马来西亚交通部长建议在中国支持的东海岸铁路（ECRL）上推行航空式礼仪提示，此前有乘客在厕所吸烟及疑似在车内洗澡。",
+   "ai_analysis": {
+    "impact": "项目运营管理受关注，短期对市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "跟踪ECRL运营与中马基建合作进展。"
+   },
+   "financial_impact": "对铁路运营与跨境基建项目影响有限，关注海运与外汇。",
+   "ai_enriched": true,
    "id": "dbb9df9cf27a",
    "place": "China",
    "region": "East Asia",
@@ -567,21 +1211,9 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "对铁路运营与跨境基建项目影响有限，关注海运与外汇。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-29T05:59:38Z",
-   "title_zh": "马来西亚拟在东海岸铁路播放“严师”式礼仪视频",
-   "summary_zh": "马来西亚交通部长建议在中国支持的东海岸铁路（ECRL）上推行航空式礼仪提示，此前有乘客在厕所吸烟及疑似在车内洗澡。",
-   "ai_analysis": {
-    "impact": "项目运营管理受关注，短期对市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "跟踪ECRL运营与中马基建合作进展。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-29T05:59:38Z"
   },
   {
    "source": "gh_scmp",
@@ -593,6 +1225,18 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
+   "title_zh": "专家称启德交通系统将助新邮轮码头运营商达成KPI",
+   "summary_zh": "预计2031年启用的启德绿色集体运输系统，或帮助邮轮码头新运营商达成绩效目标并延长访客停留时间。",
+   "ai_analysis": {
+    "impact": "香港旅游与航运基础设施改善，影响偏正面。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注启德交通系统与邮轮码头运营进展。"
+   },
+   "financial_impact": "利好香港邮轮与海运相关业务，关注海运运价与外汇。",
+   "ai_enriched": true,
    "id": "51694abacc22",
    "place": "Hong Kong",
    "region": "East Asia",
@@ -604,19 +1248,83 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "利好香港邮轮与海运相关业务，关注海运运价与外汇。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T05:55:13Z",
-   "title_zh": "专家称启德交通系统将助新邮轮码头运营商达成KPI",
-   "summary_zh": "预计2031年启用的启德绿色集体运输系统，或帮助邮轮码头新运营商达成绩效目标并延长访客停留时间。",
+   "expires_at": "2027-06-29T05:55:13Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
+   "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
+   "summary": "",
+   "published_at": "2026-12-31T05:53:08Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "美联储鹰派前景下金价或连续第四个月下跌并录得年度跌幅",
+   "summary_zh": "美联储鹰派预期压制金价，黄金或连续第四个月下跌并录得年度跌幅。",
    "ai_analysis": {
-    "impact": "香港旅游与航运基础设施改善，影响偏正面。",
+    "impact": "鹰派政策预期强化，黄金避险需求走弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注实际利率与美元走势，调整黄金配置。"
+   },
+   "financial_impact": "实际利率上行压制黄金，资金或转向美元与债市。",
+   "ai_enriched": true,
+   "id": "cf1fabeb1582",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T05:53:08Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "AI in 2027: What experts and investment banks predict",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+   "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+   "published_at": "2026-12-31T05:52:50Z",
+   "category_hint": "military",
+   "score_hint": 54,
+   "domain": "military",
+   "id": "60681a4a72ba",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指",
+    "黄金与避险",
+    "原油与能源"
+   ],
+   "financial_impact": "AI资本开支增长利好半导体与科技股，但安全风险上升。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T05:52:50Z",
+   "title_zh": "2027年人工智能：专家与投行预测",
+   "summary_zh": "专家与投行预计2027年AI支出继续激增，AI代理增多，安全威胁加大。",
+   "ai_analysis": {
+    "impact": "AI投资热潮延续，安全与地缘风险并存。",
     "direction": "watch",
     "cross_domain": [
-     "trade"
+     "military",
+     "technology",
+     "finance"
     ],
-    "action": "关注启德交通系统与邮轮码头运营进展。"
+    "action": "关注AI半导体板块与网络安全投资机会。"
    },
    "ai_enriched": true
   },
@@ -768,46 +1476,6 @@
   {
    "source": "gh_investing",
    "source_name": "Investing.com",
-   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-   "summary": "",
-   "published_at": "2026-12-31T05:36:19Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "title_zh": "特朗普自1月1日起对精炼铜进口征收15%关税",
-   "summary_zh": "美国宣布自1月1日起对精炼铜进口加征15%关税，贸易保护措施升级。",
-   "ai_analysis": {
-    "impact": "铜贸易流向重构，美国进口成本上升，全球铜价与相关股指波动加大。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance",
-     "commodities"
-    ],
-    "action": "评估铜相关产业链成本传导与库存对冲需求。"
-   },
-   "financial_impact": "推升铜价与下游制造成本，扰动海运运价与能源需求，关注关键矿产、海运运价、原油与能源。",
-   "ai_enriched": true,
-   "id": "b1c34f32f697",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:36:19Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
    "title": "U.S. stock futures tick down after Wall Street’s third straight decline",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
    "summary": "",
@@ -850,21 +1518,6 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "id": "00c258ab8955",
-   "place": "Pyongyang",
-   "region": "East Asia",
-   "lat": 39.0392,
-   "lng": 125.7625,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "加密合规风险上升，关注外汇与全球股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:35:32Z",
    "title_zh": "柬埔寨逮捕涉12亿美元加密货币诈骗的朝鲜籍人员",
    "summary_zh": "金边市法院称，柬埔寨以网络诈骗和洗钱罪名拘留一名朝鲜籍人员，涉加密货币交易金额超12亿美元，包括洗白比特币和使用伪造护照。",
    "ai_analysis": {
@@ -876,7 +1529,22 @@
     ],
     "action": "关注加密资产合规与跨境资金流动监管动态。"
    },
-   "ai_enriched": true
+   "financial_impact": "加密合规风险上升，关注外汇与全球股指。",
+   "ai_enriched": true,
+   "id": "00c258ab8955",
+   "place": "Pyongyang",
+   "region": "East Asia",
+   "lat": 39.0392,
+   "lng": 125.7625,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T05:35:32Z"
   },
   {
    "source": "gh_investing",
@@ -888,20 +1556,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "3cbceadf4bdf",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "关键矿产"
-   ],
-   "financial_impact": "关税与库存变化影响铜价及关键矿产相关资产。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:32:50Z",
    "title_zh": "美国关税决定推升金属价格，中国铜库存激增",
    "summary_zh": "美国关税决定提振金属价格，中国铜库存随之大幅上升。",
    "ai_analysis": {
@@ -912,7 +1566,21 @@
     ],
     "action": "关注美国关税决定与铜库存变化对关键矿产价格的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "关税与库存变化影响铜价及关键矿产相关资产。",
+   "ai_enriched": true,
+   "id": "3cbceadf4bdf",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T05:32:50Z"
   },
   {
    "source": "gh_bbc",
@@ -998,19 +1666,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "c0a21952df9e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "影响股指与股息策略配置，关注全球主要股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:24:01Z",
    "title_zh": "嘉信理财股息ETF以史上最大年度优势跑赢标普500",
    "summary_zh": "嘉信理财股息ETF今年以史上最大年度幅度跑赢标普500，而落后基金反而大幅提高股息。",
    "ai_analysis": {
@@ -1021,7 +1676,20 @@
     ],
     "action": "关注股息ETF与标普500相对表现及资金流向。"
    },
-   "ai_enriched": true
+   "financial_impact": "影响股指与股息策略配置，关注全球主要股指。",
+   "ai_enriched": true,
+   "id": "c0a21952df9e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T05:24:01Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1033,20 +1701,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "e3a405086cca",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "对金融市场影响有限，关注避险与能源。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:17:32Z",
    "title_zh": "巴西足球运动员迪奥热内斯在快艇事故中身亡",
    "summary_zh": "巴西门将迪奥热内斯·维尼修斯在快艇事故中身亡，其母亲和11个月大的婴儿一同遇难。",
    "ai_analysis": {
@@ -1057,7 +1711,21 @@
     ],
     "action": "无需特别市场操作，关注后续报道。"
    },
-   "ai_enriched": true
+   "financial_impact": "对金融市场影响有限，关注避险与能源。",
+   "ai_enriched": true,
+   "id": "e3a405086cca",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T05:17:32Z"
   },
   {
    "source": "gh_scmp",
@@ -1201,43 +1869,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T05:05:42Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-   "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "published_at": "2026-12-31T05:01:21Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "德黑兰秘密计划与关键失误如何重塑伊朗战争",
-   "summary_zh": "美以早期打击致哈梅内伊及高级军官身亡，伊朗政权转而启动“110计划”。",
-   "ai_analysis": {
-    "impact": "伊朗局势高度不确定，能源供应风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "增配黄金与能源对冲，关注原油与航运。"
-   },
-   "financial_impact": "中东冲突升级推升避险与油价，扰动航运与全球股指。",
-   "ai_enriched": true,
-   "id": "570a053cf0cf",
-   "place": "Tehran",
-   "region": "Middle East",
-   "lat": 35.6892,
-   "lng": 51.389,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
   },
   {
    "source": "gh_nyt",
@@ -1503,7 +2134,7 @@
   {
    "source": "gh_ft",
    "source_name": "Financial Times",
-   "title": "Companies quiz of the year",
+   "title": "Test your knowledge of this year’s biggest corporate stories",
    "url": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
    "summary": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
    "published_at": "2026-12-31T05:00:28Z",
@@ -1943,44 +2574,6 @@
    "expires_at": "2027-06-29T04:48:26Z"
   },
   {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Oil rises on fears of fresh Iran attack",
-   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-   "summary": "Trump reported to be seriously weighing return to major military strikes",
-   "published_at": "2026-12-31T04:47:44Z",
-   "category_hint": "finance",
-   "score_hint": 74,
-   "domain": "finance",
-   "title_zh": "伊朗遭袭担忧推动油价上涨",
-   "summary_zh": "有报道称特朗普正认真考虑恢复对伊朗的大规模军事打击，市场对新的伊朗袭击担忧升温，油价随之走高。",
-   "ai_analysis": {
-    "impact": "中东地缘风险溢价上升，能源与航运受扰动。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注原油与避险资产，警惕航运运价波动。"
-   },
-   "financial_impact": "油价上行可能推升通胀预期并扰动全球股指与外汇。",
-   "ai_enriched": true,
-   "id": "19f65ede703a",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指",
-    "海运运价"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
    "source": "gh_coindesk",
    "source_name": "CoinDesk",
    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
@@ -1990,20 +2583,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "36a462f93964",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "加密资产波动影响外汇与股指，关注利率与债市。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T04:39:51Z",
    "title_zh": "比特币升破5.1万美元，ZEC与DASH领涨",
    "summary_zh": "Zcash与DASH领涨，尽管鹰派美联储会议纪要推升美元。",
    "ai_analysis": {
@@ -2014,7 +2593,21 @@
     ],
     "action": "关注美联储纪要后美元走势与加密资产波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "加密资产波动影响外汇与股指，关注利率与债市。",
+   "ai_enriched": true,
+   "id": "36a462f93964",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T04:39:51Z"
   },
   {
    "source": "gh_investing",
@@ -2128,43 +2721,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T04:28:35Z"
-  },
-  {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Copper jumps after Trump imposes new tariff",
-   "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
-   "summary": "15% levy on refined metal to take effect in January",
-   "published_at": "2026-12-31T04:26:46Z",
-   "category_hint": "finance",
-   "score_hint": 59,
-   "domain": "finance",
-   "title_zh": "特朗普加征新关税后铜价跳涨",
-   "summary_zh": "美国对精炼铜征收15%关税，将于1月生效，铜价应声上涨。",
-   "ai_analysis": {
-    "impact": "铜贸易流向重构，下游制造成本上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注铜价与关键矿产供应链，评估成本传导。"
-   },
-   "financial_impact": "关税推升铜价与通胀压力，影响关键矿产供应链。",
-   "ai_enriched": true,
-   "id": "32265794e9a6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T04:26:46Z"
   },
   {
    "source": "gh_investing",
@@ -3981,43 +4537,6 @@
    "expires_at": "2027-06-29T02:13:25Z"
   },
   {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
-   "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "summary": "",
-   "published_at": "2026-12-31T02:05:56Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "美联储鹰派前景下金价或连续第四个月下跌并录得年度跌幅",
-   "summary_zh": "美联储鹰派预期压制金价，黄金或连续第四个月下跌并录得年度跌幅。",
-   "ai_analysis": {
-    "impact": "鹰派政策预期强化，黄金避险需求走弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注实际利率与美元走势，调整黄金配置。"
-   },
-   "financial_impact": "实际利率上行压制黄金，资金或转向美元与债市。",
-   "ai_enriched": true,
-   "id": "cf1fabeb1582",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:05:56Z"
-  },
-  {
    "source": "gh_reliefweb",
    "source_name": "ReliefWeb",
    "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan",
@@ -4794,9 +5313,9 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+   "title": "U.S. stock futures tick down after Wall Street’s third straight decline",
    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html?.tsrc=rss",
-   "summary": "Investing.com-- U.S. stock futures were little changed on Wednesday evening after Wall Street declined for a third consecutive session, as investors weighed a more hawkish Federal Reserve outlook and persistent concerns over artificial intelligence valuations.",
+   "summary": "Investing.com-- U.S. stock futures ticked lower in Asian trading Thursday after Wall Street declined for a third consecutive session, as investors weighed a more hawkish Federal Reserve outlook and persistent concerns over artificial intelligence valuations.",
    "published_at": "2026-12-31T01:02:19Z",
    "category_hint": "finance",
    "score_hint": 55,
@@ -43619,520 +44138,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-27T23:09:05Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4.",
-   "url": "https://www.fool.com/investing/2026/12/29/vanguard-s-s-and-p-500-fund-has-doubled-a-usd10-000-investment-in-4-years-here-s-what-i-expect-from-the-next-4/?.tsrc=rss",
-   "summary": "Even if corporate earnings continue growing at a healthy clip, investors may have to settle for significantly lower returns.",
-   "published_at": "2026-12-29T23:07:01Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "先锋标普500基金四年翻倍，未来四年回报或放缓",
-   "summary_zh": "即便企业盈利保持健康增长，投资者未来回报可能明显低于过去。",
-   "ai_analysis": {
-    "impact": "估值高企下未来回报预期趋于温和。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "审视美股仓位与长期回报假设。"
-   },
-   "financial_impact": "美股长期回报预期下调，影响资产配置。",
-   "ai_enriched": true,
-   "id": "b4f09d89db69",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:07:01Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Marathon Petroleum bought by David Taylor in 401(k) account",
-   "url": "https://www.investing.com/news/company-news/marathon-petroleum-bought-by-david-taylor-in-401k-account-93CH-5106870",
-   "summary": "",
-   "published_at": "2026-12-29T23:06:29Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "cef5159b3314",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "内部人士交易信号对个股情绪有边际影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:06:29Z",
-   "title_zh": "David Taylor在401(k)账户买入Marathon Petroleum",
-   "summary_zh": "披露显示David Taylor在401(k)账户中买入Marathon Petroleum股票。",
-   "ai_analysis": {
-    "impact": "个人账户买入，信号意义有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注能源股内部人士交易动向。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Jaguar Health amends royalty and note agreements, extends payment deadlines",
-   "url": "https://www.investing.com/news/sec-filings/jaguar-health-amends-royalty-and-note-agreements-extends-payment-deadlines-93CH-5106869",
-   "summary": "",
-   "published_at": "2026-12-29T23:05:44Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "79793a92d0cf",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "债务条款调整或缓解短期流动性压力。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:05:44Z",
-   "title_zh": "Jaguar Health修订特许权与票据协议并延长付款期限",
-   "summary_zh": "Jaguar Health修订特许权与票据协议，延长付款截止日期。",
-   "ai_analysis": {
-    "impact": "付款期限延长，短期偿债压力减轻。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance",
-     "credit"
-    ],
-    "action": "关注公司流动性状况与债务条款变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
-   "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the incident. Emergency services were called to the northbound lanes ",
-   "published_at": "2026-12-29T23:05:41Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "悉尼海港大桥汽车起火致司机死亡",
-   "summary_zh": "悉尼海港大桥一辆汽车起火，唯一乘员死亡，警方调查，交通改道。",
-   "ai_analysis": {
-    "impact": "局部交通事件，宏观影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "transport",
-     "trade"
-    ],
-    "action": "关注交通恢复与物流延误情况。"
-   },
-   "financial_impact": "交通中断或影响局部物流与运输。",
-   "ai_enriched": true,
-   "id": "d0dcd0600b43",
-   "place": "Sydney",
-   "region": "Oceania",
-   "lat": -33.8688,
-   "lng": 151.2093,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:05:41Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Suzan DelBene sells Black Belt Energy bonds, buys Texas Mun Gas",
-   "url": "https://www.investing.com/news/company-news/suzan-delbene-sells-black-belt-energy-bonds-buys-texas-mun-gas-93CH-5106868",
-   "summary": "",
-   "published_at": "2026-12-29T23:05:36Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "f9ed6dbad3eb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "债券交易信号对能源与市政债情绪有边际影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:05:36Z",
-   "title_zh": "Suzan DelBene卖出Black Belt Energy债券并买入得州市政燃气债",
-   "summary_zh": "披露显示Suzan DelBene卖出Black Belt Energy债券，买入得州市政燃气债券。",
-   "ai_analysis": {
-    "impact": "议员债券调仓，信号意义有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "energy",
-     "credit"
-    ],
-    "action": "关注能源与市政债持仓变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
-   "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
-   "summary": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
-   "published_at": "2026-12-29T23:02:55Z",
-   "category_hint": "finance",
-   "score_hint": 59,
-   "domain": "finance",
-   "title_zh": "法官称出售特朗普Truth Social帖子优先访问权或违宪",
-   "summary_zh": "法院称允许华尔街公司每月支付10万美元获取影响市场帖子的优先访问权可能违法。",
-   "ai_analysis": {
-    "impact": "优先信息访问安排面临法律风险。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance",
-     "policy",
-     "equity"
-    ],
-    "action": "关注裁决对信息交易与市场波动的影响。"
-   },
-   "financial_impact": "信息优势交易受限，或影响市场公平与波动。",
-   "ai_enriched": true,
-   "id": "f491e3990e26",
-   "place": "Wall Street",
-   "region": "North America",
-   "lat": 40.7074,
-   "lng": -74.0113,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T23:02:55Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Game Your Game updates director compensation program and stock option grants",
-   "url": "https://www.investing.com/news/sec-filings/game-your-game-updates-director-compensation-program-and-stock-option-grants-93CH-5106864",
-   "summary": "",
-   "published_at": "2026-12-29T23:01:56Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "017f93b9fb77",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "股权激励或影响股本与治理预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:01:56Z",
-   "title_zh": "Game Your Game更新董事薪酬计划与股票期权授予",
-   "summary_zh": "公司更新董事薪酬计划并授予股票期权。",
-   "ai_analysis": {
-    "impact": "公司治理调整，影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注股权激励对股本稀释的影响。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Globalstar CFO Rebecca Clary sells $125,596 in stock",
-   "url": "https://www.investing.com/news/insider-trading-news/globalstar-cfo-rebecca-clary-sells-125596-in-stock-93CH-5106862",
-   "summary": "",
-   "published_at": "2026-12-29T23:00:57Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "af2eba286367",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "高管减持或影响个股情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:00:57Z",
-   "title_zh": "Globalstar首席财务官Rebecca Clary卖出125,596美元股票",
-   "summary_zh": "披露显示Globalstar首席财务官卖出价值125,596美元公司股票。",
-   "ai_analysis": {
-    "impact": "高管减持，信号偏负面但规模有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注高管减持与公司基本面变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Samsara executive Adam Eltoukhy sells $315,002 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/samsara-executive-adam-eltoukhy-sells-315002-in-company-stock-93CH-5106861",
-   "summary": "",
-   "published_at": "2026-12-29T23:00:51Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "7b1eb10f85ee",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "高管减持或影响个股情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:00:51Z",
-   "title_zh": "Samsara高管Adam Eltoukhy卖出315,002美元公司股票",
-   "summary_zh": "披露显示Samsara高管Adam Eltoukhy卖出价值315,002美元公司股票。",
-   "ai_analysis": {
-    "impact": "高管减持，信号偏负面。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注高管减持与公司业绩表现。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Vivos president buys $5,000 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/vivos-president-buys-5000-in-company-stock-93CH-5106860",
-   "summary": "",
-   "published_at": "2026-12-29T23:00:42Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "072aae99aa62",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "内部人士买入对个股情绪有边际正面影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:00:42Z",
-   "title_zh": "Vivos总裁买入5,000美元公司股票",
-   "summary_zh": "披露显示Vivos总裁买入价值5,000美元公司股票。",
-   "ai_analysis": {
-    "impact": "小额内部买入，信号有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注内部人士交易与公司基本面。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "How hedge funds and quant firms may fuel Hong Kong’s two-speed office recovery in 2027",
-   "url": "https://www.scmp.com/business/banking-finance/article/3379684/how-hedge-funds-and-quant-firms-may-fuel-hong-kongs-two-speed-office-recovery-2027",
-   "summary": "Hong Kong’s office market is entering 2027 on a wave of financial-sector expansion, with hedge funds and quantitative trading firms aggressively snapping up space amid new tax incentives, even as the recovery remains sharply confined to Central’s premier towers. Citywide new office lettings reached 4.8 million square feet (445,935 square metres) in the first",
-   "published_at": "2026-12-29T23:00:08Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "对冲基金与量化机构或推动香港2027年写字楼两极复苏",
-   "summary_zh": "香港写字楼市场进入2027年，金融业扩张带动需求，对冲基金和量化交易公司在税收优惠下积极承租，但复苏高度集中于中环顶级写字楼；全市新签租约达480万平方英尺。",
-   "ai_analysis": {
-    "impact": "中环顶级写字楼需求走强，但复苏分化，整体租金修复有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注中环租金与金融业招聘数据，评估香港商业地产敞口。"
-   },
-   "financial_impact": "跨境资本与金融业扩张或支撑香港资产价格与外汇流动。",
-   "ai_enriched": true,
-   "id": "ab12d1004680",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T23:00:08Z"
-  },
-  {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
-   "summary": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence. This, in turn, forms one part of his reimagining of the world into three blocs, as analysed in full in my",
-   "published_at": "2026-12-29T23:00:00Z",
-   "category_hint": "resources",
-   "score_hint": 59,
-   "domain": "resources",
-   "title_zh": "印度加入特朗普百年委内瑞拉石油布局",
-   "summary_zh": "马杜罗下台后，委内瑞拉油气行业复苏成为特朗普“美洲集团”构想核心，印度参与其中，构成其全球三极格局的一部分。",
-   "ai_analysis": {
-    "impact": "委内瑞拉产能恢复或增加原油供给，但地缘博弈带来不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "resources",
-     "trade",
-     "military"
-    ],
-    "action": "跟踪委内瑞拉产量与印度采购协议，关注原油与债市反应。"
-   },
-   "financial_impact": "原油供应格局与关键矿产流向可能改变，影响油价与通胀预期。",
-   "ai_enriched": true,
-   "id": "fcc00bc65d1b",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "原油与能源",
-    "利率与债市",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T23:00:00Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Dream Finders Homes files updated financials after Beazer Homes acquisition",
-   "url": "https://www.investing.com/news/sec-filings/dream-finders-homes-files-updated-financials-after-beazer-homes-acquisition-93CH-5106853",
-   "summary": "",
-   "published_at": "2026-12-29T22:58:45Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "2563af138089",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "并购后财务整合影响公司估值与杠杆。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:58:45Z",
-   "title_zh": "Dream Finders Homes在收购Beazer Homes后提交更新财务数据",
-   "summary_zh": "公司完成收购Beazer Homes后提交更新财务数据。",
-   "ai_analysis": {
-    "impact": "并购整合进展，关注财务数据变化。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "real_estate"
-    ],
-    "action": "关注并购后财务数据与杠杆水平。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
-   "summary": "North Korean leader Kim Jong-un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with US President Donald Trump, state media said on Wednesday. “We condemn in the strongest terms the US military attack on Cuba … as the gravest form of violation of sovereignty,”",
-   "published_at": "2026-12-29T22:55:02Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "金正恩称对特朗普有“好感”",
-   "summary_zh": "朝鲜最高人民会议讲话中，金正恩表示仍对特朗普抱有好感，并称若美国尊重朝鲜宪法地位并撤回敌对政策，朝美关系可改善。",
-   "ai_analysis": {
-    "impact": "朝美关系释放缓和信号，地缘风险溢价可能回落。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "military",
-     "trade",
-     "finance"
-    ],
-    "action": "关注朝美后续接触，评估黄金与韩元避险头寸。"
-   },
-   "financial_impact": "半岛紧张缓和或降低避险溢价，影响黄金、韩元与区域股指。",
-   "ai_enriched": true,
-   "id": "f4d2a3dd9517",
-   "place": "Pyongyang",
-   "region": "East Asia",
-   "lat": 39.0392,
-   "lng": 125.7625,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T22:55:02Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:31:20Z",
+ "generated_at": "2026-12-31T21:01:36Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -813,6 +813,20 @@
    "description_zh": "通过brew安装maralski/tap/dory2-metal，然后执行dory pull和dory launch，可选择opencode、pi、claude、codex、goose、qwen、aider、claw、mini-swe-agent等工具。"
   },
   {
+   "name": "Estimate the AI token bill of any GitHub repo",
+   "platform": "Hacker News",
+   "description": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know your real token bill, I&#x27;d love to see how close or far off it landed!",
+   "metric": 3,
+   "metric_label": "points",
+   "url": "https://repobankroll.com/",
+   "published_at": "2026-12-30T22:29:52Z",
+   "tags": [
+    "show_hn",
+    "ai"
+   ],
+   "description_zh": "软件价值如今就是 token 价值。因此，估算最热门仓库的作者为其投入了多少 token 成本是很有意义的。如果你扫描一个你已知真实 token 账单的仓库，我很想看看估算结果有多接近或多离谱！"
+  },
+  {
    "name": "Genealogy MCP to search and retrieve 1.4B historical records",
    "platform": "Hacker News",
    "description": "This is a project I started building in early October before AI genealogy went absolutely viral. So far I have downloaded about 400TB of scans from public archives covering censuses, civil registers, death registers, parish registers and more. They are read by a fine-tuned LightOnOCR 0.8B and the resulting OCR readouts are processed by an LLM that converts them into structured JSON files. So far 141 million scans hav",
@@ -883,24 +897,10 @@
    "description_zh": "Show HN：用Blood或C++在单个文件中构建网站（配合AI智能体）。"
   },
   {
-   "name": "Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
-   "platform": "Hacker News",
-   "description": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://sgyal.ai/",
-   "published_at": "2026-12-31T03:31:53Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：Sgyal——面向Mac/Linux的本地AI，附带Claude追踪器扫描功能。"
-  },
-  {
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4990,
+   "metric": 4991,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -920,7 +920,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3439,
+   "metric": 3440,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -1239,6 +1239,20 @@
    "description_zh": "转录文本记录了说了什么，却可能无法识别说话者；机器人动作若缺少坐标系则可能产生歧义。本综述通过追问每个样本保留了什么、模型预测什么以及目标如何验证，比较了用于预训练和中期训练的语音、视听与具身数据。十五张概览表列出了287条资源条目，同一资源在每个所属类别中各计一次。"
   },
   {
+   "name": "Weight-Space Programming as Compilation",
+   "platform": "Hugging Face",
+   "description": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Pyth",
+   "metric": 4,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.46094",
+   "published_at": "2026-12-28T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "近期关于权重空间编程（WSP）的研究让前沿大语言模型像处理代码一样直接读取、编辑或编写神经网络权重。由于这依赖闭源模型进行反复采样迭代，过程不透明、成本高昂且缺乏形式化保证。我们提出wsp-compiler，一个用于确定性权重空间编程的开源框架，将编写可读的Python代码与权重操作分离。"
+  },
+  {
    "name": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
    "platform": "Hugging Face",
    "description": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-conta",
@@ -1265,20 +1279,6 @@
     "ai"
    ],
    "description_zh": "场景图最初用于描述图像中的物体及其相互关系。此后研究者将其扩展到多视角观察的环境、随时间变化的场景，以及具身智能体进行规划和行动的状态。多模态基础模型无需显式场景图即可回答关于物体、属性及其关系的问题，因此……"
-  },
-  {
-   "name": "Weight-Space Programming as Compilation",
-   "platform": "Hugging Face",
-   "description": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Pyth",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.46094",
-   "published_at": "2026-12-28T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "近期关于权重空间编程（WSP）的研究让前沿大语言模型像处理代码一样直接读取、编辑或编写神经网络权重。由于这依赖闭源模型进行反复采样迭代，过程不透明、成本高昂且缺乏形式化保证。我们提出wsp-compiler，一个用于确定性权重空间编程的开源框架，将编写可读的Python代码与权重操作分离。"
   },
   {
    "name": "Image Generation Is Not Pixel Reconstruction",
@@ -1595,11 +1595,11 @@
    "title_en": "AI Agent Security & Verification Gateway",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投关注AI安全领域，但认为当前尚未出现系统性风险，存在早期布局机会。",
-   "community_signal": "Hacker News上出现多个相关项目，如Realdetector MCP（AI代理的注入防火墙）和MCP Bridge（限制AI代理访问网站），显示开发者对代理安全的高度关注。",
-   "target_users_zh": "部署自主AI代理的企业、AI应用开发者、安全团队。",
-   "mvp_idea_zh": "提供一个即插即用的验证网关，在AI代理执行敏感操作（如退款、审批）前进行实时风险检测和注入攻击防护，支持主流代理框架。",
-   "risk_zh": "技术门槛高，需持续对抗新型攻击；大厂可能集成类似功能；企业采纳周期较长。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在争议，但投资活跃。",
+   "community_signal": "Hacker News上多个相关项目涌现，如Realdetector MCP（注入防火墙）、MCP Bridge（浏览器代理控制），显示开发者对代理安全的迫切需求。",
+   "target_users_zh": "部署自主AI代理的企业、开发者团队、安全工程师",
+   "mvp_idea_zh": "提供一个即插即用的安全网关，对AI代理的敏感操作（如退款、审批）进行实时验证和注入攻击防护，支持主流代理框架。",
+   "risk_zh": "技术迭代快，需持续跟进新型攻击手法；大厂可能集成类似功能。",
    "related_urls": [
     {
      "label": "a16z on AI security",
@@ -1617,55 +1617,67 @@
   },
   {
    "id": "opp-2",
-   "title_zh": "本地优先的AI电脑使用代理",
-   "title_en": "Local-First AI Computer-Use Agent",
-   "track": "AI Agents",
+   "title_zh": "AI代理成本优化与监控平台",
+   "title_en": "AI Agent Cost Optimization & Monitoring",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "虽无直接VC信号，但AI代理是当前投资热点，a16z等机构持续关注。",
-   "community_signal": "GitHub项目skyfall（本地macOS电脑使用代理）获得3439星，显示开发者对隐私保护型本地代理的强烈兴趣。",
-   "target_users_zh": "注重数据隐私的个人用户、中小企业、开发者。",
-   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并自动执行任务（如填写表单、整理文件），所有数据处理在设备端完成，无需云端。",
-   "risk_zh": "本地模型性能限制；跨平台兼容性挑战；用户习惯培养需要时间。",
+   "vc_backing": "DevTools领域风投活跃，如Ribbit Capital新基金、Orange Collective的AI原生VC策略。",
+   "community_signal": "GitHub上lowb项目（AI订阅比价）获1520星，repobankroll.com可估算GitHub仓库的token成本，显示成本关注度上升。",
+   "target_users_zh": "使用AI编码代理的开发者、技术负责人、FinOps团队",
+   "mvp_idea_zh": "开发一个监控面板，实时追踪AI代理的token消耗和API调用成本，提供优化建议和预算告警，支持多模型和多代理框架。",
+   "risk_zh": "依赖云厂商API定价透明度；竞争激烈，需快速建立生态集成。",
    "related_urls": [
     {
-     "label": "skyfall GitHub",
-     "url": "https://github.com/PycKamil/skyfall"
+     "label": "Ribbit Capital fund",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+     "label": "Orange Collective AI-native VC",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "lowb price tracker",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "repobankroll",
+     "url": "https://repobankroll.com/"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI代理的网站可发现性优化工具",
-   "title_en": "AI Agent Website Discoverability & GEO Tool",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域持续受风投关注，如Permanent Capital Ventures专注Series A的AI收入持续性。",
-   "community_signal": "Hacker News项目agent-web-ranker提供零依赖CLI审计网站对AI爬虫、MCP、SEO和GEO的优化，获得关注。",
-   "target_users_zh": "网站所有者、SEO专家、数字营销人员。",
-   "mvp_idea_zh": "构建一个自动化工具，分析网站对AI代理的友好度（如结构化数据、MCP端点、爬虫规则），并提供优化建议和排名追踪。",
-   "risk_zh": "标准尚未统一；大搜索引擎可能推出官方工具；市场教育成本高。",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
+   "track": "AI Agents",
+   "confidence": "high",
+   "vc_backing": "AI代理是投资热点，a16z等持续布局；本地化与隐私保护受关注。",
+   "community_signal": "GitHub上skyfall项目（本地macOS代理）获3440星，强调数据不出云端，社区反响热烈。",
+   "target_users_zh": "注重隐私的个人用户、中小企业、开发者",
+   "mvp_idea_zh": "构建一个本地运行的AI代理，理解屏幕内容并自动执行任务（如整理文件、回复邮件），所有数据处理在设备端完成，支持插件扩展。",
+   "risk_zh": "本地算力限制性能；跨平台兼容性挑战；用户习惯培养。",
    "related_urls": [
     {
-     "label": "agent-web-ranker",
-     "url": "https://github.com/fritzpaz/agent-web-ranker"
+     "label": "a16z AI investment",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     },
     {
-     "label": "Permanent Capital Ventures",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+     "label": "skyfall local agent",
+     "url": "https://github.com/PycKamil/skyfall"
     }
    ]
   },
   {
    "id": "opp-4",
-   "title_zh": "AI驱动的软件公司收购与改造平台",
-   "title_en": "AI-Powered Software Rollup Platform",
+   "title_zh": "AI原生垂直SaaS收购与改造平台",
+   "title_en": "AI-Native Vertical SaaS Rollup Platform",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global提供5亿美元非稀释性融资，用于收购并AI改造传统软件公司。",
-   "community_signal": "Crunchbase数据显示2026年十亿美元级初创公司收购激增，AI和生物科技推动M&A繁荣。",
-   "target_users_zh": "传统软件公司所有者、私募股权公司、寻求退出的小型SaaS创始人。",
-   "mvp_idea_zh": "建立一个平台，专门收购小型垂直SaaS公司，并利用AI自动化其运营、客服和产品开发，提升利润率。",
-   "risk_zh": "整合难度大；需要大量资本；AI改造效果可能不及预期。",
+   "vc_backing": "General Catalyst向Aries Global投资5亿美元非稀释性资金，用于收购并AI改造传统软件公司；Vertical SaaS并购活跃。",
+   "community_signal": "Crunchbase数据显示2026年十亿美元级并购激增，AI和生物科技驱动；Vertical SaaS是热门赛道。",
+   "target_users_zh": "传统垂直SaaS公司创始人、私募股权基金、企业客户",
+   "mvp_idea_zh": "建立一个平台，专门收购小型垂直SaaS产品，注入AI功能（如自动化工作流、智能分析）后重新推向市场，采用滚动收购模式。",
+   "risk_zh": "整合难度高；需要大量资本；AI改造效果不确定。",
    "related_urls": [
     {
      "label": "Aries Global funding",
@@ -1679,89 +1691,105 @@
   },
   {
    "id": "opp-5",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Vertical SaaS是风投重点赛道，Sequoia等机构持续布局。",
-   "community_signal": "GitHub项目MRNote获得4990星，定位为下一代AI工作空间，整合写作、绘图、规划及Office文件编辑。",
-   "target_users_zh": "知识工作者、团队、企业。",
-   "mvp_idea_zh": "打造一个AI原生协作平台，支持实时协同编辑、智能内容生成、多格式文档处理，并深度集成AI助手。",
-   "risk_zh": "竞争激烈（Notion、Microsoft等）；用户迁移成本高；需要持续创新。",
+   "title_zh": "AI代理编排与协作工作台",
+   "title_en": "AI Agent Orchestration & Collaboration Workspace",
+   "track": "AI Agents",
+   "confidence": "medium",
+   "vc_backing": "AI代理工具链受风投关注，如Khosla Ventures新基金、LoftyInc Capital等。",
+   "community_signal": "GitHub上BeeHerd（代理讨论板）、Spark（自托管工作坊）等项目出现，显示多代理协作需求。",
+   "target_users_zh": "开发多代理系统的团队、AI研究者、自动化爱好者",
+   "mvp_idea_zh": "提供一个可视化工作台，让多个AI代理协同完成任务，人类可审批关键步骤，支持自托管和自定义代理角色。",
+   "risk_zh": "市场早期，用户教育成本高；与现有框架（如LangChain）竞争。",
    "related_urls": [
     {
-     "label": "MRNote GitHub",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "Khosla Ventures fund",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     },
     {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+     "label": "LoftyInc Capital fund",
+     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+    },
+    {
+     "label": "BeeHerd",
+     "url": "https://github.com/Githarold/beeherd"
+    },
+    {
+     "label": "Spark",
+     "url": "https://github.com/sime443/Spark"
     }
    ]
   },
   {
    "id": "opp-6",
-   "title_zh": "AI订阅与API中转价格监控平台",
-   "title_en": "AI Subscription & API Relay Price Tracker",
-   "track": "DevTools",
+   "title_zh": "AI驱动的科学文献发现与摘要",
+   "title_en": "AI-Powered Scientific Literature Discovery & Summarization",
+   "track": "AI for Science",
    "confidence": "medium",
-   "vc_backing": "DevTools领域受风投关注，如Ribbit Capital募集15亿美元基金。",
-   "community_signal": "GitHub项目lowb获得1520星，聚合1400+卡网和39500+商品报价，监控AI订阅和API中转站可用率。",
-   "target_users_zh": "开发者、AI重度用户、企业采购。",
-   "mvp_idea_zh": "构建一个比价和监控平台，实时追踪各大AI服务（ChatGPT、Claude等）的订阅价格和API中转站可用性，提供采购建议。",
-   "risk_zh": "数据获取难度大；商业模式依赖广告或佣金；市场可能较小。",
+   "vc_backing": "AI for Science是新兴方向，风投关注度上升，如Planet A新基金关注社会效益科技。",
+   "community_signal": "Hacker News上Science Signals项目每日筛选重要论文，获得关注；AI-Xue开源AI教材获1191星，显示教育科研需求。",
+   "target_users_zh": "科研人员、研究生、科技爱好者",
+   "mvp_idea_zh": "构建一个AI服务，每日抓取并分析数千篇科学论文，提炼关键发现和趋势，生成个性化摘要和推荐。",
+   "risk_zh": "学术数据版权问题；摘要准确性要求高；用户付费意愿待验证。",
    "related_urls": [
     {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
+     "label": "Planet A fund",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
     },
-    {
-     "label": "Ribbit Capital fund",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    }
-   ]
-  },
-  {
-   "id": "opp-7",
-   "title_zh": "AI代理的自我进化与任务自动化平台",
-   "title_en": "AI Agent Self-Improvement & Task Automation",
-   "track": "AI Agents",
-   "confidence": "medium",
-   "vc_backing": "AI代理是投资热点，Orange Collective等新基金专注AI原生投资。",
-   "community_signal": "GitHub项目sleepytoken获得3023星，利用闲置AI令牌在睡眠时自动将笔记想法转化为项目。",
-   "target_users_zh": "开发者、创业者、创意工作者。",
-   "mvp_idea_zh": "开发一个平台，让AI代理在后台持续运行，自动将用户的笔记、想法转化为可执行的项目（如代码、文档），并支持审批流程。",
-   "risk_zh": "自动化质量难以保证；用户信任度建立；资源消耗可能较高。",
-   "related_urls": [
-    {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
-    },
-    {
-     "label": "Orange Collective fund",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-    }
-   ]
-  },
-  {
-   "id": "opp-8",
-   "title_zh": "AI驱动的科学论文重要性筛选服务",
-   "title_en": "AI-Powered Science Paper Importance Filter",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投青睐，Planet A新基金关注社会影响力科技。",
-   "community_signal": "Hacker News项目Science Signals每天分析数千篇论文，筛选出最重要的五篇，获得用户好评。",
-   "target_users_zh": "科研人员、学生、科技爱好者。",
-   "mvp_idea_zh": "构建一个AI服务，每日抓取并分析最新科学论文，根据重要性评分推送摘要，支持个性化订阅。",
-   "risk_zh": "重要性评估主观性强；学术数据库版权问题；用户付费意愿不确定。",
-   "related_urls": [
     {
      "label": "Science Signals",
      "url": "https://sciencesignals.com/"
     },
     {
-     "label": "Planet A fund",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+     "label": "AI-Xue textbook",
+     "url": "https://github.com/aporiafox/AI-Xue"
+    }
+   ]
+  },
+  {
+   "id": "opp-7",
+   "title_zh": "AI代理的网站优化与审计工具",
+   "title_en": "AI Agent Website Optimization & Audit Tool",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域持续吸金，如Permanent Capital Ventures关注AI初创收入持续性。",
+   "community_signal": "Hacker News上agent-web-ranker项目提供零依赖CLI审计网站对AI爬虫的友好度，获得关注。",
+   "target_users_zh": "网站开发者、SEO专家、数字营销人员",
+   "mvp_idea_zh": "开发一个工具，分析网站对AI代理（如爬虫、MCP）的可访问性和优化程度，提供改进建议和排名追踪。",
+   "risk_zh": "标准未统一，市场教育需时间；大厂可能推出类似功能。",
+   "related_urls": [
+    {
+     "label": "Permanent Capital Ventures strategy",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    },
+    {
+     "label": "agent-web-ranker",
+     "url": "https://github.com/fritzpaz/agent-web-ranker"
+    }
+   ]
+  },
+  {
+   "id": "opp-8",
+   "title_zh": "AI音乐与音频生成引擎",
+   "title_en": "AI Music & Audio Generation Engine",
+   "track": "AI Audio",
+   "confidence": "medium",
+   "vc_backing": "AI音频生成是热门赛道，风投持续布局，如Khosla Ventures等。",
+   "community_signal": "GitHub上walzer项目（AI-first音乐引擎）获1060星，ai-motion-studio（AI动态图形工具包）获741星，显示创作者需求。",
+   "target_users_zh": "音乐制作人、游戏开发者、内容创作者",
+   "mvp_idea_zh": "提供一个轻量级引擎，允许用户通过代码或自然语言生成音乐和音效，并嵌入到任何应用中，支持实时编辑。",
+   "risk_zh": "版权和伦理问题；技术门槛高；竞争激烈（如Suno、Udio）。",
+   "related_urls": [
+    {
+     "label": "Khosla Ventures fund",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    },
+    {
+     "label": "walzer",
+     "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+     "label": "ai-motion-studio",
+     "url": "https://github.com/gmidave/ai-motion-studio"
     }
    ]
   }

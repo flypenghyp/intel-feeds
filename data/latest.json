@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T02:57:29Z",
+ "generated_at": "2026-12-31T03:01:15Z",
  "count": 1200,
- "fresh": 724,
+ "fresh": 694,
  "ok_sources": 38,
  "errors": [
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: <urlopen error timed out>"
  ],
  "sources_meta": [
   {
@@ -273,9 +273,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "<urlopen error timed out>"
   },
   {
    "id": "gh_reliefweb",
@@ -383,9 +383,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -471,11 +471,11 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "http://www.meteor.com",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
    "homepage": "https://news.ycombinator.com",
-   "status": "ok",
-   "count": 25,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "opp_github",
@@ -510,6 +510,42 @@
  ],
  "items": [
   {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
+   "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+   "summary": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and into production. The December 22-23 event was hosted by the People’s Liberation Army National University of Defence Technology (NUDT) in the",
+   "published_at": "2026-12-31T03:00:15Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "ec74631e1b85",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "军民融合政策推进可能影响国防产业链与出口管制预期，关注外汇市场与全球主要股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:00:15Z",
+   "title_zh": "中国推动军工科研成果转化，强化军民融合",
+   "summary_zh": "国防科技大学举办首届成果转化会议，向潜在制造商和投资者展示100多项创新成果，旨在落实北京关于推动军事科研走出实验室、进入生产的要求。",
+   "ai_analysis": {
+    "impact": "军工科研产业化提速，或强化中国国防工业能力与相关供应链。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "military"
+    ],
+    "action": "跟踪军民融合政策与国防科技转化进展，评估对相关产业链及出口管制的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_investing",
    "source_name": "Investing.com",
    "title": "Khosla Ventures sells $1.2 million in Faeth Therapeutics shares",
@@ -519,20 +555,6 @@
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
-   "id": "b22ffcc8a6aa",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "规模有限，对股指、利率与外汇影响微弱，主要作为风险偏好与生物科技板块情绪信号。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:45:51Z",
    "title_zh": "Khosla Ventures 出售价值120万美元的 Faeth Therapeutics 股票",
    "summary_zh": "风投机构 Khosla Ventures 减持 Faeth Therapeutics 股票，规模约120万美元，属内部人交易信号。",
    "ai_analysis": {
@@ -543,7 +565,21 @@
     ],
     "action": "跟踪后续内部人减持节奏，不据此调整仓位。"
    },
-   "ai_enriched": true
+   "financial_impact": "规模有限，对股指、利率与外汇影响微弱，主要作为风险偏好与生物科技板块情绪信号。",
+   "ai_enriched": true,
+   "id": "b22ffcc8a6aa",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:45:51Z"
   },
   {
    "source": "gh_investing",
@@ -555,19 +591,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "ea9d06b88e66",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对油价与股指影响有限，可作为能源股估值与内部人信心参考。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:45:47Z",
    "title_zh": "康菲石油董事出售320万美元普通股",
    "summary_zh": "康菲石油董事减持320万美元普通股，属能源板块内部人交易。",
    "ai_analysis": {
@@ -579,7 +602,20 @@
     ],
     "action": "结合油价与公司基本面观察，暂不调整能源敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "对油价与股指影响有限，可作为能源股估值与内部人信心参考。",
+   "ai_enriched": true,
+   "id": "ea9d06b88e66",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:45:47Z"
   },
   {
    "source": "gh_investing",
@@ -619,6 +655,42 @@
    "expires_at": "2027-06-29T02:36:23Z"
   },
   {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+   "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+   "published_at": "2026-12-31T02:33:12Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "686b23e7f8dc",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘冲突可能推升避险情绪并扰动能源与航运，关注黄金、原油与全球主要股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:33:12Z",
+   "title_zh": "印尼巴布亚暴力冲突持续，至少62人死亡",
+   "summary_zh": "巴布亚领导人呼吁和平谈判，此前骚乱造成至少62人死亡，冲突可追溯至殖民统治结束时期。",
+   "ai_analysis": {
+    "impact": "印尼巴布亚局势恶化，区域安全风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注冲突升级与和平谈判进展，评估对区域能源与航运的扰动。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_investing",
    "source_name": "Investing.com",
    "title": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
@@ -628,21 +700,6 @@
    "category_hint": "finance",
    "score_hint": 61,
    "domain": "finance",
-   "id": "5da276945704",
-   "place": "Strait of Hormuz",
-   "region": "Middle East",
-   "lat": 26.5667,
-   "lng": 56.25,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "原油与海运运价上行风险，避险情绪推升美元、压制股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:32:16Z",
    "title_zh": "特朗普考虑对伊朗新一轮打击，霍尔木兹海峡紧张升级",
    "summary_zh": "报道称特朗普权衡对伊朗新打击，霍尔木兹海峡局势存在升级风险，威胁原油运输与航运。",
    "ai_analysis": {
@@ -656,7 +713,22 @@
     ],
     "action": "提高原油与航运对冲比例，关注海峡通行与保险费率。"
    },
-   "ai_enriched": true
+   "financial_impact": "原油与海运运价上行风险，避险情绪推升美元、压制股指。",
+   "ai_enriched": true,
+   "id": "5da276945704",
+   "place": "Strait of Hormuz",
+   "region": "Middle East",
+   "lat": 26.5667,
+   "lng": 56.25,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:32:16Z"
   },
   {
    "source": "gh_guardian",
@@ -668,22 +740,6 @@
    "category_hint": "trade",
    "score_hint": 68,
    "domain": "trade",
-   "id": "422bd13d4dbb",
-   "place": "New York",
-   "region": "North America",
-   "lat": 40.7128,
-   "lng": -74.006,
-   "financial_assets": [
-    "利率与债市",
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘风险推升油价与运价，压制风险资产，扰动债市与外汇。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:29:02Z",
    "title_zh": "特朗普据报考虑对伊朗发动新攻击",
    "summary_zh": "美媒称特朗普政府因10个月冲突受挫，可能在民主党掌控国会前采取军事行动，此前刚下令空袭古巴。",
    "ai_analysis": {
@@ -697,6 +753,58 @@
     ],
     "action": "评估中东与加勒比航线敞口，准备避险资产配置。"
    },
+   "financial_impact": "地缘风险推升油价与运价，压制风险资产，扰动债市与外汇。",
+   "ai_enriched": true,
+   "id": "422bd13d4dbb",
+   "place": "New York",
+   "region": "North America",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "financial_assets": [
+    "利率与债市",
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:29:02Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+   "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+   "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+   "published_at": "2026-12-31T02:27:02Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "1497b9879a6f",
+   "place": "Brazil",
+   "region": "Americas",
+   "lat": -14.235,
+   "lng": -51.9253,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "政治不确定性可能影响巴西资产与避险情绪，关注黄金、原油与全球主要股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:27:02Z",
+   "title_zh": "巴西最高法院法官驳回博索纳罗减刑请求",
+   "summary_zh": "法官亚历山大·德莫赖斯拒绝依据新法将刑期从27年减至22年的请求。",
+   "ai_analysis": {
+    "impact": "巴西政治与司法风险延续，市场关注政策稳定性。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "跟踪巴西政治与司法进展，评估对当地资产与避险情绪的影响。"
+   },
    "ai_enriched": true
   },
   {
@@ -709,19 +817,6 @@
    "category_hint": "weather",
    "score_hint": 52,
    "domain": "weather",
-   "id": "da128e765cdb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "对能源与航运直接影响有限，属人道与粮食安全监测信号。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:26:59Z",
    "title_zh": "索马里营养集群：2026年营养响应亮点（1—11月）",
    "summary_zh": "联合国儿童基金会与营养集群发布索马里营养响应信息图，反映人道需求持续。",
    "ai_analysis": {
@@ -732,6 +827,92 @@
      "agriculture"
     ],
     "action": "纳入粮食安全与人道风险监测，不调整市场仓位。"
+   },
+   "financial_impact": "对能源与航运直接影响有限，属人道与粮食安全监测信号。",
+   "ai_enriched": true,
+   "id": "da128e765cdb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:26:59Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+   "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+   "summary": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
+   "published_at": "2026-12-31T02:26:07Z",
+   "category_hint": "military",
+   "score_hint": 55,
+   "domain": "military",
+   "id": "bcb2dd2adc8e",
+   "place": "Mexico",
+   "region": "Americas",
+   "lat": 23.6345,
+   "lng": -102.5528,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "financial_impact": "事件主要影响社会与法律风险，对能源与航运影响有限，关注黄金与全球主要股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:26:07Z",
+   "title_zh": "新报告披露爱泼斯坦在新墨西哥州牧场的不当行为",
+   "summary_zh": "新墨西哥州幸存者真相委员会批评执法部门失职，使爱泼斯坦得以逃避审查。",
+   "ai_analysis": {
+    "impact": "执法失职引发问责与声誉风险，社会关注度上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注后续调查与问责进展，评估对相关机构声誉的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "published_at": "2026-12-31T02:25:41Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "84dd989fa8a5",
+   "place": "Ukraine",
+   "region": "Europe",
+   "lat": 48.3794,
+   "lng": 31.1656,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "停火可能缓和避险情绪并影响能源价格，关注黄金、原油与全球主要股指。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "俄乌换俘后短暂停火生效",
+   "summary_zh": "俄乌在完成换俘后实施短暂停火。",
+   "ai_analysis": {
+    "impact": "冲突短期缓和，但停火短暂，局势仍具不确定性。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "跟踪停火持续性与后续谈判，评估对能源与避险资产的影响。"
    },
    "ai_enriched": true
   },
@@ -745,20 +926,6 @@
    "category_hint": "finance",
    "score_hint": 50,
    "domain": "finance",
-   "id": "9dadfdb57937",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "半导体板块与相关股指波动加大，人民币与跨境资本流动承压。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:24:33Z",
    "title_zh": "独家：记录显示中国仍依赖外国芯片制造设备，美国限制临近",
    "summary_zh": "记录显示中国在美方限制收紧前仍高度依赖海外芯片制造设备，供应链脆弱性突出。",
    "ai_analysis": {
@@ -771,7 +938,21 @@
     ],
     "action": "关注出口管制细则，评估半导体供应链敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "半导体板块与相关股指波动加大，人民币与跨境资本流动承压。",
+   "ai_enriched": true,
+   "id": "9dadfdb57937",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:24:33Z"
   },
   {
    "source": "gh_bbc",
@@ -820,19 +1001,6 @@
    "category_hint": "weather",
    "score_hint": 52,
    "domain": "weather",
-   "id": "89415fe136d6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "农产品与内河航运受扰，对能源与海运运价影响间接。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:19:39Z",
    "title_zh": "巴拉圭：厄尔尼诺引发强降雨与洪灾 情况报告第5号",
    "summary_zh": "巴拉圭全国性气候灾害，政府宣布120天紧急状态，亚松森巴拉圭河水位达9.29米，或升至9.48米。",
    "ai_analysis": {
@@ -845,7 +1013,20 @@
     ],
     "action": "跟踪大豆等农产品出口与内河物流中断情况。"
    },
-   "ai_enriched": true
+   "financial_impact": "农产品与内河航运受扰，对能源与海运运价影响间接。",
+   "ai_enriched": true,
+   "id": "89415fe136d6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:19:39Z"
   },
   {
    "source": "gh_investing",
@@ -857,19 +1038,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "1c171dc264e9",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "支撑A股与港股情绪，人民币汇率与风险偏好边际改善。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:18:24Z",
    "title_zh": "中国国有投资机构承诺助力稳定股市",
    "summary_zh": "中国国有投资公司表态将协助稳定股票市场，释放政策托底信号。",
    "ai_analysis": {
@@ -880,7 +1048,20 @@
     ],
     "action": "关注后续资金落地规模，适度评估中国权益敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "支撑A股与港股情绪，人民币汇率与风险偏好边际改善。",
+   "ai_enriched": true,
+   "id": "1c171dc264e9",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:18:24Z"
   },
   {
    "source": "gh_thn",
@@ -965,19 +1146,6 @@
    "category_hint": "weather",
    "score_hint": 63,
    "domain": "weather",
-   "id": "c7df7357813b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "农业产出与物流受阻，间接影响农产品价格与航运。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:14:47Z",
    "title_zh": "巴拉圭：厄尔尼诺相关强降雨与洪灾 情况报告第5号",
    "summary_zh": "巴拉圭宣布全国气候灾难状态120天，武装部队参与疏散救援，避难所超负荷。",
    "ai_analysis": {
@@ -990,7 +1158,20 @@
     ],
     "action": "监测农产品出口与灾情升级，评估相关商品敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "农业产出与物流受阻，间接影响农产品价格与航运。",
+   "ai_enriched": true,
+   "id": "c7df7357813b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:14:47Z"
   },
   {
    "source": "gh_investing",
@@ -1002,19 +1183,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "e6a3ef6435cf",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "平台合规成本上升，对大型科技股估值影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:13:25Z",
    "title_zh": "美国法官驳回谷歌、Meta、TikTok对加州青少年保护法的挑战",
    "summary_zh": "法院驳回三家平台对加州青少年保护法的诉讼挑战，合规义务继续推进。",
    "ai_analysis": {
@@ -1027,7 +1195,20 @@
     ],
     "action": "跟踪合规成本与后续上诉，暂不调整科技股配置。"
    },
-   "ai_enriched": true
+   "financial_impact": "平台合规成本上升，对大型科技股估值影响有限。",
+   "ai_enriched": true,
+   "id": "e6a3ef6435cf",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:13:25Z"
   },
   {
    "source": "gh_investing",
@@ -1187,21 +1368,6 @@
    "category_hint": "weather",
    "score_hint": 62,
    "domain": "weather",
-   "id": "182d0d9819cf",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "对能源与航运影响间接，属地区安全与人道风险信号。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T02:05:19Z",
    "title_zh": "无国界医生苏丹：东部安全恶化，医疗活动调整",
    "summary_zh": "苏丹东部前线变动、安全恶化，无国界医生在乌姆拉库巴难民营调整医疗活动，聚焦急救。",
    "ai_analysis": {
@@ -1213,7 +1379,22 @@
     ],
     "action": "纳入地区安全监测，关注红海航运与难民流动。"
    },
-   "ai_enriched": true
+   "financial_impact": "对能源与航运影响间接，属地区安全与人道风险信号。",
+   "ai_enriched": true,
+   "id": "182d0d9819cf",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:05:19Z"
   },
   {
    "source": "gh_scmp",
@@ -1411,19 +1592,6 @@
    "category_hint": "weather",
    "score_hint": 62,
    "domain": "weather",
-   "id": "e5413b82f2f1",
-   "place": "Yemen",
-   "region": "Middle East",
-   "lat": 15.5527,
-   "lng": 48.5164,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "也门局势与红海航运风险上升，原油与运价存在上行压力。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T01:58:01Z",
    "title_zh": "也门摩卡总医院遭空袭，患者紧急疏散",
    "summary_zh": "12月28日夜间摩卡总医院附近遭空袭，产科、新生儿与儿科重症患者紧急撤离。",
    "ai_analysis": {
@@ -1437,7 +1605,20 @@
     ],
     "action": "关注红海航线安全与保险费率，评估航运与油价敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "也门局势与红海航运风险上升，原油与运价存在上行压力。",
+   "ai_enriched": true,
+   "id": "e5413b82f2f1",
+   "place": "Yemen",
+   "region": "Middle East",
+   "lat": 15.5527,
+   "lng": 48.5164,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T01:58:01Z"
   },
   {
    "source": "gh_nyt",
@@ -9647,9 +9828,9 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+   "title": "Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
-   "summary": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter. Two of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago home in",
+   "summary": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter. Two of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago residen",
    "published_at": "2026-12-30T20:31:34Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -9673,6 +9854,7 @@
    "lat": 37.0902,
    "lng": -95.7129,
    "financial_assets": [
+    "利率与债市",
     "外汇市场",
     "全球主要股指"
    ],
@@ -43931,185 +44113,6 @@
    "expires_at": "2027-06-27T21:50:04Z",
    "title_zh": "Blue Bird（BLBD）跌幅大于大盘：值得注意的重要事实",
    "summary_zh": "最新交易时段Blue Bird（BLBD）收于36.53美元，较前一日下跌2.33%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Newmont Corporation (NEM) Falls More Steeply Than Broader Market: What Investors Need to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-corporation-nem-falls-more-215004229.html?.tsrc=rss",
-   "summary": "In the closing of the recent trading day, Newmont Corporation (NEM) stood at $106.37, denoting a -1.49% move from the preceding trading day.",
-   "published_at": "2026-12-29T21:50:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "42d037f90d12",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:04Z",
-   "title_zh": "纽蒙特公司（NEM）跌幅大于大盘：投资者需知",
-   "summary_zh": "最近一个交易日收盘时，纽蒙特公司（NEM）报106.37美元，较前一交易日下跌1.49%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Nice (NICE) Rises As Market Takes a Dip: Key Facts",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nice-nice-rises-market-takes-215004803.html?.tsrc=rss",
-   "summary": "In the most recent trading session, Nice (NICE) closed at $87.84, indicating a +1.36% shift from the previous trading day.",
-   "published_at": "2026-12-29T21:50:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "a07c7ffbbd01",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:04Z",
-   "title_zh": "Nice（NICE）在大盘下跌之际上涨：关键事实",
-   "summary_zh": "最近一个交易时段Nice（NICE）收于87.84美元，较前一交易日上涨1.36%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Why Strategy (MSTR) Dipped More Than Broader Market Today",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-strategy-mstr-dipped-more-215004767.html?.tsrc=rss",
-   "summary": "In the most recent trading session, Strategy (MSTR) closed at $62.61, indicating a -1.56% shift from the previous trading day.",
-   "published_at": "2026-12-29T21:50:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "a7df64cdf26a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:04Z",
-   "title_zh": "Strategy（MSTR）今日跌幅为何大于大盘",
-   "summary_zh": "最近一个交易时段Strategy（MSTR）收于62.61美元，较前一交易日下跌1.56%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Kinder Morgan (KMI) Ascends While Market Falls: Some Facts to Note",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/kinder-morgan-kmi-ascends-while-215004691.html?.tsrc=rss",
-   "summary": "Kinder Morgan (KMI) concluded the recent trading session at $34.1, signifying a +1.01% move from its prior day's close.",
-   "published_at": "2026-12-29T21:50:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "aa0aee8b3106",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:04Z",
-   "title_zh": "金德摩根（KMI）在大盘下跌之际上涨：需了解的一些事实",
-   "summary_zh": "金德摩根（KMI）最近一个交易时段收于34.1美元，较前一日收盘上涨1.01%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Albemarle (ALB) Registers a Bigger Fall Than the Market: Important Facts to Note",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/albemarle-alb-registers-bigger-fall-215003041.html?.tsrc=rss",
-   "summary": "In the latest trading session, Albemarle (ALB) closed at $81.68, marking a -1.13% move from the previous day.",
-   "published_at": "2026-12-29T21:50:03Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "1715a96bb8dc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:03Z",
-   "title_zh": "雅保（ALB）跌幅大于大盘：值得注意的重要事实",
-   "summary_zh": "最新交易时段雅保（ALB）收于81.68美元，较前一日下跌1.13%。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
     "direction": "watch",

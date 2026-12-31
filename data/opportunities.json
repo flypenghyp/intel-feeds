@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:31:29Z",
+ "generated_at": "2026-12-31T02:57:50Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -704,7 +704,7 @@
    "name": "Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
    "platform": "Hacker News",
    "description": "Hi everyone, For 9+ years, I&#x27;ve been developing and maintaining HACK. It&#x27;s the most feature-rich iOS, macOS and Android app for Hacker News. Last month, I made the biggest update to the iOS version and am grateful to have received very positive reactions from my users and beta testers. So, I figured I&#x27;d share here as many people might not be aware of it. It&#x27;s now optimized for iPhone Duo with abil",
-   "metric": 17,
+   "metric": 18,
    "metric_label": "points",
    "url": "https://news.ycombinator.com/item?id=51121498",
    "published_at": "2026-12-30T17:32:29Z",
@@ -920,7 +920,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3415,
+   "metric": 3416,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -1019,7 +1019,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1040,
+   "metric": 1041,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1186,7 +1186,7 @@
    "name": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
    "platform": "Hugging Face",
    "description": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster ",
-   "metric": 23,
+   "metric": 25,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.43775",
    "published_at": "2026-12-26T19:00:00Z",
@@ -1195,6 +1195,20 @@
     "ai"
    ],
    "description_zh": "尽管 AI 视觉生成最近取得了进展，专业设计仍面临两个挑战：让非专家也能创作专业级设计，以及将栅格图像转换为栅格图像、矢量图形和文本的统一可编辑表示。为解决这些挑战，我们提出了 DesignX，一个基于推荐的视觉设计智能体，既能实现专业设计创作，也能实现栅格……"
+  },
+  {
+   "name": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "platform": "Hugging Face",
+   "description": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. ",
+   "metric": 20,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.47191",
+   "published_at": "2026-12-28T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "现有的统一多模态模型（UMM）在细粒度图像生成与编辑方面表现不佳，例如多物体组合和精确的空间操作。这一局限主要源于内部能力脱节：尽管理解模块展现出强大的视觉定位与规划能力，但UMM缺乏有效机制将这些先验知识传递给生成模块以实现精确合成。"
   },
   {
    "name": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
@@ -1211,6 +1225,20 @@
    "description_zh": "视频角色替换将源视频中的人物替换为参考身份，同时保留动作、光照、旁观者和口型同步。现有方法通常只处理5至10秒的短片段，并因昂贵的双向注意力、稀缺的配对长视频训练数据以及自回归生成中的暴露偏差而难以扩展。为解决这些挑战，我们提出了DaCapo，一个端到端的方案。"
   },
   {
+   "name": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+   "platform": "Hugging Face",
+   "description": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, ever",
+   "metric": 11,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.46632",
+   "published_at": "2026-12-28T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "潜在场景表示已成为新视角合成的一种有前景的替代方案，它将多视角观测编码为学习到的特征，而不依赖预定义的几何基元或渲染操作。尽管前景广阔，但用现代神经架构（如Transformer）实现它们通常会带来高昂的渲染成本。随着源视图数量和分辨率的增加，成本不断上升。"
+  },
+  {
    "name": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
    "platform": "Hugging Face",
    "description": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-",
@@ -1223,34 +1251,6 @@
     "ai"
    ],
    "description_zh": "多智能体系统会在不断增长的上下文中反复调用可识别的智能体，为前缀KV复用创造了大量机会。这些机会能否转化为缓存命中，取决于哪些智能体共享同一个服务实例：它们的KV流量决定前缀的存活，而未命中的前缀会引入预填充，从而延迟共置的解码。在混合专家模型上，同样的分组方式也决定了专家……"
-  },
-  {
-   "name": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-   "platform": "Hugging Face",
-   "description": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, ever",
-   "metric": 10,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.46632",
-   "published_at": "2026-12-28T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "潜在场景表示已成为新视角合成的一种有前景的替代方案，它将多视角观测编码为学习到的特征，而不依赖预定义的几何基元或渲染操作。尽管前景广阔，但用现代神经架构（如Transformer）实现它们通常会带来高昂的渲染成本。随着源视图数量和分辨率的增加，成本不断上升。"
-  },
-  {
-   "name": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-   "platform": "Hugging Face",
-   "description": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we ",
-   "metric": 9,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.46990",
-   "published_at": "2026-12-28T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "基于视觉语言模型（VLM）的智能体可以通过编写图形代码生成图像，并解读其他智能体生成的图像。本文分析此类智能体能否在没有预先约定编码方案的情况下，通过图像进行秘密通信。发送方将简短的自然短语或等长的随机字符串隐藏在SVG绘图中，或自行选择编码方案（自由选择），或使用我们指定的编码类型。"
   },
   {
    "name": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
@@ -1267,20 +1267,6 @@
    "description_zh": "网页代理如今会在真实网站上为用户预订、购买和发布内容，但完全照做可能伤害他人。为用户预订五家餐厅而用户只会去一家，会留下四张空桌；直接拒绝请求又会让用户一无所获。该做多少取决于服务，因此代理必须遵循运营方的策略。我们将这种能力称为可控性，而现有基准很少……"
   },
   {
-   "name": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-   "platform": "Hugging Face",
-   "description": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Atten",
-   "metric": 4,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.46915",
-   "published_at": "2026-12-28T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "推理模型在长思维链上消耗大量计算，但在预填充后其输入键值缓存即被冻结，提示只被读取一次。在四个推理模型上，增加候选事实会使多跳准确率下降10.4至24.0个百分点。匹配长度和目标位置的对照实验恢复了9.4至15.9个百分点的汇总准确率，表明性能下降源于候选数量而非长度。"
-  },
-  {
    "name": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
    "platform": "Hugging Face",
    "description": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer co",
@@ -1293,6 +1279,34 @@
     "ai"
    ],
    "description_zh": "天文巡天在不同波长、空间分辨率和深度下观测天空。这些差异使学习到的表征难以在不同仪器之间迁移，尤其是对于假设固定测光波段集合的模型。我们提出 Astreon，一个面向多波段天文成像的自监督学习框架。Astreon 通过共享的分词器独立编码每个波段……"
+  },
+  {
+   "name": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+   "platform": "Hugging Face",
+   "description": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient glob",
+   "metric": 3,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.41775",
+   "published_at": "2026-12-24T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "地理编码是指将地址或自然语言位置描述转换为地理坐标，可支持地图搜索、路线规划和物流等应用。然而，现有API成本高昂且部署开销大，而当前模型难以兼顾全球覆盖与对复杂输入的鲁棒性。为解决这些问题，我们提出了GeoExperts，一种高效的全球地理编码方案。"
+  },
+  {
+   "name": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "platform": "Hugging Face",
+   "description": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the a",
+   "metric": 2,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.47118",
+   "published_at": "2026-12-28T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "多智能体世界模型旨在从不同视角生成对共享且不断演化环境的一致观测。然而，单个视角视图的覆盖范围有限，使得即使单个预测看似合理，也难以在智能体之间维持全局一致性。我们的核心洞见是将多智能体生成重新表述为对显式共享场景状态与……的联合预测。"
   },
   {
    "name": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
@@ -1363,20 +1377,6 @@
     "ai"
    ],
    "description_zh": "视觉-语言-动作模型（VLA）常因图像观测无法直接提供物理环境的度量三维几何信息而在精细操作上表现不佳。我们提出PointmapVLA，这是首个以机器人中心点图进行大规模预训练、实现三维空间理解与机器人控制联合学习的VLA。由于预训练的VLM骨干缺乏解读点图的先验，我们采用联合预训练。"
-  },
-  {
-   "name": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-   "platform": "Hugging Face",
-   "description": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient glob",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.41775",
-   "published_at": "2026-12-24T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "地理编码是指将地址或自然语言位置描述转换为地理坐标，可支持地图搜索、路线规划和物流等应用。然而，现有API成本高昂且部署开销大，而当前模型难以兼顾全球覆盖与对复杂输入的鲁棒性。为解决这些问题，我们提出了GeoExperts，一种高效的全球地理编码方案。"
   },
   {
    "name": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
@@ -1590,19 +1590,19 @@
  ],
  "opportunities": [
   {
-   "id": "opp-001",
+   "id": "opp-1",
    "title_zh": "AI代理流量分析与优化平台",
    "title_en": "AI Agent Traffic Analytics & Optimization Platform",
    "track": "DevTools",
-   "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续加注AI基础设施，AI安全与代理交互成为关注焦点",
-   "community_signal": "Whodis项目在Hacker News获得关注，显示开发者对AI代理行为分析的需求",
+   "confidence": "medium",
+   "vc_backing": "a16z等顶级风投持续关注AI安全与基础设施，但该细分领域尚无明确大额融资",
+   "community_signal": "Hacker News上Whodis项目获得关注，显示开发者对AI代理流量分析的需求",
    "target_users_zh": "网站运营者、开发者、数字营销人员",
-   "mvp_idea_zh": "构建一个分析工具，识别网站访问者中AI代理的比例、类型及行为路径，并提供优化建议以提升代理交互效率",
-   "risk_zh": "技术门槛较高，需准确区分人类与各类AI代理；市场竞争可能加剧",
+   "mvp_idea_zh": "开发一个分析工具，识别网站访问者中的AI代理，分析其行为路径和卡点，并提供优化建议",
+   "risk_zh": "技术门槛较高，需准确区分AI代理与人类用户；市场竞争可能激烈",
    "related_urls": [
     {
-     "label": "Whodis - Show HN",
+     "label": "Whodis - HN",
      "url": "https://news.ycombinator.com/item?id=51124342"
     },
     {
@@ -1612,156 +1612,156 @@
    ]
   },
   {
-   "id": "opp-002",
-   "title_zh": "本地优先的AI电脑使用代理",
-   "title_en": "Local-First AI Computer-Use Agent",
-   "track": "AI Security",
+   "id": "opp-2",
+   "title_zh": "本地优先的AI桌面自动化代理",
+   "title_en": "Local-first AI Desktop Automation Agent",
+   "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "AI安全与隐私保护是投资热点，a16z等机构关注AI安全领域",
-   "community_signal": "skyfall项目在GitHub获得3415星，表明本地化AI代理的高关注度",
-   "target_users_zh": "注重隐私的个人用户、企业IT管理员、开发者",
-   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并提议操作，所有数据处理在设备端完成，确保隐私安全",
-   "risk_zh": "本地计算资源限制可能影响性能；需兼容多种操作系统和应用",
+   "vc_backing": "AI代理是当前投资热点，但本地优先的桌面代理尚属新兴，风投关注度上升",
+   "community_signal": "GitHub上skyfall项目获得3416星，显示开发者对本地AI代理的兴趣",
+   "target_users_zh": "知识工作者、开发者、隐私敏感用户",
+   "mvp_idea_zh": "构建一个本地运行的AI代理，理解屏幕内容并自动执行任务（如填写表单、整理文件），数据不上云",
+   "risk_zh": "技术复杂度高，需兼容多种桌面环境；用户习惯培养需要时间",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+     "label": "Strict screen sharing",
+     "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
     }
    ]
   },
   {
-   "id": "opp-003",
-   "title_zh": "AI订阅与API价格比较平台",
+   "id": "opp-3",
+   "title_zh": "AI订阅与API价格比价平台",
    "title_en": "AI Subscription & API Price Comparison Platform",
    "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "垂直SaaS领域持续获得融资，AI成本优化成为企业关注点",
-   "community_signal": "lowb项目在GitHub获得1518星，聚合大量卡网和API中转站数据",
-   "target_users_zh": "AI开发者、企业采购人员、AI爱好者",
-   "mvp_idea_zh": "构建一个比价平台，聚合各大AI订阅服务（如ChatGPT、Claude）和API中转站的价格与可用性，提供历史价格和库存监控",
-   "risk_zh": "数据抓取可能面临反爬虫挑战；市场价格波动频繁，需实时更新",
+   "confidence": "medium",
+   "vc_backing": "垂直SaaS受风投青睐，但比价平台模式较轻，融资规模可能有限",
+   "community_signal": "GitHub上lowb项目获得1518星，反映市场对AI服务价格透明度的需求",
+   "target_users_zh": "AI开发者、企业采购、个人用户",
+   "mvp_idea_zh": "聚合各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供比价和采购建议",
+   "risk_zh": "数据获取难度大，需持续维护；盈利模式依赖佣金或广告，可能面临竞争",
    "related_urls": [
     {
      "label": "lowb GitHub",
      "url": "https://github.com/xuliang2024/lowb"
     },
     {
-     "label": "Khosla Ventures fund",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+     "label": "Repobankroll token cost",
+     "url": "https://repobankroll.com/"
     }
    ]
   },
   {
-   "id": "opp-004",
+   "id": "opp-4",
    "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration Platform",
+   "title_en": "AI-native Workspace & Document Collaboration Platform",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "垂直SaaS是风投重点赛道，Sequoia等机构在印度和全球布局",
-   "community_signal": "MRNote项目在GitHub获得4948星，显示对AI增强协作工具的需求",
-   "target_users_zh": "团队协作用户、知识工作者、企业",
-   "mvp_idea_zh": "打造一个集成写作、绘图、规划及真实Office文档编辑的AI工作空间，支持实时协作和离线使用",
-   "risk_zh": "面临Notion、Microsoft Office等成熟产品的竞争；需确保文档格式兼容性",
+   "vc_backing": "垂直SaaS是风投重点赛道，AI原生协作工具受关注，但竞争激烈",
+   "community_signal": "GitHub上MRNote项目获得4948星，显示对AI增强文档编辑的需求",
+   "target_users_zh": "团队协作用户、企业、教育机构",
+   "mvp_idea_zh": "打造集写作、绘图、规划于一体的AI工作空间，支持真实Office文件编辑和实时协作",
+   "risk_zh": "面临Notion、微软等巨头竞争；需要构建强大的AI功能和生态",
    "related_urls": [
     {
      "label": "MRNote GitHub",
      "url": "https://github.com/mrnote-ai/MRNote"
     },
     {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+     "label": "Tessera slide library",
+     "url": "https://someniak.github.io/tessera/"
     }
    ]
   },
   {
-   "id": "opp-005",
-   "title_zh": "AI代币消耗优化与自动化工具",
-   "title_en": "AI Token Consumption Optimization & Automation Tool",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域投资活跃，General Catalyst等机构关注AI驱动的开发工具",
-   "community_signal": "sleepytoken项目在GitHub获得2987星，反映开发者对AI资源优化的兴趣",
-   "target_users_zh": "AI开发者、数据科学家、使用AI编码代理的团队",
-   "mvp_idea_zh": "开发一个工具，在用户空闲时自动消耗剩余AI代币，将笔记中的想法转化为项目原型或代码",
-   "risk_zh": "需与多种AI服务商API集成；用户对自动化消耗代币的信任度需建立",
-   "related_urls": [
-    {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
-    },
-    {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    }
-   ]
-  },
-  {
-   "id": "opp-006",
-   "title_zh": "AI代理安全测试与演练平台",
-   "title_en": "AI Agent Security Testing & Simulation Platform",
+   "id": "opp-5",
+   "title_zh": "AI模型与代理安全测试平台",
+   "title_en": "AI Model & Agent Security Testing Platform",
    "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "AI安全是新兴投资方向，a16z等机构已表达关注",
-   "community_signal": "agent-gym项目在Hacker News展示，提供模拟网络供AI代理攻击",
-   "target_users_zh": "安全研究人员、企业安全团队、AI开发者",
-   "mvp_idea_zh": "构建一个虚拟网络环境，模拟真实企业网络，供AI代理进行渗透测试和防御演练，提升AI安全能力",
-   "risk_zh": "需确保模拟环境的安全隔离；可能涉及法律和伦理问题",
+   "vc_backing": "AI安全是新兴领域，a16z等风投有所布局，但商业化路径尚不清晰",
+   "community_signal": "Hacker News上agent-gym项目提供AI代理攻防演练环境，受到关注",
+   "target_users_zh": "企业安全团队、AI开发者、红队测试人员",
+   "mvp_idea_zh": "提供模拟环境，让AI代理进行安全漏洞挖掘和攻防演练，帮助企业评估AI系统安全性",
+   "risk_zh": "技术门槛高，需构建逼真的模拟环境；客户教育成本高",
    "related_urls": [
     {
-     "label": "agent-gym Show HN",
+     "label": "agent-gym HN",
      "url": "https://agent-gym.olib.dev/"
     },
     {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+     "label": "North Korean AI hacks",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     }
    ]
   },
   {
-   "id": "opp-007",
-   "title_zh": "AI模型与数据库可解释性工具",
-   "title_en": "Interpretable AI for Databases & Spreadsheets",
+   "id": "opp-6",
+   "title_zh": "AI驱动的浏览器标签页管理工具",
+   "title_en": "AI-powered Browser Tab Management Tool",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "DevTools领域持续吸引投资，数据可解释性是企业刚需",
-   "community_signal": "Prereasoner项目在Hacker News展示，提供开源可解释AI模型",
-   "target_users_zh": "数据分析师、业务用户、开发者",
-   "mvp_idea_zh": "开发一个开源工具，让用户能够理解和解释AI模型对数据库和电子表格数据的预测与建议",
-   "risk_zh": "技术复杂度高，需平衡可解释性与模型性能；市场教育成本较高",
+   "vc_backing": "工具类产品融资规模通常较小，风投关注度一般",
+   "community_signal": "Hacker News上Linear Tabs项目获得少量关注，显示细分需求",
+   "target_users_zh": "重度浏览器用户、开发者、研究人员",
+   "mvp_idea_zh": "开发浏览器扩展，利用AI自动整理标签页，同步到本地文件，支持智能分组和搜索",
+   "risk_zh": "市场规模有限，盈利困难；浏览器厂商可能推出类似功能",
    "related_urls": [
     {
-     "label": "Prereasoner Show HN",
-     "url": "https://prereasoner.com/interpretable/"
+     "label": "Linear Tabs GitHub",
+     "url": "https://github.com/oidoid/linear-tabs"
     },
     {
-     "label": "Permanent Capital Ventures on AI revenue",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+     "label": "Hack HN app",
+     "url": "https://news.ycombinator.com/item?id=51121498"
     }
    ]
   },
   {
-   "id": "opp-008",
-   "title_zh": "AI代码库代币成本估算工具",
-   "title_en": "AI Token Cost Estimator for GitHub Repos",
+   "id": "opp-7",
+   "title_zh": "AI模型推理优化与本地部署引擎",
+   "title_en": "AI Model Inference Optimization & Local Deployment Engine",
    "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "开发者工具领域投资活跃，AI成本管理成为新需求",
-   "community_signal": "repobankroll项目在Hacker News展示，估算GitHub仓库的AI代币消耗",
-   "target_users_zh": "开发者、技术负责人、开源项目维护者",
-   "mvp_idea_zh": "构建一个工具，扫描GitHub仓库并估算其使用AI编码助手（如Copilot）可能产生的代币成本，帮助团队预算和优化",
-   "risk_zh": "估算准确性依赖模型和用法假设；需持续更新以适配不同AI服务定价",
+   "confidence": "high",
+   "vc_backing": "AI基础设施是风投热点，推理优化领域有较大融资潜力",
+   "community_signal": "GitHub上konyok项目获得814星，显示对高效本地推理的需求",
+   "target_users_zh": "AI开发者、企业IT、边缘计算用户",
+   "mvp_idea_zh": "构建高性能本地推理引擎，支持Apple Silicon等硬件，提供OpenAI兼容API，优化并发和延迟",
+   "risk_zh": "技术竞争激烈，需持续优化性能；开源与商业化平衡",
    "related_urls": [
     {
-     "label": "repobankroll Show HN",
-     "url": "https://repobankroll.com/"
+     "label": "konyok GitHub",
+     "url": "https://github.com/oy-ai/konyok"
     },
     {
-     "label": "Orange Collective AI-native VC",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+     "label": "Raxis PyTorch rebuild",
+     "url": "https://github.com/pgmesa/raxis"
+    }
+   ]
+  },
+  {
+   "id": "opp-8",
+   "title_zh": "AI教育平台与互动教材",
+   "title_en": "AI Education Platform & Interactive Textbooks",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "教育科技受风投关注，但AI教育领域竞争激烈，需差异化",
+   "community_signal": "GitHub上AI-Xue项目获得1184星，显示对高质量AI教材的需求",
+   "target_users_zh": "高中生、教师、自学者",
+   "mvp_idea_zh": "开发互动式AI教材，结合理论讲解和实验，提供个性化学习路径",
+   "risk_zh": "教育市场推广周期长；内容需持续更新以跟上AI发展",
+   "related_urls": [
+    {
+     "label": "AI-Xue GitHub",
+     "url": "https://github.com/aporiafox/AI-Xue"
+    },
+    {
+     "label": "TellCAD AI CAD",
+     "url": "https://tellcad.com/"
     }
    ]
   }

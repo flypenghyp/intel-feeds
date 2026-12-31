@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:01:39Z",
+ "generated_at": "2026-12-31T23:28:35Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -940,7 +940,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3025,
+   "metric": 3026,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -980,7 +980,7 @@
    "name": "aporiafox/AI-Xue",
    "platform": "GitHub",
    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-   "metric": 1191,
+   "metric": 1192,
    "metric_label": "stars",
    "url": "https://github.com/aporiafox/AI-Xue",
    "published_at": "2026-12-04T04:57:01Z",
@@ -1078,7 +1078,7 @@
    "name": "gmidave/ai-motion-studio",
    "platform": "GitHub",
    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-   "metric": 744,
+   "metric": 745,
    "metric_label": "stars",
    "url": "https://github.com/gmidave/ai-motion-studio",
    "published_at": "2026-12-17T21:32:42Z",
@@ -1591,112 +1591,60 @@
  "opportunities": [
   {
    "id": "opp-1",
-   "title_zh": "AI代理安全与验证网关",
-   "title_en": "AI Agent Security & Verification Gateway",
+   "title_zh": "AI智能体安全验证与注入防火墙",
+   "title_en": "AI Agent Security Verification & Injection Firewall",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投关注AI安全领域，尽管存在争议，但投资活跃。",
-   "community_signal": "Hacker News上多个相关项目（如Realdetector MCP、MCP Bridge）获得关注，显示开发者对AI代理安全的兴趣。",
-   "target_users_zh": "企业AI开发团队、AI代理平台、安全合规负责人",
-   "mvp_idea_zh": "提供一个即插即用的验证层，对AI代理的关键操作（如支付、审批）进行实时风险检测和拦截，支持自定义策略和审计日志。",
-   "risk_zh": "技术复杂度高，需确保低延迟和高准确性；市场竞争激烈，需快速建立生态合作。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在观点分歧，但资金投入活跃。",
+   "community_signal": "Hacker News上出现Realdetector MCP等项目，显示开发者对AI代理安全验证的强烈需求。",
+   "target_users_zh": "部署自主AI代理的企业、开发者团队、金融与客服自动化场景。",
+   "mvp_idea_zh": "提供一个托管式MCP服务器和REST API，作为AI代理执行敏感操作（如退款、审批）前的独立验证网关，防止提示注入和欺诈行为。",
+   "risk_zh": "技术门槛高，需持续对抗新型注入攻击；大厂可能集成类似功能。",
    "related_urls": [
-    {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    },
     {
      "label": "Realdetector MCP",
      "url": "https://realdetector.ai/agents"
     },
     {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-2",
-   "title_zh": "本地优先的AI代理桌面助手",
-   "title_en": "Local-First AI Agent Desktop Assistant",
-   "track": "DevTools",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
+   "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "DevTools领域持续受风投关注，如Permanent Capital Ventures专注Series A AI startup。",
-   "community_signal": "GitHub上skyfall项目获3442星，显示本地AI代理的高热度。",
-   "target_users_zh": "开发者、隐私敏感的企业用户、个人生产力用户",
-   "mvp_idea_zh": "构建一个本地运行的AI代理，理解屏幕内容并自动执行任务（如整理文件、回复邮件），所有数据处理在设备端完成，确保隐私。",
-   "risk_zh": "技术挑战包括本地模型性能和跨平台兼容性；用户习惯培养需要时间。",
+   "vc_backing": "虽无直接VC信号，但AI代理是当前投资热点，a16z等机构广泛布局。",
+   "community_signal": "GitHub上skyfall项目获3442星，展示本地AI代理的高关注度。",
+   "target_users_zh": "注重隐私的个人用户、中小企业、需要自动化桌面操作的知识工作者。",
+   "mvp_idea_zh": "开发一个本地运行的macOS代理，利用设备端AI模型理解屏幕内容并提议操作，数据不上云，确保隐私。",
+   "risk_zh": "依赖设备算力，功能受限于本地模型能力；跨平台扩展难度大。",
    "related_urls": [
-    {
-     "label": "Permanent Capital Ventures strategy",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
-    },
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "a16z AI investment",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI驱动的网站代理优化工具",
-   "title_en": "AI Agent Web Optimization Tool",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投青睐，如Sequoia投资印度创始人。",
-   "community_signal": "Hacker News上agent-web-ranker项目获关注，显示网站优化AI代理的需求。",
-   "target_users_zh": "网站所有者、数字营销人员、SEO专家",
-   "mvp_idea_zh": "提供一个CLI工具和仪表板，审计网站对AI爬虫和代理的友好性，并提供优化建议，提升在AI代理中的可见性。",
-   "risk_zh": "市场教育成本高，需证明AI代理流量价值；竞争来自传统SEO工具。",
-   "related_urls": [
-    {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
-    },
-    {
-     "label": "agent-web-ranker GitHub",
-     "url": "https://github.com/fritzpaz/agent-web-ranker"
-    }
-   ]
-  },
-  {
-   "id": "opp-4",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Vertical SaaS领域风投活跃，如Khosla Ventures募集60亿美元。",
-   "community_signal": "GitHub上MRNote项目获4993星，显示对AI工作空间的高需求。",
-   "target_users_zh": "团队协作用户、知识工作者、企业",
-   "mvp_idea_zh": "打造一个集成写作、绘图、规划和真实Office文档编辑的AI工作空间，支持实时协作和AI辅助内容生成。",
-   "risk_zh": "竞争激烈（Notion、Miro等），需差异化AI功能；技术整合复杂。",
-   "related_urls": [
-    {
-     "label": "Khosla Ventures fund",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
-    },
-    {
-     "label": "MRNote GitHub",
-     "url": "https://github.com/mrnote-ai/MRNote"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI代理的MCP安全桥接与访问控制",
-   "title_en": "MCP Security Bridge & Access Control for AI Agents",
+   "title_zh": "AI代理浏览器权限管理桥接",
+   "title_en": "AI Agent Browser Permission Bridge",
    "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "AI安全受关注，a16z等有投资，但具体方向尚早。",
-   "community_signal": "Hacker News上MCP Bridge项目获关注，显示对代理访问控制的兴趣。",
-   "target_users_zh": "AI代理开发者、企业IT安全团队",
-   "mvp_idea_zh": "提供一个浏览器扩展和代理服务，允许AI代理仅访问用户许可的网站，并记录所有操作，防止数据泄露。",
-   "risk_zh": "技术实现需平衡灵活性与安全性；用户可能担心性能影响。",
+   "vc_backing": "AI安全与代理工具受风投关注，但暂无直接对应投资案例。",
+   "community_signal": "Hacker News上MCP Bridge项目受关注，解决AI代理使用浏览器的权限控制问题。",
+   "target_users_zh": "使用AI代理进行网页自动化、数据采集的企业与开发者。",
+   "mvp_idea_zh": "推出浏览器扩展，允许用户指定AI代理可访问的网站白名单，代理仅能在授权站点内操作，防止越权访问。",
+   "risk_zh": "浏览器厂商可能内置类似功能；用户配置复杂度较高。",
    "related_urls": [
-    {
-     "label": "a16z AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    },
     {
      "label": "MCP Bridge",
      "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
@@ -1704,21 +1652,61 @@
    ]
   },
   {
+   "id": "opp-4",
+   "title_zh": "AI代理网站可发现性审计工具",
+   "title_en": "AI Agent Website Discoverability Auditor",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "开发者工具领域持续受风投青睐，如Permanent Capital Ventures专注Series A。",
+   "community_signal": "Hacker News上agent-web-ranker项目提供CLI工具，帮助网站优化对AI代理的可见性。",
+   "target_users_zh": "SEO专家、网站运营者、希望被AI代理推荐的企业。",
+   "mvp_idea_zh": "构建一个零依赖CLI工具，审计网站对AI爬虫、MCP和生成式引擎的友好度，并提供优化建议，类似传统SEO但针对AI代理。",
+   "risk_zh": "标准尚未统一，效果难以量化；大厂可能推出免费工具。",
+   "related_urls": [
+    {
+     "label": "agent-web-ranker",
+     "url": "https://github.com/fritzpaz/agent-web-ranker"
+    },
+    {
+     "label": "Permanent Capital Ventures",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    }
+   ]
+  },
+  {
+   "id": "opp-5",
+   "title_zh": "AI原生协作工作空间",
+   "title_en": "AI-Native Collaborative Workspace",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Vertical SaaS是风投重点赛道，Sequoia等机构在印度和全球布局。",
+   "community_signal": "GitHub上MRNote项目获4993星，显示对集成AI的文档协作工具需求旺盛。",
+   "target_users_zh": "团队协作用户、知识工作者、需要一体化办公套件的企业。",
+   "mvp_idea_zh": "打造一个开源AI工作空间，整合写作、绘图、规划及真实Office文件编辑，基于开源编辑器，支持协作。",
+   "risk_zh": "竞争激烈（Notion、Miro等），需差异化AI功能；商业化挑战。",
+   "related_urls": [
+    {
+     "label": "MRNote GitHub",
+     "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    }
+   ]
+  },
+  {
    "id": "opp-6",
-   "title_zh": "AI订阅与API价格比较平台",
+   "title_zh": "AI订阅与API价格比价平台",
    "title_en": "AI Subscription & API Price Comparison Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投关注，但该细分领域尚未见大额融资。",
-   "community_signal": "GitHub上lowb项目获1520星，显示对AI服务比价的需求。",
-   "target_users_zh": "AI开发者、企业采购、个人用户",
-   "mvp_idea_zh": "聚合各大AI订阅和API中转站的价格与可用性，提供实时比价、历史价格和采购建议，内置CLI工具。",
-   "risk_zh": "数据收集和更新成本高；商业模式依赖佣金或广告，需规模效应。",
+   "vc_backing": "暂无直接VC信号，但AI成本优化是热点，风投关注SaaS效率工具。",
+   "community_signal": "GitHub上lowb项目获1520星，聚合AI订阅和API中转站价格，需求明确。",
+   "target_users_zh": "AI开发者、企业采购、使用多个AI服务的团队。",
+   "mvp_idea_zh": "构建一个比价平台，监控主流AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供采购建议和CLI工具。",
+   "risk_zh": "数据收集难度大，价格变动频繁；盈利模式依赖佣金或订阅。",
    "related_urls": [
-    {
-     "label": "Vertical SaaS funding",
-     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
-    },
     {
      "label": "lowb GitHub",
      "url": "https://github.com/xuliang2024/lowb"
@@ -1727,45 +1715,41 @@
   },
   {
    "id": "opp-7",
-   "title_zh": "AI代理的自我托管工作坊平台",
-   "title_en": "Self-Hosted Workshop for Humans & AI Agents",
-   "track": "DevTools",
+   "title_zh": "AI代理任务编排与审批看板",
+   "title_en": "AI Agent Task Orchestration & Approval Board",
+   "track": "AI Agents",
    "confidence": "medium",
-   "vc_backing": "DevTools领域风投活跃，如Ribbit Capital募集15亿美元。",
-   "community_signal": "Hacker News上Spark项目获关注，显示对自托管代理工作空间的需求。",
-   "target_users_zh": "开发者、AI爱好者、小团队",
-   "mvp_idea_zh": "提供一个自托管的平台，让人类和AI代理在共享工作空间中协作，支持任务分配、代码执行和审批流程。",
-   "risk_zh": "自托管模式可能限制增长；需确保易用性和安全性。",
+   "vc_backing": "AI代理编排是新兴方向，风投如General Catalyst投资AI rollup，显示自动化趋势。",
+   "community_signal": "GitHub上BeeHerd项目获关注，提供AI代理讨论和风险操作审批的看板。",
+   "target_users_zh": "管理多个AI代理的团队、需要人工监督自动化流程的企业。",
+   "mvp_idea_zh": "开发一个看板，让AI代理在此讨论任务，高风险操作需人工审批，实现人机协同的代理工作流。",
+   "risk_zh": "市场教育成本高；需集成多种代理框架。",
    "related_urls": [
     {
-     "label": "Ribbit Capital fund",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+     "label": "BeeHerd GitHub",
+     "url": "https://github.com/Githarold/beeherd"
     },
     {
-     "label": "Spark GitHub",
-     "url": "https://github.com/sime443/Spark"
+     "label": "Aries Global funding",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
    ]
   },
   {
    "id": "opp-8",
-   "title_zh": "AI代理的夜间自动化任务执行器",
-   "title_en": "Overnight AI Agent Task Runner",
-   "track": "DevTools",
+   "title_zh": "AI驱动的科学论文重要性筛选",
+   "title_en": "AI-Powered Science Paper Importance Filter",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "DevTools受风投关注，如Orange Collective新基金5600万美元。",
-   "community_signal": "GitHub上sleepytoken项目获3025星，显示对利用闲置AI token的兴趣。",
-   "target_users_zh": "开发者、AI重度用户、创业者",
-   "mvp_idea_zh": "一个工具，在用户睡眠时利用剩余的AI token自动将笔记中的想法转化为可执行项目（如代码原型、文档），最大化资源利用。",
-   "risk_zh": "依赖第三方AI token政策；自动化结果质量可能参差不齐。",
+   "vc_backing": "AI在科研领域的应用受关注，但暂无直接VC信号。",
+   "community_signal": "Hacker News上Science Signals项目每日筛选5篇最重要论文，受到科研人员欢迎。",
+   "target_users_zh": "科研人员、学术工作者、科技爱好者。",
+   "mvp_idea_zh": "构建一个网站，利用AI每日分析数千篇科学论文，筛选出最重要的5篇，并提供摘要和趋势分析。",
+   "risk_zh": "重要性判断主观，需持续优化模型；用户付费意愿可能较低。",
    "related_urls": [
     {
-     "label": "Orange Collective fund",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-    },
-    {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
+     "label": "Science Signals",
+     "url": "https://sciencesignals.com/"
     }
    ]
   }

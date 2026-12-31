@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:01:38Z",
+ "generated_at": "2026-12-31T18:31:19Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -900,7 +900,7 @@
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4985,
+   "metric": 4987,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -999,7 +999,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1072,
+   "metric": 1074,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1186,7 +1186,7 @@
    "name": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
    "platform": "Hugging Face",
    "description": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual",
-   "metric": 8,
+   "metric": 9,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.46057",
    "published_at": "2026-12-28T19:00:00Z",
@@ -1200,7 +1200,7 @@
    "name": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
    "platform": "Hugging Face",
    "description": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web p",
-   "metric": 7,
+   "metric": 8,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.39124",
    "published_at": "2026-12-22T19:00:00Z",
@@ -1225,18 +1225,32 @@
    "description_zh": "近期虚拟人生成技术的进展提升了视觉质量与动作控制能力，但实时部署的计算成本仍然很高。为解决这一问题，我们提出 DofiAvatar，这是一个兼顾高质量生成与低部署成本的多模态框架。它支持音频驱动的动画和文本引导的动作，适用于真人、虚拟角色和动物，并采用 4 步 14B 模型。"
   },
   {
-   "name": "Paidex: Dense Interaction Caption is All You Need",
+   "name": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
    "platform": "Hugging Face",
-   "description": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. W",
-   "metric": 6,
+   "description": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it",
+   "metric": 4,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.44304",
-   "published_at": "2026-12-27T19:00:00Z",
+   "url": "https://huggingface.co/papers/2612.47699",
+   "published_at": "2026-12-29T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "是什么限制了基于第一人称人类演示的灵巧操作预训练的可扩展性？单一任务描述可能涵盖许多手部动作，使策略仅凭视觉线索就能预测动作。更多视频可能强化这些捷径并限制泛化能力。我们提出 Paidex，这是一个基于约 20 万小时第一人称人类演示预训练的视觉-语言-动作模型。"
+   "description_zh": "转录文本记录了说了什么，却可能无法识别说话者；机器人动作若缺少坐标系则可能产生歧义。本综述通过追问每个样本保留了什么、模型预测什么以及目标如何验证，比较了用于预训练和中期训练的语音、视听与具身数据。十五张概览表列出了287条资源条目，同一资源在每个所属类别中各计一次。"
+  },
+  {
+   "name": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "platform": "Hugging Face",
+   "description": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-conta",
+   "metric": 4,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2611.02440",
+   "published_at": "2026-12-25T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "开发团队需要来自自身代码库和工作流的可复现任务来评估编程智能体。虽然开发者与智能体之间的对话式协作（“氛围编程”）留下了大量交互日志，但这些原始记录噪声大、跨轮次和会话碎片化，掩盖了真实的任务边界。我们提出SessionFarmer，一个自动框架，可将真实编程会话采集为自包含的任务。"
   },
   {
    "name": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
@@ -1253,20 +1267,6 @@
    "description_zh": "场景图最初用于描述图像中的物体及其相互关系。此后研究者将其扩展到多视角观察的环境、随时间变化的场景，以及具身智能体进行规划和行动的状态。多模态基础模型无需显式场景图即可回答关于物体、属性及其关系的问题，因此……"
   },
   {
-   "name": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-   "platform": "Hugging Face",
-   "description": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.47699",
-   "published_at": "2026-12-29T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "转录文本记录了说了什么，却可能无法识别说话者；机器人动作若缺少坐标系则可能产生歧义。本综述通过追问每个样本保留了什么、模型预测什么以及目标如何验证，比较了用于预训练和中期训练的语音、视听与具身数据。十五张概览表列出了287条资源条目，同一资源在每个所属类别中各计一次。"
-  },
-  {
    "name": "When Offline Evaluation Picks the Wrong In-Context Agent",
    "platform": "Hugging Face",
    "description": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable.",
@@ -1279,20 +1279,6 @@
     "ai"
    ],
    "description_zh": "包括 AI 科学家在内的上下文学习智能体通常采用离线评估：每个候选智能体读取他人收集的固定历史记录，并对其下一步决策进行评分。然而一旦部署，它必须在闭环中行动并读取自身的轨迹。我们探讨这种固定历史评估何时仍能选出最佳部署智能体，并表明即使其排名看起来高度可靠，也可能出现失败。"
-  },
-  {
-   "name": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-   "platform": "Hugging Face",
-   "description": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-conta",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2611.02440",
-   "published_at": "2026-12-25T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "开发团队需要来自自身代码库和工作流的可复现任务来评估编程智能体。虽然开发者与智能体之间的对话式协作（“氛围编程”）留下了大量交互日志，但这些原始记录噪声大、跨轮次和会话碎片化，掩盖了真实的任务边界。我们提出SessionFarmer，一个自动框架，可将真实编程会话采集为自包含的任务。"
   },
   {
    "name": "Image Generation Is Not Pixel Reconstruction",
@@ -1363,6 +1349,20 @@
     "ai"
    ],
    "description_zh": "演示既能传达做什么，也能传达怎么做，包括难以用语言表达的空间和程序细节。我们正式研究视觉指令遵循（VIF）：推断视觉演示所传达的任务要求，并在智能体自身环境中完成这些要求。机器人可以在完全不遵循演示的情况下完成熟悉的任务。真正的考验在于……"
+  },
+  {
+   "name": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "platform": "Hugging Face",
+   "description": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat a",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.49042",
+   "published_at": "2026-12-29T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "基于大语言模型（LLM）的AI智能体在请求描述不充分时会停下来提出澄清问题。这类问题通常以多项选择菜单的形式呈现：智能体自行编写选项，往往把最偏好的选项放在首位，并可能将其标记为推荐项。那么，智能体究竟是在询问还是在确认？本研究分析了两份公开日志中智能体向3000多人提出的21289个此类问题所得到的回答，其中包括SWE-chat等数据。"
   },
   {
    "name": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
@@ -1445,19 +1445,6 @@
    "description_zh": "将视频转换为可运动的 3D 模型"
   },
   {
-   "name": "AI USB Hub",
-   "platform": "Product Hunt",
-   "description": "Let your AI agent reboot one USB device at a time Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/ai-usb-hub",
-   "published_at": "2026-12-30T05:44:16Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "让你的AI智能体一次重启一个USB设备。讨论 | 链接"
-  },
-  {
    "name": "Outpost",
    "platform": "Product Hunt",
    "description": "Security for the machines that build software Discussion | Link",
@@ -1469,6 +1456,19 @@
     "producthunt"
    ],
    "description_zh": "为构建软件的机器提供安全保障。讨论 | 链接"
+  },
+  {
+   "name": "CPM-o Desktop",
+   "platform": "Product Hunt",
+   "description": "Talk to your AI agent while it works Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/minicpm-4-0",
+   "published_at": "2026-12-30T02:56:05Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "在AI智能体工作过程中与它对话。讨论 | 链接"
   },
   {
    "name": "Wislet",
@@ -1562,19 +1562,6 @@
    "description_zh": "将视频转换为可运动的 3D 模型"
   },
   {
-   "name": "Ideogram Canvas",
-   "platform": "Product Hunt",
-   "description": "Build reusable AI workflows for image, video and 3D Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/ideogram",
-   "published_at": "2026-12-29T09:56:25Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "为图像、视频和3D构建可复用的AI工作流。讨论 | 链接"
-  },
-  {
    "name": "Remote for Aware Sessions",
    "platform": "Product Hunt",
    "description": "Share a live coding agent session with a link Discussion | Link",
@@ -1586,108 +1573,95 @@
     "producthunt"
    ],
    "description_zh": "通过链接共享实时编程智能体会话"
+  },
+  {
+   "name": "GitHub Copilot Automations for JetBrains",
+   "platform": "Product Hunt",
+   "description": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/github-copilot",
+   "published_at": "2026-12-29T07:13:40Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "在 JetBrains IDE 中安排周期性的AI编码任务。讨论 | 链接"
   }
  ],
  "opportunities": [
   {
    "id": "opp-001",
-   "title_zh": "AI智能体安全与验证网关",
-   "title_en": "AI Agent Security & Verification Gateway",
-   "track": "AI Security",
+   "title_zh": "AI代理流量分析与优化平台",
+   "title_en": "AI Agent Traffic Analytics & Optimization Platform",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在观点分歧，但资金投入活跃。",
-   "community_signal": "Hacker News上多个项目（如Realdetector MCP、Whodis）获得关注，显示开发者对AI代理安全与可观测性的强烈需求。",
-   "target_users_zh": "部署自主AI代理的企业、开发者团队、安全工程师",
-   "mvp_idea_zh": "提供一个托管式MCP服务器和确定性REST API，作为AI代理执行敏感操作（如退款、审批）前的独立验证关卡，并附带开源桥接蓝图。",
-   "risk_zh": "技术门槛高，需确保验证的准确性与低延迟；大厂可能集成类似功能；市场教育成本较高。",
+   "vc_backing": "a16z等顶级风投持续加注AI安全与基础设施，AI代理经济兴起",
+   "community_signal": "Whodis项目在Hacker News获得关注，显示开发者对AI代理行为分析的需求",
+   "target_users_zh": "网站运营者、开发者、数字营销人员",
+   "mvp_idea_zh": "构建一个分析工具，识别网站访问者中的AI代理，分析其行为路径和卡点，并提供优化建议",
+   "risk_zh": "技术门槛较高，需准确区分人类与AI代理；市场竞争可能激烈",
    "related_urls": [
+    {
+     "label": "Whodis on Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51124342"
+    },
     {
      "label": "a16z on AI security",
      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    },
-    {
-     "label": "Realdetector MCP",
-     "url": "https://realdetector.ai/agents"
-    },
-    {
-     "label": "Whodis",
-     "url": "https://news.ycombinator.com/item?id=51124342"
     }
    ]
   },
   {
    "id": "opp-002",
-   "title_zh": "本地优先的AI桌面代理",
-   "title_en": "Local-First AI Desktop Agent",
-   "track": "DevTools",
+   "title_zh": "AI代理安全与注入防火墙",
+   "title_en": "AI Agent Security & Injection Firewall",
+   "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等机构对AI代理和本地计算感兴趣，但直接针对桌面代理的投资信号较少。",
-   "community_signal": "GitHub上skyfall项目获得3437星，显示对本地AI代理的强烈兴趣；Hacker News上MCP Bridge等项目也受关注。",
-   "target_users_zh": "注重隐私的开发者、知识工作者、Mac用户",
-   "mvp_idea_zh": "基于Apple Silicon和本地LLM（如Gemma）的macOS代理，理解屏幕内容并提议操作，所有数据处理在本地完成，无需云端。",
-   "risk_zh": "性能受本地硬件限制；与操作系统深度集成难度大；用户习惯培养需要时间。",
+   "vc_backing": "a16z等投资机构关注AI安全，但市场尚早期",
+   "community_signal": "Realdetector MCP项目提供AI代理的验证门和注入防火墙，获Hacker News展示",
+   "target_users_zh": "企业安全团队、AI代理开发者、金融科技公司",
+   "mvp_idea_zh": "开发一个托管服务，对AI代理的自主操作（如退款、审批）进行实时验证和注入攻击防护",
+   "risk_zh": "安全领域要求高可靠性，需持续对抗新型攻击；客户获取周期可能较长",
    "related_urls": [
     {
-     "label": "skyfall GitHub",
-     "url": "https://github.com/PycKamil/skyfall"
+     "label": "Realdetector MCP",
+     "url": "https://realdetector.ai/agents"
     },
     {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+     "label": "a16z AI security perspective",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-003",
-   "title_zh": "AI代理可观测性与调试平台",
-   "title_en": "AI Agent Observability & Debugging Platform",
+   "title_zh": "本地优先的AI电脑使用代理",
+   "title_en": "Local-First AI Computer-Use Agent",
    "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域投资活跃，如Permanent Capital Ventures关注AI初创公司的收入持续性，但直接针对代理可观测性的投资信号不明显。",
-   "community_signal": "Whodis项目（HN）显示开发者需要识别AI代理并了解其卡点；BeeHerd等项目也涉及代理监控。",
-   "target_users_zh": "AI应用开发者、运维团队、产品经理",
-   "mvp_idea_zh": "提供工具识别网站访问者中的AI代理，分析其行为路径和卡点，并生成修复提示供编码代理使用。",
-   "risk_zh": "代理检测技术可能被规避；市场竞争激烈；需要持续更新以适配新型代理。",
+   "confidence": "high",
+   "vc_backing": "AI代理赛道火热，但本地化隐私方案受关注",
+   "community_signal": "skyfall项目在GitHub获3437星，显示对本地AI代理的兴趣",
+   "target_users_zh": "注重隐私的个人用户、开发者、企业IT部门",
+   "mvp_idea_zh": "基于苹果芯片的本地AI代理，理解屏幕内容并提议操作，数据不上云",
+   "risk_zh": "依赖硬件性能，跨平台扩展难；需平衡功能与隐私",
    "related_urls": [
     {
-     "label": "Whodis",
-     "url": "https://news.ycombinator.com/item?id=51124342"
-    },
-    {
-     "label": "BeeHerd",
-     "url": "https://github.com/Githarold/beeherd"
+     "label": "skyfall GitHub",
+     "url": "https://github.com/PycKamil/skyfall"
     }
    ]
   },
   {
    "id": "opp-004",
-   "title_zh": "AI驱动的软件公司收购与改造平台",
-   "title_en": "AI-Powered Software Company Rollup Platform",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global投资5亿美元非稀释性资金，验证了AI rollup模式。",
-   "community_signal": "社区对AI改造传统软件的兴趣上升，但具体项目信号较少。",
-   "target_users_zh": "传统软件公司所有者、私募股权公司、企业客户",
-   "mvp_idea_zh": "收购成熟的垂直软件公司，注入AI能力重构产品，提升效率和客户价值，通过运营改善实现增长。",
-   "risk_zh": "收购整合风险高；需要大量资本；AI改造可能遇到技术债务和文化阻力。",
-   "related_urls": [
-    {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    }
-   ]
-  },
-  {
-   "id": "opp-005",
-   "title_zh": "AI订阅与API价格比较平台",
+   "title_zh": "AI订阅与API价格比价平台",
    "title_en": "AI Subscription & API Price Comparison Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "暂无直接VC信号，但AI成本优化是热点。",
-   "community_signal": "GitHub上lowb项目获得1520星，聚合1400+卡网和39500+商品报价，显示强烈需求。",
-   "target_users_zh": "AI开发者、团队采购者、个人用户",
-   "mvp_idea_zh": "聚合各大AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供比价、历史趋势和采购建议，内置CLI工具。",
-   "risk_zh": "数据抓取可能面临反爬；价格变动频繁；盈利模式依赖广告或佣金，可能影响中立性。",
+   "vc_backing": "AI成本优化成为企业痛点，但VC信号较少",
+   "community_signal": "lowb项目在GitHub获1520星，聚合1400+卡网和170+API中转站价格",
+   "target_users_zh": "AI开发者、企业采购、重度AI用户",
+   "mvp_idea_zh": "构建实时比价平台，监控各AI订阅和API中转站价格与可用率，提供采购建议",
+   "risk_zh": "数据抓取可能涉及合规问题；盈利模式依赖佣金或订阅",
    "related_urls": [
     {
      "label": "lowb GitHub",
@@ -1696,34 +1670,38 @@
    ]
   },
   {
-   "id": "opp-006",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration Platform",
+   "id": "opp-005",
+   "title_zh": "AI原生工作空间与文档协作",
+   "title_en": "AI-Native Workspace & Document Collaboration",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "Vertical SaaS领域投资活跃，如Sequoia等机构持续布局。",
-   "community_signal": "MRNote项目在GitHub获得4985星，显示对集成写作、绘图、办公文档编辑的AI工作空间的强烈兴趣。",
+   "vc_backing": "Vertical SaaS受风投青睐，Sequoia等加注印度和Stripe",
+   "community_signal": "MRNote项目在GitHub获4987星，集成写作、绘图、办公文档编辑",
    "target_users_zh": "知识工作者、团队、企业",
-   "mvp_idea_zh": "基于开源编辑器构建的AI工作空间，支持实时协作、Markdown、Word/Excel/PPT/PDF编辑，集成AI辅助写作和规划。",
-   "risk_zh": "与Notion、Microsoft Office等巨头竞争激烈；需要确保文档格式兼容性和协作稳定性。",
+   "mvp_idea_zh": "打造集写作、绘图、规划及真实Office文档编辑于一体的AI工作空间，支持协作",
+   "risk_zh": "竞争激烈（Notion、Miro等），需差异化AI功能",
    "related_urls": [
     {
      "label": "MRNote GitHub",
      "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     }
    ]
   },
   {
-   "id": "opp-007",
-   "title_zh": "AI代理的浏览器安全访问控制",
-   "title_en": "Secure Browser Access Control for AI Agents",
+   "id": "opp-006",
+   "title_zh": "AI代理浏览器安全桥接",
+   "title_en": "AI Agent Browser Security Bridge",
    "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "AI安全领域受a16z等关注，但具体方向投资信号不明确。",
-   "community_signal": "MCP Bridge项目（HN）允许AI代理使用Chrome但仅限允许的站点，获得关注。",
-   "target_users_zh": "企业IT管理员、安全团队、AI代理开发者",
-   "mvp_idea_zh": "浏览器扩展和策略引擎，控制AI代理可访问的网站范围，防止数据泄露和未授权操作，提供审计日志。",
-   "risk_zh": "浏览器扩展权限限制；需要与主流浏览器深度集成；企业销售周期长。",
+   "vc_backing": "AI安全领域受a16z等关注，但具体方向尚早",
+   "community_signal": "MCP Bridge Chrome扩展在Hacker News展示，允许AI代理在用户许可的网站上使用Chrome",
+   "target_users_zh": "开发者、安全工程师、企业IT",
+   "mvp_idea_zh": "开发浏览器扩展或代理，让AI代理安全地访问用户授权的网站，防止未授权操作",
+   "risk_zh": "浏览器安全模型复杂，需与主流浏览器兼容；用户信任建立难",
    "related_urls": [
     {
      "label": "MCP Bridge",
@@ -1732,20 +1710,38 @@
    ]
   },
   {
-   "id": "opp-008",
+   "id": "opp-007",
    "title_zh": "AI驱动的科学论文重要性筛选",
    "title_en": "AI-Powered Science Paper Importance Filter",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "暂无直接VC信号，但AI在科研领域的应用受关注。",
-   "community_signal": "Science Signals项目（HN）每天筛选数千篇论文中的5篇最重要论文，获得积极反馈。",
-   "target_users_zh": "科研人员、研究生、科技爱好者",
-   "mvp_idea_zh": "利用LLM分析每日新发布的科学论文，根据新颖性、影响力和相关性评分，推送 top 5 摘要和链接。",
-   "risk_zh": "评估准确性依赖模型能力；可能面临学术数据库的访问限制；用户付费意愿不确定。",
+   "vc_backing": "AI在科研领域应用受关注，但VC信号较少",
+   "community_signal": "Science Signals项目在Hacker News展示，每日筛选5篇最重要论文",
+   "target_users_zh": "科研人员、学生、科技爱好者",
+   "mvp_idea_zh": "构建AI服务，每日分析数千篇科学论文，识别并推荐最重要的5篇",
+   "risk_zh": "准确性是关键，需领域专家验证；商业模式可能依赖订阅或机构合作",
    "related_urls": [
     {
      "label": "Science Signals",
      "url": "https://sciencesignals.com/"
+    }
+   ]
+  },
+  {
+   "id": "opp-008",
+   "title_zh": "AI代理协作与审批看板",
+   "title_en": "AI Agent Collaboration & Approval Board",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "AI代理工具受开发者关注，但VC信号分散",
+   "community_signal": "BeeHerd项目在Hacker News展示，提供AI代理讨论和风险操作审批的看板",
+   "target_users_zh": "开发团队、AI运维人员、项目经理",
+   "mvp_idea_zh": "创建看板，让多个AI代理协作讨论，人类审批高风险操作，确保可控性",
+   "risk_zh": "需集成多种AI代理框架；用户习惯培养需要时间",
+   "related_urls": [
+    {
+     "label": "BeeHerd GitHub",
+     "url": "https://github.com/Githarold/beeherd"
     }
    ]
   }

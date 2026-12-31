@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-31T03:31:12Z",
+ "generated_at": "2026-12-31T04:01:06Z",
  "count": 1200,
- "fresh": 664,
- "ok_sources": 36,
+ "fresh": 694,
+ "ok_sources": 38,
  "errors": [
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -285,9 +283,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -385,9 +383,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -514,14 +512,50 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-   "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
-   "summary": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Odebrecht to secure public works contracts in the Central American country. Ten others, including four former ministers, were also convicted and sentenced in conne",
-   "published_at": "2026-12-31T03:24:37Z",
+   "title": "Numbers game: the records set in Hong Kong in 2026",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379887/numbers-game-records-set-hong-kong-2026",
+   "summary": "Records were broken in Hong Kong on several fronts this year, from the economy and tourism to extreme weather events intensified by a super El Nino. As 2026 draws to a close, fundraising from new listings in the city is on track to hit a 16-year peak and the number of start-ups has never been higher. The city is set to record the highest number of annual vis",
+   "published_at": "2026-12-31T04:00:17Z",
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "id": "18248c60a425",
+   "id": "a4d69962841b",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "新股集资与旅游回暖利好港股与港元资产，但极端天气或扰动本地经济。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T04:00:17Z",
+   "title_zh": "数字游戏：2026年香港创下的多项纪录",
+   "summary_zh": "香港今年在经济、旅游及超强厄尔尼诺加剧的极端天气等多方面刷新纪录；新股集资有望创16年新高，初创企业数量创新高，年度访港旅客数也将创纪录。",
+   "ai_analysis": {
+    "impact": "香港经济与市场情绪偏正面，需关注极端天气与跨境资金波动。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "weather"
+    ],
+    "action": "跟踪新股集资与访港数据，评估港股与港元敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "17 million votes, zero seats: Indonesia’s clash over a 5% seat threshold",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379849/17-million-votes-zero-seats-indonesias-clash-over-5-seat-threshold",
+   "summary": "Amid deliberations over a bill to overhaul Indonesia’s electoral system, the country’s biggest political parties are pushing to make it harder for smaller rivals to enter parliament, raising concerns that the new law could entrench their influence ahead of the 2029 election. More than 17 million Indonesians (about 11.4 per cent of valid national votes) voted",
+   "published_at": "2026-12-31T04:00:13Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "id": "5305e973a039",
    "place": null,
    "region": null,
    "lat": null,
@@ -530,22 +564,165 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "或影响巴拿马公共工程招标与外资信心，关注外汇市场与全球主要股指。",
+   "financial_impact": "选举制度不确定性可能影响印尼政策连续性与外资信心。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T03:24:37Z",
-   "title_zh": "巴拿马前总统因贿赂丑闻获刑10年但免于入狱",
-   "summary_zh": "巴拿马法院裁定前总统里卡多·马蒂内利洗钱罪成立，判处10年监禁，涉及巴西建筑巨头奥德布雷希特为获取公共工程合同而支付的数百万美元贿赂；另有包括四名前部长在内的十人同案获刑。",
+   "expires_at": "2027-06-29T04:00:13Z",
+   "title_zh": "1700万票零席位：印尼5%议席门槛之争",
+   "summary_zh": "印尼选举制度改革法案审议中，大党推动提高小党进入议会的门槛，恐固化其影响力；逾1700万选民（约11.4%有效票）投给未获席位的政党。",
    "ai_analysis": {
-    "impact": "拉美反腐执法强化，公共工程合同与跨境资本流动存在不确定性。",
+    "impact": "印尼政治风险上升，或影响本币与股市情绪。",
     "direction": "watch",
     "cross_domain": [
-     "trade",
      "finance"
     ],
-    "action": "跟踪巴拿马基建项目与奥德布雷希特相关合同风险敞口。"
+    "action": "关注法案进展及对印尼资产的外资流向。"
    },
    "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
+   "summary": "Hong Kong police have arrested a man on suspicion of trafficking dangerous drugs and seized about HK$4.76 million (US$607,000) worth of illegal narcotics in his Tseung Kwan O flat. The force said on Thursday that officers from Tsuen Wan district special duty squad, following intelligence analysis, apprehended the 32-year-old local man in a Tseung Kwan O resi",
+   "published_at": "2026-12-31T03:51:49Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "995d9701ae4a",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "financial_impact": "属治安个案，对金融市场直接影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:51:49Z",
+   "title_zh": "香港警方将军澳单位检获约476万港元疑似毒品并拘一人",
+   "summary_zh": "香港警方在将军澳一住宅单位拘捕32岁本地男子，检获市值约476万港元（约60.7万美元）疑似危险药物。",
+   "ai_analysis": {
+    "impact": "本地治安事件，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "无需特别操作，留意本地治安动态。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Myanmar Health Cluster Bulletin November-December 2026",
+   "url": "https://reliefweb.int/report/myanmar/myanmar-health-cluster-bulletin-november-december-2026",
+   "summary": "Country: Myanmar Sources: Health Cluster, World Health Organization Please refer to the attached file. Highlights Between 1 February 2021 and 31 December 2026, 590 verified attacks on health care were reported by WHO’s Surveillance System for Attacks on Health Care (SSA), resulting in 566 injuries and 327 deaths. The majority of attacks were caused by heavy ",
+   "published_at": "2026-12-31T03:48:47Z",
+   "category_hint": "weather",
+   "score_hint": 67,
+   "domain": "weather",
+   "id": "8e2fdc21c5e6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "冲突持续或扰动区域能源、航运与供应链。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:48:47Z",
+   "title_zh": "缅甸卫生集群简报（2026年11-12月）",
+   "summary_zh": "世卫组织监测系统显示，2021年2月至2026年12月共记录590起经核实的医疗设施袭击，造成566人受伤、327人死亡，多数由重型武器造成。",
+   "ai_analysis": {
+    "impact": "缅甸人道与安全形势恶化，区域风险偏高。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "trade"
+    ],
+    "action": "关注缅甸及周边航运与能源供应链风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+   "summary": "",
+   "published_at": "2026-12-31T03:48:32Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "特朗普签署法案至少至2042年禁止中国汽车",
+   "summary_zh": "美国立法禁止中国汽车进入市场，禁令至少持续至2042年。",
+   "ai_analysis": {
+    "impact": "中美汽车贸易壁垒长期化，中国车企海外布局与供应链承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance",
+     "auto"
+    ],
+    "action": "关注中国车企出口替代市场与北美供应链调整。"
+   },
+   "financial_impact": "压制中国车企出口预期，关注外汇市场与全球主要股指。",
+   "ai_enriched": true,
+   "id": "f0dd208f7248",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:48:32Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
+   "url": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+   "summary": "",
+   "published_at": "2026-12-31T03:48:22Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "古驰CEO称泄露视频言论被断章取义",
+   "summary_zh": "古驰CEO表示对泄露视频中的用词感到遗憾，称相关言论被断章取义。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪舆情演变与品牌销售数据。"
+   },
+   "financial_impact": "品牌舆情事件或对奢侈品板块情绪产生轻微扰动。",
+   "ai_enriched": true,
+   "id": "9cb1f8f4b437",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:48:22Z"
   },
   {
    "source": "gh_investing",
@@ -553,26 +730,10 @@
    "title": "Trump imposes 15% tariff on refined copper imports from January 1",
    "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
    "summary": "",
-   "published_at": "2026-12-31T03:13:39Z",
+   "published_at": "2026-12-31T03:42:35Z",
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
-   "id": "b1c34f32f697",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源",
-    "关键矿产"
-   ],
-   "financial_impact": "推升铜价与下游制造成本，扰动海运运价与能源需求，关注关键矿产、海运运价、原油与能源。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:13:39Z",
    "title_zh": "特朗普自1月1日起对精炼铜进口征收15%关税",
    "summary_zh": "美国宣布自1月1日起对精炼铜进口加征15%关税，贸易保护措施升级。",
    "ai_analysis": {
@@ -585,6 +746,201 @@
     ],
     "action": "评估铜相关产业链成本传导与库存对冲需求。"
    },
+   "financial_impact": "推升铜价与下游制造成本，扰动海运运价与能源需求，关注关键矿产、海运运价、原油与能源。",
+   "ai_enriched": true,
+   "id": "b1c34f32f697",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:42:35Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved",
+   "url": "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450",
+   "summary": "",
+   "published_at": "2026-12-31T03:42:22Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "c8bb1d5d3862",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "内需疲弱或压制企业盈利与股指表现，并影响人民币汇率预期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:42:22Z",
+   "title_zh": "分析：中国消费补贴热潮退去，需求问题未解",
+   "summary_zh": "中国消费补贴效应减弱，内需疲弱问题仍未解决。",
+   "ai_analysis": {
+    "impact": "中国消费与增长前景承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注后续促消费政策与消费数据。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low",
+   "summary": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front sweeps across the coast of southern China, the city’s forecaster has said. The Hong Kong Observatory said on Thursday that the cold front had formed over the northern parts of southern China and was gradually moving southwards, with temperatures to drop to as l",
+   "published_at": "2026-12-31T03:36:28Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "b925b33dc70c",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "天气转冷或影响本地消费与能源需求，市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:36:28Z",
+   "title_zh": "冷锋除夕夜袭港，最低气温降至16度",
+   "summary_zh": "香港天文台称冷锋已在华南内陆形成并南下，除夕夜气温将明显下降，最低约16摄氏度。",
+   "ai_analysis": {
+    "impact": "短期天气扰动，影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注本地能源需求与零售数据。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Asia stocks ease on AI worries, Fed tightening outlook; annual gains intact",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449",
+   "summary": "",
+   "published_at": "2026-12-31T03:34:36Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "9335c969637c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市",
+    "AI 与半导体"
+   ],
+   "financial_impact": "AI板块波动或传导至股指与利率预期，影响全球风险偏好。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:34:36Z",
+   "title_zh": "亚洲股市因AI担忧与美联储紧缩预期回落，年度涨幅仍存",
+   "summary_zh": "亚洲股市受AI估值担忧及美联储紧缩预期拖累走低，但全年涨幅仍得以保留。",
+   "ai_analysis": {
+    "impact": "短期风险偏好回落，年度趋势未改。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注AI板块估值与美联储政策信号。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+   "url": "https://www.investing.com/news/stock-market-news/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms-5108107",
+   "summary": "",
+   "published_at": "2026-12-31T03:30:22Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "NSA在数周猜测后确认存在漏洞的加密算法",
+   "summary_zh": "美国国家安全局公布存在安全弱点的加密算法清单，提示相关系统需迁移升级。",
+   "ai_analysis": {
+    "impact": "对网络安全板块构成中期利好。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "tech"
+    ],
+    "action": "评估受影响系统，关注网安标的。"
+   },
+   "financial_impact": "或推动网络安全与加密基础设施支出。",
+   "ai_enriched": true,
+   "id": "f968af3d999e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:30:22Z"
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Data for Afghanistan: Latest Poverty Lines by Afghanistan Provinces, November 2026",
+   "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-latest-poverty-lines-afghanistan-provinces-november-2026",
+   "summary": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: Data for Afghanistan estimates that as of November 2026, the average monthly poverty line per person is 2,787 Afghanis . This comprises 1,660 Afghanis for food items and 1,128 Afghanis for non-food items. See the attached full report for provincial poverty lines.",
+   "published_at": "2026-12-31T03:28:32Z",
+   "category_hint": "weather",
+   "score_hint": 57,
+   "domain": "weather",
+   "id": "c36d41084c4c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "贫困高企或影响区域人道援助与粮食需求。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:28:32Z",
+   "title_zh": "阿富汗数据：2026年11月各省最新贫困线",
+   "summary_zh": "截至2026年11月，阿富汗人均月贫困线约2787阿富汗尼，其中食品1660、非食品1128。",
+   "ai_analysis": {
+    "impact": "阿富汗民生压力持续。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注人道援助与粮食价格走势。"
+   },
    "ai_enriched": true
   },
   {
@@ -593,7 +949,7 @@
    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
    "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
    "summary": "",
-   "published_at": "2026-12-31T03:13:24Z",
+   "published_at": "2026-12-31T03:25:21Z",
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
@@ -621,19 +977,67 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T03:13:24Z"
+   "expires_at": "2027-06-29T03:25:21Z"
   },
   {
    "source": "gh_investing",
    "source_name": "Investing.com",
-   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-   "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+   "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
    "summary": "",
-   "published_at": "2026-12-31T03:12:26Z",
+   "published_at": "2026-12-31T03:24:44Z",
    "category_hint": "finance",
-   "score_hint": 46,
+   "score_hint": 51,
    "domain": "finance",
-   "id": "f0dd208f7248",
+   "id": "a429f47d3380",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "缓和双边贸易摩擦，利好相关农产品与海产品贸易及航运。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:24:44Z",
+   "title_zh": "中国将对加拿大农产品与海产品的关税暂停延长至2028年",
+   "summary_zh": "中国将针对加拿大农产品和海产品的关税暂停措施延长至2028年。",
+   "ai_analysis": {
+    "impact": "中加贸易关系边际改善。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注相关农产品与海产品贸易流向。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
+   "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
+   "summary": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Odebrecht to secure public works contracts in the Central American country. Ten others, including four former ministers, were also convicted and sentenced in conne",
+   "published_at": "2026-12-31T03:24:37Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "title_zh": "巴拿马前总统因贿赂丑闻获刑10年但免于入狱",
+   "summary_zh": "巴拿马法院裁定前总统里卡多·马蒂内利洗钱罪成立，判处10年监禁，涉及巴西建筑巨头奥德布雷希特为获取公共工程合同而支付的数百万美元贿赂；另有包括四名前部长在内的十人同案获刑。",
+   "ai_analysis": {
+    "impact": "拉美反腐执法强化，公共工程合同与跨境资本流动存在不确定性。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "跟踪巴拿马基建项目与奥德布雷希特相关合同风险敞口。"
+   },
+   "financial_impact": "或影响巴拿马公共工程招标与外资信心，关注外汇市场与全球主要股指。",
+   "ai_enriched": true,
+   "id": "18248c60a425",
    "place": null,
    "region": null,
    "lat": null,
@@ -642,21 +1046,185 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "压制中国车企出口预期，关注外汇市场与全球主要股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T03:12:26Z",
-   "title_zh": "特朗普签署法案至少至2042年禁止中国汽车",
-   "summary_zh": "美国立法禁止中国汽车进入市场，禁令至少持续至2042年。",
+   "expires_at": "2027-06-29T03:24:37Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "China’s factory slump persists in December as demand sags",
+   "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
+   "summary": "",
+   "published_at": "2026-12-31T03:24:30Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "title_zh": "中国12月制造业PMI显示工厂部门持续收缩",
+   "summary_zh": "中国12月制造业活动延续收缩态势。",
    "ai_analysis": {
-    "impact": "中美汽车贸易壁垒长期化，中国车企海外布局与供应链承压。",
+    "impact": "中",
     "direction": "risk-up",
     "cross_domain": [
-     "trade",
-     "finance",
-     "auto"
+     "finance"
     ],
-    "action": "关注中国车企出口替代市场与北美供应链调整。"
+    "action": "关注后续政策刺激与汇率、股指反应。"
+   },
+   "financial_impact": "可能压制股指与人民币汇率预期。",
+   "ai_enriched": true,
+   "id": "f7f0c1d15add",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:24:30Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Tom Lee Bets On Tech To Power S&P 500 To 8,500 By May 2027 — Ryan Detrick Sees 3 Sectors Stealing The Spotlight",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
+   "summary": "Lee expects a softer Fed by mid-2027, while Detrick anticipates further rate hikes and cautions investors against hoping for cuts.",
+   "published_at": "2026-12-31T03:24:17Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "66d299ac6dcc",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "机构观点分歧加大，或放大股指与利率波动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:24:17Z",
+   "title_zh": "Tom Lee押注科技股推动标普500于2027年5月升至8500点，Ryan Detrick看好三大板块",
+   "summary_zh": "Lee预计美联储到2027年中转鸽；Detrick预期进一步加息并警告勿押注降息。",
+   "ai_analysis": {
+    "impact": "美股预期分歧，波动或上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注美联储路径与科技股盈利。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Data for Afghanistan: Afghanistan Consumer Price Index (CPI) Report — November 2026",
+   "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-consumer-price-index-cpi-report-november-2026",
+   "summary": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: • Overall prices fell by 0.2% month-on-month and rose by 5.0% year-on-year in November 2026. Because the overall change was small, the split is shown in percentage points: food prices added 0.1 pp and non-food prices subtracted 0.3 pp. • Oils and fats saw the steepe",
+   "published_at": "2026-12-31T03:21:29Z",
+   "category_hint": "weather",
+   "score_hint": 62,
+   "domain": "weather",
+   "id": "4768eba5165e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "通胀温和，食品价格结构变化或影响民生与援助需求。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:21:29Z",
+   "title_zh": "阿富汗数据：2026年11月消费者物价指数报告",
+   "summary_zh": "11月整体物价环比降0.2%、同比升5.0%；食品贡献+0.1个百分点，非食品-0.3个百分点，油脂类涨幅最大。",
+   "ai_analysis": {
+    "impact": "阿富汗通胀总体可控。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注食品价格与粮食供应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+   "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+   "summary": "",
+   "published_at": "2026-12-31T03:18:38Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "5310d5c67d80",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "美元走强或压制新兴市场与大宗商品，AI担忧影响科技股估值。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T03:18:38Z",
+   "title_zh": "股市回落、美元走强，AI担忧笼罩2027年",
+   "summary_zh": "股市下跌、美元维持强势，AI相关担忧成为2027年市场主要风险。",
+   "ai_analysis": {
+    "impact": "全球风险偏好趋谨慎。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注美元指数与AI板块资金流向。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Israeli president condemns racist attacks against Arab minority",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+   "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+   "published_at": "2026-12-31T03:05:58Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "f67b1456b783",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "社会紧张或加剧地缘风险，推升避险需求。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:05:58Z",
+   "title_zh": "以色列总统谴责针对阿拉伯少数群体的种族主义袭击",
+   "summary_zh": "以色列总统赫尔佐格谴责针对以色列巴勒斯坦公民的种族主义袭击。",
+   "ai_analysis": {
+    "impact": "以色列内部社会风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注地区安全局势与避险资产。"
    },
    "ai_enriched": true
   },
@@ -670,6 +1238,18 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
+   "title_zh": "标普500与现金储蓄账户积累10万美元速度对比",
+   "summary_zh": "基于近期高收益储蓄账户年化利率与股市长期回报，标普500可更快积累至10万美元储蓄。",
+   "ai_analysis": {
+    "impact": "利率高位下现金吸引力仍存，但长期权益回报优势明显。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率路径对现金与权益配置比价的影响。"
+   },
+   "financial_impact": "反映股债与现金收益率比较，关注全球主要股指、利率与债市。",
+   "ai_enriched": true,
    "id": "bfbb943d9023",
    "place": null,
    "region": null,
@@ -680,19 +1260,43 @@
     "全球主要股指",
     "利率与债市"
    ],
-   "financial_impact": "反映股债与现金收益率比较，关注全球主要股指、利率与债市。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T03:05:02Z",
-   "title_zh": "标普500与现金储蓄账户积累10万美元速度对比",
-   "summary_zh": "基于近期高收益储蓄账户年化利率与股市长期回报，标普500可更快积累至10万美元储蓄。",
+   "expires_at": "2027-06-29T03:05:02Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+   "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+   "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+   "published_at": "2026-12-31T03:03:33Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "e414d5883d1d",
+   "place": "Lebanon",
+   "region": "Middle East",
+   "lat": 33.8547,
+   "lng": 35.8623,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "维和撤离或增加黎以边境不确定性，扰动能源与避险资产。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T03:03:33Z",
+   "title_zh": "古特雷斯赞扬联黎部队任务，维和授权结束",
+   "summary_zh": "尽管授权结束，联黎部队将于2027年底前完成从黎巴嫩撤离。",
    "ai_analysis": {
-    "impact": "利率高位下现金吸引力仍存，但长期权益回报优势明显。",
-    "direction": "watch",
+    "impact": "黎巴嫩安全格局变化，风险偏高。",
+    "direction": "risk-up",
     "cross_domain": [
      "finance"
     ],
-    "action": "关注利率路径对现金与权益配置比价的影响。"
+    "action": "关注黎以边境局势与油价、黄金反应。"
    },
    "ai_enriched": true
   },
@@ -769,6 +1373,41 @@
    "expires_at": "2027-06-29T03:00:15Z"
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Peru: Lluvias intensas e inundaciones asociadas al Fenómeno El Niño en Perú - Reporte de situación N.º 2 (30 de diciembre de 2026)",
+   "url": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-2-30-de-diciembre-de-2026",
+   "summary": "Country: Peru Source: Plan International Please refer to the attached file. Inundaciones: el río Piura se desbordó en Tambogrande y casi duplicó el umbral rojo el 28 de diciembre. Se recomendó evacuar zonas críticas, incluidas partes de La Arena y La Unión. Acceso: Tambogrande, el distrito más afectado, está aislado. La vía entre Piura y Tumbes está cortada ",
+   "published_at": "2026-12-31T02:49:19Z",
+   "category_hint": "weather",
+   "score_hint": 57,
+   "domain": "weather",
+   "id": "caf020da7fed",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "洪水或扰动秘鲁农业、矿业与港口运输，影响相关大宗商品与航运。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:49:19Z",
+   "title_zh": "秘鲁：厄尔尼诺引发强降雨与洪水——情况报告第2号（2026年12月30日）",
+   "summary_zh": "皮乌拉河在坦博格兰德决堤，水位接近红色警戒两倍；建议疏散关键区域，坦博格兰德被孤立，皮乌拉至通贝斯道路中断。",
+   "ai_analysis": {
+    "impact": "秘鲁灾害风险上升，供应链受扰。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注秘鲁港口、铜矿与农产品运输。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_investing",
    "source_name": "Investing.com",
    "title": "Khosla Ventures sells $1.2 million in Faeth Therapeutics shares",
@@ -805,6 +1444,41 @@
    "expires_at": "2027-06-29T02:45:51Z"
   },
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Heavy Rains and Floods Associated with the El Niño Phenomenon in Peru - Situation Report No. 2 December 30th, 2026)",
+   "url": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situation-report-no-2-december-30th-2026",
+   "summary": "Country: Peru Source: Plan International Please refer to the attached file. Floods: the Piura River overflowed in Tambogrande and reached almost twice the red alert level on 28 December. Evacuation was advised in critical areas, including parts of La Arena and La Unión. Access: Tambogrande, the hardest-hit district, is cut off. The road between Piura and Tum",
+   "published_at": "2026-12-31T02:45:48Z",
+   "category_hint": "weather",
+   "score_hint": 63,
+   "domain": "weather",
+   "id": "dafd010c42a1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "洪水或扰动秘鲁农业、矿业与港口运输，影响相关大宗商品与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:45:48Z",
+   "title_zh": "秘鲁厄尔尼诺强降雨与洪水——情况报告第2号（2026年12月30日）",
+   "summary_zh": "皮乌拉河在坦博格兰德决堤，水位接近红色警戒两倍；建议疏散关键区域，坦博格兰德被孤立，皮乌拉至通贝斯道路中断。",
+   "ai_analysis": {
+    "impact": "秘鲁灾害风险上升，供应链受扰。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注秘鲁港口、铜矿与农产品运输。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_investing",
    "source_name": "Investing.com",
    "title": "ConocoPhillips director sells $3.2M in common stock",
@@ -839,6 +1513,41 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T02:45:47Z"
+  },
+  {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Somalia Weekly Weather Forecast - Valid From 30 Dec 2026 - 05 Jan 2027",
+   "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-30-dec-2026-05-jan-2027",
+   "summary": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: Another dry week across most of the country. During 22–29 December only two stations reported rain, both very light: Afgooye in Lower Shabelle (4.2 mm) and Bargaal in Bari (4.3 mm), each in one day. Satellite estimates (IMERG, 2",
+   "published_at": "2026-12-31T02:41:07Z",
+   "category_hint": "weather",
+   "score_hint": 57,
+   "domain": "weather",
+   "id": "0de7afb8e992",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "干旱或加剧粮食不安全，影响区域农业与人道需求。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T02:41:07Z",
+   "title_zh": "索马里每周天气展望（2026年12月30日至2027年1月5日）",
+   "summary_zh": "全国大部分地区再度干旱，12月22-29日仅两站录得极少量降雨（阿夫戈耶4.2毫米、巴尔加勒4.3毫米）。",
+   "ai_analysis": {
+    "impact": "索马里干旱持续，粮食风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注粮食援助与区域农产品价格。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_investing",
@@ -880,7 +1589,7 @@
   {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
-   "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
    "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
    "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
    "published_at": "2026-12-31T02:33:12Z",
@@ -1071,7 +1780,7 @@
    "source_name": "Al Jazeera",
    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
    "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-   "summary": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
+   "summary": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
    "published_at": "2026-12-31T02:26:07Z",
    "category_hint": "military",
    "score_hint": 55,
@@ -1432,41 +2141,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T02:13:25Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "China’s factory sector extends contraction in December, PMI shows",
-   "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
-   "summary": "",
-   "published_at": "2026-12-31T02:12:19Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "中国12月制造业PMI显示工厂部门持续收缩",
-   "summary_zh": "中国12月制造业活动延续收缩态势。",
-   "ai_analysis": {
-    "impact": "中",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注后续政策刺激与汇率、股指反应。"
-   },
-   "financial_impact": "可能压制股指与人民币汇率预期。",
-   "ai_enriched": true,
-   "id": "f7f0c1d15add",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T02:12:19Z"
   },
   {
    "source": "gh_guardian",
@@ -2313,42 +2987,6 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-   "url": "https://www.investing.com/news/stock-market-news/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms-5108107",
-   "summary": "",
-   "published_at": "2026-12-31T01:12:37Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "NSA在数周猜测后确认存在漏洞的加密算法",
-   "summary_zh": "美国国家安全局公布存在安全弱点的加密算法清单，提示相关系统需迁移升级。",
-   "ai_analysis": {
-    "impact": "对网络安全板块构成中期利好。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "评估受影响系统，关注网安标的。"
-   },
-   "financial_impact": "或推动网络安全与加密基础设施支出。",
-   "ai_enriched": true,
-   "id": "f968af3d999e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T01:12:37Z"
   },
   {
    "source": "gh_investing",
@@ -8304,7 +8942,7 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "title": "Microsoft AI chief predicts rogue AI incident, medical breakthroughs in 2027",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
    "summary": "Microsoft’s AI chief Mustafa Suleyman predicted a serious loss-of-control incident ⁠involving AI next year, ⁠alongside a wave of medical ⁠breakthroughs, as he urged labs and governments to put safety above all else. His warnings come as Washington gears up for tougher artificial intelligence oversight, with leading technology executives set to testify before",
    "published_at": "2026-12-30T21:38:10Z",
@@ -13858,41 +14496,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-28T18:00:23Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
-   "url": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
-   "summary": "",
-   "published_at": "2026-12-30T18:00:20Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "古驰CEO称泄露视频言论被断章取义",
-   "summary_zh": "古驰CEO表示对泄露视频中的用词感到遗憾，称相关言论被断章取义。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪舆情演变与品牌销售数据。"
-   },
-   "financial_impact": "品牌舆情事件或对奢侈品板块情绪产生轻微扰动。",
-   "ai_enriched": true,
-   "id": "9cb1f8f4b437",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T18:00:20Z"
   },
   {
    "source": "gh_oilprice",
@@ -43510,625 +44113,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T22:09:49Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Transcat announces departure of chief information officer and severance agreement",
-   "url": "https://www.investing.com/news/sec-filings/transcat-announces-departure-of-chief-information-officer-and-severance-agreement-93CH-5106712",
-   "summary": "",
-   "published_at": "2026-12-29T22:06:43Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "6c6fb5f8bd74",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "管理层变动对股价影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:06:43Z",
-   "title_zh": "Transcat宣布首席信息官离职及遣散协议",
-   "summary_zh": "Transcat披露首席信息官离职并签订遣散协议。",
-   "ai_analysis": {
-    "impact": "公司人事常规变动。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注公司IT战略连续性。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.",
-   "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
-   "summary": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400.",
-   "published_at": "2026-12-29T22:06:02Z",
-   "category_hint": "finance",
-   "score_hint": 50,
-   "domain": "finance",
-   "title_zh": "指数基金须在1月4日前买入IonQ股票",
-   "summary_zh": "IonQ纳入标普中型股400指数，指数基金被动买入，但利好或已大部分兑现。",
-   "ai_analysis": {
-    "impact": "量子计算概念股波动加大。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "警惕纳入指数后的获利了结压力。"
-   },
-   "financial_impact": "被动资金流入或短期支撑股价，后续回调风险上升。",
-   "ai_enriched": true,
-   "id": "6f7af65141f4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:06:02Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Ascend Wellness buys back 2.7M shares at discount",
-   "url": "https://www.investing.com/news/company-news/ascend-wellness-buys-back-27m-shares-at-discount-93CH-5106709",
-   "summary": "",
-   "published_at": "2026-12-29T22:04:28Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "ccecb0e8fad1",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "回购或提振每股收益，但折价反映估值压力。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:04:28Z",
-   "title_zh": "Ascend Wellness折价回购270万股",
-   "summary_zh": "Ascend Wellness以折价方式回购270万股公司股票。",
-   "ai_analysis": {
-    "impact": "公司资本运作，股价短期波动。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注回购后现金流与股价表现。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Blackstone Infrastructure Strategies reports $308.7 million in unregistered unit sales",
-   "url": "https://www.investing.com/news/sec-filings/blackstone-infrastructure-strategies-reports-3087-million-in-unregistered-unit-sales-93CH-5106708",
-   "summary": "",
-   "published_at": "2026-12-29T22:03:21Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "2a7b08f06f4d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "反映基础设施私募融资活跃，利率敏感度高。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:03:21Z",
-   "title_zh": "Blackstone基础设施策略报告3.087亿美元未注册份额销售",
-   "summary_zh": "Blackstone Infrastructure Strategies披露3.087亿美元未注册单位销售。",
-   "ai_analysis": {
-    "impact": "基建与私募信贷资金流向受关注。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "resources"
-    ],
-    "action": "关注基础设施融资与利率环境。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Earnings call transcript: Anavex Life Sciences shares fall after Q4 2026 update",
-   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-anavex-life-sciences-shares-fall-after-q4-2026-update-93CH-5106704",
-   "summary": "",
-   "published_at": "2026-12-29T22:02:05Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "c8c31cb82b85",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "生物科技个股波动加大，研发进展主导估值。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:02:05Z",
-   "title_zh": "Anavex Life Sciences第四季度更新后股价下跌",
-   "summary_zh": "Anavex Life Sciences财报电话会后股价走低。",
-   "ai_analysis": {
-    "impact": "医药板块个股风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注临床数据与现金流状况。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Datadog CTO sells over $9.6 million in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/datadog-cto-sells-over-96-million-in-company-stock-93CH-5106703",
-   "summary": "",
-   "published_at": "2026-12-29T22:01:13Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "8eacd1a4a630",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "高管减持或引发市场对估值与前景的担忧。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:01:13Z",
-   "title_zh": "Datadog首席技术官出售逾960万美元公司股票",
-   "summary_zh": "Datadog首席技术官减持公司股票超960万美元。",
-   "ai_analysis": {
-    "impact": "科技股内部人交易信号偏负面。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注后续减持与业绩指引。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "Energy & Utilities Roundup: Market Talk",
-   "url": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews",
-   "summary": "Find insight on oil futures and European energy stocks in the latest Market Talks covering the Energy & Utilities sector.",
-   "published_at": "2026-12-29T22:01:00Z",
-   "category_hint": "finance",
-   "score_hint": 57,
-   "domain": "finance",
-   "title_zh": "能源与公用事业综述：市场动态",
-   "summary_zh": "最新市场动态涵盖原油期货与欧洲能源股观点。",
-   "ai_analysis": {
-    "impact": "能源板块情绪与油价联动。",
-    "direction": "watch",
-    "cross_domain": [
-     "resources",
-     "finance"
-    ],
-    "action": "跟踪原油期货与欧洲能源股走势。"
-   },
-   "financial_impact": "能源价格与欧洲公用事业股波动受关注。",
-   "ai_enriched": true,
-   "id": "25e35235c5dd",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:01:00Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
-   "summary": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable. At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”. He later clapped Xi on the shoulder and, over a private dinner, s",
-   "published_at": "2026-12-29T22:00:22Z",
-   "category_hint": "trade",
-   "score_hint": 67,
-   "domain": "trade",
-   "title_zh": "美国AI芯片困境：限制中国崛起还是继续销售",
-   "summary_zh": "特朗普与习近平会晤气氛友好，但美国在AI芯片对华出口上仍面临限制与销售的两难。",
-   "ai_analysis": {
-    "impact": "中美科技贸易博弈持续，半导体板块波动。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注出口管制政策与芯片企业指引。"
-   },
-   "financial_impact": "芯片出口管制影响半导体企业营收与供应链预期。",
-   "ai_enriched": true,
-   "id": "29f5aca863ef",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "黄金与避险",
-    "利率与债市",
-    "AI 与半导体",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T22:00:22Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Here's Why Texas Instruments (TXN) Fell More Than Broader Market",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-texas-instruments-txn-220006670.html?.tsrc=rss",
-   "summary": "In the latest trading session, Texas Instruments (TXN) closed at $292.01, marking a -1.08% move from the previous day.",
-   "published_at": "2026-12-29T22:00:06Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "b5fb87426896",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:00:06Z",
-   "title_zh": "德州仪器（TXN）跌幅大于大盘的原因",
-   "summary_zh": "在最近一个交易日，德州仪器（TXN）收于292.01美元，较前一日下跌1.08%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
-   "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
-   "summary": "America’s leading artificial intelligence executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before lawmakers in February amid global calls for the US and China to establish AI guard rails, House Democrats announced on Tuesday. “The American people want Congress to establish rules of the road for AI, and we are ready to deliver str",
-   "published_at": "2026-12-29T22:00:04Z",
-   "category_hint": "trade",
-   "score_hint": 52,
-   "domain": "trade",
-   "title_zh": "马斯克、扎克伯格、奥尔特曼等将出席美国国会AI听证会",
-   "summary_zh": "美国众议院民主党人宣布，包括马斯克、扎克伯格和奥尔特曼在内的美国主要AI企业高管将于2月出席国会听证会，回应全球要求美中建立AI护栏的呼声。",
-   "ai_analysis": {
-    "impact": "AI监管立法进程提速，科技股面临政策不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "跟踪听证会表态与立法草案，评估对AI与半导体持仓的影响。"
-   },
-   "financial_impact": "AI监管规则预期可能影响半导体与AI板块估值及跨境资本流动。",
-   "ai_enriched": true,
-   "id": "37f06544a69c",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T22:00:04Z"
-  },
-  {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-   "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba presented a threat to U.S. Gulf Coast refineries and export te",
-   "published_at": "2026-12-29T22:00:00Z",
-   "category_hint": "resources",
-   "score_hint": 74,
-   "domain": "resources",
-   "title_zh": "分析人士质疑古巴对美国石油和LNG出口的威胁",
-   "summary_zh": "美国周一对古巴发动打击，因局势可能升级导致油价短暂跳涨。特朗普称打击旨在消除古巴无人机能力但未出示证据；美驻联合国大使沃尔兹称古巴对美国墨西哥湾沿岸炼厂和出口终端构成威胁。",
-   "ai_analysis": {
-    "impact": "美古冲突升级风险扰动能源供应链与航运。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注油价与运价波动，对冲能源敞口。"
-   },
-   "financial_impact": "油价与海运运价短期波动加大，能源与关键矿产风险溢价上升。",
-   "ai_enriched": true,
-   "id": "f68082faec89",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价",
-    "关键矿产"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
-   "url": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29?.tsrc=rss",
-   "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it do",
-   "published_at": "2026-12-29T21:58:34Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "甲骨文股价腰斩，但当前买入或为时过早",
-   "summary_zh": "甲骨文股价自6月高点跌超一半，估值接近标普500，但增长尚未转化为现金流。",
-   "ai_analysis": {
-    "impact": "科技股估值与现金流质量受关注。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注季度现金流与云业务增长。"
-   },
-   "financial_impact": "个股估值修复取决于现金流转化，短期波动大。",
-   "ai_enriched": true,
-   "id": "ff21c7f6615d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:58:34Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
-   "summary": "(Updates with index changes.) US equities fell for the second straight day on Tuesday as Alphabet",
-   "published_at": "2026-12-29T21:55:06Z",
-   "category_hint": "finance",
-   "score_hint": 66,
-   "domain": "finance",
-   "title_zh": "美股连续第二日下跌，Alphabet因谷歌网络攻击下滑",
-   "summary_zh": "美股周二连续第二日走低，Alphabet在谷歌遭网络攻击后下跌。",
-   "ai_analysis": {
-    "impact": "网络安全风险上升，市场情绪偏弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注网络安全板块与科技股修复情况。"
-   },
-   "financial_impact": "网络安全事件冲击科技股，股指承压。",
-   "ai_enriched": true,
-   "id": "c5ec680642fd",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T21:55:06Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Blackstone Infrastructure Strategies reports $308.7 million in unregistered unit sales",
-   "url": "https://www.investing.com/news/sec-filings/blackstone-infrastructure-strategies-reports-3087-million-in-unregistered-unit-sales-93CH-5106676",
-   "summary": "",
-   "published_at": "2026-12-29T21:52:20Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "b1cb7c4f63a4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "私募基础设施募资活跃，反映机构对实物资产配置需求。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:52:20Z",
-   "title_zh": "黑石基础设施策略基金报告3.087亿美元未注册份额销售",
-   "summary_zh": "黑石基础设施策略基金披露3.087亿美元未注册份额销售。",
-   "ai_analysis": {
-    "impact": "私募信贷与基础设施资金流向信号。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪私募募资节奏与利率环境变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "A 65-Year-Old Invested $200 a Month in the S&P 500 for 40 Years, Starting in 1987. Dave Ramsey’s Math Says $2.5 Million. The Market Averaged 12% and He Still Came Up $1.1 Million Short",
-   "url": "https://247wallst.com/investing/2026/12/29/a-65-year-old-invested-200-a-month-in-the-sp-500-for-40-years-starting-in-1987-dave-ramseys-math-says-2-5-million-the-market-averaged-12-and-he-still-came-up-1-1-million-short/?.tsrc=rss",
-   "summary": "Dave Ramsey says $200 a month from 25 to 65 makes about $2.5 million. A saver who did it in the S&P 500 from January 1987 has about $1.4 million, in 40 years when the market averaged 12%.",
-   "published_at": "2026-12-29T21:52:00Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "65岁投资者自1987年起每月向标普500指数投资200美元、持续40年。戴夫·拉姆齐的算法称可达250万美元。市场年均回报12%，他仍少了110万美元",
-   "summary_zh": "戴夫·拉姆齐称，从25岁到65岁每月投资200美元可积累约250万美元。而一位自1987年1月起投资标普500指数的储蓄者，在市场年均回报12%的40年后约有140万美元。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "id": "4c66a141af75",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:52:00Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Judge says Trump likely violates US Constitution with paid early access to Truth Social posts",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
-   "summary": "US President Donald Trump is likely violating the US Constitution by letting Wall Street firms pay US$100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday. In a written ruling, Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the “",
-   "published_at": "2026-12-29T21:50:12Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "法官称特朗普提前向华尔街推送Truth Social内容或违宪",
-   "summary_zh": "联邦法官奥etken周二裁定，特朗普允许华尔街机构每月支付10万美元优先获取其Truth Social平台市场敏感帖文，可能违反宪法，并援引40年前联邦上诉法院判例。",
-   "ai_analysis": {
-    "impact": "政策信息分发合规风险上升。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注裁决后续与市场信息公平性监管动向。"
-   },
-   "financial_impact": "信息不对称交易安排面临法律挑战，或影响市场公平性与波动。",
-   "ai_enriched": true,
-   "id": "930fb13ecde8",
-   "place": "Wall Street",
-   "region": "North America",
-   "lat": 40.7074,
-   "lng": -74.0113,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:12Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-scco-registers-bigger-215005239.html?.tsrc=rss",
-   "summary": "The latest trading day saw Southern Copper (SCCO) settling at $140.91, representing a -1.32% change from its previous close.",
-   "published_at": "2026-12-29T21:50:05Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "be5be7ce7d1e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源",
-    "关键矿产"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:50:05Z",
-   "title_zh": "南方铜业（SCCO）跌幅大于大盘：值得注意的重要事实",
-   "summary_zh": "最新交易日南方铜业（SCCO）收于140.91美元，较前收盘价下跌1.32%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
   }
  ]
 }

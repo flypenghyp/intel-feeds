@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:01:50Z",
+ "generated_at": "2026-12-31T02:31:29Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -920,7 +920,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3413,
+   "metric": 3415,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -1365,18 +1365,18 @@
    "description_zh": "视觉-语言-动作模型（VLA）常因图像观测无法直接提供物理环境的度量三维几何信息而在精细操作上表现不佳。我们提出PointmapVLA，这是首个以机器人中心点图进行大规模预训练、实现三维空间理解与机器人控制联合学习的VLA。由于预训练的VLM骨干缺乏解读点图的先验，我们采用联合预训练。"
   },
   {
-   "name": "Density of positive metric entropy in convex billiards",
+   "name": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
    "platform": "Hugging Face",
-   "description": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also C^infty dense. We use equ",
-   "metric": 0,
+   "description": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient glob",
+   "metric": 1,
    "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.45986",
-   "published_at": "2026-12-28T19:00:00Z",
+   "url": "https://huggingface.co/papers/2612.41775",
+   "published_at": "2026-12-24T19:00:00Z",
    "tags": [
     "paper",
     "ai"
    ],
-   "description_zh": "我们证明，每个光滑凸平面台球都存在任意小的C^∞扰动，使其关于刘维尔测度具有正度量熵。单个扰动即可产生互不相交的正熵不变开集，这些开集在掠射处累积；对于正曲率台面，还可将其限制在任意指定的开弧内。具有正度量熵的实解析台面在C^∞拓扑下也是稠密的。"
+   "description_zh": "地理编码是指将地址或自然语言位置描述转换为地理坐标，可支持地图搜索、路线规划和物流等应用。然而，现有API成本高昂且部署开销大，而当前模型难以兼顾全球覆盖与对复杂输入的鲁棒性。为解决这些问题，我们提出了GeoExperts，一种高效的全球地理编码方案。"
   },
   {
    "name": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
@@ -1562,19 +1562,6 @@
    "description_zh": "把你已有的 AI 聊天记录变成第二大脑"
   },
   {
-   "name": "Geulsoe",
-   "platform": "Product Hunt",
-   "description": "A typewriter diary for 2027 that never leaves your PC Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/geulsoe",
-   "published_at": "2026-12-28T19:46:49Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "一款永不离线的 2027 年打字机日记，数据始终保存在你的电脑上。讨论 | 链接"
-  },
-  {
    "name": "git-jukebox",
    "platform": "Product Hunt",
    "description": "Turn your GitHub commits into a cozy little song Discussion | Link",
@@ -1586,23 +1573,36 @@
     "producthunt"
    ],
    "description_zh": "把你的 GitHub 提交记录变成一首温馨的小歌"
+  },
+  {
+   "name": "SwapCap",
+   "platform": "Product Hunt",
+   "description": "Remap your Mac keyboard visually like swapping keycaps Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/swapcap",
+   "published_at": "2026-12-28T16:11:14Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "像更换键帽一样，以可视化方式重新映射你的Mac键盘。讨论 | 链接"
   }
  ],
  "opportunities": [
   {
-   "id": "opp-1",
+   "id": "opp-001",
    "title_zh": "AI代理流量分析与优化平台",
    "title_en": "AI Agent Traffic Analytics & Optimization Platform",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续加注AI基础设施，AI安全与代理交互成为关注焦点。",
-   "community_signal": "Hacker News上Whodis项目获得关注，显示开发者对识别和优化AI代理访问的需求。",
+   "vc_backing": "a16z等顶级风投持续加注AI基础设施，AI安全与代理交互成为关注焦点",
+   "community_signal": "Whodis项目在Hacker News获得关注，显示开发者对AI代理行为分析的需求",
    "target_users_zh": "网站运营者、开发者、数字营销人员",
-   "mvp_idea_zh": "构建一个分析工具，识别网站流量中的AI代理，分析其行为路径和卡点，并提供优化建议和自动修复提示。",
-   "risk_zh": "技术门槛较高，需准确区分AI代理与人类用户；大厂可能快速跟进。",
+   "mvp_idea_zh": "构建一个分析工具，识别网站访问者中AI代理的比例、类型及行为路径，并提供优化建议以提升代理交互效率",
+   "risk_zh": "技术门槛较高，需准确区分人类与各类AI代理；市场竞争可能加剧",
    "related_urls": [
     {
-     "label": "Whodis on Hacker News",
+     "label": "Whodis - Show HN",
      "url": "https://news.ycombinator.com/item?id=51124342"
     },
     {
@@ -1612,56 +1612,60 @@
    ]
   },
   {
-   "id": "opp-2",
-   "title_zh": "本地优先的AI桌面自动化代理",
-   "title_en": "Local-First AI Desktop Automation Agent",
-   "track": "DevTools",
+   "id": "opp-002",
+   "title_zh": "本地优先的AI电脑使用代理",
+   "title_en": "Local-First AI Computer-Use Agent",
+   "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "AI代理和本地计算是投资热点，a16z等机构看好AI安全与隐私。",
-   "community_signal": "GitHub上skyfall项目获得3413星，显示对本地AI代理的高需求。",
-   "target_users_zh": "开发者、知识工作者、隐私敏感用户",
-   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并自动执行任务（如文件整理、数据录入），所有数据处理在设备端完成。",
-   "risk_zh": "技术复杂度高，需兼容多平台；用户习惯培养需要时间。",
+   "vc_backing": "AI安全与隐私保护是投资热点，a16z等机构关注AI安全领域",
+   "community_signal": "skyfall项目在GitHub获得3415星，表明本地化AI代理的高关注度",
+   "target_users_zh": "注重隐私的个人用户、企业IT管理员、开发者",
+   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并提议操作，所有数据处理在设备端完成，确保隐私安全",
+   "risk_zh": "本地计算资源限制可能影响性能；需兼容多种操作系统和应用",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "a16z on AI",
-     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-3",
+   "id": "opp-003",
    "title_zh": "AI订阅与API价格比较平台",
    "title_en": "AI Subscription & API Price Comparison Platform",
    "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "AI成本优化是企业的刚需，但直接VC信号较少。",
-   "community_signal": "GitHub上lowb项目获得1518星，聚合大量卡网和API中转站数据。",
-   "target_users_zh": "AI开发者、企业采购、个人用户",
-   "mvp_idea_zh": "构建一个比价平台，实时监控各大AI订阅服务和API中转站的价格与可用性，提供采购建议和自动切换功能。",
-   "risk_zh": "数据获取可能涉及合规问题；市场竞争激烈，需快速建立壁垒。",
+   "confidence": "high",
+   "vc_backing": "垂直SaaS领域持续获得融资，AI成本优化成为企业关注点",
+   "community_signal": "lowb项目在GitHub获得1518星，聚合大量卡网和API中转站数据",
+   "target_users_zh": "AI开发者、企业采购人员、AI爱好者",
+   "mvp_idea_zh": "构建一个比价平台，聚合各大AI订阅服务（如ChatGPT、Claude）和API中转站的价格与可用性，提供历史价格和库存监控",
+   "risk_zh": "数据抓取可能面临反爬虫挑战；市场价格波动频繁，需实时更新",
    "related_urls": [
     {
      "label": "lowb GitHub",
      "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Khosla Ventures fund",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
-   "id": "opp-4",
+   "id": "opp-004",
    "title_zh": "AI原生工作空间与文档协作平台",
    "title_en": "AI-Native Workspace & Document Collaboration Platform",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "Vertical SaaS是风投重点赛道，Sequoia等机构持续布局。",
-   "community_signal": "GitHub上MRNote项目获得4948星，显示对AI增强协作工具的热情。",
-   "target_users_zh": "团队协作用户、企业、教育机构",
-   "mvp_idea_zh": "打造一个集成写作、绘图、项目管理及Office文档编辑的AI工作空间，支持实时协作和智能辅助。",
-   "risk_zh": "竞争激烈（Notion、Miro等），需差异化AI功能；企业级销售周期长。",
+   "vc_backing": "垂直SaaS是风投重点赛道，Sequoia等机构在印度和全球布局",
+   "community_signal": "MRNote项目在GitHub获得4948星，显示对AI增强协作工具的需求",
+   "target_users_zh": "团队协作用户、知识工作者、企业",
+   "mvp_idea_zh": "打造一个集成写作、绘图、规划及真实Office文档编辑的AI工作空间，支持实时协作和离线使用",
+   "risk_zh": "面临Notion、Microsoft Office等成熟产品的竞争；需确保文档格式兼容性",
    "related_urls": [
     {
      "label": "MRNote GitHub",
@@ -1674,19 +1678,41 @@
    ]
   },
   {
-   "id": "opp-5",
+   "id": "opp-005",
+   "title_zh": "AI代币消耗优化与自动化工具",
+   "title_en": "AI Token Consumption Optimization & Automation Tool",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域投资活跃，General Catalyst等机构关注AI驱动的开发工具",
+   "community_signal": "sleepytoken项目在GitHub获得2987星，反映开发者对AI资源优化的兴趣",
+   "target_users_zh": "AI开发者、数据科学家、使用AI编码代理的团队",
+   "mvp_idea_zh": "开发一个工具，在用户空闲时自动消耗剩余AI代币，将笔记中的想法转化为项目原型或代码",
+   "risk_zh": "需与多种AI服务商API集成；用户对自动化消耗代币的信任度需建立",
+   "related_urls": [
+    {
+     "label": "sleepytoken GitHub",
+     "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+     "label": "Aries Global funding",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    }
+   ]
+  },
+  {
+   "id": "opp-006",
    "title_zh": "AI代理安全测试与演练平台",
    "title_en": "AI Agent Security Testing & Simulation Platform",
    "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "AI安全是a16z等机构关注领域，但商业化路径尚不明确。",
-   "community_signal": "Hacker News上agent-gym项目提供模拟网络供AI代理攻击，获得一定关注。",
-   "target_users_zh": "安全团队、AI开发者、企业IT",
-   "mvp_idea_zh": "构建一个模拟环境，让企业测试AI代理的鲁棒性和安全性，提供漏洞报告和加固建议。",
-   "risk_zh": "市场教育成本高；技术更新快，需持续投入研发。",
+   "vc_backing": "AI安全是新兴投资方向，a16z等机构已表达关注",
+   "community_signal": "agent-gym项目在Hacker News展示，提供模拟网络供AI代理攻击",
+   "target_users_zh": "安全研究人员、企业安全团队、AI开发者",
+   "mvp_idea_zh": "构建一个虚拟网络环境，模拟真实企业网络，供AI代理进行渗透测试和防御演练，提升AI安全能力",
+   "risk_zh": "需确保模拟环境的安全隔离；可能涉及法律和伦理问题",
    "related_urls": [
     {
-     "label": "agent-gym",
+     "label": "agent-gym Show HN",
      "url": "https://agent-gym.olib.dev/"
     },
     {
@@ -1696,56 +1722,46 @@
    ]
   },
   {
-   "id": "opp-6",
-   "title_zh": "AI模型成本估算与优化工具",
-   "title_en": "AI Model Cost Estimation & Optimization Tool",
+   "id": "opp-007",
+   "title_zh": "AI模型与数据库可解释性工具",
+   "title_en": "Interpretable AI for Databases & Spreadsheets",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "开发者工具赛道受关注，但直接VC信号较少。",
-   "community_signal": "Hacker News上repobankroll项目可估算GitHub仓库的token成本，获得讨论。",
-   "target_users_zh": "开发者、技术负责人、开源维护者",
-   "mvp_idea_zh": "开发一个工具，分析代码仓库的AI使用情况，估算token消耗并提供优化建议，帮助团队控制成本。",
-   "risk_zh": "依赖第三方AI服务定价，准确性挑战；用户付费意愿待验证。",
+   "vc_backing": "DevTools领域持续吸引投资，数据可解释性是企业刚需",
+   "community_signal": "Prereasoner项目在Hacker News展示，提供开源可解释AI模型",
+   "target_users_zh": "数据分析师、业务用户、开发者",
+   "mvp_idea_zh": "开发一个开源工具，让用户能够理解和解释AI模型对数据库和电子表格数据的预测与建议",
+   "risk_zh": "技术复杂度高，需平衡可解释性与模型性能；市场教育成本较高",
    "related_urls": [
     {
-     "label": "repobankroll",
+     "label": "Prereasoner Show HN",
+     "url": "https://prereasoner.com/interpretable/"
+    },
+    {
+     "label": "Permanent Capital Ventures on AI revenue",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    }
+   ]
+  },
+  {
+   "id": "opp-008",
+   "title_zh": "AI代码库代币成本估算工具",
+   "title_en": "AI Token Cost Estimator for GitHub Repos",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "开发者工具领域投资活跃，AI成本管理成为新需求",
+   "community_signal": "repobankroll项目在Hacker News展示，估算GitHub仓库的AI代币消耗",
+   "target_users_zh": "开发者、技术负责人、开源项目维护者",
+   "mvp_idea_zh": "构建一个工具，扫描GitHub仓库并估算其使用AI编码助手（如Copilot）可能产生的代币成本，帮助团队预算和优化",
+   "risk_zh": "估算准确性依赖模型和用法假设；需持续更新以适配不同AI服务定价",
+   "related_urls": [
+    {
+     "label": "repobankroll Show HN",
      "url": "https://repobankroll.com/"
-    }
-   ]
-  },
-  {
-   "id": "opp-7",
-   "title_zh": "AI驱动的CAD参数化设计平台",
-   "title_en": "AI-Powered Parametric CAD Design Platform",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "工业软件AI化是趋势，但VC信号较少。",
-   "community_signal": "Hacker News上TellCAD项目展示浏览器中的参数化CAD与AI结合，获得关注。",
-   "target_users_zh": "工程师、产品设计师、教育机构",
-   "mvp_idea_zh": "提供一个基于浏览器的参数化CAD工具，通过AI辅助生成和修改设计，支持实时协作。",
-   "risk_zh": "技术壁垒高，需与成熟CAD软件竞争；专业用户接受度需培养。",
-   "related_urls": [
+    },
     {
-     "label": "TellCAD",
-     "url": "https://tellcad.com/"
-    }
-   ]
-  },
-  {
-   "id": "opp-8",
-   "title_zh": "AI代理流量监控与优化",
-   "title_en": "AI Agent Traffic Monitoring & Optimization",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "AI代理交互优化是新兴方向，a16z等关注AI安全与效率。",
-   "community_signal": "Whodis项目在Hacker News上展示识别AI代理并优化其体验，获得初步关注。",
-   "target_users_zh": "网站所有者、开发者、数字营销人员",
-   "mvp_idea_zh": "构建一个分析平台，识别网站流量中的AI代理，分析其行为路径和卡点，并提供优化建议。",
-   "risk_zh": "技术实现复杂，需准确区分代理类型；市场尚早期。",
-   "related_urls": [
-    {
-     "label": "Whodis on Hacker News",
-     "url": "https://news.ycombinator.com/item?id=51124342"
+     "label": "Orange Collective AI-native VC",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   }

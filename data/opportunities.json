@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:31:39Z",
+ "generated_at": "2026-12-31T17:01:37Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -900,7 +900,7 @@
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4980,
+   "metric": 4981,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -940,7 +940,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3013,
+   "metric": 3015,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -1151,7 +1151,7 @@
    "name": "hawerjamon/gpt-pojia",
    "platform": "GitHub",
    "description": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
-   "metric": 584,
+   "metric": 585,
    "metric_label": "stars",
    "url": "https://github.com/hawerjamon/gpt-pojia",
    "published_at": "2026-12-23T22:16:27Z",
@@ -1267,6 +1267,20 @@
    "description_zh": "转录文本记录了说了什么，却可能无法识别说话者；机器人动作若缺少坐标系则可能产生歧义。本综述通过追问每个样本保留了什么、模型预测什么以及目标如何验证，比较了用于预训练和中期训练的语音、视听与具身数据。十五张概览表列出了287条资源条目，同一资源在每个所属类别中各计一次。"
   },
   {
+   "name": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "platform": "Hugging Face",
+   "description": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable.",
+   "metric": 3,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.45616",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "包括 AI 科学家在内的上下文学习智能体通常采用离线评估：每个候选智能体读取他人收集的固定历史记录，并对其下一步决策进行评分。然而一旦部署，它必须在闭环中行动并读取自身的轨迹。我们探讨这种固定历史评估何时仍能选出最佳部署智能体，并表明即使其排名看起来高度可靠，也可能出现失败。"
+  },
+  {
    "name": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
    "platform": "Hugging Face",
    "description": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-conta",
@@ -1323,20 +1337,6 @@
    "description_zh": "近期关于权重空间编程（WSP）的研究让前沿大语言模型像处理代码一样直接读取、编辑或编写神经网络权重。由于这依赖闭源模型进行反复采样迭代，过程不透明、成本高昂且缺乏形式化保证。我们提出wsp-compiler，一个用于确定性权重空间编程的开源框架，将编写可读的Python代码与权重操作分离。"
   },
   {
-   "name": "When Offline Evaluation Picks the Wrong In-Context Agent",
-   "platform": "Hugging Face",
-   "description": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable.",
-   "metric": 2,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.45616",
-   "published_at": "2026-12-27T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "包括 AI 科学家在内的上下文学习智能体通常采用离线评估：每个候选智能体读取他人收集的固定历史记录，并对其下一步决策进行评分。然而一旦部署，它必须在闭环中行动并读取自身的轨迹。我们探讨这种固定历史评估何时仍能选出最佳部署智能体，并表明即使其排名看起来高度可靠，也可能出现失败。"
-  },
-  {
    "name": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
    "platform": "Hugging Face",
    "description": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-s",
@@ -1349,20 +1349,6 @@
     "ai"
    ],
    "description_zh": "扩散模型在视觉和音频生成方面达到了最先进的质量，但采样需要对昂贵的去噪网络进行多次评估，而减少步数会严重降低样本质量。现有方法要么设计快速 ODE 求解器，要么依赖额外训练的网络进行事后精修。我们表明，即使使用优化的 ODE 求解器，少步生成仍会系统性地偏离多步采样。"
-  },
-  {
-   "name": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
-   "platform": "Hugging Face",
-   "description": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious co",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.36549",
-   "published_at": "2026-12-21T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "可验证奖励强化学习（RLVR）是提升大语言模型推理能力的简单有效方法，但其序列级奖励只能为信用分配提供粗粒度信号。过程奖励模型和蒙特卡洛采样的更廉价替代方案使用正确答案的似然作为前缀级信号，但该似然也反映了虚假的共现信息。"
   },
   {
    "name": "RoboVIF: Do Robots Follow What They Are Shown?",
@@ -1391,6 +1377,20 @@
     "ai"
    ],
    "description_zh": "本文展示分析人员如何利用开源威胁情报平台MISP调查外国信息操纵与干预（FIMI）及虚假信息。某条信息曾传播的证据，未必能说明是谁协调了其扩散，也未必能说明它造成了什么影响。MISP标准让分析人员能够将这些作为独立问题分别记录，并将每项评估与支持或质疑它的证据关联起来。"
+  },
+  {
+   "name": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "platform": "Hugging Face",
+   "description": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.29415",
+   "published_at": "2026-12-16T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "全双工语音对话模型同时进行倾听与说话，双方说话者的每个音频帧都会向缓存追加键值状态，因此其内存占用随会话时间增长，即使在静默期间也是如此，而不仅仅取决于实际交换的语音量。我们首先分析了两个全双工模型MiniCPM-o 4.5和Raon-SpeechChat的缓存内容。丢失某个token的代价不仅取决于其新近程度。"
   },
   {
    "name": "Unsloth Creative Studio",
@@ -1562,6 +1562,19 @@
    "description_zh": "将视频转换为可运动的 3D 模型"
   },
   {
+   "name": "Ideogram Canvas",
+   "platform": "Product Hunt",
+   "description": "Build reusable AI workflows for image, video and 3D Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/ideogram",
+   "published_at": "2026-12-29T09:56:25Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "为图像、视频和3D构建可复用的AI工作流。讨论 | 链接"
+  },
+  {
    "name": "Remote for Aware Sessions",
    "platform": "Product Hunt",
    "description": "Share a live coding agent session with a link Discussion | Link",
@@ -1573,19 +1586,6 @@
     "producthunt"
    ],
    "description_zh": "通过链接共享实时编程智能体会话"
-  },
-  {
-   "name": "GitHub Copilot Automations for JetBrains",
-   "platform": "Product Hunt",
-   "description": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/github-copilot",
-   "published_at": "2026-12-29T07:13:40Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "在JetBrains IDE中安排周期性的AI编程任务。讨论 | 链接"
   }
  ],
  "opportunities": [
@@ -1595,11 +1595,11 @@
    "title_en": "AI Agent Security & Verification Gateway",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在争议，但投资活跃。",
-   "community_signal": "Hacker News上多个相关项目（如Realdetector MCP、Whodis）获得关注，显示开发者对AI代理安全与可观测性的需求。",
-   "target_users_zh": "企业AI开发团队、安全工程师、AI代理平台运营商",
-   "mvp_idea_zh": "构建一个开源的AI代理行为验证与注入防火墙，提供实时监控、风险拦截和审计日志，支持主流代理框架。",
-   "risk_zh": "技术复杂度高，需持续对抗新型攻击；企业销售周期长；开源商业化模式待验证。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在不同观点，但投资活跃。",
+   "community_signal": "Hacker News上多个项目（如Realdetector MCP、Whodis）获得关注，显示开发者对AI代理安全与监控的需求。",
+   "target_users_zh": "部署AI代理的企业、开发者、安全团队",
+   "mvp_idea_zh": "提供一个开源的MCP服务器，作为AI代理执行敏感操作（如退款、审批）前的独立验证网关，支持策略检查和注入防火墙。",
+   "risk_zh": "技术门槛高，需确保低延迟和高准确性；大厂可能集成类似功能。",
    "related_urls": [
     {
      "label": "a16z on AI security",
@@ -1617,45 +1617,45 @@
   },
   {
    "id": "opp-2",
-   "title_zh": "本地优先的AI桌面代理",
-   "title_en": "Local-First AI Desktop Agent",
+   "title_zh": "本地优先的AI电脑使用代理",
+   "title_en": "Local-First AI Computer-Use Agent",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "DevTools领域持续获得风投关注，如Permanent Capital Ventures专注AI初创收入持续性。",
-   "community_signal": "GitHub上skyfall项目（本地macOS计算机使用代理）获得3435星，显示本地AI代理的高热度。",
-   "target_users_zh": "开发者、知识工作者、注重隐私的企业用户",
-   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并自动执行任务（如文件整理、数据录入），所有数据处理在设备端完成，确保隐私。",
-   "risk_zh": "本地计算资源限制性能；跨平台兼容性挑战；用户习惯培养需要时间。",
+   "vc_backing": "a16z等风投对AI代理和本地AI兴趣浓厚，相关领域投资活跃。",
+   "community_signal": "GitHub上skyfall项目获得3435星，显示对本地AI代理的高关注度。",
+   "target_users_zh": "Mac用户、开发者、隐私敏感的个人和企业",
+   "mvp_idea_zh": "基于Apple Silicon和本地LLM（如Gemma）的桌面代理，理解屏幕内容并提议操作，所有数据处理在本地完成。",
+   "risk_zh": "本地模型性能限制；与操作系统深度集成难度大；隐私与安全平衡。",
    "related_urls": [
-    {
-     "label": "Permanent Capital Ventures strategy",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
-    },
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "a16z Martin Casado",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI代理的MCP安全桥接",
-   "title_en": "MCP Security Bridge for AI Agents",
-   "track": "AI Security",
+   "title_zh": "AI代理流量分析与优化平台",
+   "title_en": "AI Agent Traffic Analytics & Optimization",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI安全是a16z等风投关注方向，但具体项目融资信息较少。",
-   "community_signal": "Hacker News上MCP Bridge项目（让AI代理使用Chrome，仅限允许的网站）获得关注，显示对代理权限控制的需求。",
-   "target_users_zh": "AI代理开发者、企业IT安全团队",
-   "mvp_idea_zh": "提供一个浏览器扩展和代理中间件，允许AI代理在用户许可的网站上执行操作，并记录所有活动，防止数据泄露。",
-   "risk_zh": "浏览器厂商政策变化风险；用户配置复杂；市场竞争激烈。",
+   "vc_backing": "Vertical SaaS领域持续获得风投关注，如Sequoia等机构新基金。",
+   "community_signal": "Whodis项目在Hacker News展示，解决AI代理在网站上的行为分析问题。",
+   "target_users_zh": "网站所有者、电商、SaaS公司、开发者",
+   "mvp_idea_zh": "通过JavaScript片段或服务器端集成，识别AI代理流量，分析代理在网站上的行为路径和卡点，并提供优化建议。",
+   "risk_zh": "代理检测技术易被规避；市场竞争激烈；需教育市场。",
    "related_urls": [
     {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+     "label": "Whodis",
+     "url": "https://news.ycombinator.com/item?id=51124342"
     },
     {
-     "label": "a16z AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     }
    ]
   },
@@ -1665,67 +1665,15 @@
    "title_en": "AI-Native Workspace & Document Collaboration",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "Vertical SaaS持续吸引风投，如Sequoia在印度和Stripe上的大额投资，显示对垂直领域SaaS的信心。",
-   "community_signal": "GitHub上MRNote项目（AI工作空间，集成写作、绘图、办公文档编辑）获得4980星，社区需求强烈。",
-   "target_users_zh": "团队协作用户、知识工作者、中小企业",
-   "mvp_idea_zh": "打造一个集成了AI辅助写作、绘图、项目规划和真实Office文档编辑的协作平台，支持实时协作和本地优先。",
-   "risk_zh": "与Notion、Miro等成熟产品竞争；AI功能同质化；用户迁移成本高。",
+   "vc_backing": "Vertical SaaS是风投热点，Sequoia、General Catalyst等积极布局。",
+   "community_signal": "MRNote在GitHub获得4981星，显示对AI增强文档协作工具的需求。",
+   "target_users_zh": "知识工作者、团队、企业",
+   "mvp_idea_zh": "基于开源编辑器（如ProseMirror）构建的AI原生工作空间，集成写作、绘图、规划及真实Office文档编辑，支持实时协作。",
+   "risk_zh": "与Notion、Microsoft等巨头竞争；AI功能同质化；用户迁移成本高。",
    "related_urls": [
-    {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
-    },
     {
      "label": "MRNote GitHub",
      "url": "https://github.com/mrnote-ai/MRNote"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI代理的自动化工作流编排",
-   "title_en": "AI Agent Workflow Orchestration",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域风投活跃，如Ribbit Capital新基金、Orange Collective的AI原生VC策略。",
-   "community_signal": "GitHub上BeeHerd项目（AI代理讨论板，人工审批风险操作）和sleepytoken项目（利用闲置AI令牌生成项目）获得关注，显示对代理协作与自动化的兴趣。",
-   "target_users_zh": "开发者、AI运维团队、自动化爱好者",
-   "mvp_idea_zh": "构建一个可视化工作流编排器，让多个AI代理协同完成任务，并支持人工审批关键步骤，集成主流AI模型和工具。",
-   "risk_zh": "代理可靠性问题；编排复杂性；与现有自动化工具（如Zapier）竞争。",
-   "related_urls": [
-    {
-     "label": "Ribbit Capital fund",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    },
-    {
-     "label": "Orange Collective",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-    },
-    {
-     "label": "BeeHerd GitHub",
-     "url": "https://github.com/Githarold/beeherd"
-    },
-    {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
-    }
-   ]
-  },
-  {
-   "id": "opp-6",
-   "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投青睐，但具体比价平台融资信息较少。",
-   "community_signal": "GitHub上lowb项目（AI订阅卡网比价、API中转站监控）获得1520星，显示市场对透明价格信息的需求。",
-   "target_users_zh": "AI开发者、企业采购、个人用户",
-   "mvp_idea_zh": "创建一个聚合AI订阅和API中转站价格的比价平台，提供实时价格、可用性监控和历史趋势，帮助用户降低成本。",
-   "risk_zh": "数据收集与更新难度大；商业模式依赖广告或佣金；竞争壁垒低。",
-   "related_urls": [
-    {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
     },
     {
      "label": "Sequoia Stripe fund",
@@ -1734,46 +1682,90 @@
    ]
   },
   {
+   "id": "opp-5",
+   "title_zh": "AI代理的MCP安全浏览器桥接",
+   "title_en": "MCP Secure Browser Bridge for AI Agents",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域受风投关注，如Permanent Capital Ventures等。",
+   "community_signal": "MCP Bridge在Hacker News展示，允许AI代理在用户许可的网站上使用Chrome。",
+   "target_users_zh": "开发者、AI代理构建者、企业IT",
+   "mvp_idea_zh": "开发一个Chrome扩展和本地服务，通过MCP协议让AI代理安全地控制浏览器，仅限用户白名单的网站，并记录所有操作。",
+   "risk_zh": "浏览器安全限制；MCP协议生态早期；用户信任建立。",
+   "related_urls": [
+    {
+     "label": "MCP Bridge",
+     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+    },
+    {
+     "label": "Permanent Capital Ventures",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    }
+   ]
+  },
+  {
+   "id": "opp-6",
+   "title_zh": "AI模型评估与基准测试平台",
+   "title_en": "AI Model Evaluation & Benchmarking Platform",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域投资活跃，如Orange Collective新基金。",
+   "community_signal": "WorldAAKit在GitHub获得1071星，提供世界模型的统一评估工具包。",
+   "target_users_zh": "AI研究人员、企业AI团队、模型开发者",
+   "mvp_idea_zh": "提供一个开源评估框架，支持视觉理解、视频生成、机器人控制等多模态模型的标准化测试和排行榜。",
+   "risk_zh": "评估标准快速演变；商业模型闭源；竞争激烈。",
+   "related_urls": [
+    {
+     "label": "WorldAAKit GitHub",
+     "url": "https://github.com/MassLab-SII/WorldAAKit"
+    },
+    {
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    }
+   ]
+  },
+  {
    "id": "opp-7",
+   "title_zh": "AI订阅与API价格监控雷达",
+   "title_en": "AI Subscription & API Price Monitoring Radar",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Vertical SaaS受风投青睐，如Khosla Ventures新基金。",
+   "community_signal": "lowb项目在GitHub获得1520星，聚合AI订阅和API中转站价格信息。",
+   "target_users_zh": "开发者、AI团队、企业采购",
+   "mvp_idea_zh": "构建一个比价平台，监控主流AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供采购建议和价格历史。",
+   "risk_zh": "数据收集难度大；价格变动频繁；商业模式依赖广告或佣金。",
+   "related_urls": [
+    {
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Khosla Ventures",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    }
+   ]
+  },
+  {
+   "id": "opp-8",
    "title_zh": "AI驱动的软件公司收购与改造",
    "title_en": "AI-Driven Software Company Rollup",
    "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global提供5亿美元非稀释性资金，验证了AI rollup模式。",
-   "community_signal": "Crunchbase数据显示十亿美元级初创公司收购激增，AI和生物科技推动M&A繁荣。",
-   "target_users_zh": "传统软件公司所有者、私募股权公司、企业客户",
-   "mvp_idea_zh": "收购小型垂直软件公司，注入AI能力重构产品，提升效率和客户价值，通过整合实现增长。",
-   "risk_zh": "收购整合风险高；需要大量资本；AI改造效果不确定。",
+   "vc_backing": "General Catalyst投资5亿美元给Aries Global，用于收购并AI改造软件公司。",
+   "community_signal": "Crunchbase数据显示十亿美元级AI初创收购激增，显示整合趋势。",
+   "target_users_zh": "传统软件公司、私募股权、企业客户",
+   "mvp_idea_zh": "收购老旧但盈利的垂直软件公司，注入AI功能（如自动化、智能分析），提升产品价值和客户留存。",
+   "risk_zh": "收购整合风险高；AI改造效果不确定；资金需求大。",
    "related_urls": [
     {
      "label": "Aries Global funding",
      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     },
     {
-     "label": "Billion-dollar acquisitions surge",
+     "label": "Billion-dollar acquisitions",
      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
-    }
-   ]
-  },
-  {
-   "id": "opp-8",
-   "title_zh": "AI代理的本地推理引擎优化",
-   "title_en": "Local Inference Engine for AI Agents",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域风投活跃，如Khosla Ventures募集60亿美元新基金。",
-   "community_signal": "GitHub上konyok项目（Rust编写的本地LLM推理引擎，针对Apple Silicon优化）获得817星，显示对高效本地推理的需求。",
-   "target_users_zh": "AI开发者、边缘计算团队、隐私敏感用户",
-   "mvp_idea_zh": "开发一个高性能本地推理引擎，支持多种模型格式，优化Apple Silicon等硬件，提供OpenAI兼容API，便于集成到代理应用中。",
-   "risk_zh": "技术门槛高；与llama.cpp等成熟项目竞争；硬件生态依赖。",
-   "related_urls": [
-    {
-     "label": "Khosla Ventures fund",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
-    },
-    {
-     "label": "konyok GitHub",
-     "url": "https://github.com/oy-ai/konyok"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T16:31:13Z",
- "count": 492,
+ "generated_at": "2026-12-31T17:01:01Z",
+ "count": 493,
  "items": [
   {
    "source": "gh_bleeping",
@@ -12,20 +12,6 @@
    "category_hint": "cyber",
    "score_hint": 94,
    "domain": "cyber",
-   "id": "02131063d595",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "网络安全支出预期上升，AI与半导体板块风险溢价可能抬升。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "Anthropic证实遭网络攻击未遂，谷歌AI模型代码被窃",
    "summary_zh": "Anthropic确认同期遭未成功网络攻击，此前黑客入侵谷歌并窃取两个Gemini模型代码。",
    "ai_analysis": {
@@ -38,7 +24,21 @@
     ],
     "action": "关注网络安全标的与AI公司安全披露，评估供应链风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "网络安全支出预期上升，AI与半导体板块风险溢价可能抬升。",
+   "ai_enriched": true,
+   "id": "02131063d595",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_aljazeera",
@@ -50,20 +50,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "7b9ad0ea3679",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险资产与能源价格或受扰动，全球股指风险偏好承压。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "半岛电视台员工悼念在苏丹无人机袭击中遇难的同事",
    "summary_zh": "半岛电视台摄像师Eltayib Hassan在苏丹Gedaref酒店遭无人机袭击身亡。",
    "ai_analysis": {
@@ -75,7 +61,21 @@
     ],
     "action": "关注黄金与原油避险需求，评估非洲区域风险敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险资产与能源价格或受扰动，全球股指风险偏好承压。",
+   "ai_enriched": true,
+   "id": "7b9ad0ea3679",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_bleeping",
@@ -1879,6 +1879,44 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
+  },
+  {
+   "source": "gh_cisa_kev",
+   "source_name": "CISA KEV",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API appli",
+   "published_at": "2026-12-31T00:00:00Z",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "id": "c9e1c9c4bc4b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "关键服务漏洞或引发数据泄露与合规成本。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "CVE-2026-160777：HaloPSA认证绕过漏洞",
+   "summary_zh": "HaloPSA的/api/Tickets端点存在认证绕过，未授权攻击者可访问工单导入功能并以数据库权限执行SQL，可能创建管理员API应用。",
+   "ai_analysis": {
+    "impact": "高危漏洞可致未授权访问与数据风险。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "尽快修补HaloPSA并排查异常API访问。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",

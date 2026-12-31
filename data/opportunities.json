@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:31:29Z",
+ "generated_at": "2026-12-31T18:01:38Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -690,7 +690,7 @@
    "name": "AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
    "platform": "Hacker News",
    "description": "Hi HN, I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498 . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64). If you&#x27;d skip the homepage the download can be found here: https:&#x2F;&#x2F;github.com&#x2F;AdaShape&#x2F;adashape-open-testing",
-   "metric": 7,
+   "metric": 8,
    "metric_label": "points",
    "url": "https://www.adashape.com",
    "published_at": "2026-12-31T09:55:17Z",
@@ -900,7 +900,7 @@
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4983,
+   "metric": 4985,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -920,7 +920,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3436,
+   "metric": 3437,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -940,7 +940,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3016,
+   "metric": 3017,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -999,7 +999,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1071,
+   "metric": 1072,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1078,7 +1078,7 @@
    "name": "gmidave/ai-motion-studio",
    "platform": "GitHub",
    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-   "metric": 739,
+   "metric": 740,
    "metric_label": "stars",
    "url": "https://github.com/gmidave/ai-motion-studio",
    "published_at": "2026-12-17T21:32:42Z",
@@ -1591,81 +1591,103 @@
  "opportunities": [
   {
    "id": "opp-001",
-   "title_zh": "AI智能体流量分析与优化平台",
-   "title_en": "AI Agent Traffic Analytics & Optimization Platform",
-   "track": "DevTools",
+   "title_zh": "AI智能体安全与验证网关",
+   "title_en": "AI Agent Security & Verification Gateway",
+   "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续加注AI安全与基础设施，但该细分领域尚无明确领跑者。",
-   "community_signal": "Hacker News上Whodis项目获得关注，显示开发者对识别和优化AI智能体访问的需求真实存在。",
-   "target_users_zh": "网站运营者、开发者、数字营销人员",
-   "mvp_idea_zh": "构建一个分析工具，识别网站访问者是人类还是AI智能体，并分析智能体在网站上的行为路径与卡点，提供优化建议。",
-   "risk_zh": "技术门槛在于准确区分AI智能体与人类用户，且需应对智能体技术的快速演进。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在观点分歧，但资金投入活跃。",
+   "community_signal": "Hacker News上多个项目（如Realdetector MCP、Whodis）获得关注，显示开发者对AI代理安全与可观测性的强烈需求。",
+   "target_users_zh": "部署自主AI代理的企业、开发者团队、安全工程师",
+   "mvp_idea_zh": "提供一个托管式MCP服务器和确定性REST API，作为AI代理执行敏感操作（如退款、审批）前的独立验证关卡，并附带开源桥接蓝图。",
+   "risk_zh": "技术门槛高，需确保验证的准确性与低延迟；大厂可能集成类似功能；市场教育成本较高。",
    "related_urls": [
-    {
-     "label": "Whodis on Hacker News",
-     "url": "https://news.ycombinator.com/item?id=51124342"
-    },
     {
      "label": "a16z on AI security",
      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    }
-   ]
-  },
-  {
-   "id": "opp-002",
-   "title_zh": "AI智能体安全与注入防火墙",
-   "title_en": "AI Agent Security & Injection Firewall",
-   "track": "AI Security",
-   "confidence": "high",
-   "vc_backing": "a16z等机构关注AI安全，但投资态度分化；网络安全领域持续有资金注入。",
-   "community_signal": "Realdetector MCP在Hacker News上发布，提供针对AI智能体的验证与防火墙服务，社区反馈积极。",
-   "target_users_zh": "企业安全团队、AI应用开发者、金融与电商平台",
-   "mvp_idea_zh": "开发一个托管服务或API，在AI智能体执行敏感操作（如退款、审批）前进行独立验证，防止提示注入和欺诈行为。",
-   "risk_zh": "安全领域竞争激烈，需建立信任和合规认证；技术需持续对抗新型攻击手法。",
-   "related_urls": [
+    },
     {
      "label": "Realdetector MCP",
      "url": "https://realdetector.ai/agents"
     },
     {
-     "label": "North Korean crypto hacks powered by AI",
-     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+     "label": "Whodis",
+     "url": "https://news.ycombinator.com/item?id=51124342"
     }
    ]
   },
   {
-   "id": "opp-003",
-   "title_zh": "本地优先的桌面AI智能体",
-   "title_en": "Local-First Desktop AI Agent",
-   "track": "AI Agents",
+   "id": "opp-002",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "AI智能体是投资热点，但本地化、隐私优先的解决方案尚属蓝海。",
-   "community_signal": "GitHub上skyfall项目获得3436星，展示本地AI电脑使用代理的强烈需求。",
-   "target_users_zh": "注重隐私的个人用户、开发者、中小企业",
-   "mvp_idea_zh": "构建一个在Mac上本地运行的AI代理，理解屏幕内容并提议操作，所有数据处理在设备端完成，无需云端。",
-   "risk_zh": "本地AI模型性能与云端有差距；需确保跨平台兼容性和易用性。",
+   "vc_backing": "a16z等机构对AI代理和本地计算感兴趣，但直接针对桌面代理的投资信号较少。",
+   "community_signal": "GitHub上skyfall项目获得3437星，显示对本地AI代理的强烈兴趣；Hacker News上MCP Bridge等项目也受关注。",
+   "target_users_zh": "注重隐私的开发者、知识工作者、Mac用户",
+   "mvp_idea_zh": "基于Apple Silicon和本地LLM（如Gemma）的macOS代理，理解屏幕内容并提议操作，所有数据处理在本地完成，无需云端。",
+   "risk_zh": "性能受本地硬件限制；与操作系统深度集成难度大；用户习惯培养需要时间。",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "Sgyal local AI",
-     "url": "https://sgyal.ai/"
+     "label": "MCP Bridge",
+     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+    }
+   ]
+  },
+  {
+   "id": "opp-003",
+   "title_zh": "AI代理可观测性与调试平台",
+   "title_en": "AI Agent Observability & Debugging Platform",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域投资活跃，如Permanent Capital Ventures关注AI初创公司的收入持续性，但直接针对代理可观测性的投资信号不明显。",
+   "community_signal": "Whodis项目（HN）显示开发者需要识别AI代理并了解其卡点；BeeHerd等项目也涉及代理监控。",
+   "target_users_zh": "AI应用开发者、运维团队、产品经理",
+   "mvp_idea_zh": "提供工具识别网站访问者中的AI代理，分析其行为路径和卡点，并生成修复提示供编码代理使用。",
+   "risk_zh": "代理检测技术可能被规避；市场竞争激烈；需要持续更新以适配新型代理。",
+   "related_urls": [
+    {
+     "label": "Whodis",
+     "url": "https://news.ycombinator.com/item?id=51124342"
+    },
+    {
+     "label": "BeeHerd",
+     "url": "https://github.com/Githarold/beeherd"
     }
    ]
   },
   {
    "id": "opp-004",
+   "title_zh": "AI驱动的软件公司收购与改造平台",
+   "title_en": "AI-Powered Software Company Rollup Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "General Catalyst向Aries Global投资5亿美元非稀释性资金，验证了AI rollup模式。",
+   "community_signal": "社区对AI改造传统软件的兴趣上升，但具体项目信号较少。",
+   "target_users_zh": "传统软件公司所有者、私募股权公司、企业客户",
+   "mvp_idea_zh": "收购成熟的垂直软件公司，注入AI能力重构产品，提升效率和客户价值，通过运营改善实现增长。",
+   "risk_zh": "收购整合风险高；需要大量资本；AI改造可能遇到技术债务和文化阻力。",
+   "related_urls": [
+    {
+     "label": "Aries Global funding",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
    "title_zh": "AI订阅与API价格比较平台",
    "title_en": "AI Subscription & API Price Comparison Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "垂直SaaS领域持续吸金，但价格比较工具通常依赖流量和联盟营销，风投兴趣一般。",
-   "community_signal": "GitHub上lowb项目获得1520星，聚合1400+卡网和39500+商品报价，显示市场需求旺盛。",
-   "target_users_zh": "AI开发者、重度AI用户、企业采购人员",
-   "mvp_idea_zh": "创建一个比价平台，实时监控各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供历史趋势和采购建议。",
-   "risk_zh": "数据抓取可能面临反爬和法律风险；盈利模式依赖佣金或广告，需规模化。",
+   "vc_backing": "暂无直接VC信号，但AI成本优化是热点。",
+   "community_signal": "GitHub上lowb项目获得1520星，聚合1400+卡网和39500+商品报价，显示强烈需求。",
+   "target_users_zh": "AI开发者、团队采购者、个人用户",
+   "mvp_idea_zh": "聚合各大AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供比价、历史趋势和采购建议，内置CLI工具。",
+   "risk_zh": "数据抓取可能面临反爬；价格变动频繁；盈利模式依赖广告或佣金，可能影响中立性。",
    "related_urls": [
     {
      "label": "lowb GitHub",
@@ -1674,38 +1696,16 @@
    ]
   },
   {
-   "id": "opp-005",
-   "title_zh": "AI驱动的软件公司收购与改造平台",
-   "title_en": "AI-Powered Software Company Rollup Platform",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global投资5亿美元非稀释性资金，验证了AI rollup模式。",
-   "community_signal": "Crunchbase报道2026年十亿美元级初创收购激增，AI和生物科技推动M&A繁荣。",
-   "target_users_zh": "传统软件公司所有者、私募股权公司、企业客户",
-   "mvp_idea_zh": "收购成熟的垂直软件公司，注入AI能力重构产品，提升效率和客户价值，通过整合实现增长。",
-   "risk_zh": "整合难度高，需平衡收购价格与改造收益；依赖大量资本和运营专长。",
-   "related_urls": [
-    {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    },
-    {
-     "label": "Billion-dollar startup acquisitions surge",
-     "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
-    }
-   ]
-  },
-  {
    "id": "opp-006",
    "title_zh": "AI原生工作空间与文档协作平台",
    "title_en": "AI-Native Workspace & Document Collaboration Platform",
    "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "协作工具赛道成熟，但AI原生重构仍有机会；风投对生产力工具保持关注。",
-   "community_signal": "GitHub上MRNote项目获得4983星，显示对集成写作、绘图、办公文档编辑的AI工作空间需求强烈。",
-   "target_users_zh": "知识工作者、团队、教育机构",
-   "mvp_idea_zh": "打造一个集写作、绘图、项目规划和真实Office文档编辑于一体的AI工作空间，基于开源编辑器，支持协作。",
-   "risk_zh": "面临Notion、微软等巨头竞争；需确保文档格式兼容性和协作体验。",
+   "confidence": "high",
+   "vc_backing": "Vertical SaaS领域投资活跃，如Sequoia等机构持续布局。",
+   "community_signal": "MRNote项目在GitHub获得4985星，显示对集成写作、绘图、办公文档编辑的AI工作空间的强烈兴趣。",
+   "target_users_zh": "知识工作者、团队、企业",
+   "mvp_idea_zh": "基于开源编辑器构建的AI工作空间，支持实时协作、Markdown、Word/Excel/PPT/PDF编辑，集成AI辅助写作和规划。",
+   "risk_zh": "与Notion、Microsoft Office等巨头竞争激烈；需要确保文档格式兼容性和协作稳定性。",
    "related_urls": [
     {
      "label": "MRNote GitHub",
@@ -1715,15 +1715,15 @@
   },
   {
    "id": "opp-007",
-   "title_zh": "AI智能体浏览器权限控制桥接",
-   "title_en": "AI Agent Browser Permission Bridge",
-   "track": "DevTools",
+   "title_zh": "AI代理的浏览器安全访问控制",
+   "title_en": "Secure Browser Access Control for AI Agents",
+   "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "开发者工具领域持续有资金进入，但浏览器扩展类项目风投较少单独下注。",
-   "community_signal": "MCP Bridge在Hacker News上发布，允许AI智能体在用户许可的网站上使用Chrome，社区反馈积极。",
-   "target_users_zh": "开发者、AI智能体用户、隐私敏感用户",
-   "mvp_idea_zh": "开发一个浏览器扩展，让AI智能体只能访问用户明确允许的网站，提供细粒度权限控制和活动日志。",
-   "risk_zh": "浏览器厂商政策变化可能影响扩展功能；需建立开发者生态。",
+   "vc_backing": "AI安全领域受a16z等关注，但具体方向投资信号不明确。",
+   "community_signal": "MCP Bridge项目（HN）允许AI代理使用Chrome但仅限允许的站点，获得关注。",
+   "target_users_zh": "企业IT管理员、安全团队、AI代理开发者",
+   "mvp_idea_zh": "浏览器扩展和策略引擎，控制AI代理可访问的网站范围，防止数据泄露和未授权操作，提供审计日志。",
+   "risk_zh": "浏览器扩展权限限制；需要与主流浏览器深度集成；企业销售周期长。",
    "related_urls": [
     {
      "label": "MCP Bridge",
@@ -1733,15 +1733,15 @@
   },
   {
    "id": "opp-008",
-   "title_zh": "AI驱动的科学论文重要性筛选服务",
+   "title_zh": "AI驱动的科学论文重要性筛选",
    "title_en": "AI-Powered Science Paper Importance Filter",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "科学AI赛道有投资兴趣，但工具类项目融资规模通常较小。",
-   "community_signal": "Science Signals在Hacker News上发布，每天从数千篇论文中筛选5篇最重要的，用户表示享受每日阅读。",
-   "target_users_zh": "科研人员、学生、科技爱好者",
-   "mvp_idea_zh": "构建一个网站，利用AI分析每日新发布的科学论文，根据重要性评分推荐前5篇，并提供摘要和趋势分析。",
-   "risk_zh": "重要性评估的准确性依赖模型质量；需持续优化算法并建立用户信任。",
+   "vc_backing": "暂无直接VC信号，但AI在科研领域的应用受关注。",
+   "community_signal": "Science Signals项目（HN）每天筛选数千篇论文中的5篇最重要论文，获得积极反馈。",
+   "target_users_zh": "科研人员、研究生、科技爱好者",
+   "mvp_idea_zh": "利用LLM分析每日新发布的科学论文，根据新颖性、影响力和相关性评分，推送 top 5 摘要和链接。",
+   "risk_zh": "评估准确性依赖模型能力；可能面临学术数据库的访问限制；用户付费意愿不确定。",
    "related_urls": [
     {
      "label": "Science Signals",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:01:54Z",
+ "generated_at": "2026-12-31T15:31:21Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -999,7 +999,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1067,
+   "metric": 1068,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1295,6 +1295,20 @@
    "description_zh": "大多数潜在图像生成器使用为像素重建而学习的表示，保留了图像特有的细节。然而图像生成并非像素重建，因为一旦全局场景结构确定，这些细节的许多实现方式都是合理的。让细节保持未指定状态，可使生成先验在更粗粒度的表示上运作，从而减少每一步处理的 token 数量。"
   },
   {
+   "name": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "platform": "Hugging Face",
+   "description": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensi",
+   "metric": 2,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.46643",
+   "published_at": "2026-12-28T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "从文本生成可自由探索的动态世界需要长期的时空一致性。视频世界模型直接合成视觉观测，因此在长时间探索和反复重访时难以保持这种一致性。显式三维表示通过持久化的几何与运动，天然支持跨视角和时间的一致性，同时保持可编辑和可扩展……"
+  },
+  {
    "name": "Weight-Space Programming as Compilation",
    "platform": "Hugging Face",
    "description": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Pyth",
@@ -1337,34 +1351,6 @@
    "description_zh": "扩散模型在视觉和音频生成方面达到了最先进的质量，但采样需要对昂贵的去噪网络进行多次评估，而减少步数会严重降低样本质量。现有方法要么设计快速 ODE 求解器，要么依赖额外训练的网络进行事后精修。我们表明，即使使用优化的 ODE 求解器，少步生成仍会系统性地偏离多步采样。"
   },
   {
-   "name": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-   "platform": "Hugging Face",
-   "description": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensi",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.46643",
-   "published_at": "2026-12-28T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "从文本生成可自由探索的动态世界需要长期的时空一致性。视频世界模型直接合成视觉观测，因此在长时间探索和反复重访时难以保持这种一致性。显式三维表示通过持久化的几何与运动，天然支持跨视角和时间的一致性，同时保持可编辑和可扩展……"
-  },
-  {
-   "name": "Kinvas: Grounding World Action Models with Kinematic Canvases",
-   "platform": "Hugging Face",
-   "description": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot's geometry and camera view",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.44926",
-   "published_at": "2026-12-27T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "世界动作模型（WAM）在预测未来观测的同时预测引发这些观测的动作，但它们通常仅从外观学习关节到像素的映射，缺乏显式的三维空间基础。然而，机器人本身已知自身的运动学信息，且其相机参数可以方便地标定。我们提出 Kinvas-WAM，利用这种自我认知，通过渲染机器人的几何结构和相机视角来提供空间基础。"
-  },
-  {
    "name": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
    "platform": "Hugging Face",
    "description": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious co",
@@ -1391,6 +1377,20 @@
     "ai"
    ],
    "description_zh": "演示既能传达做什么，也能传达怎么做，包括难以用语言表达的空间和程序细节。我们正式研究视觉指令遵循（VIF）：推断视觉演示所传达的任务要求，并在智能体自身环境中完成这些要求。机器人可以在完全不遵循演示的情况下完成熟悉的任务。真正的考验在于……"
+  },
+  {
+   "name": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+   "platform": "Hugging Face",
+   "description": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or chal",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.44631",
+   "published_at": "2026-12-27T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "本文展示分析人员如何利用开源威胁情报平台MISP调查外国信息操纵与干预（FIMI）及虚假信息。某条信息曾传播的证据，未必能说明是谁协调了其扩散，也未必能说明它造成了什么影响。MISP标准让分析人员能够将这些作为独立问题分别记录，并将每项评估与支持或质疑它的证据关联起来。"
   },
   {
    "name": "Unsloth Creative Studio",
@@ -1445,6 +1445,32 @@
    "description_zh": "将视频转换为可运动的 3D 模型"
   },
   {
+   "name": "AI USB Hub",
+   "platform": "Product Hunt",
+   "description": "Let your AI agent reboot one USB device at a time Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/ai-usb-hub",
+   "published_at": "2026-12-30T05:44:16Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "让你的AI智能体一次重启一个USB设备。讨论 | 链接"
+  },
+  {
+   "name": "Outpost",
+   "platform": "Product Hunt",
+   "description": "Security for the machines that build software Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/outpost-7",
+   "published_at": "2026-12-30T03:24:33Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "为构建软件的机器提供安全保障。讨论 | 链接"
+  },
+  {
    "name": "CPM-o Desktop",
    "platform": "Product Hunt",
    "description": "Talk to your AI agent while it works Discussion | Link",
@@ -1469,19 +1495,6 @@
     "producthunt"
    ],
    "description_zh": "将你的天气呈现为一座小巧生动的 3D 岛屿。讨论 | 链接"
-  },
-  {
-   "name": "workflou",
-   "platform": "Product Hunt",
-   "description": "AI wrote your app. Now see how it works. Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/workflou",
-   "published_at": "2026-12-29T21:55:23Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "AI写好了你的应用，现在看看它是如何运作的。讨论 | 链接"
   },
   {
    "name": "Tesser",
@@ -1573,19 +1586,6 @@
     "producthunt"
    ],
    "description_zh": "一款适用于 iPhone 的触感模拟磁带录音机"
-  },
-  {
-   "name": "Remote for Aware Sessions",
-   "platform": "Product Hunt",
-   "description": "Share a live coding agent session with a link Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/aware-10",
-   "published_at": "2026-12-29T08:24:10Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "通过链接分享实时编程智能体会话。讨论 | 链接"
   }
  ],
  "opportunities": [
@@ -1596,17 +1596,17 @@
    "track": "DevTools",
    "confidence": "high",
    "vc_backing": "a16z等顶级风投持续加注AI基础设施，Orange Collective新基金专注AI原生投资",
-   "community_signal": "Whodis项目在Hacker News展示如何识别AI代理访问并优化其体验，获得社区关注",
+   "community_signal": "Whodis项目在Hacker News展示，帮助网站识别AI代理并优化其体验，获得早期关注",
    "target_users_zh": "网站运营者、电商平台、SaaS企业",
-   "mvp_idea_zh": "开发一个分析工具，识别网站流量中的AI代理，追踪其行为路径和卡点，并提供优化建议和自动修复提示",
-   "risk_zh": "AI代理检测技术尚不成熟，误判率可能较高；大厂可能快速跟进",
+   "mvp_idea_zh": "开发一个分析工具，识别网站访问中的AI代理，分析其行为路径和卡点，并提供优化建议，帮助网站更好地服务AI代理，提升自动化交易和交互效率。",
+   "risk_zh": "AI代理识别技术尚不成熟，可能误判人类用户；隐私和合规风险；大厂可能快速跟进。",
    "related_urls": [
     {
-     "label": "Whodis - HN",
+     "label": "Whodis on Hacker News",
      "url": "https://news.ycombinator.com/item?id=51124342"
     },
     {
-     "label": "Orange Collective新基金",
+     "label": "Orange Collective new playbook",
      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
@@ -1617,77 +1617,55 @@
    "title_en": "AI Agent Security Verification & Injection Firewall",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z合伙人Martin Casado关注AI安全，但认为网络安全并非最紧迫威胁；General Catalyst等持续投资AI安全领域",
-   "community_signal": "Realdetector MCP项目提供AI代理的独立验证网关，防止自主代理执行高风险操作，获得Hacker News讨论",
-   "target_users_zh": "企业安全团队、AI应用开发者、金融科技公司",
-   "mvp_idea_zh": "构建一个MCP服务器和REST API，作为AI代理执行敏感操作（如退款、审批）前的验证关卡，提供确定性验证和注入攻击防护",
-   "risk_zh": "安全领域竞争激烈，需要快速建立信任和合规认证；技术门槛高",
+   "vc_backing": "a16z合伙人Martin Casado关注AI安全，但认为 cybersecurity 不是最担心的；General Catalyst 投资AI rollup",
+   "community_signal": "Realdetector MCP 在Hacker News发布，提供AI代理的独立验证网关，防止错误操作",
+   "target_users_zh": "企业AI代理部署者、金融科技公司、自动化工作流平台",
+   "mvp_idea_zh": "构建一个MCP服务器和API，在AI代理执行敏感操作（如退款、审批）前进行独立验证，防止提示注入和错误决策，提供可审计的决策日志。",
+   "risk_zh": "安全领域竞争激烈，需要快速建立信任；技术门槛高，需持续对抗新型攻击；销售周期长。",
    "related_urls": [
     {
      "label": "Realdetector MCP",
      "url": "https://realdetector.ai/agents"
     },
     {
-     "label": "a16z Martin Casado谈AI安全",
+     "label": "a16z on AI security",
      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-003",
-   "title_zh": "本地优先的Mac AI代理与自动化",
-   "title_en": "Local-First Mac AI Agent & Automation",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "Apple Silicon生态受关注，Khosla Ventures等基金投资AI基础设施",
-   "community_signal": "skyfall项目在GitHub获得3400+星，提供本地AI代理理解屏幕并提议操作；Strict项目实现P2P Mac屏幕共享",
-   "target_users_zh": "Mac开发者、IT管理员、隐私敏感用户",
-   "mvp_idea_zh": "开发一个本地运行的Mac AI代理，利用Apple Core AI和Gemma模型，理解屏幕内容并自动执行重复任务（如CI/CD、文件管理），数据不出本地",
-   "risk_zh": "Apple可能内置类似功能；本地模型性能与云端有差距",
+   "vc_backing": "Apple Silicon生态受关注，Khosla Ventures新基金聚焦AI，a16z投资AI基础设施",
+   "community_signal": "skyfall项目在GitHub获3400+星，本地macOS计算机使用代理，基于Gemma和Apple Core AI",
+   "target_users_zh": "开发者、知识工作者、隐私敏感型企业",
+   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并提议操作，无需云端，保障数据隐私，支持自动化任务如文档处理、邮件整理等。",
+   "risk_zh": "本地AI性能受硬件限制；用户习惯培养需要时间；与操作系统集成可能面临平台政策风险。",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
     },
     {
-     "label": "Strict P2P屏幕共享",
-     "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+     "label": "Khosla Ventures new funds",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-004",
-   "title_zh": "AI订阅与API价格比价平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
+   "title_zh": "AI代理协作工作台",
+   "title_en": "AI Agent Collaboration Workspace",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI成本优化成为企业关注点，Ribbit Capital等 fintech VC 关注相关机会",
-   "community_signal": "lowb项目在GitHub获得1500+星，聚合1400+卡网和39500+商品报价，监控170+ API中转站可用率",
-   "target_users_zh": "AI开发者、企业采购、初创公司",
-   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅服务（ChatGPT、Claude、Gemini等）和API中转站的价格与可用性，提供采购建议和自动切换",
-   "risk_zh": "价格数据获取可能涉及爬虫合规问题；商业模式依赖佣金或订阅，用户付费意愿待验证",
-   "related_urls": [
-    {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
-    },
-    {
-     "label": "Ribbit Capital新基金",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    }
-   ]
-  },
-  {
-   "id": "opp-005",
-   "title_zh": "AI代理协作与审批工作台",
-   "title_en": "AI Agent Collaboration & Approval Workspace",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "AI代理工作流受关注，General Catalyst投资AI rollup公司Aries Global",
-   "community_signal": "BeeHerd项目在GitHub展示AI代理讨论板，人类审批高风险操作；Spark项目提供自托管的人机协作工坊",
-   "target_users_zh": "AI开发团队、运维团队、企业自动化部门",
-   "mvp_idea_zh": "创建一个可视化工作台，让多个AI代理在共享板上讨论任务，人类可审批高风险动作，并集成到现有CI/CD或运维流程",
-   "risk_zh": "市场尚早期，需教育用户；与现有协作工具（Slack、Teams）竞争",
+   "vc_backing": "Sequoia投资印度创始人，Vertical SaaS受关注；General Catalyst投资AI rollup",
+   "community_signal": "BeeHerd项目在Hacker News展示，AI代理讨论板，人工审批风险操作；Spark自托管AI代理工作坊",
+   "target_users_zh": "团队领导者、项目经理、AI运维人员",
+   "mvp_idea_zh": "创建一个平台，让多个AI代理在共享看板上协作，人类可以审批高风险操作，并提供任务分配和进度跟踪。",
+   "risk_zh": "市场尚早期，用户需求不明确；与现有协作工具竞争；AI代理可靠性问题。",
    "related_urls": [
     {
      "label": "BeeHerd GitHub",
@@ -1698,78 +1676,96 @@
      "url": "https://github.com/sime443/Spark"
     },
     {
-     "label": "Aries Global融资",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
+   "title_zh": "AI订阅与API价格监控平台",
+   "title_en": "AI Subscription & API Price Monitoring Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Ribbit Capital新基金关注金融科技，T. Rowe Price投资 late-stage AI 公司",
+   "community_signal": "lowb项目在GitHub获1500+星，聚合AI订阅卡网比价和API中转站监控",
+   "target_users_zh": "AI开发者、企业采购、AI爱好者",
+   "mvp_idea_zh": "构建一个比价和监控平台，实时追踪各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供采购建议和价格历史。",
+   "risk_zh": "数据抓取可能面临反爬；价格变动频繁，维护成本高；盈利模式依赖广告或佣金，可能影响中立性。",
+   "related_urls": [
+    {
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Ribbit Capital new funds",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-006",
-   "title_zh": "AI Token成本估算与优化工具",
-   "title_en": "AI Token Cost Estimation & Optimization Tool",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "开发者工具持续受VC关注，Permanent Capital Ventures关注AI初创收入持续性",
-   "community_signal": "repobankroll.com在Hacker News展示估算GitHub仓库的AI token账单；sleepytoken项目利用闲置token自动生成项目",
-   "target_users_zh": "开源维护者、AI应用开发者、技术管理者",
-   "mvp_idea_zh": "开发一个工具，扫描代码仓库并估算其AI token消耗成本，提供优化建议（如缓存、模型选择），并集成到CI流程",
-   "risk_zh": "估算准确性依赖模型定价变化；可能被视为小众工具，商业化路径不清晰",
+   "title_zh": "AI驱动的软件公司收购与改造平台",
+   "title_en": "AI-Powered Software Company Rollup Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "General Catalyst 向 Aries Global 投资5亿美元非稀释性资金，用于收购并AI改造软件公司",
+   "community_signal": "Crunchbase报道十亿美元级AI并购激增，AI rollup模式受关注",
+   "target_users_zh": "传统软件公司所有者、私募股权公司、企业买家",
+   "mvp_idea_zh": "建立一个平台，识别并收购传统软件公司，利用AI重构产品、降低运营成本，提升利润率，然后通过整合或出售获利。",
+   "risk_zh": "收购整合难度大，需要大量资本；AI改造效果不确定；退出渠道依赖并购市场。",
    "related_urls": [
     {
-     "label": "repobankroll.com",
-     "url": "https://repobankroll.com/"
+     "label": "Aries Global funding",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     },
     {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
-    },
-    {
-     "label": "Permanent Capital Ventures策略",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+     "label": "Billion-dollar acquisitions surge",
+     "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
     }
    ]
   },
   {
    "id": "opp-007",
-   "title_zh": "AI原生文档与知识库协作平台",
-   "title_en": "AI-Native Document & Knowledge Base Collaboration Platform",
+   "title_zh": "AI原生工作空间与文档编辑",
+   "title_en": "AI-Native Workspace & Document Editing",
    "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Sequoia、Khosla Ventures等大基金持续投资企业软件；AI rollup模式受General Catalyst青睐",
-   "community_signal": "MRNote项目在GitHub获得近5000星，集成写作、绘图、规划及Office文件编辑，基于开源编辑器",
-   "target_users_zh": "知识工作者、团队协作、教育机构",
-   "mvp_idea_zh": "打造一个AI原生工作空间，融合文档、白板、任务管理，支持真实Word/Excel/PPT/PDF编辑，内置AI助手辅助内容生成与整理",
-   "risk_zh": "Notion、Miro等巨头竞争激烈；需要差异化AI功能与生态集成",
+   "confidence": "medium",
+   "vc_backing": "Sequoia投资Vertical SaaS，a16z关注AI应用",
+   "community_signal": "MRNote项目在GitHub获近5000星，AI工作空间整合写作、绘图、Office编辑",
+   "target_users_zh": "知识工作者、团队、教育机构",
+   "mvp_idea_zh": "开发一个AI原生工作空间，集成文档、表格、演示和绘图，支持实时协作和AI辅助内容生成，基于开源编辑器构建。",
+   "risk_zh": "与Notion、Microsoft等巨头竞争激烈；用户迁移成本高；AI功能同质化。",
    "related_urls": [
     {
      "label": "MRNote GitHub",
      "url": "https://github.com/mrnote-ai/MRNote"
     },
     {
-     "label": "Khosla Ventures新基金",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+     "label": "Sequoia Stripe fund",
+     "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
     }
    ]
   },
   {
    "id": "opp-008",
-   "title_zh": "AI音乐与音频生成开发工具",
-   "title_en": "AI Music & Audio Generation Developer Tool",
+   "title_zh": "AI代理行为评估与基准测试工具",
+   "title_en": "AI Agent Behavior Evaluation & Benchmarking Toolkit",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "AI生成内容工具受关注，Planet A新基金关注社会效益科技",
-   "community_signal": "walzer项目在GitHub获得1000+星，提供类似three.js的音频编程库，用JavaScript写歌，Rust/WASM引擎播放",
-   "target_users_zh": "游戏开发者、音乐制作人、创意编码者",
-   "mvp_idea_zh": "构建一个AI优先的音频开发平台，允许开发者用代码生成音乐，提供实时编辑器、AI辅助作曲和跨平台播放引擎",
-   "risk_zh": "小众市场，变现困难；与Suno、Udio等AI音乐生成器竞争",
+   "vc_backing": "Permanent Capital Ventures关注AI startup收入持续性，Series A投资策略",
+   "community_signal": "WorldAAKit在GitHub获1000+星，统一评估世界模型，涵盖视觉理解、视频生成、机器人控制",
+   "target_users_zh": "AI研究人员、机器人公司、企业AI团队",
+   "mvp_idea_zh": "构建一个评估工具包，用于测试AI代理在多种任务中的表现，提供标准化基准和可复现的评估流程，帮助团队优化代理性能。",
+   "risk_zh": "评估标准难以统一；技术更新快，工具需持续迭代；商业化路径不清晰。",
    "related_urls": [
     {
-     "label": "walzer GitHub",
-     "url": "https://github.com/DominikScholz/walzer"
+     "label": "WorldAAKit GitHub",
+     "url": "https://github.com/MassLab-SII/WorldAAKit"
     },
     {
-     "label": "Planet A新基金",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+     "label": "Permanent Capital Ventures strategy",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     }
    ]
   }

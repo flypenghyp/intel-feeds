@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-31T01:30:53Z",
+ "generated_at": "2026-12-31T02:01:15Z",
  "count": 1200,
- "fresh": 694,
- "ok_sources": 38,
+ "fresh": 664,
+ "ok_sources": 36,
  "errors": [
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "ReliefWeb: empty body HTTP 202",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -283,9 +285,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -383,9 +385,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -512,6 +514,404 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
+   "title": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+   "summary": "A 53-year-old woman who supported her three daughters’ higher education through sex work was strangled to death by a client during a dispute over a 100-yuan (US$15) fee. The case attracted widespread attention in mainland China after Guangdong-based media outlet Southern Weekly reported on it on December 15, prompting heated online debate. An intermediate pe",
+   "published_at": "2026-12-31T02:00:36Z",
+   "category_hint": "trade",
+   "score_hint": 63,
+   "domain": "trade",
+   "id": "759efeabe8fc",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "社会舆情事件，对金融市场直接影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T02:00:36Z",
+   "title_zh": "中国母亲靠性工作供女儿读大学，因15美元费用纠纷被客户杀害",
+   "summary_zh": "一名53岁女性靠性工作供养三个女儿接受高等教育，因100元（约15美元）费用纠纷被客户勒死。广东媒体《南方周末》12月15日报道后引发广泛关注和网络热议。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "society"
+    ],
+    "action": "关注舆情演变，无需调整仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
+   "url": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+   "summary": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping local suppliers capture a larger market share in sectors including artificial intelligence processors and chip equipment, severe bottlenecks in advanc",
+   "published_at": "2026-12-31T02:00:18Z",
+   "category_hint": "trade",
+   "score_hint": 72,
+   "domain": "trade",
+   "id": "9368b1678be9",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "AI 与半导体",
+    "海运运价",
+    "原油与能源",
+    "外汇市场"
+   ],
+   "financial_impact": "影响AI与半导体板块估值及供应链预期。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "需求激增但瓶颈犹存：中国芯片供应链2027年能走多远？",
+   "summary_zh": "中国半导体自主化进入关键阶段，美国出口管制收紧迫使本土科技企业更多依赖国产芯片。北京推动下，本土供应商在AI处理器和芯片设备等领域份额提升，但先进制程瓶颈依然严重。",
+   "ai_analysis": {
+    "impact": "中高",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "technology"
+    ],
+    "action": "跟踪出口管制与国产替代进展，关注半导体板块波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Who’s in Charge in Cuba",
+   "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+   "summary": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+   "published_at": "2026-12-31T01:57:12Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "5af3c9286bee",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘不确定性可能推升避险资产并扰动能源市场。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T01:57:12Z",
+   "title_zh": "古巴谁在掌权",
+   "summary_zh": "记者Jack Nicas解析古巴政权更迭可能带来的复杂局面。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注古巴局势与避险资产、原油价格联动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "China’s factory sector extends contraction in December, PMI shows",
+   "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
+   "summary": "",
+   "published_at": "2026-12-31T01:48:42Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "f7f0c1d15add",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能压制股指与人民币汇率预期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:48:42Z",
+   "title_zh": "中国12月制造业PMI显示工厂部门持续收缩",
+   "summary_zh": "中国12月制造业活动延续收缩态势。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注后续政策刺激与汇率、股指反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "China factory activity remains in contraction for 3rd straight month in Dec",
+   "url": "https://www.investing.com/news/economic-indicators/china-factory-activity-remains-in-contraction-for-3rd-straight-month-in-dec-5108414",
+   "summary": "",
+   "published_at": "2026-12-31T01:47:38Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "d6de08639d3e",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "强化经济放缓预期，影响股指与外汇。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:47:38Z",
+   "title_zh": "中国12月工厂活动连续第三个月收缩",
+   "summary_zh": "中国12月制造业活动连续第三个月处于收缩区间。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪PMI细分数据与政策应对。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+   "url": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/?.tsrc=rss",
+   "summary": "It rode a wave of investor popularity in its sector.",
+   "published_at": "2026-12-31T01:46:28Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "fb1a42e65707",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "个股情绪性上涨，影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:46:28Z",
+   "title_zh": "Akamai Technologies周三股价为何走强",
+   "summary_zh": "该股受益于板块投资者追捧。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注板块资金流向，谨慎追高。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Major owner sells $5.9M of Optimum Communications stock",
+   "url": "https://www.investing.com/news/insider-trading-news/major-owner-sells-59m-of-optimum-communications-stock-93CH-5108413",
+   "summary": "",
+   "published_at": "2026-12-31T01:45:57Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "6a48515b52a0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "减持信号或压制个股短期情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:45:57Z",
+   "title_zh": "Optimum Communications大股东出售590万美元股票",
+   "summary_zh": "公司主要股东减持590万美元股票。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注后续减持公告与股价反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+   "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
+   "summary": "",
+   "published_at": "2026-12-31T01:45:04Z",
+   "category_hint": "finance",
+   "score_hint": 60,
+   "domain": "finance",
+   "id": "e91e52ac3c8f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "影响AI板块情绪与监管预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T01:45:04Z",
+   "title_zh": "微软AI负责人警告失控AI风险，预测2027年医疗突破",
+   "summary_zh": "微软AI负责人警示失控AI风险，并预测2027年医疗领域将取得进展。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "technology"
+    ],
+    "action": "关注AI监管动向与相关板块估值。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+   "published_at": "2026-12-31T01:34:18Z",
+   "category_hint": "military",
+   "score_hint": 56,
+   "domain": "military",
+   "title_zh": "加州再遭冬季风暴，新年游行存不确定性",
+   "summary_zh": "南加州大部分地区发布洪水预警，强降雨与大风来袭。",
+   "ai_analysis": {
+    "impact": "极端天气扰动区域经济与保险风险。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪灾害损失评估与保险板块影响。"
+   },
+   "financial_impact": "灾害或影响区域经济活动与保险赔付，避险情绪小幅上升。",
+   "ai_enriched": true,
+   "id": "3135d8fe8a55",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T01:34:18Z"
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+   "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called t",
+   "published_at": "2026-12-31T01:31:06Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "4f75d71856f2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "地方社会事件，对金融市场无直接影响。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T01:31:06Z",
+   "title_zh": "新南威尔士州皮卡司机涉肇事逃逸致摩托车手死亡被控谋杀",
+   "summary_zh": "24岁男子Brodie Trembath在Greta撞死摩托车手后逃逸，被警方控以谋杀，出庭时未申请保释。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "society"
+    ],
+    "action": "无需采取金融行动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Freenome CEO Aaron Elliott sells $137k in company stock",
+   "url": "https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
+   "summary": "",
+   "published_at": "2026-12-31T01:30:50Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "51417c3d3b94",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "内部人减持信号，影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:30:50Z",
+   "title_zh": "Freenome CEO Aaron Elliott出售13.7万美元公司股票",
+   "summary_zh": "公司CEO减持13.7万美元股票。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注后续内部人交易披露。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
    "title": "Can Hong Kong afford its 5-year plan without another property boom?",
    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379693/can-hong-kong-afford-its-5-year-plan-without-another-property-boom",
    "summary": "On December 7, Financial Secretary Paul Chan Mo-po told lawmakers Hong Kong was set for another surplus this financial year, after taking bond proceeds into account. Six days later, opening consultation on his next budget, he pledged to fund Hong Kong’s first five-year plan. Anyone wondering how much those ambitions depend on property prices should read the ",
@@ -519,20 +919,6 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "id": "9103c2f3a077",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "财政与地产政策预期或影响港元利率、债市及跨境资本流动。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T01:30:08Z",
    "title_zh": "香港五年规划能否摆脱对房地产繁荣的依赖",
    "summary_zh": "财政司司长陈茂波称本财年将再度录得盈余（计入发债收入），并承诺为香港首个五年规划提供资金，外界关注其财政雄心对地产价格的依赖程度。",
    "ai_analysis": {
@@ -543,6 +929,92 @@
      "macro"
     ],
     "action": "跟踪预算案细节与土地收入、发债规模，评估港元利率与债市影响。"
+   },
+   "financial_impact": "财政与地产政策预期或影响港元利率、债市及跨境资本流动。",
+   "ai_enriched": true,
+   "id": "9103c2f3a077",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "利率与债市",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:30:08Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+   "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+   "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+   "published_at": "2026-12-31T01:25:51Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "b8fff77c40aa",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘紧张或推升避险需求并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T01:25:51Z",
+   "title_zh": "联合国呼吁就古巴反对派领袖被拘采取“紧急行动”",
+   "summary_zh": "美国打击行动后，人权组织报告古巴政府加大异见者逮捕与监控。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注古巴局势对黄金、原油及航运运价的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027",
+   "url": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd?.tsrc=rss",
+   "summary": "The S&P 500 risks ending the year with four consecutive monthly losses for the first time since 1941.",
+   "published_at": "2026-12-31T01:21:28Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "a293f51c34da",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "影响年末流动性与股指情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:21:28Z",
+   "title_zh": "跨年夜股市是否开市？2027年前夕纽交所与纳斯达克交易时间",
+   "summary_zh": "标普500或自1941年以来首次以连续四个月下跌收官。",
+   "ai_analysis": {
+    "impact": "低",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注年末交易时段与市场流动性安排。"
    },
    "ai_enriched": true
   },
@@ -593,20 +1065,6 @@
    "category_hint": "cyber",
    "score_hint": 74,
    "domain": "cyber",
-   "id": "928245ecb2eb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "关键基础设施与网络安全风险上升，或压制风险偏好。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "AI辅助黑客在Halo2Shell披露前数周滥用HaloPSA工单接口",
    "summary_zh": "一个AI辅助行动在Halo2Shell细节公开前24天滥用HaloPSA匿名工单创建功能，涉及疑似俄语操作者使用的AI代理框架Numa，用于入侵网站。",
    "ai_analysis": {
@@ -619,7 +1077,21 @@
     ],
     "action": "排查HaloPSA接口暴露面，关注网络安全股与AI安全事件。"
    },
-   "ai_enriched": true
+   "financial_impact": "关键基础设施与网络安全风险上升，或压制风险偏好。",
+   "ai_enriched": true,
+   "id": "928245ecb2eb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_investing",
@@ -678,6 +1150,8 @@
     ],
     "action": "跟踪关税决定与航空制造商股价反应。"
    },
+   "financial_impact": "关税预期或影响航空股、外汇与运价。",
+   "ai_enriched": true,
    "id": "0a9e8eb0b2f9",
    "place": null,
    "region": null,
@@ -689,74 +1163,20 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "关税预期或影响航空股、外汇与运价。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T01:12:23Z",
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-   "published_at": "2026-12-31T01:09:09Z",
-   "category_hint": "military",
-   "score_hint": 56,
-   "domain": "military",
-   "title_zh": "加州再遭冬季风暴，新年游行存不确定性",
-   "summary_zh": "南加州大部分地区发布洪水预警，强降雨与大风来袭。",
-   "ai_analysis": {
-    "impact": "极端天气扰动区域经济与保险风险。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪灾害损失评估与保险板块影响。"
-   },
-   "financial_impact": "灾害或影响区域经济活动与保险赔付，避险情绪小幅上升。",
-   "ai_enriched": true,
-   "id": "3135d8fe8a55",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T01:09:09Z"
+   "expires_at": "2027-06-29T01:12:23Z"
   },
   {
    "source": "gh_investing",
    "source_name": "Investing.com",
-   "title": "Oil mixed as U.S. stockpile surge offsets fresh Hormuz shipping attacks",
+   "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses",
    "url": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
    "summary": "",
    "published_at": "2026-12-31T01:04:49Z",
    "category_hint": "finance",
-   "score_hint": 66,
+   "score_hint": 51,
    "domain": "finance",
-   "id": "27bbe1915b3b",
-   "place": "Strait of Hormuz",
-   "region": "Middle East",
-   "lat": 26.5667,
-   "lng": 56.25,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指",
-    "海运运价"
-   ],
-   "financial_impact": "原油与运价波动加大，或传导至通胀与股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T01:04:49Z",
    "title_zh": "美国库存激增抵消霍尔木兹海峡新袭击，油价涨跌互现",
    "summary_zh": "美国原油库存大幅增加抵消霍尔木兹海峡新一轮航运袭击影响，油价走势分化。",
    "ai_analysis": {
@@ -769,7 +1189,21 @@
     ],
     "action": "关注霍尔木兹航运保险费率与原油库存数据。"
    },
-   "ai_enriched": true
+   "financial_impact": "原油与运价波动加大，或传导至通胀与股指。",
+   "ai_enriched": true,
+   "id": "27bbe1915b3b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:04:49Z"
   },
   {
    "source": "gh_yahoo",
@@ -781,20 +1215,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "353ee068e4c2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "AI数据中心租赁收入或重塑公司估值与相关板块。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T01:04:46Z",
    "title_zh": "Cipher Digital不再只是比特币矿企",
    "summary_zh": "Cipher Digital股价一年跌约55%，但已签署未来二十年租金达166亿美元的数据中心租约，估值逻辑转向租金兑现。",
    "ai_analysis": {
@@ -806,7 +1226,21 @@
     ],
     "action": "跟踪租约落地进度与租金到账情况。"
    },
-   "ai_enriched": true
+   "financial_impact": "AI数据中心租赁收入或重塑公司估值与相关板块。",
+   "ai_enriched": true,
+   "id": "353ee068e4c2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:04:46Z"
   },
   {
    "source": "gh_yahoo",
@@ -818,21 +1252,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "3f0a11fba388",
-   "place": "Wall Street",
-   "region": "North America",
-   "lat": 40.7074,
-   "lng": -74.0113,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "AI 与半导体"
-   ],
-   "financial_impact": "利率预期与AI估值压力或压制股指与债市。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T01:02:19Z",
    "title_zh": "美股三连跌后美股指期货企稳",
    "summary_zh": "华尔街连续三日下跌后，美股指期货基本持平，投资者权衡更鹰派的美联储前景与AI估值担忧。",
    "ai_analysis": {
@@ -844,7 +1263,22 @@
     ],
     "action": "关注美联储表态与AI板块估值回调风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "利率预期与AI估值压力或压制股指与债市。",
+   "ai_enriched": true,
+   "id": "3f0a11fba388",
+   "place": "Wall Street",
+   "region": "North America",
+   "lat": 40.7074,
+   "lng": -74.0113,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:02:19Z"
   },
   {
    "source": "gh_yahoo",
@@ -856,19 +1290,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "2f3d595e12ce",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "股指波动预期上升，避险资产或受益。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "若2027年股市崩盘，历史显示这类年份通常如何收尾",
    "summary_zh": "文章讨论若2027年出现股市抛售，年初涨幅可能决定全年走势。",
    "ai_analysis": {
@@ -879,7 +1300,20 @@
     ],
     "action": "关注波动率与仓位管理，警惕高位回撤。"
    },
-   "ai_enriched": true
+   "financial_impact": "股指波动预期上升，避险资产或受益。",
+   "ai_enriched": true,
+   "id": "2f3d595e12ce",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_investing",
@@ -891,19 +1325,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "675c3eac7f84",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "财政与基建政策不确定性或影响股指与利率。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T01:00:22Z",
    "title_zh": "特朗普否决基建法案修正案，民主党准备掌控国会",
    "summary_zh": "特朗普否决基建法案修正案，民主党即将掌控国会，政策博弈加剧。",
    "ai_analysis": {
@@ -915,7 +1336,20 @@
     ],
     "action": "跟踪国会立法进程与基建相关板块。"
    },
-   "ai_enriched": true
+   "financial_impact": "财政与基建政策不确定性或影响股指与利率。",
+   "ai_enriched": true,
+   "id": "675c3eac7f84",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T01:00:22Z"
   },
   {
    "source": "gh_scmp",
@@ -938,6 +1372,8 @@
     ],
     "action": "关注香港建筑业AI应用与人才政策动向。"
    },
+   "financial_impact": "AI与建筑业人才培训或影响香港相关产业竞争力。",
+   "ai_enriched": true,
    "id": "3c66f8b68c31",
    "place": "Hong Kong",
    "region": "East Asia",
@@ -949,11 +1385,9 @@
     "全球主要股指",
     "外汇市场"
    ],
-   "financial_impact": "AI与建筑业人才培训或影响香港相关产业竞争力。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T01:00:14Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-29T01:00:14Z"
   },
   {
    "source": "gh_wsj",
@@ -976,6 +1410,8 @@
     ],
     "action": "关注苏丹局势与避险资产、能源价格联动。"
    },
+   "financial_impact": "地缘冲突升级或推升避险资产与能源风险溢价。",
+   "ai_enriched": true,
    "id": "9864f02f6ec1",
    "place": "Kyiv",
    "region": "Europe",
@@ -985,11 +1421,9 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "地缘冲突升级或推升避险资产与能源风险溢价。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T01:00:00Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-29T01:00:00Z"
   },
   {
    "source": "gh_investing",
@@ -1011,6 +1445,8 @@
     ],
     "action": "关注后续内部人交易与公司基本面。"
    },
+   "financial_impact": "内部人减持或影响个股情绪。",
+   "ai_enriched": true,
    "id": "4ced597f0850",
    "place": null,
    "region": null,
@@ -1020,11 +1456,9 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "内部人减持或影响个股情绪。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T00:45:52Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-29T00:45:52Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1048,6 +1482,8 @@
     ],
     "action": "关注中东局势与黄金、原油价格反应。"
    },
+   "financial_impact": "中东冲突或推升黄金、原油与避险需求。",
+   "ai_enriched": true,
    "id": "dffe61157d4a",
    "place": "Lebanon",
    "region": "Middle East",
@@ -1058,11 +1494,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "中东冲突或推升黄金、原油与避险需求。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-29T00:45:45Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-29T00:45:45Z"
   },
   {
    "source": "gh_investing",
@@ -1122,6 +1556,8 @@
     ],
     "action": "关注苏丹局势与避险资产走势。"
    },
+   "financial_impact": "苏丹冲突升级或推升避险与能源风险溢价。",
+   "ai_enriched": true,
    "id": "d82ed0133523",
    "place": null,
    "region": null,
@@ -1132,11 +1568,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "苏丹冲突升级或推升避险与能源风险溢价。",
    "retention": "permanent",
    "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": true
+   "expires_at": null
   },
   {
    "source": "gh_yahoo",
@@ -1160,6 +1594,8 @@
     ],
     "action": "关注网络安全板块资金流与AI安全事件进展。"
    },
+   "financial_impact": "网络安全板块资金流入，AI安全事件驱动估值。",
+   "ai_enriched": true,
    "id": "4fbc9016bba6",
    "place": null,
    "region": null,
@@ -1170,11 +1606,9 @@
     "全球主要股指",
     "AI 与半导体"
    ],
-   "financial_impact": "网络安全板块资金流入，AI安全事件驱动估值。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T00:37:05Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-29T00:37:05Z"
   },
   {
    "source": "gh_investing",
@@ -4401,6 +4835,41 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
+   "title": "HP (HPQ) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html?.tsrc=rss",
+   "summary": "HP (HPQ) closed at $32.01 in the latest trading session, marking a -2.05% move from the prior day.",
+   "published_at": "2026-12-30T22:15:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "惠普（HPQ）跌幅超过大盘：投资者需知",
+   "summary_zh": "惠普（HPQ）最新交易日收于32.01美元，较前一交易日下跌2.05%。",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+   "id": "b85336c0d877",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-28T22:15:04Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
    "title": "Here's Why Paccar (PCAR) Fell More Than Broader Market",
    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-paccar-pcar-fell-221504768.html?.tsrc=rss",
    "summary": "Paccar (PCAR) reached $105.97 at the closing of the latest trading day, reflecting a -1.8% change compared to its last close.",
@@ -4455,41 +4924,6 @@
    },
    "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "id": "f919b9b4b1fa",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:15:04Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "HP (HPQ) Falls More Steeply Than Broader Market: What Investors Need to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html?.tsrc=rss",
-   "summary": "HP (HPQ) closed at $32.01 in the latest trading session, marking a -2.05% move from the prior day.",
-   "published_at": "2026-12-30T22:15:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "惠普（HPQ）跌幅超过大盘：投资者需知",
-   "summary_zh": "惠普（HPQ）最新交易日收于32.01美元，较前一交易日下跌2.05%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "id": "b85336c0d877",
    "place": null,
    "region": null,
    "lat": null,
@@ -4897,12 +5331,12 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "Iranian state media publishes video threatening assassination of Trump",
+   "title": "Iranian state media publishes AI video of Trump being assassinated",
    "url": "https://www.scmp.com/news/world/middle-east/article/3379869/iranian-state-media-publishes-video-threatening-trump-shooting",
    "summary": "Iranian state media published a video on ⁠Wednesday showing US ⁠President Donald Trump being assassinated ⁠by a figure resembling an Iranian military man, the latest Iranian video threatening Trump or his family. The video shows a masked figure resembling a member of the Iranian military stalking Trump ‌at a golf venue, inside his residence and at the White ",
    "published_at": "2026-12-30T22:09:22Z",
    "category_hint": "trade",
-   "score_hint": 58,
+   "score_hint": 62,
    "domain": "trade",
    "title_zh": "伊朗官媒发布威胁特朗普的视频",
    "summary_zh": "伊朗国家媒体发布模拟刺杀特朗普的视频，加剧美伊紧张局势。",
@@ -4924,8 +5358,9 @@
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
+    "AI 与半导体",
+    "全球主要股指",
+    "外汇市场"
    ],
    "retention": "180d",
    "signal_level": "medium",
@@ -7377,7 +7812,7 @@
    "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
    "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "published_at": "2026-12-30T21:07:09Z",
+   "published_at": "2026-12-30T21:07:10Z",
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
@@ -7407,7 +7842,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-28T21:07:09Z",
+   "expires_at": "2027-06-28T21:07:10Z",
    "ai_enriched": false
   },
   {
@@ -13576,7 +14011,7 @@
    "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
    "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
    "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
-   "published_at": "2026-12-30T17:00:39Z",
+   "published_at": "2026-12-30T17:00:40Z",
    "category_hint": "military",
    "score_hint": 55,
    "domain": "military",
@@ -13606,7 +14041,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-28T17:00:39Z",
+   "expires_at": "2027-06-28T17:00:40Z",
    "ai_enriched": false
   },
   {
@@ -16875,6 +17310,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Washington）。",
    "id": "a2411a841a79",
    "place": "Washington",
    "region": "North America",
@@ -16887,7 +17323,6 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注黄金与避险、外汇市场、全球主要股指（Washington）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-28T15:16:47Z",
@@ -43664,446 +44099,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-27T21:17:55Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-   "published_at": "2026-12-29T21:17:54Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "美国袭击古巴之际，古巴经历一年经济危机与停电",
-   "summary_zh": "在周一军事打击前的数月里，古巴人忍受停电、排队领取食物和物价飞涨。这些困难也威胁古巴政府的存续。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（United States）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（United States）。",
-   "id": "022f188f4a4b",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T21:17:54Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a ",
-   "published_at": "2026-12-29T21:16:47Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "以色列领导层更迭后加沙死亡人数持续上升",
-   "summary_zh": "自新总理加迪·艾森科特12月10日上任以来，加沙已有约85人死于空袭与枪击；2023年以来巴勒斯坦死亡人数超过7.5万。",
-   "ai_analysis": {
-    "impact": "地缘冲突延续，避险与油价风险溢价上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "military",
-     "resources"
-    ],
-    "action": "关注停火谈判与能源价格反应。"
-   },
-   "financial_impact": "中东冲突持续或推升避险与能源风险溢价。",
-   "ai_enriched": true,
-   "id": "ecbcb05fb2db",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T21:16:47Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Tech Names Are Dragging Markets in the Last Week of the Year. Stocks Fell.",
-   "url": "https://www.ibtimes.com/stocks-fall-alphabet-gemini-code-theft-tech-shares-3811407?.tsrc=rss",
-   "summary": "U.S. stocks closed lower Tuesday as technology shares declined, with Alphabet reporting stolen Gemini code after a cyberattack and Anthropic facing backlash over a tracking tool in Claude.",
-   "published_at": "2026-12-29T21:12:57Z",
-   "category_hint": "finance",
-   "score_hint": 76,
-   "domain": "finance",
-   "title_zh": "科技股拖累年末市场，美股收跌",
-   "summary_zh": "美股周二收低，科技股下跌；Alphabet披露Gemini代码遭网络攻击窃取，Anthropic因Claude追踪工具面临批评。",
-   "ai_analysis": {
-    "impact": "科技股回调叠加网络安全事件，短期压制风险偏好。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "关注科技股波动与网络安全事件对指数的传导。"
-   },
-   "financial_impact": "科技板块波动可能传导至股指与外汇市场。",
-   "ai_enriched": true,
-   "id": "3135c6f8819a",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Oxbridge Re Holdings appoints two new independent directors to board",
-   "url": "https://www.investing.com/news/sec-filings/oxbridge-re-holdings-appoints-two-new-independent-directors-to-board-93CH-5106508",
-   "summary": "",
-   "published_at": "2026-12-29T21:12:25Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "113ea9586775",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对公司基本面影响有限，关注股指与外汇市场情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:12:25Z",
-   "title_zh": "Oxbridge Re Holdings任命两名新独立董事",
-   "summary_zh": "Oxbridge Re Holdings宣布任命两名新的独立董事进入董事会。",
-   "ai_analysis": {
-    "impact": "公司治理层面变动，市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪公司治理变动，暂无实质交易影响。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Meta AI chief said AI will be better than humans, contradicted Zuckerberg - NYT",
-   "url": "https://www.investing.com/news/stock-market-news/meta-ai-chief-said-ai-will-be-better-than-humans-contradicted-zuckerberg--nyt-5106493",
-   "summary": "",
-   "published_at": "2026-12-29T21:08:42Z",
-   "category_hint": "finance",
-   "score_hint": 50,
-   "domain": "finance",
-   "id": "3c1a586726b7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "可能影响AI与半导体板块情绪及股指表现。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:08:42Z",
-   "title_zh": "Meta AI负责人称AI将超越人类，与扎克伯格表态相左",
-   "summary_zh": "据《纽约时报》报道，Meta AI负责人表示AI将优于人类，与扎克伯格此前表态存在矛盾。",
-   "ai_analysis": {
-    "impact": "管理层表态分歧引发对AI战略一致性的关注。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "关注Meta AI战略表述变化及对AI板块情绪的影响。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "IAMGOLD takes 9.99% stake in Nuvau via C$4.36M private placement",
-   "url": "https://www.investing.com/news/company-news/iamgold-takes-999-stake-in-nuvau-via-c436m-private-placement-93CH-5106492",
-   "summary": "",
-   "published_at": "2026-12-29T21:08:33Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "0cb51bc09bdd",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "影响黄金与避险板块个股，关注股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:08:33Z",
-   "title_zh": "IAMGOLD以436万加元私募入股Nuvau 9.99%",
-   "summary_zh": "IAMGOLD通过436万加元私募配售取得Nuvau 9.99%股权。",
-   "ai_analysis": {
-    "impact": "矿业公司战略投资，对黄金板块情绪有轻微影响。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "commodities"
-    ],
-    "action": "跟踪该投资对黄金板块的后续影响。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Polar Power sets 1-for-15 reverse stock split for Jan. 4",
-   "url": "https://www.investing.com/news/company-news/polar-power-sets-1for15-reverse-stock-split-for-jan-4-93CH-5106491",
-   "summary": "",
-   "published_at": "2026-12-29T21:08:30Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "059a0b5f7690",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "影响个股流动性与股价，关注股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:08:30Z",
-   "title_zh": "Polar Power将于1月4日实施1比15反向拆股",
-   "summary_zh": "Polar Power宣布自1月4日起实施1比15的反向股票拆分。",
-   "ai_analysis": {
-    "impact": "反向拆股通常反映股价低迷，个股流动性或受影响。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注拆股后股价与流动性变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-   "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-   "published_at": "2026-12-29T21:06:31Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "援助组织称今年逾5700人在试图抵达西班牙途中死亡",
-   "summary_zh": "横渡大西洋长期以来一直是全球最致命的移民通道之一。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-   "id": "aaf9484016cc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-27T21:06:31Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Why Every T-Mobile Investor Is Looking At This One Number",
-   "url": "https://www.trefis.com/stock/tmus/articles/639793/why-every-t-mobile-investor-is-looking-at-this-one-number/2026-12-29?.tsrc=rss",
-   "summary": "T-Mobile US is collecting more money from each customer account, as new customers sign up for its pricier plans. Yet the stock lost about 12% over the past year, counting dividends, while the S&P 500 gained about 8%. You may still think of T-Mobile as the carrier that wins by being cheapest, but the case for the stock depends on customers paying more. So how",
-   "published_at": "2026-12-29T21:05:47Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "T-Mobile投资者为何紧盯这一关键数字",
-   "summary_zh": "T-Mobile从每个客户账户收取更多费用，新客户选择更贵套餐，但过去一年含股息股价下跌约12%，同期标普500上涨约8%。",
-   "ai_analysis": {
-    "impact": "ARPU提升但股价跑输大盘，估值逻辑受质疑。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注ARPU与用户增长数据对股价的支撑。"
-   },
-   "financial_impact": "影响电信板块个股与股指表现。",
-   "ai_enriched": true,
-   "id": "37cc0da612bb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:05:47Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "J-Long Group reports 18.5% net income rise despite revenue dip",
-   "url": "https://www.investing.com/news/company-news/jlong-group-reports-185-net-income-rise-despite-revenue-dip-93CH-5106488",
-   "summary": "",
-   "published_at": "2026-12-29T21:04:32Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "37e96800a0c8",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "影响个股盈利预期，关注股指与海运运价。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:04:32Z",
-   "title_zh": "J-Long Group营收下滑但净利润增长18.5%",
-   "summary_zh": "J-Long Group报告净利润增长18.5%，尽管营收有所下降。",
-   "ai_analysis": {
-    "impact": "利润率改善但营收承压，盈利质量待观察。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "supply"
-    ],
-    "action": "关注营收下滑趋势与成本控制可持续性。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "DeFi Development’s CHAD preferred stock hits 60 dividend payments",
-   "url": "https://www.investing.com/news/company-news/defi-developments-chad-preferred-stock-hits-60-dividend-payments-93CH-5106487",
-   "summary": "",
-   "published_at": "2026-12-29T21:04:31Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "6926933fa5a5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "影响个股与相关金融产品，关注股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:04:31Z",
-   "title_zh": "DeFi Development的CHAD优先股完成第60次派息",
-   "summary_zh": "DeFi Development的CHAD优先股达到60次股息支付。",
-   "ai_analysis": {
-    "impact": "优先股派息记录显示现金流稳定，市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪优先股派息可持续性。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_dw",
-   "source_name": "DW World",
-   "title": "By attacking Cuba, what is Trump trying to achieve?",
-   "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-   "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
-   "published_at": "2026-12-29T21:04:00Z",
-   "category_hint": "trade",
-   "score_hint": 56,
-   "domain": "trade",
-   "title_zh": "特朗普攻击古巴意欲何为",
-   "summary_zh": "美国对古巴的攻击使华盛顿与哈瓦那冲突进入新阶段，DW分析特朗普目标及谈判解决的可能性。",
-   "ai_analysis": {
-    "impact": "美古冲突升级，区域地缘风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "geopolitics"
-    ],
-    "action": "关注美古局势对风险资产与外汇的影响。"
-   },
-   "financial_impact": "地缘政治风险可能影响外汇与股指。",
-   "ai_enriched": true,
-   "id": "3001ad267c7b",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-27T21:04:00Z"
   }
  ]
 }

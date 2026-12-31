@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:31:29Z",
+ "generated_at": "2026-12-31T02:01:50Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -690,7 +690,7 @@
    "name": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
    "platform": "Hacker News",
    "description": "got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subs",
-   "metric": 54,
+   "metric": 56,
    "metric_label": "points",
    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
    "published_at": "2026-12-30T19:16:35Z",
@@ -799,6 +799,20 @@
    "description_zh": "Show HN：TellCAD – 浏览器中的参数化 B-rep CAD，带滑块和 AI"
   },
   {
+   "name": "A catalogue and marketplace for old computers, consoles and games",
+   "platform": "Hacker News",
+   "description": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to keep track of. I can now search for items, add them to my list and check what they have sold for. You can import your own spreadsheet (in CSV format) or bring your collection over from other apps. It&#x27;s available on web, iPhone and Androi",
+   "metric": 2,
+   "metric_label": "points",
+   "url": "https://retrotechcollector.app",
+   "published_at": "2026-12-31T00:02:38Z",
+   "tags": [
+    "show_hn",
+    "ai"
+   ],
+   "description_zh": "我开发了 RetroTechCollector，用来帮助管理我的老式电脑、电子游戏机和游戏。原来的电子表格已经有好几页长，追踪起来非常麻烦。现在我可以搜索物品、将它们添加到我的清单中，并查看它们的成交价格。你可以导入自己的电子表格（CSV 格式），或从其他应用迁移你的收藏。它可在网页、iPhone 和 Android 上使用。"
+  },
+  {
    "name": "Estimate the AI token bill of any GitHub repo",
    "platform": "Hacker News",
    "description": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know your real token bill, I&#x27;d love to see how close or far off it landed!",
@@ -883,24 +897,10 @@
    "description_zh": "我有时（实际上：经常）为我们工作中那一堆略有不同的幻灯片而苦恼。同一张幻灯片会出现在五个不同的演示文稿里，而我总在重建已经存在于某处的东西。所以我做了 Tessera。它可以对单张幻灯片进行版本管理、打标签、搜索、比较和复用，以创建新的无损 .pptx 文件。我的主要目标是做一个能在任何浏览器中完全离线运行的单个 index.html。不需要账号，也……"
   },
   {
-   "name": "Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
-   "platform": "Hacker News",
-   "description": "Show HN: Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/may215/agent-deck",
-   "published_at": "2026-12-30T14:02:37Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：Agent Deck：AI 编程智能体的控制台（队列、token、验证）"
-  },
-  {
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4945,
+   "metric": 4948,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -1019,7 +1019,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1039,
+   "metric": 1040,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1186,7 +1186,7 @@
    "name": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
    "platform": "Hugging Face",
    "description": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster ",
-   "metric": 20,
+   "metric": 23,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.43775",
    "published_at": "2026-12-26T19:00:00Z",
@@ -1590,70 +1590,100 @@
  ],
  "opportunities": [
   {
-   "id": "opp-001",
+   "id": "opp-1",
    "title_zh": "AI代理流量分析与优化平台",
    "title_en": "AI Agent Traffic Analytics & Optimization Platform",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续加注AI基础设施，企业级AI工具受青睐",
-   "community_signal": "Hacker News上Whodis项目获得关注，显示AI代理流量分析需求",
-   "target_users_zh": "网站运营者、数字营销人员、开发者",
-   "mvp_idea_zh": "开发一个分析工具，识别网站访问者中的AI代理，分析其行为路径和卡点，并提供优化建议",
-   "risk_zh": "技术门槛较高，需准确识别各类AI代理；市场竞争可能激烈",
+   "vc_backing": "a16z等顶级风投持续加注AI基础设施，AI安全与代理交互成为关注焦点。",
+   "community_signal": "Hacker News上Whodis项目获得关注，显示开发者对识别和优化AI代理访问的需求。",
+   "target_users_zh": "网站运营者、开发者、数字营销人员",
+   "mvp_idea_zh": "构建一个分析工具，识别网站流量中的AI代理，分析其行为路径和卡点，并提供优化建议和自动修复提示。",
+   "risk_zh": "技术门槛较高，需准确区分AI代理与人类用户；大厂可能快速跟进。",
    "related_urls": [
     {
      "label": "Whodis on Hacker News",
      "url": "https://news.ycombinator.com/item?id=51124342"
+    },
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-002",
+   "id": "opp-2",
    "title_zh": "本地优先的AI桌面自动化代理",
    "title_en": "Local-First AI Desktop Automation Agent",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "AI代理和本地化处理是投资热点，a16z等关注AI安全与隐私",
-   "community_signal": "GitHub上skyfall项目获得3413星，显示本地AI代理的高关注度",
-   "target_users_zh": "知识工作者、开发者、隐私敏感型企业",
-   "mvp_idea_zh": "构建一个本地运行的AI代理，理解屏幕内容并自动执行任务，数据不上云，确保隐私",
-   "risk_zh": "技术复杂度高，需兼容多种操作系统和应用；用户接受度需培养",
+   "vc_backing": "AI代理和本地计算是投资热点，a16z等机构看好AI安全与隐私。",
+   "community_signal": "GitHub上skyfall项目获得3413星，显示对本地AI代理的高需求。",
+   "target_users_zh": "开发者、知识工作者、隐私敏感用户",
+   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并自动执行任务（如文件整理、数据录入），所有数据处理在设备端完成。",
+   "risk_zh": "技术复杂度高，需兼容多平台；用户习惯培养需要时间。",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "a16z on AI",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     }
    ]
   },
   {
-   "id": "opp-003",
-   "title_zh": "AI编码代理控制台",
-   "title_en": "AI Coding Agent Control Deck",
-   "track": "DevTools",
+   "id": "opp-3",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription & API Price Comparison Platform",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "开发者工具领域持续吸金，AI编码助手是热门赛道",
-   "community_signal": "Hacker News上Agent Deck项目发布，解决多代理管理痛点",
-   "target_users_zh": "软件开发团队、AI工程师、技术管理者",
-   "mvp_idea_zh": "提供统一控制台，管理多个AI编码代理的任务队列、token使用和验证结果",
-   "risk_zh": "需集成多种AI编码代理，技术整合难度大；市场竞争激烈",
+   "vc_backing": "AI成本优化是企业的刚需，但直接VC信号较少。",
+   "community_signal": "GitHub上lowb项目获得1518星，聚合大量卡网和API中转站数据。",
+   "target_users_zh": "AI开发者、企业采购、个人用户",
+   "mvp_idea_zh": "构建一个比价平台，实时监控各大AI订阅服务和API中转站的价格与可用性，提供采购建议和自动切换功能。",
+   "risk_zh": "数据获取可能涉及合规问题；市场竞争激烈，需快速建立壁垒。",
    "related_urls": [
     {
-     "label": "Agent Deck GitHub",
-     "url": "https://github.com/may215/agent-deck"
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
     }
    ]
   },
   {
-   "id": "opp-004",
-   "title_zh": "AI代理安全测试平台",
-   "title_en": "AI Agent Security Testing Platform",
-   "track": "AI Security",
+   "id": "opp-4",
+   "title_zh": "AI原生工作空间与文档协作平台",
+   "title_en": "AI-Native Workspace & Document Collaboration Platform",
+   "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "AI安全是a16z等风投关注领域，尽管有争议但需求真实",
-   "community_signal": "Hacker News上agent-gym项目提供模拟网络供AI代理攻击测试",
-   "target_users_zh": "企业安全团队、AI开发者、红队测试人员",
-   "mvp_idea_zh": "构建一个模拟企业网络环境，让AI代理进行渗透测试，评估其安全性和漏洞",
-   "risk_zh": "安全测试涉及法律和伦理问题；技术实现复杂",
+   "vc_backing": "Vertical SaaS是风投重点赛道，Sequoia等机构持续布局。",
+   "community_signal": "GitHub上MRNote项目获得4948星，显示对AI增强协作工具的热情。",
+   "target_users_zh": "团队协作用户、企业、教育机构",
+   "mvp_idea_zh": "打造一个集成写作、绘图、项目管理及Office文档编辑的AI工作空间，支持实时协作和智能辅助。",
+   "risk_zh": "竞争激烈（Notion、Miro等），需差异化AI功能；企业级销售周期长。",
+   "related_urls": [
+    {
+     "label": "MRNote GitHub",
+     "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    }
+   ]
+  },
+  {
+   "id": "opp-5",
+   "title_zh": "AI代理安全测试与演练平台",
+   "title_en": "AI Agent Security Testing & Simulation Platform",
+   "track": "AI Security",
+   "confidence": "medium",
+   "vc_backing": "AI安全是a16z等机构关注领域，但商业化路径尚不明确。",
+   "community_signal": "Hacker News上agent-gym项目提供模拟网络供AI代理攻击，获得一定关注。",
+   "target_users_zh": "安全团队、AI开发者、企业IT",
+   "mvp_idea_zh": "构建一个模拟环境，让企业测试AI代理的鲁棒性和安全性，提供漏洞报告和加固建议。",
+   "risk_zh": "市场教育成本高；技术更新快，需持续投入研发。",
    "related_urls": [
     {
      "label": "agent-gym",
@@ -1666,34 +1696,16 @@
    ]
   },
   {
-   "id": "opp-005",
-   "title_zh": "AI订阅与API价格比价平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "垂直SaaS受风投关注，但该细分领域尚无明显VC背书",
-   "community_signal": "GitHub上lowb项目获得1518星，聚合大量卡网和API中转站价格",
-   "target_users_zh": "AI开发者、企业采购、个人用户",
-   "mvp_idea_zh": "聚合各大AI订阅和API中转站价格，提供比价、库存监控和采购建议",
-   "risk_zh": "数据获取和更新难度大；商业模式依赖佣金或广告，可能面临竞争",
-   "related_urls": [
-    {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
-    }
-   ]
-  },
-  {
-   "id": "opp-006",
-   "title_zh": "AI模型Token成本估算工具",
-   "title_en": "AI Model Token Cost Estimator",
+   "id": "opp-6",
+   "title_zh": "AI模型成本估算与优化工具",
+   "title_en": "AI Model Cost Estimation & Optimization Tool",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "开发者工具领域投资活跃，但该工具尚未见VC背书",
-   "community_signal": "Hacker News上repobankroll项目可估算GitHub仓库的AI token成本",
-   "target_users_zh": "开发者、技术负责人、开源项目维护者",
-   "mvp_idea_zh": "扫描GitHub仓库，估算使用AI模型进行代码生成或分析所需的token成本",
-   "risk_zh": "估算准确性依赖模型定价和代码复杂度；市场较小",
+   "vc_backing": "开发者工具赛道受关注，但直接VC信号较少。",
+   "community_signal": "Hacker News上repobankroll项目可估算GitHub仓库的token成本，获得讨论。",
+   "target_users_zh": "开发者、技术负责人、开源维护者",
+   "mvp_idea_zh": "开发一个工具，分析代码仓库的AI使用情况，估算token消耗并提供优化建议，帮助团队控制成本。",
+   "risk_zh": "依赖第三方AI服务定价，准确性挑战；用户付费意愿待验证。",
    "related_urls": [
     {
      "label": "repobankroll",
@@ -1702,34 +1714,34 @@
    ]
   },
   {
-   "id": "opp-007",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration Platform",
+   "id": "opp-7",
+   "title_zh": "AI驱动的CAD参数化设计平台",
+   "title_en": "AI-Powered Parametric CAD Design Platform",
    "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "协作SaaS是风投长期关注赛道，AI增强型产品受青睐",
-   "community_signal": "GitHub上MRNote项目获得4945星，集成写作、绘图、办公文档编辑",
-   "target_users_zh": "团队协作用户、企业、教育机构",
-   "mvp_idea_zh": "打造AI原生工作空间，支持实时协作、智能辅助写作、绘图和Office文档编辑",
-   "risk_zh": "竞争激烈（Notion、Microsoft等）；技术整合复杂",
+   "confidence": "medium",
+   "vc_backing": "工业软件AI化是趋势，但VC信号较少。",
+   "community_signal": "Hacker News上TellCAD项目展示浏览器中的参数化CAD与AI结合，获得关注。",
+   "target_users_zh": "工程师、产品设计师、教育机构",
+   "mvp_idea_zh": "提供一个基于浏览器的参数化CAD工具，通过AI辅助生成和修改设计，支持实时协作。",
+   "risk_zh": "技术壁垒高，需与成熟CAD软件竞争；专业用户接受度需培养。",
    "related_urls": [
     {
-     "label": "MRNote GitHub",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "TellCAD",
+     "url": "https://tellcad.com/"
     }
    ]
   },
   {
-   "id": "opp-008",
-   "title_zh": "AI代理流量与安全监控",
-   "title_en": "AI Agent Traffic & Security Monitoring",
-   "track": "AI Security",
+   "id": "opp-8",
+   "title_zh": "AI代理流量监控与优化",
+   "title_en": "AI Agent Traffic Monitoring & Optimization",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "AI安全领域受风投关注，但具体方向尚在早期",
-   "community_signal": "Hacker News上Whodis项目显示AI代理识别需求，结合安全监控",
-   "target_users_zh": "企业安全团队、网站管理员、DevOps",
-   "mvp_idea_zh": "监控网站或API的AI代理流量，识别异常行为并预警潜在安全威胁",
-   "risk_zh": "需平衡误报和漏报；技术门槛高",
+   "vc_backing": "AI代理交互优化是新兴方向，a16z等关注AI安全与效率。",
+   "community_signal": "Whodis项目在Hacker News上展示识别AI代理并优化其体验，获得初步关注。",
+   "target_users_zh": "网站所有者、开发者、数字营销人员",
+   "mvp_idea_zh": "构建一个分析平台，识别网站流量中的AI代理，分析其行为路径和卡点，并提供优化建议。",
+   "risk_zh": "技术实现复杂，需准确区分代理类型；市场尚早期。",
    "related_urls": [
     {
      "label": "Whodis on Hacker News",

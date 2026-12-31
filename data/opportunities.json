@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:31:37Z",
+ "generated_at": "2026-12-31T00:01:49Z",
  "quarter": "2026 Q4",
  "sources_status": [
   {
@@ -69,24 +69,24 @@
    "url": "https://www.sequoiacap.com/feed/",
    "homepage": "https://www.sequoiacap.com",
    "status": "ok",
-   "count": 16,
+   "count": 15,
    "error": ""
   },
   {
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "http://www.meteor.com",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
    "homepage": "https://news.ycombinator.com",
-   "status": "ok",
-   "count": 25,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "opp_github",
    "name": "GitHub Rising AI Repos",
    "domain": "ai",
-   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-11-30&sort=stars&order=desc&per_page=20",
+   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-12-01&sort=stars&order=desc&per_page=20",
    "homepage": "https://github.com",
    "status": "ok",
    "count": 20,
@@ -687,220 +687,10 @@
  ],
  "community_projects": [
   {
-   "name": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-   "platform": "Hacker News",
-   "description": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-   "metric": 47,
-   "metric_label": "points",
-   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-   "published_at": "2026-12-30T19:16:35Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：Strict——由 Tailscale 驱动的点对点 Mac 屏幕共享"
-  },
-  {
-   "name": "Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
-   "platform": "Hacker News",
-   "description": "Hi everyone, For 9+ years, I&#x27;ve been developing and maintaining HACK. It&#x27;s the most feature-rich iOS, macOS and Android app for Hacker News. Last month, I made the biggest update to the iOS version and am grateful to have received very positive reactions from my users and beta testers. So, I figured I&#x27;d share here as many people might not be aware of it. It&#x27;s now optimized for iPhone Duo with abil",
-   "metric": 16,
-   "metric_label": "points",
-   "url": "https://news.ycombinator.com/item?id=51121498",
-   "published_at": "2026-12-30T17:32:29Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，九年来我一直在开发和维护 HACK。它是功能最丰富的 iOS、macOS 和 Android 版 Hacker News 应用。上个月我发布了 iOS 版本的最大一次更新，很高兴得到了用户和测试者的积极反馈。所以我想在这里分享一下，因为很多人可能还不知道它。它现在针对 iPhone Duo 进行了优化，并具备……"
-  },
-  {
-   "name": "1200x TTS guy back with some more Neon hillclimbs",
-   "platform": "Hacker News",
-   "description": "People seemed to like the insane Kokoro distillation so here&#x27;s more. Prev thread: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51000025 I feel like I&#x27;m a mini Levent with all these releases. Like I&#x27;m just the guy pushing the model to release things that technically feel amazing, but I don&#x27;t have more than a general understanding of how exactly it got there.",
-   "metric": 5,
-   "metric_label": "points",
-   "url": "https://mesmer.tools/blog/1mb-ai-models",
-   "published_at": "2026-12-30T18:31:33Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家似乎很喜欢那次疯狂的 Kokoro 蒸馏，所以这里再来一些。上一帖：https://news.ycombinator.com/item?id=51000025 我感觉自己像个迷你版 Levent，发布了这么多东西。就像我只是那个推动模型发布一些技术上令人惊叹的东西的人，但我对它是怎么做到的只有大致了解。"
-  },
-  {
-   "name": "Whodis – SEE WHICH AGENTS VISIT YOUR SITE AND WHERE THEY GET STUCK",
-   "platform": "Hacker News",
-   "description": "Agents are getting stuck on your site right now. And bot detectors suck at spotting AI agents. I&#x27;m Sid, and I&#x27;m working with @ebrivera and @ry4nrodriguez_ on Whodis. It tells you which visitors are people, which are AI agents, and what kind of agent each one is. It also shows where agents get stuck on your site and gives you a prompt for your coding agent to fix it. In our last test of 127 visits, we got 12",
-   "metric": 4,
-   "metric_label": "points",
-   "url": "https://news.ycombinator.com/item?id=51124342",
-   "published_at": "2026-12-30T21:02:44Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "智能体现在正卡在你的网站上。而机器人检测器在识别 AI 智能体方面表现很差。我是 Sid，正与 @ebrivera 和 @ry4nrodriguez_ 一起做 Whodis。它能告诉你哪些访客是人、哪些是 AI 智能体，以及每个智能体属于哪种类型。它还会显示智能体在你的网站上卡在哪里，并给你一段提示词，让你的编程智能体去修复。在我们最近对 127 次访问的测试中，我们得到了 12……"
-  },
-  {
-   "name": "Open-source, interpretable AI model for databases and spreadsheets",
-   "platform": "Hacker News",
-   "description": "Show HN: Open-source, interpretable AI model for databases and spreadsheets",
-   "metric": 4,
-   "metric_label": "points",
-   "url": "https://prereasoner.com/interpretable/",
-   "published_at": "2026-12-30T15:32:22Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：面向数据库和电子表格的开源、可解释 AI 模型"
-  },
-  {
-   "name": "A fake company network for your AI agent to break into",
-   "platform": "Hacker News",
-   "description": "Show HN: A fake company network for your AI agent to break into",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://agent-gym.olib.dev/",
-   "published_at": "2026-12-30T17:01:26Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：一个供你的 AI 智能体入侵的虚假公司网络"
-  },
-  {
-   "name": "TellCAD – Parametric B-rep CAD in the browser with sliders and AI",
-   "platform": "Hacker News",
-   "description": "Show HN: TellCAD – Parametric B-rep CAD in the browser with sliders and AI",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://tellcad.com/",
-   "published_at": "2026-12-30T13:16:30Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：TellCAD——浏览器中的参数化 B-rep CAD，带滑块和 AI"
-  },
-  {
-   "name": "Estimate the AI token bill of any GitHub repo",
-   "platform": "Hacker News",
-   "description": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know your real token bill, I&#x27;d love to see how close or far off it landed!",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://repobankroll.com/",
-   "published_at": "2026-12-30T22:29:52Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "软件价值现在就是 token 价值。所以估算最热门仓库的作者在 token 成本上花了多少钱也就顺理成章了。如果你扫描一个你知道真实 token 账单的仓库，我很想看看估算结果有多接近或多离谱！"
-  },
-  {
-   "name": "FlickToy – TikTok-style swipeable feed for playable AI mini-games",
-   "platform": "Hacker News",
-   "description": "Show HN: FlickToy – TikTok-style swipeable feed for playable AI mini-games",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://flicktoy.com",
-   "published_at": "2026-12-30T21:44:04Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：FlickToy——TikTok 风格的可滑动信息流，提供可玩的 AI 小游戏"
-  },
-  {
-   "name": "Linear Tabs (Chrome tabs as plaintext)",
-   "platform": "Hacker News",
-   "description": "Linear Tabs is a Chrome extension that keeps your browser tabs in sync with a plaintext file, both ways. It&#x27;s all local, no accounts or network requests except the tabs themselves of course. Here&#x27;s the 44 second demo: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=wVdzhQ_89-U And the Chrome Web Store page where you can install it: https:&#x2F;&#x2F;chromewebstore.google.com&#x2F;detail&#x2F;linear-tabs&#x2F",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/oidoid/linear-tabs",
-   "published_at": "2026-12-30T20:33:48Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Linear Tabs 是一个 Chrome 扩展，能让你的浏览器标签页与一个纯文本文件双向同步。全部在本地运行，除了标签页本身之外没有任何账号或网络请求。这是 44 秒的演示：https://www.youtube.com/watch?v=wVdzhQ_89-U 以及可以安装它的 Chrome 应用商店页面：https://chromewebstore.google.com/detail/linear-tabs/"
-  },
-  {
-   "name": "Muter – automatically detect ads and mute commercials during live TV",
-   "platform": "Hacker News",
-   "description": "In my family we watch a lot of football. We yell Muter! when a commercial comes on. Whoever is closest to the remote, it&#x27;s their job to press the mute button. I&#x27;ve wanted to build an automatic version for a long time... Muter runs locally on a Raspberry Pi. It listens to your live TV audio (not a microphone) to detect ads. Then it sends mute&#x2F;unmute commands to your TV or sound system. Muter supports a ",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/pkamb/Muter",
-   "published_at": "2026-12-30T20:05:34Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我们家人经常看橄榄球。广告一来我们就喊“Muter！”，谁离遥控器最近，谁就负责按静音键。我一直想做自动版本……Muter 在树莓派上本地运行。它监听你的直播电视音频（不是麦克风）来检测广告，然后向电视或音响系统发送静音/取消静音指令。Muter 支持……"
-  },
-  {
-   "name": "Firehold – A Daily Optimization Game",
-   "platform": "Hacker News",
-   "description": "The fire spreads every turn. Place firebreaks to stop it and save as many houses as you can. This is Firehold&#x27;s premise. I want to try my hand at making games, so I decided to start with something relatively small. I&#x27;ve been working on it for some time and I&#x27;m happy with the result, so I wanted to share it. Full disclosure, I did use AI (claude) to help me with the code, generating the assets and bounc",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://windingkeygames.com/",
-   "published_at": "2026-12-30T17:40:56Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "火势每回合都会蔓延。放置防火带来阻止它，并尽可能多地拯救房屋。这就是 Firehold 的核心玩法。我想尝试做游戏，所以决定从相对小的项目开始。我已经做了一段时间，对结果很满意，所以想分享出来。坦白说，我确实用了 AI（Claude）来帮我写代码、生成素材和……"
-  },
-  {
-   "name": "Raxis – I rebuilt PyTorch's core to understand how it works",
-   "platform": "Hacker News",
-   "description": "Hey there! For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, Tensor",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/pgmesa/raxis",
-   "published_at": "2026-12-30T14:05:21Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好！三年半以来，我一直想知道当你把两个张量相加时 PyTorch 内部到底发生了什么，以及它为什么如此之快又支持如此多的功能。在做了两个自己的项目之后，我得出结论：深入它的源码是真正理解最重要部分的唯一途径，而理解每一部分的最佳方式就是重建它——从张量和步长、Tensor……"
-  },
-  {
-   "name": "Tessera – a local slide library that runs in your browser offline",
-   "platform": "Hacker News",
-   "description": "I sometimes (in reality: often) struggle with the pile of slides we have at work that slightly differ. The same slide ends up in five different decks, and I keep rebuilding things that already exist somewhere. So I built Tessera. Version, tag, search, compare and reuse individual slides to create new lossless .pptx files. My main goal was a single index.html that runs completely offline in any browser. No accounts, n",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://someniak.github.io/tessera/",
-   "published_at": "2026-12-30T14:03:02Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我有时（实际上：经常）为工作中那堆略有差异的幻灯片而苦恼。同一张幻灯片会出现在五个不同的演示文稿里，我总在重复制作已经存在于某处的东西。所以我做了 Tessera。它可以对单张幻灯片进行版本管理、打标签、搜索、比较和复用，从而创建新的无损 .pptx 文件。我的主要目标是做一个能在任何浏览器中完全离线运行的单一 index.html。没有账号，没……"
-  },
-  {
-   "name": "Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
-   "platform": "Hacker News",
-   "description": "Show HN: Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/may215/agent-deck",
-   "published_at": "2026-12-30T14:02:37Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：Agent Deck：AI 编程智能体的控制台（队列、token、验证）"
-  },
-  {
    "name": "mrnote-ai/MRNote",
    "platform": "GitHub",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4935,
+   "metric": 4937,
    "metric_label": "stars",
    "url": "https://github.com/mrnote-ai/MRNote",
    "published_at": "2026-12-02T12:46:30Z",
@@ -920,7 +710,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3408,
+   "metric": 3411,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -1058,7 +848,7 @@
    "name": "oy-ai/konyok",
    "platform": "GitHub",
    "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-   "metric": 812,
+   "metric": 813,
    "metric_label": "stars",
    "url": "https://github.com/oy-ai/konyok",
    "published_at": "2026-12-22T11:17:45Z",
@@ -1200,7 +990,7 @@
    "name": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
    "platform": "Hugging Face",
    "description": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mas",
-   "metric": 11,
+   "metric": 12,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.41409",
    "published_at": "2026-12-23T19:00:00Z",
@@ -1253,6 +1043,20 @@
    "description_zh": "潜在场景表示已成为新视角合成的一种有前景的替代方案，它将多视角观测编码为学习到的特征，而不依赖预定义的几何基元或渲染操作。尽管前景广阔，但用现代神经架构（如Transformer）实现它们通常会带来高昂的渲染成本。随着源视图数量和分辨率的增加，成本不断上升。"
   },
   {
+   "name": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "platform": "Hugging Face",
+   "description": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster ",
+   "metric": 5,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.43775",
+   "published_at": "2026-12-26T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "尽管 AI 视觉生成最近取得了进展，专业设计仍面临两个挑战：让非专家也能创作专业级设计，以及将栅格图像转换为栅格图像、矢量图形和文本的统一可编辑表示。为解决这些挑战，我们提出了 DesignX，一个基于推荐的视觉设计智能体，既能实现专业设计创作，也能实现栅格……"
+  },
+  {
    "name": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
    "platform": "Hugging Face",
    "description": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rar",
@@ -1284,7 +1088,7 @@
    "name": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
    "platform": "Hugging Face",
    "description": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer co",
-   "metric": 3,
+   "metric": 4,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.45362",
    "published_at": "2026-12-27T19:00:00Z",
@@ -1293,20 +1097,6 @@
     "ai"
    ],
    "description_zh": "天文巡天在不同波长、空间分辨率和深度下观测天空。这些差异使学习到的表征难以在不同仪器之间迁移，尤其是对于假设固定测光波段集合的模型。我们提出 Astreon，一个面向多波段天文成像的自监督学习框架。Astreon 通过共享的分词器独立编码每个波段……"
-  },
-  {
-   "name": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-   "platform": "Hugging Face",
-   "description": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster ",
-   "metric": 3,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.43775",
-   "published_at": "2026-12-26T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "尽管 AI 视觉生成最近取得了进展，专业设计仍面临两个挑战：让非专家也能创作专业级设计，以及将栅格图像转换为栅格图像、矢量图形和文本的统一可编辑表示。为解决这些挑战，我们提出了 DesignX，一个基于推荐的视觉设计智能体，既能实现专业设计创作，也能实现栅格……"
   },
   {
    "name": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
@@ -1590,150 +1380,178 @@
  ],
  "opportunities": [
   {
-   "id": "opp-1",
-   "title_zh": "AI代理流量分析与优化平台",
-   "title_en": "AI Agent Traffic Analytics & Optimization Platform",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "a16z等顶级风投持续关注AI安全与基础设施，但该细分领域尚无明确大额融资案例",
-   "community_signal": "Hacker News上Whodis项目获得关注，显示开发者对AI代理行为分析有需求",
-   "target_users_zh": "网站运营者、开发者、数字营销人员",
-   "mvp_idea_zh": "开发一个分析工具，识别网站访问者中的AI代理，追踪其行为路径和卡点，并提供优化建议",
-   "risk_zh": "技术门槛较高，需准确区分人类与AI代理；市场竞争可能激烈；隐私合规问题",
-   "related_urls": [
-    {
-     "label": "Whodis on Hacker News",
-     "url": "https://news.ycombinator.com/item?id=51124342"
-    }
-   ]
-  },
-  {
-   "id": "opp-2",
-   "title_zh": "本地优先的AI桌面助手",
-   "title_en": "Local-First AI Desktop Assistant",
-   "track": "DevTools",
+   "id": "opp-001",
+   "title_zh": "AI原生工作空间：整合文档、绘图与办公套件",
+   "title_en": "AI-Native Workspace: Unifying Docs, Whiteboards, and Office Suites",
+   "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "a16z等风投对AI原生应用兴趣浓厚，但本地优先AI助手领域尚处早期",
-   "community_signal": "GitHub上skyfall项目获得3408星，表明本地AI桌面自动化需求旺盛",
-   "target_users_zh": "注重隐私的Mac用户、开发者、知识工作者",
-   "mvp_idea_zh": "构建一个完全本地运行的AI助手，理解屏幕内容并建议操作，无需云端，保障数据隐私",
-   "risk_zh": "技术复杂度高，需优化本地模型性能；用户习惯培养；与云端助手竞争",
+   "vc_backing": "a16z等顶级风投持续加注AI生产力工具，Sequoia、General Catalyst等也在垂直SaaS领域布局。",
+   "community_signal": "MRNote在GitHub获得近5000星，显示开发者对开源AI工作空间的强烈兴趣。",
+   "target_users_zh": "知识工作者、远程团队、教育机构",
+   "mvp_idea_zh": "基于开源编辑器构建AI增强的协作工作空间，支持Markdown、绘图和Office文件编辑，集成AI辅助写作、绘图和数据分析。",
+   "risk_zh": "面临Notion、Microsoft Loop等成熟产品的竞争，需要差异化AI功能并确保文件格式兼容性。",
    "related_urls": [
     {
-     "label": "skyfall on GitHub",
-     "url": "https://github.com/PycKamil/skyfall"
-    }
-   ]
-  },
-  {
-   "id": "opp-3",
-   "title_zh": "AI代理控制台与编排平台",
-   "title_en": "AI Agent Control Deck & Orchestration Platform",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域受风投关注，但AI代理编排工具尚无显著融资",
-   "community_signal": "Hacker News上Agent Deck项目获得关注，GitHub上sleepytoken项目近3000星，显示开发者对代理管理工具的需求",
-   "target_users_zh": "AI开发者、数据科学家、自动化工程师",
-   "mvp_idea_zh": "提供统一控制台，管理多个AI编码代理的任务队列、令牌使用和验证，支持本地和云端代理",
-   "risk_zh": "市场分散，需集成多种代理框架；技术迭代快；盈利模式待验证",
-   "related_urls": [
-    {
-     "label": "Agent Deck on Hacker News",
-     "url": "https://news.ycombinator.com/item?id=51124342"
+     "label": "MRNote GitHub",
+     "url": "https://github.com/mrnote-ai/MRNote"
     },
     {
-     "label": "sleepytoken on GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
+     "label": "a16z Martin Casado访谈",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     }
    ]
   },
   {
-   "id": "opp-4",
-   "title_zh": "AI订阅与API价格比价平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "垂直SaaS受风投青睐，但比价平台模式较轻，融资案例较少",
-   "community_signal": "GitHub上lowb项目获得1518星，聚合大量卡网和API中转站数据，显示市场需求",
-   "target_users_zh": "AI开发者、企业采购、个人用户",
-   "mvp_idea_zh": "构建比价平台，实时监控各大AI订阅和API中转站价格与可用性，提供采购建议和价格历史",
-   "risk_zh": "数据获取难度大，需持续维护；竞争壁垒低；盈利依赖佣金或广告",
-   "related_urls": [
-    {
-     "label": "lowb on GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration Platform",
-   "track": "Vertical SaaS",
+   "id": "opp-002",
+   "title_zh": "本地优先的AI电脑使用代理",
+   "title_en": "Local-First AI Computer-Use Agent",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "垂直SaaS是风投重点赛道，协作工具领域有持续投资",
-   "community_signal": "GitHub上MRNote项目获得4935星，显示对AI增强协作工具的高度兴趣",
-   "target_users_zh": "团队协作用户、知识工作者、企业",
-   "mvp_idea_zh": "打造集写作、绘图、规划及Office文档编辑于一体的AI工作空间，支持实时协作和本地优先",
-   "risk_zh": "竞争激烈，需与Notion、Microsoft等巨头差异化；技术整合复杂；用户迁移成本高",
+   "vc_backing": "AI代理是当前投资热点，a16z、General Catalyst等均有布局；本地化与隐私保护是差异化方向。",
+   "community_signal": "skyfall项目在GitHub获得3400+星，表明开发者对本地AI代理的兴趣。",
+   "target_users_zh": "开发者、隐私敏感用户、Mac用户",
+   "mvp_idea_zh": "开发macOS本地AI代理，利用Apple Silicon和本地LLM理解屏幕内容并建议操作，无需云端，强调隐私和低延迟。",
+   "risk_zh": "本地模型性能限制可能影响体验；需确保与macOS系统深度集成且不违反安全策略。",
    "related_urls": [
     {
-     "label": "MRNote on GitHub",
-     "url": "https://github.com/mrnote-ai/MRNote"
+     "label": "skyfall GitHub",
+     "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "a16z AI安全观点",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-6",
-   "title_zh": "AI代理安全测试与演练平台",
-   "title_en": "AI Agent Security Testing & Simulation Platform",
-   "track": "AI Security",
-   "confidence": "medium",
-   "vc_backing": "a16z等风投关注AI安全，但该细分领域尚处早期，融资案例不多",
-   "community_signal": "Hacker News上agent-gym项目获得关注，提供模拟网络供AI代理攻击测试",
-   "target_users_zh": "安全团队、AI开发者、企业CISO",
-   "mvp_idea_zh": "构建模拟环境，让AI代理进行安全攻防演练，评估其漏洞和风险，提供修复建议",
-   "risk_zh": "技术门槛高，需构建逼真模拟环境；市场需求待验证；安全合规要求严格",
-   "related_urls": [
-    {
-     "label": "agent-gym on Hacker News",
-     "url": "https://agent-gym.olib.dev/"
-    }
-   ]
-  },
-  {
-   "id": "opp-7",
-   "title_zh": "AI令牌消耗估算与优化工具",
-   "title_en": "AI Token Consumption Estimation & Optimization Tool",
+   "id": "opp-003",
+   "title_zh": "AI代理自动化工作流：睡眠中执行任务",
+   "title_en": "AI Agent Automation: Executing Tasks While You Sleep",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "DevTools领域受关注，但令牌优化工具尚属新兴，融资案例较少",
-   "community_signal": "Hacker News上repobankroll项目获得关注，可估算GitHub仓库的AI令牌成本",
-   "target_users_zh": "开发者、工程经理、AI项目负责人",
-   "mvp_idea_zh": "开发工具分析代码仓库，估算AI令牌消耗，提供优化建议和成本预测",
-   "risk_zh": "估算准确性依赖模型；市场较小；可能被集成到现有平台",
+   "vc_backing": "AI代理和自动化是风投关注领域，Orange Collective等新基金聚焦AI原生投资。",
+   "community_signal": "sleepytoken项目获得近3000星，反映开发者对利用闲置AI token自动执行任务的兴趣。",
+   "target_users_zh": "开发者、自由职业者、小团队",
+   "mvp_idea_zh": "构建平台，利用用户闲置的AI token（如Claude Code、Codex）在夜间自动将笔记中的想法转化为代码项目或任务。",
+   "risk_zh": "依赖第三方AI服务的token政策；自动化生成代码的质量和安全性需保障。",
    "related_urls": [
     {
-     "label": "repobankroll on Hacker News",
-     "url": "https://repobankroll.com/"
+     "label": "sleepytoken GitHub",
+     "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+     "label": "Orange Collective新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
-   "id": "opp-8",
-   "title_zh": "AI原生CAD与设计工具",
-   "title_en": "AI-Native CAD & Design Tool",
+   "id": "opp-004",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription and API Price Comparison Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "垂直SaaS受风投关注，但CAD领域专业性强，融资案例较少",
-   "community_signal": "Hacker News上TellCAD项目获得关注，提供浏览器内参数化B-rep CAD与AI结合",
-   "target_users_zh": "工程师、产品设计师、制造企业",
-   "mvp_idea_zh": "开发浏览器端参数化CAD工具，集成AI辅助设计，支持滑块调整和实时渲染",
-   "risk_zh": "技术复杂度高，需处理几何计算；专业用户要求高；竞争激烈",
+   "vc_backing": "垂直SaaS和AI工具市场受关注，但直接对标项目较少；Ribbit Capital等金融科技VC可能感兴趣。",
+   "community_signal": "lowb项目获得1500+星，显示市场对AI服务价格透明化的需求。",
+   "target_users_zh": "AI开发者、企业采购、个人用户",
+   "mvp_idea_zh": "聚合各大AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供比价、历史价格和库存监控，并内置采购CLI。",
+   "risk_zh": "数据抓取可能面临反爬虫和法律风险；盈利模式依赖佣金或广告，需平衡用户体验。",
    "related_urls": [
     {
-     "label": "TellCAD on Hacker News",
-     "url": "https://tellcad.com/"
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Ribbit Capital新基金",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
+   "title_zh": "AI教育：高中AI与LLM数学教材",
+   "title_en": "AI Education: High School AI & LLM Math Textbook",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "教育科技是垂直SaaS的一部分，Planet A等影响力基金关注社会效益。",
+   "community_signal": "AI-Xue项目获得1100+星，表明对免费AI教材的需求。",
+   "target_users_zh": "高中生、教师、自学者",
+   "mvp_idea_zh": "开发交互式AI数学教材，结合Typst和互动实验，提供英文和中文版本，并增加在线学习平台和AI辅导功能。",
+   "risk_zh": "教育市场推广周期长；需确保内容准确性和教学法有效性。",
+   "related_urls": [
+    {
+     "label": "AI-Xue GitHub",
+     "url": "https://github.com/aporiafox/AI-Xue"
+    },
+    {
+     "label": "Planet A新基金",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+    }
+   ]
+  },
+  {
+   "id": "opp-006",
+   "title_zh": "AI音频创作与实时编码引擎",
+   "title_en": "AI Audio Creation and Live Coding Engine",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "开发者工具和创意工具受风投关注，Khosla Ventures等新基金可能布局。",
+   "community_signal": "walzer项目获得1000+星，显示对轻量级音频编程工具的兴趣。",
+   "target_users_zh": "音乐人、游戏开发者、创意编码者",
+   "mvp_idea_zh": "提供基于JavaScript的实时音频编码环境，内置AI辅助作曲，并通过Rust/WASM引擎在任意应用中播放。",
+   "risk_zh": "音频编程小众市场；需建立社区和生态，与Web Audio API等竞争。",
+   "related_urls": [
+    {
+     "label": "walzer GitHub",
+     "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+     "label": "Khosla Ventures新基金",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    }
+   ]
+  },
+  {
+   "id": "opp-007",
+   "title_zh": "世界模型统一评估工具包",
+   "title_en": "Unified Evaluation Toolkit for World Models",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "AI评估和基准测试是基础设施层，受General Catalyst、a16z等关注。",
+   "community_signal": "WorldAAKit项目获得1000+星，表明对世界模型评估的需求。",
+   "target_users_zh": "AI研究人员、机器人公司、视频生成团队",
+   "mvp_idea_zh": "构建开源评估平台，涵盖视觉理解、视频生成、交互式世界响应和机器人控制，提供标准化基准和排行榜。",
+   "risk_zh": "评估标准快速演变；需持续维护并确保与最新模型兼容。",
+   "related_urls": [
+    {
+     "label": "WorldAAKit GitHub",
+     "url": "https://github.com/MassLab-SII/WorldAAKit"
+    },
+    {
+     "label": "General Catalyst投资Aries",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    }
+   ]
+  },
+  {
+   "id": "opp-008",
+   "title_zh": "本地LLM推理引擎（Apple Silicon优化）",
+   "title_en": "Local LLM Inference Engine Optimized for Apple Silicon",
+   "track": "DevTools",
+   "confidence": "high",
+   "vc_backing": "本地AI和边缘计算是投资热点，Sequoia、a16z等均有布局；Apple Silicon生态增长迅速。",
+   "community_signal": "konyok项目获得800+星，显示对高性能本地推理的需求。",
+   "target_users_zh": "Mac开发者、企业IT、隐私敏感用户",
+   "mvp_idea_zh": "用Rust开发高性能本地LLM推理引擎，支持GGUF、连续批处理和OpenAI兼容API，针对Apple Silicon优化，性能超llama.cpp两倍。",
+   "risk_zh": "与llama.cpp等成熟项目竞争；需持续优化性能并确保模型兼容性。",
+   "related_urls": [
+    {
+     "label": "konyok GitHub",
+     "url": "https://github.com/oy-ai/konyok"
+    },
+    {
+     "label": "Sequoia印度基金",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     }
    ]
   }

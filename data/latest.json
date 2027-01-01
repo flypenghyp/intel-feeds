@@ -1,12 +1,11 @@
 {
- "generated_at": "2027-01-01T15:00:57Z",
+ "generated_at": "2027-01-01T15:30:54Z",
  "count": 1200,
- "fresh": 675,
- "ok_sources": 36,
+ "fresh": 697,
+ "ok_sources": 37,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "UN News: not well-formed (invalid token): line 1, column 0"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -295,9 +294,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "error",
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "status": "ok",
+   "count": 22,
+   "error": ""
   },
   {
    "id": "gh_noaa",
@@ -512,6 +511,300 @@
  ],
  "items": [
   {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Over one-third of Po Pin Chau visitors skip New Year’s Day bookings in Hong Kong",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3380096/over-one-third-po-pin-chau-visitors-skip-new-years-day-bookings-hong-kong",
+   "summary": "More than one-third of visitors failed to turn up for their reserved slots at a popular Unesco geological site in Hong Kong on New Year’s Day, while authorities also took enforcement action in seven cases involving littering, unauthorised entry or illegal camping. The Agriculture, Fisheries and Conservation Department (AFCD) said in a social media post on Fr",
+   "published_at": "2027-01-01T15:20:04Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "id": "d1bd56c16681",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "影响有限，主要涉及本地旅游与景区管理，对跨境资本流动影响较小。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T15:20:04Z",
+   "title_zh": "香港破边洲逾三分之一游客爽约元旦预约",
+   "summary_zh": "香港联合国教科文组织地质公园热门景点破边洲元旦当天逾三分之一预约游客未到场，当局另就乱抛垃圾、擅自进入及非法露营等七宗个案采取执法行动。",
+   "ai_analysis": {
+    "impact": "反映香港生态旅游需求与景区管理压力，短期对市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注香港旅游及景区管理政策动向，暂无需调整仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Tens of thousands rally in Istanbul in support of Palestine",
+   "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+   "summary": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
+   "published_at": "2027-01-01T15:14:24Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "397bc49ce899",
+   "place": "Istanbul",
+   "region": "Europe",
+   "lat": 41.0082,
+   "lng": 28.9784,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘冲突可能推升避险资产并扰动能源与航运价格。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T15:14:24Z",
+   "title_zh": "伊斯坦布尔数万人集会声援巴勒斯坦",
+   "summary_zh": "土耳其连续第四年元旦举行集会，呼吁结束以色列在加沙的战争，数万人参与。",
+   "ai_analysis": {
+    "impact": "中东地缘紧张持续，避险情绪与能源、航运风险溢价或上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注黄金、原油及海运运价波动，适度增加避险配置。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+   "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+   "summary": "",
+   "published_at": "2027-01-01T15:07:34Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "5fa54546a42a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "可能影响AI与半导体板块情绪及股指表现。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T15:07:34Z",
+   "title_zh": "Cleo Fields减持英伟达居披露交易之首",
+   "summary_zh": "议员Cleo Fields出售英伟达股票，为披露的股票交易中规模最大的一笔。",
+   "ai_analysis": {
+    "impact": "议员减持信号或引发对AI龙头估值的关注，短期情绪扰动。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注AI与半导体板块资金流向，暂不调整仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Israeli strikes in Gaza kill at least 14",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 14 Palestinians in one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family kil",
+   "published_at": "2027-01-01T15:01:43Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "614c0a7df735",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘冲突升级可能推升避险需求并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T15:01:43Z",
+   "title_zh": "以色列空袭加沙致至少14人死亡",
+   "summary_zh": "加沙城空袭致至少一个家庭七人遇难，约旦河西岸定居者与士兵冲突，为新政府上台以来最血腥单日之一。",
+   "ai_analysis": {
+    "impact": "中东局势恶化，避险资产与能源价格面临上行压力。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注黄金与原油走势，评估中东风险敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+   "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+   "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis influence where they go away. As the tra",
+   "published_at": "2027-01-01T15:00:22Z",
+   "category_hint": "trade",
+   "score_hint": 67,
+   "domain": "trade",
+   "id": "f382961dbfc6",
+   "place": "Dubai",
+   "region": "Middle East",
+   "lat": 25.2048,
+   "lng": 55.2708,
+   "financial_assets": [
+    "黄金与避险",
+    "AI 与半导体",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "financial_impact": "影响旅游、航空及中东相关消费板块，或波及外汇与股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T15:00:22Z",
+   "title_zh": "英国“阳光星期六”假期计划受伊朗战争、AI与气候危机影响",
+   "summary_zh": "迪拜预订量骤降，土耳其、埃及及中东价格下调，近四分之一英国人计划今年不出游。",
+   "ai_analysis": {
+    "impact": "地缘冲突与气候因素改变旅游需求结构，相关行业承压。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注旅游航空板块及中东消费敞口，暂不调整仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for eve",
+   "published_at": "2027-01-01T14:59:02Z",
+   "category_hint": "trade",
+   "score_hint": 68,
+   "domain": "trade",
+   "id": "373e716566ca",
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险",
+    "外汇市场"
+   ],
+   "financial_impact": "对金融市场影响有限，主要涉及城市形象与旅游信心。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:59:02Z",
+   "title_zh": "伦敦跨年活动传递“团结”信息",
+   "summary_zh": "伦敦市长办公室称跨年烟花旨在传递团结信息，活动包含阿滕伯勒的“关键警告”，被视为对特朗普等批评者的回应。",
+   "ai_analysis": {
+    "impact": "象征性事件，对市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "无需采取行动，持续观察。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+   "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+   "published_at": "2027-01-01T14:57:25Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "a0071b49a6ec",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "社会秩序事件对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:57:25Z",
+   "title_zh": "荷兰首个禁烟花跨年夜爆发混乱",
+   "summary_zh": "鹿特丹数十人被捕，有人用烟花袭击警察。",
+   "ai_analysis": {
+    "impact": "局部治安事件，对市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "无需采取行动，持续观察。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+   "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel&#039;s appointment to UNICEF&#039;s executive board.",
+   "published_at": "2027-01-01T14:51:36Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "cd757636e75b",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "国际组织争议或影响外交关系，对市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:51:36Z",
+   "title_zh": "无国界医生批评以色列获任联合国儿童基金会执行局成员",
+   "summary_zh": "无国界医生主席Defourny批评以色列被任命为联合国儿童基金会执行局成员。",
+   "ai_analysis": {
+    "impact": "外交摩擦升温，对金融市场直接影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注国际组织与外交动向，暂不调整仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
@@ -521,20 +814,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "97ea3580afa7",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘冲突升级或推升避险需求并扰动能源与航运。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:47:35Z",
    "title_zh": "黎巴嫩称24名士兵及安全人员被抗议者打伤",
    "summary_zh": "黎巴嫩军方称，贝鲁特真主党抗议活动中有两人被捕，24名士兵和安全人员受伤。",
    "ai_analysis": {
@@ -545,6 +824,56 @@
      "finance"
     ],
     "action": "关注黄金、原油及中东相关风险敞口。"
+   },
+   "financial_impact": "地缘冲突升级或推升避险需求并扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "97ea3580afa7",
+   "place": "Lebanon",
+   "region": "Middle East",
+   "lat": 33.8547,
+   "lng": 35.8623,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:47:35Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
+   "url": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8&.tsrc=rss",
+   "summary": "Key TakeawaysFuturum CEO Daniel Newman says Nvidia and Micron are set to bring about half of the S&P 500’s 2027 earnings growth, and he’s bullish after both stocks fell. Analysts expect Nvidia’s normalized EPS to rise 72% in the year ending January 2028, yet the stock trades at 9.",
+   "published_at": "2027-01-01T14:42:33Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "233d4e1abde8",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "可能提振AI与半导体板块及全球股指情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T14:42:33Z",
+   "title_zh": "观点：英伟达与美光被“严重低估”，贡献2027年半数利润增长",
+   "summary_zh": "Futurum CEO Daniel Newman称英伟达与美光将贡献标普500指数2027年约半数盈利增长，两股下跌后仍看多。",
+   "ai_analysis": {
+    "impact": "乐观观点或支撑AI龙头估值，短期情绪偏正面。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注AI与半导体板块资金流向，可适度关注相关标的。"
    },
    "ai_enriched": true
   },
@@ -558,20 +887,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "85b83bcf5641",
-   "place": "Moscow",
-   "region": "Europe",
-   "lat": 55.7558,
-   "lng": 37.6173,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "战争长期化预期或支撑避险资产与能源风险溢价。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:39:55Z",
    "title_zh": "战争持续之际，俄罗斯人对2027年的希望与担忧",
    "summary_zh": "BBC记者在莫斯科采访民众，了解他们对来年的看法。",
    "ai_analysis": {
@@ -583,7 +898,21 @@
     ],
     "action": "跟踪俄乌局势与制裁动向对能源价格的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "战争长期化预期或支撑避险资产与能源风险溢价。",
+   "ai_enriched": true,
+   "id": "85b83bcf5641",
+   "place": "Moscow",
+   "region": "Europe",
+   "lat": 55.7558,
+   "lng": 37.6173,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:39:55Z"
   },
   {
    "source": "gh_yahoo",
@@ -595,21 +924,6 @@
    "category_hint": "finance",
    "score_hint": 65,
    "domain": "finance",
-   "id": "f9394b0fb368",
-   "place": "Wall Street",
-   "region": "North America",
-   "lat": 40.7074,
-   "lng": -74.0113,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "AI龙头估值重估可能传导至半导体板块与主要股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:37:14Z",
    "title_zh": "英伟达远期市盈率仅9.3倍，华尔街兴趣减退",
    "summary_zh": "英伟达季度营收翻倍，但股价经历多年来最差季度，看多分析师减少；市场分歧在于低估还是价值陷阱。",
    "ai_analysis": {
@@ -621,7 +935,22 @@
     ],
     "action": "关注英伟达财报与分析师预期变化，控制AI板块仓位。"
    },
-   "ai_enriched": true
+   "financial_impact": "AI龙头估值重估可能传导至半导体板块与主要股指。",
+   "ai_enriched": true,
+   "id": "f9394b0fb368",
+   "place": "Wall Street",
+   "region": "North America",
+   "lat": 40.7074,
+   "lng": -74.0113,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:37:14Z"
   },
   {
    "source": "gh_investing",
@@ -633,20 +962,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "4f2f1d37469c",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "半导体供应链与出口管制风险上升，影响相关股指与汇率。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T14:36:31Z",
    "title_zh": "美国对华芯片限制即将立法，或引发贸易紧张再起",
    "summary_zh": "美国对华芯片出口限制措施即将成为法律，可能重新激化中美贸易摩擦。",
    "ai_analysis": {
@@ -659,7 +974,21 @@
     ],
     "action": "评估芯片供应链敞口，关注中方反制措施。"
    },
-   "ai_enriched": true
+   "financial_impact": "半导体供应链与出口管制风险上升，影响相关股指与汇率。",
+   "ai_enriched": true,
+   "id": "4f2f1d37469c",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T14:36:31Z"
   },
   {
    "source": "gh_aljazeera",
@@ -671,20 +1000,6 @@
    "category_hint": "military",
    "score_hint": 56,
    "domain": "military",
-   "id": "d5338e9ce0d0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "自然灾害对全球金融市场影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:35:31Z",
    "title_zh": "秘鲁洪水冲走殡葬车辆，家属紧急抢救棺材",
    "summary_zh": "秘鲁北部坦博格兰德发生洪水，亲属和邻居涉水抢救被冲走的棺材。",
    "ai_analysis": {
@@ -696,7 +1011,21 @@
     ],
     "action": "关注秘鲁灾情对当地基础设施的潜在影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "自然灾害对全球金融市场影响有限。",
+   "ai_enriched": true,
+   "id": "d5338e9ce0d0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:35:31Z"
   },
   {
    "source": "gh_guardian",
@@ -708,20 +1037,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "1ed5dbef9a93",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "社会事件对金融市场无实质影响。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:33:03Z",
    "title_zh": "伯明翰数百人连续第三年参加虚假跨年烟花活动",
    "summary_zh": "尽管市政厅明确警告无烟花表演，人群仍聚集在百年广场参加不存在的跨年烟花秀，已连续第三年发生。",
    "ai_analysis": {
@@ -733,7 +1048,21 @@
     ],
     "action": "无需特别金融应对。"
    },
-   "ai_enriched": true
+   "financial_impact": "社会事件对金融市场无实质影响。",
+   "ai_enriched": true,
+   "id": "1ed5dbef9a93",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:33:03Z"
   },
   {
    "source": "gh_nyt",
@@ -820,19 +1149,6 @@
    "category_hint": "finance",
    "score_hint": 54,
    "domain": "finance",
-   "id": "9cc645f86878",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘政治风险上升或推升避险资产与外汇波动。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T14:19:19Z",
    "title_zh": "特朗普、古巴与全球冲突的配方",
    "summary_zh": "评论认为，将世界划分为势力范围并无视国际法，将反噬美国及西方联盟。",
    "ai_analysis": {
@@ -844,7 +1160,20 @@
     ],
     "action": "关注对古巴制裁及拉美地缘风险对市场的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "地缘政治风险上升或推升避险资产与外汇波动。",
+   "ai_enriched": true,
+   "id": "9cc645f86878",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T14:19:19Z"
   },
   {
    "source": "gh_aljazeera",
@@ -856,20 +1185,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "f9a914f6df5b",
-   "place": "Canada",
-   "region": "North America",
-   "lat": 56.1304,
-   "lng": -106.3468,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "北美汽车供应链成本上升，影响相关股指与汇率。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:16:47Z",
    "title_zh": "特朗普上调加拿大汽车关税：贸易战重大升级",
    "summary_zh": "此前受贸易协定保护的部分零部件将被征税，加剧加拿大汽车工厂压力。",
    "ai_analysis": {
@@ -882,7 +1197,21 @@
     ],
     "action": "评估北美汽车供应链敞口，关注加元与相关股指波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "北美汽车供应链成本上升，影响相关股指与汇率。",
+   "ai_enriched": true,
+   "id": "f9a914f6df5b",
+   "place": "Canada",
+   "region": "North America",
+   "lat": 56.1304,
+   "lng": -106.3468,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T14:16:47Z"
   },
   {
    "source": "gh_nyt",
@@ -43954,326 +44283,6 @@
    "expires_at": "2027-06-28T22:00:05Z",
    "title_zh": "Monday.com（MNDY）跌幅超过大盘：你需要了解的情况",
    "summary_zh": "Monday.com（MNDY）在最新交易日收于66.15美元，较上一交易日收盘下跌1.12%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Diebold Nixdorf, Incorporated (DBD) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/diebold-nixdorf-incorporated-dbd-sees-220004762.html?.tsrc=rss",
-   "summary": "In the closing of the recent trading day, Diebold Nixdorf, Incorporated (DBD) stood at $50.31, denoting a -2.31% move from the preceding trading day.",
-   "published_at": "2026-12-30T22:00:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "fe717d6c383f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:00:04Z",
-   "title_zh": "迪堡利多富公司（DBD）跌幅明显超过大盘：需了解的事实",
-   "summary_zh": "迪堡利多富公司（DBD）在最近一个交易日收盘时报50.31美元，较前一交易日下跌2.31%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Cadence Design Systems (CDNS) Falls More Steeply Than Broader Market: What Investors Need to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-design-systems-cdns-falls-220004975.html?.tsrc=rss",
-   "summary": "In the closing of the recent trading day, Cadence Design Systems (CDNS) stood at $272.15, denoting a -2.46% move from the preceding trading day.",
-   "published_at": "2026-12-30T22:00:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "238e387f5894",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:00:04Z",
-   "title_zh": "楷登电子（CDNS）跌幅超过大盘：投资者需知",
-   "summary_zh": "楷登电子（CDNS）在最近一个交易日收盘时报272.15美元，较前一交易日下跌2.46%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Gladstone Commercial (GOOD) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/gladstone-commercial-good-sees-more-220004991.html?.tsrc=rss",
-   "summary": "The latest trading day saw Gladstone Commercial (GOOD) settling at $8.63, representing a -2.6% change from its previous close.",
-   "published_at": "2026-12-30T22:00:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "4d195032f810",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:00:04Z",
-   "title_zh": "Gladstone Commercial（GOOD）跌幅明显超过大盘：需了解的事实",
-   "summary_zh": "Gladstone Commercial（GOOD）在最新交易日收于8.63美元，较上一交易日收盘下跌2.6%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "VALE S.A. (VALE) Dips More Than Broader Market: What You Should Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/vale-vale-dips-more-broader-220004824.html?.tsrc=rss",
-   "summary": "VALE S.A. (VALE) reached $9.47 at the closing of the latest trading day, reflecting a -1.76% change compared to its last close.",
-   "published_at": "2026-12-30T22:00:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "e9c4b7e4d36f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:00:04Z",
-   "title_zh": "淡水河谷（VALE）跌幅超过大盘：你需要了解的情况",
-   "summary_zh": "淡水河谷（VALE）最新交易日收于9.47美元，较上一交易日收盘下跌1.76%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "Opinion | My 2026 Calls: Right and Wrong",
-   "url": "https://www.wsj.com/opinion/my-2026-calls-right-and-wrong-819f399f?mod=rss_worldnews",
-   "summary": "I knew voters would hand Trump a rebuke but didn’t expect the blue wave to be so big.",
-   "published_at": "2026-12-30T21:59:00Z",
-   "category_hint": "finance",
-   "score_hint": 52,
-   "domain": "finance",
-   "title_zh": "评论：我的2026年预测对与错",
-   "summary_zh": "作者回顾2026年预测，称预判选民将惩罚特朗普，但未料到蓝潮规模如此之大。",
-   "ai_analysis": {
-    "impact": "宏观政治评论，短期市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "politics"
-    ],
-    "action": "关注中期选举后政策走向。"
-   },
-   "financial_impact": "政治格局变化或影响政策与市场预期。",
-   "ai_enriched": true,
-   "id": "be6c2f9428c5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T21:59:00Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Riot Platforms extends credit facility maturity and increases loan margins",
-   "url": "https://www.investing.com/news/sec-filings/riot-platforms-extends-credit-facility-maturity-and-increases-loan-margins-93CH-5108046",
-   "summary": "",
-   "published_at": "2026-12-30T21:53:10Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "fc202803a0f7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "融资成本上升，或影响加密矿业板块估值。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T21:53:10Z",
-   "title_zh": "Riot Platforms延长信贷额度期限并上调贷款利率",
-   "summary_zh": "比特币矿企Riot Platforms延长信贷安排到期日，同时提高贷款利差，反映融资成本上升。",
-   "ai_analysis": {
-    "impact": "加密相关资产与高收益债风险偏好或受扰动。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "crypto"
-    ],
-    "action": "关注加密矿业融资环境与相关股票波动。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
-   "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
-   "summary": "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400.",
-   "published_at": "2026-12-30T21:52:00Z",
-   "category_hint": "finance",
-   "score_hint": 62,
-   "domain": "finance",
-   "title_zh": "土耳其运出俄制导弹系统，曾因此被排除F-35采购",
-   "summary_zh": "在美土围绕土耳其持有S-400系统多年紧张后，土耳其决定运出该系统，此举或缓和与华盛顿的防务关系。",
-   "ai_analysis": {
-    "impact": "美土防务关系或缓和，土耳其资产风险溢价下降。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注土耳其里拉与防务股反应。"
-   },
-   "financial_impact": "地缘缓和或改善土耳其资产风险溢价，关注外汇与股指。",
-   "ai_enriched": true,
-   "id": "d345896b31ea",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T21:52:00Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Viking Therapeutics, Inc. (VKTX) Declines More Than Market: Some Information for Investors",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/viking-therapeutics-inc-vktx-declines-215005525.html?.tsrc=rss",
-   "summary": "Viking Therapeutics, Inc. (VKTX) closed at $27.42 in the latest trading session, marking a -2.77% move from the prior day.",
-   "published_at": "2026-12-30T21:50:05Z",
-   "category_hint": "finance",
-   "score_hint": 61,
-   "domain": "finance",
-   "id": "51bd2be52aa7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T21:50:05Z",
-   "title_zh": "Viking Therapeutics（VKTX）跌幅超过大盘：投资者须知",
-   "summary_zh": "Viking Therapeutics（VKTX）在最近一个交易日收于27.42美元，较前一日下跌2.77%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "SharkNinja, Inc. (SN) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-inc-sn-sees-more-215005561.html?.tsrc=rss",
-   "summary": "In the most recent trading session, SharkNinja, Inc. (SN) closed at $244.33, indicating a -1.1% shift from the previous trading day.",
-   "published_at": "2026-12-30T21:50:05Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "71d281170f7a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T21:50:05Z",
-   "title_zh": "SharkNinja（SN）跌幅超过大盘：需了解的事实",
-   "summary_zh": "在最近一个交易日，SharkNinja（SN）收于244.33美元，较前一交易日下跌1.1%。",
    "ai_analysis": {
     "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
     "direction": "watch",

@@ -1,13 +1,11 @@
 {
- "generated_at": "2027-01-01T22:31:06Z",
+ "generated_at": "2027-01-01T23:00:59Z",
  "count": 1200,
- "fresh": 667,
- "ok_sources": 35,
+ "fresh": 697,
+ "ok_sources": 37,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -286,9 +284,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -386,9 +384,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -513,29 +511,238 @@
  ],
  "items": [
   {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
-   "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
-   "summary": "The president has been considering a new wave of attacks, which could reignite the unpopular war.",
-   "published_at": "2027-01-01T22:21:00Z",
+   "source": "gh_oilprice",
+   "source_name": "OilPrice",
+   "title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
+   "url": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
+   "summary": "The U.S. strike on Cuba has brought into sharp focus the Cuba-China trade in critical minerals and energy as analysts question whether Cuba’s cobalt and nickel deposits may have played a role in the Trump Administration’s decision to hit a naval shipyard and military facility in Havana. US President Donald Trump said after Monday’s strikes that he wanted to ",
+   "published_at": "2027-01-01T23:00:00Z",
+   "category_hint": "resources",
+   "score_hint": 69,
+   "domain": "resources",
+   "id": "4815b1701e91",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "原油与能源",
+    "关键矿产"
+   ],
+   "financial_impact": "可能影响原油、工业金属价格与通胀预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T23:00:00Z",
+   "title_zh": "美国打击古巴后，古巴关键矿产受到审视",
+   "summary_zh": "美国对古巴的军事打击使古巴与中国的关键矿产及能源贸易成为焦点，分析人士质疑古巴钴、镍矿藏是否影响了特朗普政府打击哈瓦那海军船厂和军事设施的决定。",
+   "ai_analysis": {
+    "impact": "关键矿产与能源供应链不确定性上升，或推高相关金属风险溢价。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "resources",
+     "military",
+     "finance"
+    ],
+    "action": "跟踪古巴钴镍出口与中古贸易动态，评估关键矿产供应风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "At Least 29 Killed in Colombia Airstrike Targeting Paramilitaries",
+   "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+   "summary": "The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.",
+   "published_at": "2027-01-01T22:55:24Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "3f6489945ea6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能推升避险需求并扰动能源与航运。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "哥伦比亚空袭打击准军事组织致至少29人死亡",
+   "summary_zh": "这是哥伦比亚新总统任内最致命的空袭，数小时后，被指为ELN武装组织发动的袭击在陆军基地附近造成两名平民死亡。",
+   "ai_analysis": {
+    "impact": "哥伦比亚安全局势恶化，地缘风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注哥伦比亚局势对黄金、原油及拉美资产的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "summary": "Britain withdraws staff fro Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by t",
+   "published_at": "2027-01-01T22:48:52Z",
+   "category_hint": "trade",
+   "score_hint": 63,
+   "domain": "trade",
+   "title_zh": "美或考虑重启对伊打击，伊朗周边外交活动密集",
+   "summary_zh": "英国撤出外交人员、以色列军队高度戒备，德黑兰与邻国展开磋商；报道称特朗普与白宫高层上周讨论重启对伊军事行动选项，引发局势升级担忧。",
+   "ai_analysis": {
+    "impact": "美伊军事冲突风险上升，可能推高原油风险溢价、扰动霍尔木兹海峡航运，并引发全球风险资产波动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "trade",
+     "energy",
+     "fx"
+    ],
+    "action": "关注原油与海运运价，评估股指与外汇敞口，适度增配黄金等避险资产。"
+   },
+   "financial_impact": "油价与海运运价或上行，避险资产走强，股指承压。",
+   "ai_enriched": true,
+   "id": "79730323f917",
+   "place": "Wall Street",
+   "region": "North America",
+   "lat": 40.7074,
+   "lng": -74.0113,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:48:52Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+   "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+   "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+   "published_at": "2027-01-01T22:47:27Z",
+   "category_hint": "military",
+   "score_hint": 55,
+   "domain": "military",
+   "title_zh": "全球冲突持续，教宗良十四世呼吁和平",
+   "summary_zh": "教宗在新年呼吁世界和谐，批评当今世界过度崇拜权力。",
+   "ai_analysis": {
+    "impact": "避险情绪温和上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪地缘局势与能源价格。"
+   },
+   "financial_impact": "地缘冲突可能推升避险需求并扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "7321ed85756c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "利率与债市",
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:47:27Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+   "summary": "",
+   "published_at": "2027-01-01T22:47:16Z",
    "category_hint": "finance",
-   "score_hint": 62,
+   "score_hint": 51,
    "domain": "finance",
-   "id": "4ff5f91cf26d",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
+   "title_zh": "比特币受制于5万美元下方，2027年利率压力加剧",
+   "summary_zh": "市场预期2027年利率环境仍偏紧，比特币价格承压于5万美元下方。",
+   "ai_analysis": {
+    "impact": "加密资产与风险资产承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率路径与加密资产波动，控制风险敞口。"
+   },
+   "financial_impact": "利率预期传导至股指、债市与外汇。",
+   "ai_enriched": true,
+   "id": "ac6f681ee3bf",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T22:47:16Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+   "url": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/?.tsrc=rss",
+   "summary": "Even some of the stock market's biggest winners have lost half their value while the overall market was doing just fine.",
+   "published_at": "2027-01-01T22:38:01Z",
+   "category_hint": "finance",
+   "score_hint": 61,
+   "domain": "finance",
+   "id": "a9f51eb072ea",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
    "financial_assets": [
     "黄金与避险",
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "避险情绪升温，黄金与美债受益，股指承压，油价与外汇波动加大。",
+   "financial_impact": "影响股指、利率与外汇市场情绪。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T22:21:00Z",
+   "expires_at": "2027-06-30T22:38:01Z",
+   "title_zh": "巴菲特称应做好持股腰斩的准备，历史证明他是对的",
+   "summary_zh": "即便是一些股市大赢家，也曾在整体市场表现良好时市值腰斩。",
+   "ai_analysis": {
+    "impact": "提示个股回撤风险，市场波动预期上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "审视持仓集中度与回撤承受力，做好风险管理。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
+   "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+   "summary": "The president has been considering a new wave of attacks, which could reignite the unpopular war.",
+   "published_at": "2027-01-01T22:37:00Z",
+   "category_hint": "finance",
+   "score_hint": 62,
+   "domain": "finance",
    "title_zh": "特朗普与国安团队会商伊朗，潜在打击临近",
    "summary_zh": "特朗普正考虑对伊朗发动新一轮打击，可能重启不受欢迎的战争，地缘风险上升。",
    "ai_analysis": {
@@ -546,6 +753,96 @@
      "military"
     ],
     "action": "增配黄金与避险资产，对冲股指下行风险，关注油价与外汇波动。"
+   },
+   "financial_impact": "避险情绪升温，黄金与美债受益，股指承压，油价与外汇波动加大。",
+   "ai_enriched": true,
+   "id": "4ff5f91cf26d",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:37:00Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+   "summary": "",
+   "published_at": "2027-01-01T22:36:19Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "title_zh": "美国对华芯片限制即将立法，或引发贸易紧张再起",
+   "summary_zh": "美国对华芯片出口限制措施即将成为法律，可能重新激化中美贸易摩擦。",
+   "ai_analysis": {
+    "impact": "中美科技摩擦升级，半导体板块承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade",
+     "technology"
+    ],
+    "action": "评估芯片供应链敞口，关注中方反制措施。"
+   },
+   "financial_impact": "半导体供应链与出口管制风险上升，影响相关股指与汇率。",
+   "ai_enriched": true,
+   "id": "4f2f1d37469c",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T22:36:19Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Did Iran supply Cuba with drones? What we know about US claims",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+   "published_at": "2027-01-01T22:32:50Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "debe8cc48d58",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能推升避险并扰动能源与航运运价。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:32:50Z",
+   "title_zh": "伊朗是否向古巴提供无人机？美方说法解析",
+   "summary_zh": "有关伊朗与古巴无人机项目的说法可追溯至2025年7月美国国务院的一份报告。",
+   "ai_analysis": {
+    "impact": "美伊古关系紧张，地缘与航运风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪美方指控进展及对海运运价、原油的影响。"
    },
    "ai_enriched": true
   },
@@ -665,26 +962,13 @@
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
    "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
    "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer, 37, after ",
    "published_at": "2027-01-01T21:59:00Z",
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "95fee147e034",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "属地方治安事件，对贸易与金融市场影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T21:59:00Z",
    "title_zh": "西澳女子遇袭身亡，嫌疑人已被拘押",
    "summary_zh": "西澳发生严重袭击事件，一名女子死亡、另一人住院，公众协助警方抓获37岁嫌疑人。",
    "ai_analysis": {
@@ -695,7 +979,20 @@
     ],
     "action": "维持关注，无需调整仓位。"
    },
-   "ai_enriched": true
+   "financial_impact": "属地方治安事件，对贸易与金融市场影响有限。",
+   "ai_enriched": true,
+   "id": "95fee147e034",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:59:00Z"
   },
   {
    "source": "gh_ft",
@@ -735,46 +1032,6 @@
    "expires_at": "2027-06-30T21:57:45Z"
   },
   {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military ac",
-   "published_at": "2027-01-01T21:56:51Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "美或考虑重启对伊打击，伊朗周边外交活动密集",
-   "summary_zh": "英国撤出外交人员、以色列军队高度戒备，德黑兰与邻国展开磋商；报道称特朗普与白宫高层上周讨论重启对伊军事行动选项，引发局势升级担忧。",
-   "ai_analysis": {
-    "impact": "美伊军事冲突风险上升，可能推高原油风险溢价、扰动霍尔木兹海峡航运，并引发全球风险资产波动。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "trade",
-     "energy",
-     "fx"
-    ],
-    "action": "关注原油与海运运价，评估股指与外汇敞口，适度增配黄金等避险资产。"
-   },
-   "financial_impact": "油价与海运运价或上行，避险资产走强，股指承压。",
-   "ai_enriched": true,
-   "id": "79730323f917",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T21:56:51Z"
-  },
-  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
@@ -784,19 +1041,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "d7d03acc4bb9",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "个股层面影响为主，对大盘传导有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T21:55:40Z",
    "title_zh": "Crocs十年回报超17倍，但中途曾长期停滞",
    "summary_zh": "Crocs从被嘲笑的泡沫洞洞鞋逆袭为市场大赢家，但期间有相当长一段投资者几乎无收益，需判断当前估值是便宜还是陷阱。",
    "ai_analysis": {
@@ -807,7 +1051,20 @@
     ],
     "action": "评估估值与增长动能，谨慎追高。"
    },
-   "ai_enriched": true
+   "financial_impact": "个股层面影响为主，对大盘传导有限。",
+   "ai_enriched": true,
+   "id": "d7d03acc4bb9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:55:40Z"
   },
   {
    "source": "gh_investing",
@@ -819,19 +1076,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "45fd331bd4ff",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "机构选股信号可能带动相关板块资金流入。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T21:54:27Z",
    "title_zh": "花旗公布美国多元行业与工程建筑首选股",
    "summary_zh": "花旗发布美国多元行业及工程建筑板块的股票首选名单。",
    "ai_analysis": {
@@ -842,7 +1086,20 @@
     ],
     "action": "跟踪相关板块资金流向与评级变化。"
    },
-   "ai_enriched": true
+   "financial_impact": "机构选股信号可能带动相关板块资金流入。",
+   "ai_enriched": true,
+   "id": "45fd331bd4ff",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:54:27Z"
   },
   {
    "source": "gh_yahoo",
@@ -890,20 +1147,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "812e4b17031c",
-   "place": "New York",
-   "region": "North America",
-   "lat": 40.7128,
-   "lng": -74.006,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险需求上升，能源与股指短期波动加大。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T21:49:52Z",
    "title_zh": "纽约卡车爆炸致多人受伤",
    "summary_zh": "元旦曼哈顿一辆厢式卡车爆炸，至少8人受伤、2人重伤，安全风险上升。",
    "ai_analysis": {
@@ -915,7 +1158,21 @@
     ],
     "action": "关注避险资产与能源价格，警惕股指短期波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险需求上升，能源与股指短期波动加大。",
+   "ai_enriched": true,
+   "id": "812e4b17031c",
+   "place": "New York",
+   "region": "North America",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:49:52Z"
   },
   {
    "source": "gh_bbc",
@@ -964,20 +1221,6 @@
    "category_hint": "military",
    "score_hint": 56,
    "domain": "military",
-   "id": "30998ff896a4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "能源、农业与航运可能受扰动，保险损失上升。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T21:46:06Z",
    "title_zh": "新年风暴袭击加州",
    "summary_zh": "持续数日的冬季风暴导致南加州多地发布洪水预警。",
    "ai_analysis": {
@@ -989,7 +1232,21 @@
     ],
     "action": "关注能源与航运价格及保险损失。"
    },
-   "ai_enriched": true
+   "financial_impact": "能源、农业与航运可能受扰动，保险损失上升。",
+   "ai_enriched": true,
+   "id": "30998ff896a4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:46:06Z"
   },
   {
    "source": "gh_yahoo",
@@ -1250,44 +1507,6 @@
    "expires_at": "2027-06-30T20:52:08Z"
   },
   {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-   "summary": "",
-   "published_at": "2027-01-01T20:42:21Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "title_zh": "美国对华芯片限制即将立法，或引发贸易紧张再起",
-   "summary_zh": "美国对华芯片出口限制措施即将成为法律，可能重新激化中美贸易摩擦。",
-   "ai_analysis": {
-    "impact": "中美科技摩擦升级，半导体板块承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade",
-     "technology"
-    ],
-    "action": "评估芯片供应链敞口，关注中方反制措施。"
-   },
-   "financial_impact": "半导体供应链与出口管制风险上升，影响相关股指与汇率。",
-   "ai_enriched": true,
-   "id": "4f2f1d37469c",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T20:42:21Z"
-  },
-  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
@@ -1361,43 +1580,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T20:38:39Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-   "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-   "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
-   "published_at": "2027-01-01T20:35:52Z",
-   "category_hint": "military",
-   "score_hint": 55,
-   "domain": "military",
-   "title_zh": "全球冲突持续，教宗良十四世呼吁和平",
-   "summary_zh": "教宗在新年呼吁世界和谐，批评当今世界过度崇拜权力。",
-   "ai_analysis": {
-    "impact": "避险情绪温和上升。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪地缘局势与能源价格。"
-   },
-   "financial_impact": "地缘冲突可能推升避险需求并扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "7321ed85756c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "利率与债市",
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:35:52Z"
   },
   {
    "source": "gh_nyt",
@@ -7598,19 +7780,6 @@
    "category_hint": "weather",
    "score_hint": 48,
    "domain": "weather",
-   "id": "92c80d92e0ea",
-   "place": "New York",
-   "region": "North America",
-   "lat": 40.7128,
-   "lng": -74.006,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "人文报道，无直接金融市场影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T12:00:00Z",
    "title_zh": "联合国导游向世界敞开大门",
    "summary_zh": "1962年一名访客从纽约联合国总部寄出明信片，讲述各国人士齐聚维护和平、帮助儿童的故事。",
    "ai_analysis": {
@@ -7621,7 +7790,20 @@
     ],
     "action": "无需操作。"
    },
-   "ai_enriched": true
+   "financial_impact": "人文报道，无直接金融市场影响。",
+   "ai_enriched": true,
+   "id": "92c80d92e0ea",
+   "place": "New York",
+   "region": "North America",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:00:00Z"
   },
   {
    "source": "gh_aljazeera",
@@ -9731,42 +9913,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T08:55:18Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-   "summary": "",
-   "published_at": "2027-01-01T08:52:26Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "比特币受制于5万美元下方，2027年利率压力加剧",
-   "summary_zh": "市场预期2027年利率环境仍偏紧，比特币价格承压于5万美元下方。",
-   "ai_analysis": {
-    "impact": "加密资产与风险资产承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率路径与加密资产波动，控制风险敞口。"
-   },
-   "financial_impact": "利率预期传导至股指、债市与外汇。",
-   "ai_enriched": true,
-   "id": "ac6f681ee3bf",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T08:52:26Z"
   },
   {
    "source": "gh_scmp",
@@ -44203,151 +44349,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T00:06:23Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-   "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
-   "summary": "",
-   "published_at": "2026-12-31T00:06:07Z",
-   "category_hint": "finance",
-   "score_hint": 61,
-   "domain": "finance",
-   "title_zh": "沙特解除吉赞警报，UKMTO称油轮在炼厂遇袭",
-   "summary_zh": "沙特解除吉赞地区警报，英国海事贸易行动办公室称一艘油轮在炼厂附近遭袭。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、海运运价（Saudi Arabia）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "resources",
-     "military"
-    ],
-    "action": "关注油轮运价与原油风险溢价。"
-   },
-   "financial_impact": "红海与波斯湾航运风险上升，或推高油轮运价与原油风险溢价。",
-   "ai_enriched": true,
-   "id": "f1fb90d73e56",
-   "place": "Saudi Arabia",
-   "region": "Middle East",
-   "lat": 23.8859,
-   "lng": 45.0792,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T00:06:07Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times",
-   "url": "https://www.fool.com/investing/2026/12/30/4-financial-stocks-to-buy-that-rose-in-2022-while-the-fed-raised-rates-7-times/?.tsrc=rss",
-   "summary": "The Federal Reserve appears to be heading into a new rate-hike cycle, and these four insurance companies have a proven track record in that environment.",
-   "published_at": "2026-12-31T00:05:01Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "美联储七次加息期间仍上涨的四只金融股",
-   "summary_zh": "美联储或进入新一轮加息周期，四家保险公司在加息环境中表现稳健。",
-   "ai_analysis": {
-    "impact": "利率上行提升保险投资收益，但需警惕信用与估值风险。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注加息路径与保险板块配置机会。"
-   },
-   "financial_impact": "加息周期利好保险类金融股，关注利率与债市、全球主要股指、外汇市场。",
-   "ai_enriched": true,
-   "id": "0d34e68593ac",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:05:01Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Barfresh Food Group appoints MaloneBailey as new auditor after Eide Bailly resignation",
-   "url": "https://www.investing.com/news/sec-filings/barfresh-food-group-appoints-malonebailey-as-new-auditor-after-eide-bailly-resignation-93CH-5108375",
-   "summary": "",
-   "published_at": "2026-12-31T00:03:56Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "f50381061ed3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "审计师变更或引发治理与披露风险担忧，关注全球主要股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:03:56Z",
-   "title_zh": "Barfresh Food Group在Eide Bailly辞任后任命MaloneBailey为新审计师",
-   "summary_zh": "Barfresh更换审计师，或反映财务报告或内控方面存在分歧。",
-   "ai_analysis": {
-    "impact": "审计变更可能增加财务不确定性，影响投资者信心。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注公司后续财报披露与内控整改。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_reliefweb",
-   "source_name": "ReliefWeb",
-   "title": "Poland: Economic Inclusion Working Group Meeting Minutes - 29 October 2026",
-   "url": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-29-october-2026",
-   "summary": "Countries: Poland, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file.",
-   "published_at": "2026-12-31T00:03:21Z",
-   "category_hint": "weather",
-   "score_hint": 52,
-   "domain": "weather",
-   "title_zh": "波兰：经济包容工作组会议纪要（2026年10月29日）",
-   "summary_zh": "联合国难民署发布波兰与乌克兰经济包容工作组会议纪要。",
-   "ai_analysis": {
-    "impact": "难民经济融入政策或影响地区劳动力与财政支出。",
-    "direction": "watch",
-    "cross_domain": [
-     "weather",
-     "trade"
-    ],
-    "action": "跟踪乌克兰难民安置与经济包容政策进展。"
-   },
-   "financial_impact": "难民安置与能源、航运扰动相关，关注原油与能源、海运运价。",
-   "ai_enriched": true,
-   "id": "40a7ee04003d",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:03:21Z"
   }
  ]
 }

@@ -1,13 +1,11 @@
 {
- "generated_at": "2027-01-01T18:31:13Z",
+ "generated_at": "2027-01-01T19:01:00Z",
  "count": 1200,
- "fresh": 667,
- "ok_sources": 35,
+ "fresh": 697,
+ "ok_sources": 37,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -286,9 +284,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -386,9 +384,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -513,6 +511,268 @@
  ],
  "items": [
   {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+   "published_at": "2027-01-01T18:56:39Z",
+   "category_hint": "military",
+   "score_hint": 55,
+   "domain": "military",
+   "title_zh": "法国极右翼崛起为欧洲一体化蒙上阴影",
+   "summary_zh": "若极右翼领跑者勒庞当选法国总统，将对欧洲一体化构想构成迄今最大考验之一。",
+   "ai_analysis": {
+    "impact": "法国政治风险上升，欧元与法债或承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注法国选情与法德利差。"
+   },
+   "financial_impact": "法国政治风险或推升避险，关注外汇、股指与利率债市。",
+   "ai_enriched": true,
+   "id": "dfc85309e1df",
+   "place": "France",
+   "region": "Europe",
+   "lat": 46.2276,
+   "lng": 2.2137,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市",
+    "黄金与避险",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:56:39Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+   "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+   "published_at": "2027-01-01T18:47:19Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "title_zh": "伊朗计划召开地区会议，美军事打击担忧升温",
+   "summary_zh": "伊朗外交部称五国预计齐聚德黑兰，讨论“共同威胁与挑战”。",
+   "ai_analysis": {
+    "impact": "美伊冲突风险上升，能源市场敏感。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "关注原油、黄金及地区外交进展。"
+   },
+   "financial_impact": "中东紧张或推升原油与避险资产。",
+   "ai_enriched": true,
+   "id": "f3bfaa25a587",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:47:19Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "summary": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "published_at": "2027-01-01T18:40:55Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "黎巴嫩称真主党抗议致24名安全人员受伤",
+   "summary_zh": "黎巴嫩军方称军警遭袭，政府与伊朗支持的真主党对峙升级，地区安全风险上升。",
+   "ai_analysis": {
+    "impact": "中",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注黄金、原油及中东航运风险溢价。"
+   },
+   "financial_impact": "可能推升避险需求并扰动能源与航运预期。",
+   "ai_enriched": true,
+   "id": "9bc3f06c7faf",
+   "place": "Lebanon",
+   "region": "Middle East",
+   "lat": 33.8547,
+   "lng": 35.8623,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:40:55Z"
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | 2027 Is the Year of the Drone and AI",
+   "url": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_worldnews",
+   "summary": "When Donald Trump talks about China, technology and World War III, better not tune out altogether.",
+   "published_at": "2027-01-01T18:38:00Z",
+   "category_hint": "finance",
+   "score_hint": 66,
+   "domain": "finance",
+   "id": "c207fd6999f4",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "可能影响AI与半导体板块估值及避险资产需求。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:38:00Z",
+   "title_zh": "观点：2027年将是无人机与人工智能之年",
+   "summary_zh": "评论认为，特朗普谈及中国、技术与第三次世界大战时不应完全忽视；相关叙事可能强化市场对AI、半导体及地缘风险的关注。",
+   "ai_analysis": {
+    "impact": "科技与地缘叙事交织，或加剧股指波动并提升黄金避险需求。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "military",
+     "technology"
+    ],
+    "action": "跟踪AI与半导体板块及黄金、外汇的联动信号。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+   "published_at": "2027-01-01T18:37:27Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "克什米尔致命雪崩前村民曾警告上方危险",
+   "summary_zh": "印度救援人员已找到5名幸存者和40多具遗体。当地居民称，地方政府此前忽视了在附近山脊修建防护屏障的请求。",
+   "ai_analysis": {
+    "impact": "地缘与灾害风险上升，关注黄金、原油及全球股指。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注避险资产与能源价格波动。"
+   },
+   "financial_impact": "避险情绪可能升温，扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "4e2f5247ce6b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:37:27Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "published_at": "2027-01-01T18:31:22Z",
+   "category_hint": "finance",
+   "score_hint": 69,
+   "domain": "finance",
+   "title_zh": "美情报高官阐述古巴无人机项目，特朗普面临打击正当性压力",
+   "summary_zh": "美国情报机构负责人称哈瓦那加速无人机研发部分属防御性质，且缺乏先进部件。",
+   "ai_analysis": {
+    "impact": "美古紧张局势升温，市场关注军事行动风险。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪美古局势及避险资产反应。"
+   },
+   "financial_impact": "地缘紧张或影响外汇、股指与债市情绪。",
+   "ai_enriched": true,
+   "id": "72ffd718b676",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:31:22Z"
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanch",
+   "published_at": "2027-01-01T18:28:40Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "title_zh": "克什米尔雪崩村庄救援受阻",
+   "summary_zh": "印控克什米尔Gund Gul Sheikh村雪崩已致至少65人死亡，深雪与低温阻碍救援。",
+   "ai_analysis": {
+    "impact": "局部人道事件，市场影响中性。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注区域风险。"
+   },
+   "financial_impact": "区域性灾害，对全球市场影响有限。",
+   "ai_enriched": true,
+   "id": "ec0b6eaa61ea",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:28:40Z"
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
@@ -522,20 +782,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "155d0ce4b682",
-   "place": "Yemen",
-   "region": "Middle East",
-   "lat": 15.5527,
-   "lng": 48.5164,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘冲突或推升避险情绪并扰动能源与航运。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:19:04Z",
    "title_zh": "也门政府指控胡塞武装炮击塔伊兹清真寺",
    "summary_zh": "也门军方称已在俯瞰塔伊兹的山区马什拉和哈德南发动反攻。",
    "ai_analysis": {
@@ -547,6 +793,58 @@
      "shipping"
     ],
     "action": "关注黄金、原油及航运运价波动。"
+   },
+   "financial_impact": "地缘冲突或推升避险情绪并扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "155d0ce4b682",
+   "place": "Yemen",
+   "region": "Middle East",
+   "lat": 15.5527,
+   "lng": 48.5164,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:19:04Z"
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "published_at": "2027-01-01T18:18:02Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "3e31e14a9a75",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能推升避险资产与能源价格，扰动航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:18:02Z",
+   "title_zh": "古巴称遭美方打击的无人机用于防御",
+   "summary_zh": "古巴军方负责人称该设施最多存放30架空中无人机和50架海军无人机，均非用于进攻；美方打击引发地区紧张。",
+   "ai_analysis": {
+    "impact": "美古军事摩擦升级风险上升，避险情绪或升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance",
+     "energy"
+    ],
+    "action": "关注黄金、原油及加勒比航运风险溢价。"
    },
    "ai_enriched": true
   },
@@ -587,43 +885,6 @@
    "expires_at": "2027-06-30T18:14:21Z"
   },
   {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-   "published_at": "2027-01-01T18:10:34Z",
-   "category_hint": "finance",
-   "score_hint": 69,
-   "domain": "finance",
-   "id": "72ffd718b676",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "地缘紧张或影响外汇、股指与债市情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:10:34Z",
-   "title_zh": "美情报高官阐述古巴无人机项目，特朗普面临打击正当性压力",
-   "summary_zh": "美国情报机构负责人称哈瓦那加速无人机研发部分属防御性质，且缺乏先进部件。",
-   "ai_analysis": {
-    "impact": "美古紧张局势升温，市场关注军事行动风险。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪美古局势及避险资产反应。"
-   },
-   "ai_enriched": true
-  },
-  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
@@ -633,19 +894,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "407b76dc80f5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对股指长期配置情绪有支撑作用。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T18:05:02Z",
    "title_zh": "担忧市场高估？历史表明这是最明智的长期策略",
    "summary_zh": "若为长期投资，几乎任何时候买入标普500都是好时机。",
    "ai_analysis": {
@@ -656,7 +904,20 @@
     ],
     "action": "维持长期定投，避免择时。"
    },
-   "ai_enriched": true
+   "financial_impact": "对股指长期配置情绪有支撑作用。",
+   "ai_enriched": true,
+   "id": "407b76dc80f5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:05:02Z"
   },
   {
    "source": "gh_yahoo",
@@ -668,20 +929,6 @@
    "category_hint": "finance",
    "score_hint": 50,
    "domain": "finance",
-   "id": "bf69bbe673a9",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "量子加密概念股波动加剧，或带动AI与半导体板块情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T18:05:01Z",
    "title_zh": "Arqit Quantum股价本周飙升21%的原因",
    "summary_zh": "该加密公司并无自身消息，其微薄销售与巨额亏损才是更重要的故事。",
    "ai_analysis": {
@@ -693,7 +940,21 @@
     ],
     "action": "警惕概念股回调风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "量子加密概念股波动加剧，或带动AI与半导体板块情绪。",
+   "ai_enriched": true,
+   "id": "bf69bbe673a9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:05:01Z"
   },
   {
    "source": "gh_investing",
@@ -705,19 +966,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "58f42f9890a8",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "公司治理变动，对市场影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T18:04:32Z",
    "title_zh": "TechCreate Group任命Susan Lim为财务总监",
    "summary_zh": "TechCreate Group names Susan Lim as financial controller",
    "ai_analysis": {
@@ -728,7 +976,20 @@
     ],
     "action": "关注后续财务披露。"
    },
-   "ai_enriched": true
+   "financial_impact": "公司治理变动，对市场影响有限。",
+   "ai_enriched": true,
+   "id": "58f42f9890a8",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:04:32Z"
   },
   {
    "source": "gh_nyt",
@@ -778,19 +1039,6 @@
    "category_hint": "ai",
    "score_hint": 51,
    "domain": "ai",
-   "id": "4db02d5414d5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "financial_impact": "或推升消费电子成本与通胀预期，影响科技股。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T18:03:32Z",
    "title_zh": "谷歌将Pixel 11系列价格上调最高350美元",
    "summary_zh": "谷歌上调Pixel 11全系售价，512GB版从1019美元涨至1099美元；Pixel 11 Pro基础版256GB从1099美元起跳。",
    "ai_analysis": {
@@ -802,7 +1050,20 @@
     ],
     "action": "关注消费电子涨价对需求与科技股影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "或推升消费电子成本与通胀预期，影响科技股。",
+   "ai_enriched": true,
+   "id": "4db02d5414d5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:03:32Z"
   },
   {
    "source": "gh_yahoo",
@@ -814,6 +1075,18 @@
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
+   "title_zh": "“安全”美债五年表现逊于Cathie Wood的ARK基金",
+   "summary_zh": "自2021年以来，为安全而设的债券基金表现比激进成长股基金更差；但换起始日期结论反转，揭示组合风险真义。",
+   "ai_analysis": {
+    "impact": "债券避险属性受质疑，利率风险凸显。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "审视久期风险，分散配置。"
+   },
+   "financial_impact": "利率与债市波动加大，影响资产配置。",
+   "ai_enriched": true,
    "id": "b848bcb37e41",
    "place": null,
    "region": null,
@@ -826,21 +1099,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "利率与债市波动加大，影响资产配置。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-30T18:02:45Z",
-   "title_zh": "“安全”美债五年表现逊于Cathie Wood的ARK基金",
-   "summary_zh": "自2021年以来，为安全而设的债券基金表现比激进成长股基金更差；但换起始日期结论反转，揭示组合风险真义。",
-   "ai_analysis": {
-    "impact": "债券避险属性受质疑，利率风险凸显。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "审视久期风险，分散配置。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-30T18:02:45Z"
   },
   {
    "source": "gh_oilprice",
@@ -963,19 +1224,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "20e00406ffc7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "反映科技与消费板块分化。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T17:54:10Z",
    "title_zh": "思科为2026年道指30成分股最佳，耐克最差",
    "summary_zh": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
    "ai_analysis": {
@@ -985,6 +1233,56 @@
      "finance"
     ],
     "action": "关注板块轮动与个股分化。"
+   },
+   "financial_impact": "反映科技与消费板块分化。",
+   "ai_enriched": true,
+   "id": "20e00406ffc7",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T17:54:10Z"
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Truck explosion in New York City injures at least three",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+   "published_at": "2027-01-01T17:52:19Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "916ac3fdaf0e",
+   "place": "New York",
+   "region": "North America",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "或短暂推升避险需求并扰动美股情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:52:19Z",
+   "title_zh": "纽约市卡车爆炸致至少三人受伤",
+   "summary_zh": "爆炸发生在东村社区正午时分，数街区外可闻；事件性质尚待确认，可能引发安全担忧。",
+   "ai_analysis": {
+    "impact": "本土安全事件可能加剧市场避险情绪。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注事件定性及美股、黄金短线反应。"
    },
    "ai_enriched": true
   },
@@ -1065,43 +1363,6 @@
    "expires_at": "2027-06-30T17:37:50Z"
   },
   {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Iran plans regional meeting as fears rise of new US military strikes",
-   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-   "summary": "Foreign ministry says five nations expected in Tehran to discuss ‘shared threats and challenges’",
-   "published_at": "2027-01-01T17:36:34Z",
-   "category_hint": "finance",
-   "score_hint": 64,
-   "domain": "finance",
-   "id": "f3bfaa25a587",
-   "place": "Tehran",
-   "region": "Middle East",
-   "lat": 35.6892,
-   "lng": 51.389,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "中东紧张或推升原油与避险资产。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T17:36:34Z",
-   "title_zh": "伊朗计划召开地区会议，美军事打击担忧升温",
-   "summary_zh": "伊朗外交部称五国预计齐聚德黑兰，讨论“共同威胁与挑战”。",
-   "ai_analysis": {
-    "impact": "美伊冲突风险上升，能源市场敏感。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "energy",
-     "finance"
-    ],
-    "action": "关注原油、黄金及地区外交进展。"
-   },
-   "ai_enriched": true
-  },
-  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
@@ -1137,6 +1398,44 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T17:33:51Z"
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "published_at": "2027-01-01T17:12:38Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "721eca1f7a1b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能推升避险与能源风险溢价。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:12:38Z",
+   "title_zh": "探访遭美方打击的哈瓦那船厂",
+   "summary_zh": "BBC记者进入被摧毁的古巴军事设施与海军船厂，显示美方打击造成实质破坏，地区紧张持续。",
+   "ai_analysis": {
+    "impact": "美古冲突升级风险上升，或扰动能源与航运。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance",
+     "energy"
+    ],
+    "action": "跟踪美古局势及黄金、原油避险走势。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",
@@ -1361,7 +1660,7 @@
    "title": "Police Christmas cards prompt suspects to hand themselves in",
    "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
    "summary": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list – their local police force’s most wanted. The list, put together by Bedfordshire police force, was considerably less festive than Santa Claus’s version. Under Operation Advent, po",
-   "published_at": "2027-01-01T17:02:26Z",
+   "published_at": "2027-01-01T17:02:25Z",
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
@@ -1388,7 +1687,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-30T17:02:26Z"
+   "expires_at": "2027-06-30T17:02:25Z"
   },
   {
    "source": "gh_ars",
@@ -1788,43 +2087,6 @@
    "expires_at": "2027-06-30T16:42:19Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "summary": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
-   "published_at": "2027-01-01T16:39:28Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "黎巴嫩称真主党抗议致24名安全人员受伤",
-   "summary_zh": "黎巴嫩军方称军警遭袭，政府与伊朗支持的真主党对峙升级，地区安全风险上升。",
-   "ai_analysis": {
-    "impact": "中",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注黄金、原油及中东航运风险溢价。"
-   },
-   "financial_impact": "可能推升避险需求并扰动能源与航运预期。",
-   "ai_enriched": true,
-   "id": "9bc3f06c7faf",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T16:39:28Z"
-  },
-  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Powerful storm threatens second tornado near Los Angeles",
@@ -2152,43 +2414,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T16:13:16Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-   "published_at": "2027-01-01T16:06:53Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "克什米尔致命雪崩前村民曾警告上方危险",
-   "summary_zh": "印度救援人员已找到5名幸存者和40多具遗体。当地居民称，地方政府此前忽视了在附近山脊修建防护屏障的请求。",
-   "ai_analysis": {
-    "impact": "地缘与灾害风险上升，关注黄金、原油及全球股指。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注避险资产与能源价格波动。"
-   },
-   "financial_impact": "避险情绪可能升温，扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "4e2f5247ce6b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T16:06:53Z"
   },
   {
    "source": "gh_guardian",
@@ -5537,19 +5762,6 @@
    "category_hint": "finance",
    "score_hint": 54,
    "domain": "finance",
-   "id": "26eab27f9c7a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "文化娱乐新闻，对金融市场无直接影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T12:30:09Z",
    "title_zh": "演员Lesley Manville：“我不想蹑手蹑脚地进入角色”",
    "summary_zh": "这位舞台与银幕明星谈Mike Leigh如何改变其职业生涯，以及即将出演《八月：奥色治郡》的直觉。",
    "ai_analysis": {
@@ -5560,7 +5772,20 @@
     ],
     "action": "无需特别行动。"
    },
-   "ai_enriched": true
+   "financial_impact": "文化娱乐新闻，对金融市场无直接影响。",
+   "ai_enriched": true,
+   "id": "26eab27f9c7a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:30:09Z"
   },
   {
    "source": "gh_scmp",
@@ -6115,42 +6340,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T11:53:42Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the G",
-   "published_at": "2027-01-01T11:52:54Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "克什米尔雪崩村庄救援受阻",
-   "summary_zh": "印控克什米尔Gund Gul Sheikh村雪崩已致至少65人死亡，深雪与低温阻碍救援。",
-   "ai_analysis": {
-    "impact": "局部人道事件，市场影响中性。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注区域风险。"
-   },
-   "financial_impact": "区域性灾害，对全球市场影响有限。",
-   "ai_enriched": true,
-   "id": "ec0b6eaa61ea",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T11:52:54Z"
   },
   {
    "source": "gh_aljazeera",
@@ -10063,19 +10252,6 @@
    "category_hint": "finance",
    "score_hint": 64,
    "domain": "finance",
-   "id": "154761a0c53a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "美古冲突升级或扰动避险与能源市场。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T05:00:19Z",
    "title_zh": "特朗普重燃迈阿密古巴流亡者数十年梦想",
    "summary_zh": "对哈瓦那的空袭重燃推翻该岛共产主义政府的希望。",
    "ai_analysis": {
@@ -10087,7 +10263,20 @@
     ],
     "action": "关注美古局势及避险资产。"
    },
-   "ai_enriched": true
+   "financial_impact": "美古冲突升级或扰动避险与能源市场。",
+   "ai_enriched": true,
+   "id": "154761a0c53a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T05:00:19Z"
   },
   {
    "source": "gh_ft",
@@ -44131,183 +44320,6 @@
     "action": "关注Workday股价反应。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Renn Fund officer acquires $7 in common stock",
-   "url": "https://www.investing.com/news/insider-trading-news/renn-fund-officer-acquires-7-in-common-stock-93CH-5108270",
-   "summary": "",
-   "published_at": "2026-12-30T23:01:45Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "0260fa7ee251",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "影响可忽略。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:01:45Z",
-   "title_zh": "Renn Fund高管增持7美元普通股",
-   "summary_zh": "Renn Fund高管买入价值7美元普通股。",
-   "ai_analysis": {
-    "impact": "象征性增持。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "无需特别操作。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Select Water Solutions CEO sells $814,742 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/select-water-solutions-ceo-sells-814742-in-company-stock-93CH-5108265",
-   "summary": "",
-   "published_at": "2026-12-30T23:01:15Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "db2768fde8c2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "内部人减持信号，影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:01:15Z",
-   "title_zh": "Select Water Solutions首席执行官出售81.47万美元股票",
-   "summary_zh": "Select Water Solutions首席执行官出售价值814,742美元公司股票。",
-   "ai_analysis": {
-    "impact": "高管减持。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注后续减持动向。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "SRX Global schedules 2027 annual meeting and sets deadlines for proposals",
-   "url": "https://www.investing.com/news/sec-filings/srx-global-schedules-2027-annual-meeting-and-sets-deadlines-for-proposals-93CH-5108262",
-   "summary": "",
-   "published_at": "2026-12-30T23:00:45Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "e442e9e9bfdc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "公司治理日程，影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:00:45Z",
-   "title_zh": "SRX Global安排2027年年度股东大会并设定提案截止日",
-   "summary_zh": "SRX Global安排2027年年度股东大会并设定股东提案截止日期。",
-   "ai_analysis": {
-    "impact": "治理日程安排。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注股东大会提案。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
-   "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
-   "summary": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.",
-   "published_at": "2026-12-30T23:00:00Z",
-   "category_hint": "finance",
-   "score_hint": 62,
-   "domain": "finance",
-   "title_zh": "美国攻击威胁危及美古脆弱生命线",
-   "summary_zh": "航班暂停、哈瓦那誓言断交，迈阿密流向古巴的现金、药品与旅行面临担忧。",
-   "ai_analysis": {
-    "impact": "美古关系紧张升级。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注美古局势与汇款影响。"
-   },
-   "financial_impact": "地缘紧张或影响区域贸易与汇款流动。",
-   "ai_enriched": true,
-   "id": "83b2933196ac",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T23:00:00Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-opendoor-slides-as-rate-concerns-cloud-housing-outlook/?.tsrc=rss",
-   "summary": "On Dec. 30, 2026, Opendoor shares fell amid heavier-than-usual trading as investors weighed its upcoming earnings update.",
-   "published_at": "2026-12-30T22:59:35Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "12月30日股市：Opendoor因利率担忧下滑",
-   "summary_zh": "12月30日Opendoor股价下跌，成交放大，投资者权衡其即将发布的业绩更新。",
-   "ai_analysis": {
-    "impact": "房地产板块承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率与Opendoor业绩。"
-   },
-   "financial_impact": "利率担忧压制房地产相关股。",
-   "ai_enriched": true,
-   "id": "435bf5ed5a94",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:59:35Z"
   }
  ]
 }

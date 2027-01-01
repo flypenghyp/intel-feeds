@@ -1,11 +1,14 @@
 {
- "generated_at": "2027-01-01T21:01:04Z",
+ "generated_at": "2027-01-01T21:31:04Z",
  "count": 1200,
- "fresh": 696,
- "ok_sources": 37,
+ "fresh": 644,
+ "ok_sources": 34,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "ReliefWeb: empty body HTTP 202",
+  "UN News: not well-formed (invalid token): line 1, column 0",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -284,9 +287,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -294,9 +297,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "ok",
-   "count": 22,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "id": "gh_noaa",
@@ -384,9 +387,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -511,6 +514,43 @@
  ],
  "items": [
   {
+   "source": "gh_verge",
+   "source_name": "The Verge",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+   "published_at": "2027-01-01T21:08:31Z",
+   "category_hint": "ai",
+   "score_hint": 60,
+   "domain": "ai",
+   "id": "51d23a277cd2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "或加剧AI硬件与数据安全担忧，短期扰动AI与半导体板块情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:08:31Z",
+   "title_zh": "Plaud承认黑客可能访问用户私人录音与对话",
+   "summary_zh": "AI语音记录设备品牌Plaud宣布发生数据泄露，黑客可能已获取用户的完整录音、转录文本及AI摘要，涉及隐私与数据安全风险。",
+   "ai_analysis": {
+    "impact": "AI语音设备隐私泄露事件，或引发监管审查与用户信任下降。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "ai",
+     "cybersecurity"
+    ],
+    "action": "关注Plaud及同类AI硬件厂商的合规与安全披露，评估AI与半导体板块情绪波动。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -595,20 +635,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "94430611c727",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘冲突或推升避险需求，扰动能源与航运。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:41:10Z",
    "title_zh": "刚果（金）戈马居民在持续不安全中寄望2027年",
    "summary_zh": "戈马居民在冲突持续、人道危机加深的背景下，仍以希望迎接2027年，期盼和平到来。",
    "ai_analysis": {
@@ -621,7 +647,21 @@
     ],
     "action": "跟踪刚果（金）东部局势与钴、铜等矿产供应链，适度关注黄金避险配置。"
    },
-   "ai_enriched": true
+   "financial_impact": "地缘冲突或推升避险需求，扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "94430611c727",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:41:10Z"
   },
   {
    "source": "gh_bbc",
@@ -707,21 +747,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "79730323f917",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "油价与海运运价或上行，避险资产走强，股指承压。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:35:00Z",
    "title_zh": "美或考虑重启对伊打击，伊朗周边外交活动密集",
    "summary_zh": "英国撤出外交人员、以色列军队高度戒备，德黑兰与邻国展开磋商；报道称特朗普与白宫高层上周讨论重启对伊军事行动选项，引发局势升级担忧。",
    "ai_analysis": {
@@ -735,7 +760,22 @@
     ],
     "action": "关注原油与海运运价，评估股指与外汇敞口，适度增配黄金等避险资产。"
    },
-   "ai_enriched": true
+   "financial_impact": "油价与海运运价或上行，避险资产走强，股指承压。",
+   "ai_enriched": true,
+   "id": "79730323f917",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:35:00Z"
   },
   {
    "source": "gh_nyt",
@@ -819,20 +859,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "bff73eec8019",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "中东地缘风险溢价或上升，避险资产受支撑。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:18:34Z",
    "title_zh": "联合国维和部队授权到期，开始从黎巴嫩撤离",
    "summary_zh": "自1978年以来，联合国驻黎巴嫩临时部队一直充当以色列与黎巴嫩之间的缓冲力量，如今授权结束并启动撤离。",
    "ai_analysis": {
@@ -845,7 +871,21 @@
     ],
     "action": "关注以黎边境动态与原油价格，评估中东相关风险敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "中东地缘风险溢价或上升，避险资产受支撑。",
+   "ai_enriched": true,
+   "id": "bff73eec8019",
+   "place": "Lebanon",
+   "region": "Middle East",
+   "lat": 33.8547,
+   "lng": 35.8623,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:18:34Z"
   },
   {
    "source": "gh_yahoo",
@@ -3485,7 +3525,7 @@
    "source_name": "Guardian World",
    "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
    "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven me",
+   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven m",
    "published_at": "2027-01-01T15:56:35Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -44309,41 +44349,6 @@
      "finance"
     ],
     "action": "关注公司后续财报与内控披露。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Apple general counsel sells $853,715 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-853715-in-company-stock-93CH-5108363",
-   "summary": "",
-   "published_at": "2026-12-30T23:46:19Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "855e047327e7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "高管减持或影响市场情绪，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:46:19Z",
-   "title_zh": "苹果总法律顾问出售85.37万美元公司股票",
-   "summary_zh": "苹果总法律顾问出售价值853,715美元的公司股票。",
-   "ai_analysis": {
-    "impact": "高管减持属常规披露，信号意义有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注后续高管交易与股价反应。"
    },
    "ai_enriched": true
   }

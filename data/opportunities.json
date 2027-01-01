@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:01:29Z",
+ "generated_at": "2027-01-01T09:31:13Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -690,7 +690,7 @@
    "name": "PhotoBomb3D – Print any image and fold it into a 3D cube",
    "platform": "Hacker News",
    "description": "Hey Hacker News community, I just thought I&#x27;d share a fun project with you guys that I made for myself. Try me here: https:&#x2F;&#x2F;henrygetz.github.io&#x2F;PhotoBomb3D&#x2F; I&#x27;ve always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine&#x27;s head into a cube map, and then an origami water bomb. Since nothing online had",
-   "metric": 30,
+   "metric": 31,
    "metric_label": "points",
    "url": "https://henrygetz.github.io/PhotoBomb3D/",
    "published_at": "2027-01-01T06:00:27Z",
@@ -920,7 +920,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3038,
+   "metric": 3040,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -979,7 +979,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1115,
+   "metric": 1116,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1058,7 +1058,7 @@
    "name": "gmidave/ai-motion-studio",
    "platform": "GitHub",
    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-   "metric": 751,
+   "metric": 753,
    "metric_label": "stars",
    "url": "https://github.com/gmidave/ai-motion-studio",
    "published_at": "2026-12-17T21:32:42Z",
@@ -1149,7 +1149,7 @@
    "name": "kyegomez/Open-Neon",
    "platform": "GitHub",
    "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-   "metric": 580,
+   "metric": 582,
    "metric_label": "stars",
    "url": "https://github.com/kyegomez/Open-Neon",
    "published_at": "2026-12-15T04:44:22Z",
@@ -1200,7 +1200,7 @@
    "name": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
    "platform": "Hugging Face",
    "description": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual simi",
-   "metric": 14,
+   "metric": 16,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.44359",
    "published_at": "2026-12-28T19:00:00Z",
@@ -1228,7 +1228,7 @@
    "name": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
    "platform": "Hugging Face",
    "description": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during tra",
-   "metric": 6,
+   "metric": 7,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.49296",
    "published_at": "2026-12-29T19:00:00Z",
@@ -1323,6 +1323,20 @@
    "description_zh": "基于大语言模型（LLM）的AI智能体在请求描述不充分时会停下来提出澄清问题。这类问题通常以多项选择菜单的形式呈现：智能体自行编写选项，往往把最偏好的选项放在首位，并可能将其标记为推荐项。那么，智能体究竟是在询问还是在确认？本研究分析了两份公开日志中智能体向3000多人提出的21289个此类问题所得到的回答，其中包括SWE-chat等数据。"
   },
   {
+   "name": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+   "platform": "Hugging Face",
+   "description": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.47348",
+   "published_at": "2026-12-28T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "传统因果发现方法从数值数据中推断结构。大语言模型（LLM）还可以利用关于变量和因果机制的先验知识。结合这些来源能否改善图恢复效果？当变量名称和样本指向同一张图时，仅凭正确预测无法揭示模型使用了哪个来源。我们将混合因果发现形式化为从语义信息中进行图恢复。"
+  },
+  {
    "name": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
    "platform": "Hugging Face",
    "description": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), whil",
@@ -1335,20 +1349,6 @@
     "ai"
    ],
    "description_zh": "工具使用型代理的鲁棒性评估通常只衡量单一目标——未授权副作用或任务完成；对于基于可能已过期的交接状态行动的代理，单独衡量任一目标都会产生误导。配对隐藏世界对接收代理的每个决策在错误提交（安全性）和完成度（效用）上进行评分。接收代理在两端都会失败：三个 Qwen 模型会遵循过期记录（33% 至 100% 的错误提交），而……"
-  },
-  {
-   "name": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-   "platform": "Hugging Face",
-   "description": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or chal",
-   "metric": 0,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.44631",
-   "published_at": "2026-12-27T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "本文展示分析人员如何利用开源威胁情报平台MISP调查外国信息操纵与干预（FIMI）及虚假信息。某条信息曾传播的证据，未必能说明是谁协调了其扩散，也未必能说明它造成了什么影响。MISP标准让分析人员能够将这些作为独立问题分别记录，并将每项评估与支持或质疑它的证据关联起来。"
   },
   {
    "name": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
@@ -1538,7 +1538,7 @@
   {
    "name": "Omi TeamUp",
    "platform": "Product Hunt",
-   "description": "AI teammates that own a job and ask before anything goes out Discussion | Link",
+   "description": "AI teammates with their own computer Discussion | Link",
    "metric": 0,
    "metric_label": "featured",
    "url": "https://www.producthunt.com/products/omi-teamup",
@@ -1591,15 +1591,15 @@
  "opportunities": [
   {
    "id": "opp-1",
-   "title_zh": "AI代理安全审计与合规平台",
-   "title_en": "AI Agent Security Audit & Compliance Platform",
-   "track": "AI Security",
+   "title_zh": "AI 代码审计与安全合规工具",
+   "title_en": "AI Code Audit & Security Compliance Tool",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投关注AI安全领域，但尚无明确投资标的。",
-   "community_signal": "Hacker News上多个项目（如SilentDiff、Igotchu）显示开发者对AI代理行为审计有强烈需求。",
-   "target_users_zh": "使用AI编码代理的企业开发团队、安全合规负责人。",
-   "mvp_idea_zh": "开发一个工具，自动对比AI代理的代码变更与用户指令，生成审计报告，并集成到CI/CD流程中。",
-   "risk_zh": "技术门槛高，需确保审计准确性；大厂可能推出类似功能。",
+   "vc_backing": "a16z 等顶级风投持续关注 AI 安全领域，近期有相关讨论。",
+   "community_signal": "Hacker News 上多个项目（如 SilentDiff、Igotchu）获得关注，显示开发者对 AI 代码变更审计和证据化安全扫描的需求。",
+   "target_users_zh": "使用 AI 编码助手的开发团队、安全工程师、DevOps 团队。",
+   "mvp_idea_zh": "开发一个 CLI 工具，自动对比 AI 编码代理的变更与用户指令，生成差异报告，并集成安全与 SEO 审计，提供证据链。",
+   "risk_zh": "市场竞争激烈，需与现有代码审查工具差异化；技术门槛在于准确理解自然语言指令与代码变更的映射。",
    "related_urls": [
     {
      "label": "SilentDiff",
@@ -1610,162 +1610,134 @@
      "url": "https://abhijeeth12.github.io/igotchu/"
     },
     {
-     "label": "a16z on AI security",
+     "label": "a16z 观点",
      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-2",
-   "title_zh": "AI代理浏览器权限管理",
-   "title_en": "AI Agent Browser Permission Manager",
-   "track": "DevTools",
+   "title_zh": "本地优先的 AI 桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
+   "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "DevTools领域持续受风投关注，如Permanent Capital Ventures专注Series A。",
-   "community_signal": "MCP Bridge项目在Hacker News上获得关注，显示对AI代理浏览器访问控制的需求。",
-   "target_users_zh": "开发者、AI代理用户、企业IT管理员。",
-   "mvp_idea_zh": "推出浏览器扩展，允许用户为AI代理设置网站访问白名单，并监控代理活动。",
-   "risk_zh": "浏览器厂商可能内置类似功能；需确保扩展的安全性和兼容性。",
+   "vc_backing": "AI 代理是投资热点，但本地化隐私方案尚属早期，风投关注度上升。",
+   "community_signal": "GitHub 项目 skyfall 获得 3446 星，显示对本地运行、隐私保护的计算机使用代理的强烈兴趣。",
+   "target_users_zh": "注重数据隐私的个人用户、开发者、企业内网用户。",
+   "mvp_idea_zh": "基于开源模型（如 Gemma）构建 macOS 桌面代理，理解屏幕内容并提议操作，所有数据处理在本地完成，无需云端。",
+   "risk_zh": "本地模型性能与云端有差距；需确保操作准确性和安全性；跨平台支持挑战。",
    "related_urls": [
     {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
-    },
-    {
-     "label": "Permanent Capital Ventures strategy",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+     "label": "skyfall GitHub",
+     "url": "https://github.com/PycKamil/skyfall"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI代理网站优化与排名工具",
-   "title_en": "AI Agent Website Optimization & Ranking Tool",
-   "track": "Vertical SaaS",
+   "title_zh": "AI 代理浏览器权限管理桥接",
+   "title_en": "AI Agent Browser Permission Bridge",
+   "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投青睐，如Sequoia投资印度创始人。",
-   "community_signal": "agent-web-ranker项目在Hacker News上分享，显示对AI代理时代网站优化的兴趣。",
-   "target_users_zh": "网站所有者、SEO专家、数字营销人员。",
-   "mvp_idea_zh": "提供CLI工具和仪表板，审计网站对AI爬虫的友好度，并提供优化建议。",
-   "risk_zh": "市场尚早期，需教育用户；竞争可能来自传统SEO工具。",
+   "vc_backing": "AI 安全与代理控制是新兴方向，a16z 等机构有相关布局。",
+   "community_signal": "Hacker News 项目 MCP Bridge 获得关注，解决 AI 代理使用 Chrome 时的站点权限控制问题。",
+   "target_users_zh": "使用 AI 代理进行网页自动化的开发者、企业 IT 管理员。",
+   "mvp_idea_zh": "开发浏览器扩展，允许用户定义 AI 代理可访问的网站白名单，并监控代理行为，提供审计日志。",
+   "risk_zh": "浏览器扩展生态竞争激烈；需与主流 AI 代理框架集成；用户信任建立需要时间。",
    "related_urls": [
     {
-     "label": "agent-web-ranker",
-     "url": "https://github.com/fritzpaz/agent-web-ranker"
-    },
-    {
-     "label": "Sequoia India fund",
-     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+     "label": "MCP Bridge",
+     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
     }
    ]
   },
   {
    "id": "opp-4",
-   "title_zh": "本地优先的AI桌面代理",
-   "title_en": "Local-First AI Desktop Agent",
-   "track": "DevTools",
+   "title_zh": "AI 订阅与 API 价格监控平台",
+   "title_en": "AI Subscription & API Price Tracker",
+   "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "DevTools领域活跃，如Ribbit Capital募集新基金。",
-   "community_signal": "skyfall项目在GitHub上获得3446星，显示对本地AI代理的高需求。",
-   "target_users_zh": "注重隐私的开发者、Mac用户、企业安全团队。",
-   "mvp_idea_zh": "基于Gemma和Apple Core AI，构建本地运行的桌面代理，理解屏幕内容并提议操作，数据不上云。",
-   "risk_zh": "性能依赖硬件；需确保代理的准确性和安全性。",
+   "vc_backing": "AI 成本优化是企业的刚需，相关工具受风投关注。",
+   "community_signal": "GitHub 项目 lowb 获得 1520 星，聚合 1400+ 卡网和 170+ API 中转站价格，显示市场需求。",
+   "target_users_zh": "AI 开发者、创业公司 CTO、采购负责人。",
+   "mvp_idea_zh": "构建比价平台，实时监控主流 AI 订阅（ChatGPT、Claude 等）和 API 中转站价格与可用性，提供历史趋势和采购建议。",
+   "risk_zh": "数据抓取可能面临反爬；价格波动频繁需高频率更新；商业模式依赖广告或订阅。",
    "related_urls": [
     {
-     "label": "skyfall",
-     "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-     "label": "Ribbit Capital fund",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
     }
    ]
   },
   {
    "id": "opp-5",
-   "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
-   "track": "Vertical SaaS",
+   "title_zh": "AI 长文编辑助手",
+   "title_en": "AI Long-Form Editing Assistant",
+   "track": "AI Applications",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS受关注，如Khosla Ventures募集60亿美元。",
-   "community_signal": "lowb项目在GitHub上获得1520星，聚合1400+卡网和39500+商品报价。",
-   "target_users_zh": "AI开发者、企业采购、个人用户。",
-   "mvp_idea_zh": "构建比价平台，监控AI订阅和API中转站价格与可用性，提供采购建议。",
-   "risk_zh": "数据抓取可能面临反爬；盈利模式需探索。",
+   "vc_backing": "AI 内容创作工具持续吸金，但长文编辑细分领域尚缺领导者。",
+   "community_signal": "Hacker News 项目 AutoEditor 声称解决 AI 长文编辑难题，获得一定关注。",
+   "target_users_zh": "内容创作者、编辑、营销人员、学术写作者。",
+   "mvp_idea_zh": "开发专注于长文档（>5000字）的 AI 编辑工具，提供结构优化、连贯性检查、风格统一等功能，支持多人协作。",
+   "risk_zh": "与通用 AI 写作工具（如 Notion AI）竞争；长文编辑效果依赖模型能力；用户付费意愿待验证。",
    "related_urls": [
     {
-     "label": "lowb",
-     "url": "https://github.com/xuliang2024/lowb"
-    },
-    {
-     "label": "Khosla Ventures fund",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+     "label": "AutoEditor",
+     "url": "https://www.autoeditor.app/"
     }
    ]
   },
   {
    "id": "opp-6",
-   "title_zh": "AI长文编辑助手",
-   "title_en": "AI Long-Form Editing Assistant",
-   "track": "Vertical SaaS",
+   "title_zh": "AI 驱动的网站 GEO 优化工具",
+   "title_en": "AI-Powered Website GEO Optimization Tool",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投关注，如Planet A新基金。",
-   "community_signal": "autoeditor.app在Hacker News上发布，声称解决AI长文编辑问题。",
-   "target_users_zh": "内容创作者、编辑、营销人员。",
-   "mvp_idea_zh": "开发AI编辑工具，专注于长文档的结构、连贯性和风格优化。",
-   "risk_zh": "竞争激烈，需差异化；AI编辑质量需验证。",
+   "vc_backing": "SEO 与 AI 结合是新兴趋势，风投开始关注。",
+   "community_signal": "Hacker News 项目 agent-web-ranker 提供零依赖 CLI 审计网站对 AI 爬虫的友好度，获得讨论。",
+   "target_users_zh": "网站管理员、SEO 专家、数字营销人员。",
+   "mvp_idea_zh": "构建工具分析网站对 AI 代理（如 MCP）的可发现性，提供优化建议，并集成到 CI/CD 流程。",
+   "risk_zh": "标准尚未统一；效果难以量化；需持续跟踪 AI 爬虫行为变化。",
    "related_urls": [
     {
-     "label": "autoeditor.app",
-     "url": "https://www.autoeditor.app/"
-    },
-    {
-     "label": "Planet A fund",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+     "label": "agent-web-ranker",
+     "url": "https://github.com/fritzpaz/agent-web-ranker"
     }
    ]
   },
   {
    "id": "opp-7",
-   "title_zh": "AI代理世界模型评估工具",
-   "title_en": "AI Agent World Model Evaluation Toolkit",
-   "track": "DevTools",
+   "title_zh": "AI 代理记忆增强层",
+   "title_en": "AI Agent Memory Enhancement Layer",
+   "track": "AI Infrastructure",
    "confidence": "medium",
-   "vc_backing": "DevTools领域受关注，如LoftyInc Capital新基金。",
-   "community_signal": "WorldAAKit在GitHub上获得1115星，提供世界模型统一评估。",
-   "target_users_zh": "AI研究员、机器人公司、游戏开发者。",
-   "mvp_idea_zh": "构建开源评估框架，覆盖视觉理解、视频生成、交互响应和机器人控制。",
-   "risk_zh": "技术复杂，需持续维护；商业化路径不清晰。",
+   "vc_backing": "AI 基础设施是投资热点，记忆管理是代理落地的关键瓶颈。",
+   "community_signal": "Hacker News 项目 Reweave 探索 LLM 记忆层编码器，获得早期关注。",
+   "target_users_zh": "AI 应用开发者、对话系统构建者、企业 AI 团队。",
+   "mvp_idea_zh": "提供即插即用的记忆层 API，为 LLM 应用添加长期记忆和上下文管理，支持多轮对话和个性化。",
+   "risk_zh": "技术复杂度高；需与主流 LLM 框架兼容；数据隐私和存储成本问题。",
    "related_urls": [
     {
-     "label": "WorldAAKit",
-     "url": "https://github.com/MassLab-SII/WorldAAKit"
-    },
-    {
-     "label": "LoftyInc Capital fund",
-     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+     "label": "Reweave",
+     "url": "https://cosenselabs.com/"
     }
    ]
   },
   {
    "id": "opp-8",
-   "title_zh": "AI音乐创作与分发平台",
-   "title_en": "AI Music Creation & Distribution Platform",
-   "track": "Vertical SaaS",
+   "title_zh": "AI 音乐与音频创作引擎",
+   "title_en": "AI Music & Audio Creation Engine",
+   "track": "AI Applications",
    "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投关注，如T. Rowe Price late-stage fund。",
-   "community_signal": "walzer项目在GitHub上获得1063星，提供AI-first音乐创作工具。",
-   "target_users_zh": "音乐制作人、游戏开发者、内容创作者。",
-   "mvp_idea_zh": "基于JavaScript的实时编码环境，结合Rust/WASM引擎，让用户用代码创作音乐并嵌入应用。",
-   "risk_zh": "音乐创作工具竞争激烈；需建立社区和生态。",
+   "vc_backing": "AI 生成内容（AIGC）在音频领域应用广泛，风投关注度高。",
+   "community_signal": "GitHub 项目 walzer 获得 1063 星，提供基于 JavaScript 的音频编程引擎，AI 优先。",
+   "target_users_zh": "音乐制作人、游戏开发者、内容创作者、编程爱好者。",
+   "mvp_idea_zh": "开发在线音频创作平台，用户通过自然语言描述生成音乐片段，并支持实时编辑和导出。",
+   "risk_zh": "版权问题复杂；与 Suno 等成熟产品竞争；技术门槛在于低延迟生成。",
    "related_urls": [
     {
-     "label": "walzer",
+     "label": "walzer GitHub",
      "url": "https://github.com/DominikScholz/walzer"
-    },
-    {
-     "label": "T. Rowe Price fund",
-     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     }
    ]
   }

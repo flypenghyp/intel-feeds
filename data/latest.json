@@ -1,10 +1,11 @@
 {
- "generated_at": "2027-01-01T09:00:57Z",
+ "generated_at": "2027-01-01T09:30:52Z",
  "count": 1200,
- "fresh": 700,
- "ok_sources": 38,
+ "fresh": 676,
+ "ok_sources": 37,
  "errors": [
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
   {
@@ -293,9 +294,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "ok",
-   "count": 24,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "id": "gh_noaa",
@@ -510,6 +511,193 @@
  ],
  "items": [
   {
+   "source": "gh_reliefweb",
+   "source_name": "ReliefWeb",
+   "title": "Afghanistan: El-Niño outlook for 2027 (1 January 2027)",
+   "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027",
+   "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. What is an El Niño event? El Niño is a climate phenomenon characterized by the periodic warming of sea surface temperatures in the central and eastern equatorial Pacific Ocean. This warming typically occurs every two to seven years an",
+   "published_at": "2027-01-01T09:10:21Z",
+   "category_hint": "weather",
+   "score_hint": 62,
+   "domain": "weather",
+   "id": "6f8534479cfc",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "极端天气或扰动能源、农业与航运，推升避险需求。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T09:10:21Z",
+   "title_zh": "阿富汗：2027年厄尔尼诺展望",
+   "summary_zh": "联合国人道事务协调厅发布阿富汗2027年厄尔尼诺展望信息图，提示极端天气与灾害风险可能扰动农业、能源与航运。",
+   "ai_analysis": {
+    "impact": "关注黄金与避险、原油与能源、海运运价波动。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather",
+     "finance",
+     "trade"
+    ],
+    "action": "跟踪厄尔尼诺进展，评估能源与航运敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "TotalEnergies to invest $166 mln more in Adani Green JV",
+   "url": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+   "summary": "",
+   "published_at": "2027-01-01T09:03:53Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "718a0bab26f5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "能源转型资本流动信号，或影响相关股指与外汇。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T09:03:53Z",
+   "title_zh": "道达尔能源追加1.66亿美元投资阿达尼绿色合资企业",
+   "summary_zh": "道达尔能源宣布向阿达尼绿色能源合资企业追加1.66亿美元投资，显示对印度可再生能源市场的持续布局。",
+   "ai_analysis": {
+    "impact": "关注全球主要股指与外汇市场情绪传导。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "energy"
+    ],
+    "action": "跟踪合资进展及印度能源板块资金流向。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+   "url": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+   "summary": "The deepening rift within Malaysia’s government has turned royal authority into a competing source of political legitimacy for Prime Minister Anwar Ibrahim and his embattled coalition partner Umno, complicating efforts to reconcile differences, analysts warn. In his New Year’s Eve address, Anwar pressed on with government business despite an unresolved cabin",
+   "published_at": "2027-01-01T09:00:18Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "d5e00aca1061",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "政治不确定性或影响政策连续性与跨境资本流动。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T09:00:18Z",
+   "title_zh": "王室权威如何成为马来西亚安瓦尔与巫统裂痕核心",
+   "summary_zh": "马来西亚政府内部分歧加深，王室权威成为安瓦尔与巫统争夺政治合法性的来源，和解难度上升。",
+   "ai_analysis": {
+    "impact": "关注黄金与避险、外汇市场、全球主要股指。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance",
+     "politics"
+    ],
+    "action": "监测马来西亚政局与政策预期变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
+   "url": "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
+   "summary": "Ruling she has no legal ties to her children as they were not conceived via artificial insemination sets ‘dangerous’ precedent, warns parent known as M2 A woman who was stripped of her parental rights after a judge found that her wife had conceived their children through sexual intercourse with a male colleague rather than artificial insemination has said th",
+   "published_at": "2027-01-01T09:00:17Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "eb8377abf9e2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "社会法律先例变化，对金融市场直接影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T09:00:17Z",
+   "title_zh": "“同性家庭无关紧要”：受孕技术细节剥夺非生育母亲权利",
+   "summary_zh": "法院裁定非生育母亲与子女无法律联系，因其未通过人工授精受孕，引发对家庭权利先例的担忧。",
+   "ai_analysis": {
+    "impact": "关注相关法律与政策变动对跨境资本流动的间接影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "society"
+    ],
+    "action": "跟踪判例后续与家庭法律政策调整。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+   "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+   "summary": "Court disclosures made as part of long-running dispute between vet brand and payment processing startup it had acquired A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-pound London stock market flotation, “unlawfully” collected direct debits from thousands of pet owners, legal filings set out. Independent Vet",
+   "published_at": "2027-01-01T09:00:15Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "cd157f6b0922",
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "上市前合规争议或影响估值与投资者信心。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T09:00:15Z",
+   "title_zh": "兽医集团子公司被指“非法”向宠物主人收取直接借记",
+   "summary_zh": "英国最大兽医集团子公司被指非法向数千宠物主人收取直接借记，正值其考虑数十亿英镑伦敦上市之际。",
+   "ai_analysis": {
+    "impact": "关注伦敦市场相关IPO进展与监管风险。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "监测上市进程与法律诉讼进展。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_scmp",
    "source_name": "SCMP",
    "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
@@ -519,21 +707,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "b5c2a91944fa",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "利率与债市",
-    "外汇市场"
-   ],
-   "financial_impact": "政策与选举周期或影响跨境资本流动与市场风险偏好。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T09:00:12Z",
    "title_zh": "2027年香港政治关键节点：五大看点",
    "summary_zh": "2027年香港将迎来回归30周年，并举行行政长官选举及区议会选举，政治周期与政策预期值得关注。",
    "ai_analysis": {
@@ -545,7 +718,22 @@
     ],
     "action": "跟踪选举日程与政策信号，评估港股与跨境资金波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "政策与选举周期或影响跨境资本流动与市场风险偏好。",
+   "ai_enriched": true,
+   "id": "b5c2a91944fa",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "利率与债市",
+    "外汇市场"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T09:00:12Z"
   },
   {
    "source": "gh_nyt",
@@ -594,20 +782,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "ac6f681ee3bf",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "利率预期传导至股指、债市与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T08:52:26Z",
    "title_zh": "比特币受制于5万美元下方，2027年利率压力加剧",
    "summary_zh": "市场预期2027年利率环境仍偏紧，比特币价格承压于5万美元下方。",
    "ai_analysis": {
@@ -618,7 +792,21 @@
     ],
     "action": "关注利率路径与加密资产波动，控制风险敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "利率预期传导至股指、债市与外汇。",
+   "ai_enriched": true,
+   "id": "ac6f681ee3bf",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T08:52:26Z"
   },
   {
    "source": "gh_scmp",
@@ -630,19 +818,6 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "2e1a8f4a34f3",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "旅游与消费复苏利好港股及外汇流动。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T08:48:18Z",
    "title_zh": "香港2026年出入境人次创3.6亿纪录，访客增11%",
    "summary_zh": "香港2026年出入境旅客达3.6亿人次创新高，非内地访客增长4%，整体客流同比增逾9%。",
    "ai_analysis": {
@@ -653,7 +828,20 @@
     ],
     "action": "关注旅游消费链与港股相关板块表现。"
    },
-   "ai_enriched": true
+   "financial_impact": "旅游与消费复苏利好港股及外汇流动。",
+   "ai_enriched": true,
+   "id": "2e1a8f4a34f3",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T08:48:18Z"
   },
   {
    "source": "gh_guardian",
@@ -665,20 +853,6 @@
    "category_hint": "trade",
    "score_hint": 64,
    "domain": "trade",
-   "id": "42334843ccf6",
-   "place": "United Kingdom",
-   "region": "Europe",
-   "lat": 55.3781,
-   "lng": -3.436,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "天气扰动或推升避险与能源价格波动。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T08:45:36Z",
    "title_zh": "风暴Eric携雪冰大风袭击英国迎新年",
    "summary_zh": "英国多地发布天气预警，风暴Eric带来强降雨、大风与降雪，或影响交通与能源供应。",
    "ai_analysis": {
@@ -690,32 +864,70 @@
     ],
     "action": "关注英国能源与运输中断对市场的影响。"
    },
+   "financial_impact": "天气扰动或推升避险与能源价格波动。",
+   "ai_enriched": true,
+   "id": "42334843ccf6",
+   "place": "United Kingdom",
+   "region": "Europe",
+   "lat": 55.3781,
+   "lng": -3.436,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T08:45:36Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+   "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+   "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+   "published_at": "2027-01-01T08:43:39Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "14ebb02ef723",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘与灾害风险或推升避险情绪并扰动能源。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "“雪坟”：克什米尔致命雪崩遇难者家属哀悼",
+   "summary_zh": "克什米尔雪崩救援持续，居民指责政府响应迟缓、忽视偏远地区民众。",
+   "ai_analysis": {
+    "impact": "关注黄金与避险、原油与能源、全球主要股指。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "weather",
+     "finance"
+    ],
+    "action": "跟踪救援进展与地区安全局势。"
+   },
    "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
-   "title": "Israeli attacks in Gaza kill 13, including two children",
+   "title": "Israeli attacks in Gaza kill 14, including two children",
    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
    "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
    "published_at": "2027-01-01T08:36:29Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "c0d55c4f25e9",
-   "place": "Gaza",
-   "region": "Middle East",
-   "lat": 31.5,
-   "lng": 34.4667,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "冲突或推升避险资产与能源价格。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T08:36:29Z",
    "title_zh": "以色列袭击加沙致13人死亡，含两名儿童",
    "summary_zh": "加沙遭以色列袭击致13人死亡，包括同一家庭七名成员，地缘冲突持续。",
    "ai_analysis": {
@@ -726,7 +938,21 @@
     ],
     "action": "关注黄金、原油与航运风险溢价。"
    },
-   "ai_enriched": true
+   "financial_impact": "冲突或推升避险资产与能源价格。",
+   "ai_enriched": true,
+   "id": "c0d55c4f25e9",
+   "place": "Gaza",
+   "region": "Middle East",
+   "lat": 31.5,
+   "lng": 34.4667,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T08:36:29Z"
   },
   {
    "source": "gh_yahoo",
@@ -738,19 +964,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "0a0a8e566dd0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "个股观点或影响科技板块资金流向。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T08:35:01Z",
    "title_zh": "2027年各行业最佳选股：首选科技股ASML",
    "summary_zh": "分析认为ASML估值虽高但具备合理支撑，被视为2027年科技板块首选。",
    "ai_analysis": {
@@ -761,7 +974,20 @@
     ],
     "action": "关注半导体设备板块与估值变化。"
    },
-   "ai_enriched": true
+   "financial_impact": "个股观点或影响科技板块资金流向。",
+   "ai_enriched": true,
+   "id": "0a0a8e566dd0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T08:35:01Z"
   },
   {
    "source": "gh_scmp",
@@ -810,19 +1036,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "af8980ff64e6",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "贸易摩擦或影响关税预期与跨境资本流动。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T08:18:42Z",
    "title_zh": "中国誓言就美国汽车禁令采取反制措施",
    "summary_zh": "中国表示将针对美国汽车禁令采取反制，贸易摩擦或升级。",
    "ai_analysis": {
@@ -834,7 +1047,20 @@
     ],
     "action": "跟踪反制措施细节与汽车产业链影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "贸易摩擦或影响关税预期与跨境资本流动。",
+   "ai_enriched": true,
+   "id": "af8980ff64e6",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T08:18:42Z"
   },
   {
    "source": "gh_aljazeera",
@@ -846,6 +1072,18 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
+   "title_zh": "哈瓦那局势紧张，古巴担忧再遭美国袭击",
+   "summary_zh": "美国袭击哈瓦那后古巴局势紧张，存在进一步袭击传闻，地区不确定性上升。",
+   "ai_analysis": {
+    "impact": "加勒比地缘风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注避险资产与航运运价变化。"
+   },
+   "financial_impact": "地缘冲突或推升避险与能源、航运波动。",
+   "ai_enriched": true,
    "id": "c70c9daf18e9",
    "place": "Cuba",
    "region": "Americas",
@@ -857,21 +1095,9 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "地缘冲突或推升避险与能源、航运波动。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T08:12:45Z",
-   "title_zh": "哈瓦那局势紧张，古巴担忧再遭美国袭击",
-   "summary_zh": "美国袭击哈瓦那后古巴局势紧张，存在进一步袭击传闻，地区不确定性上升。",
-   "ai_analysis": {
-    "impact": "加勒比地缘风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注避险资产与航运运价变化。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-30T08:12:45Z"
   },
   {
    "source": "gh_yahoo",
@@ -883,6 +1109,18 @@
    "category_hint": "finance",
    "score_hint": 56,
    "domain": "finance",
+   "title_zh": "PayPal估值检查显示或高估18%",
+   "summary_zh": "PayPal股价近期跑输大盘与行业，估值检查显示可能高估约18%，财报前承压。",
+   "ai_analysis": {
+    "impact": "PayPal股价与估值承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注财报与支付板块估值修正。"
+   },
+   "financial_impact": "个股估值风险或影响支付板块情绪。",
+   "ai_enriched": true,
    "id": "4ea43b2225f9",
    "place": null,
    "region": null,
@@ -894,21 +1132,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "个股估值风险或影响支付板块情绪。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-30T08:10:28Z",
-   "title_zh": "PayPal估值检查显示或高估18%",
-   "summary_zh": "PayPal股价近期跑输大盘与行业，估值检查显示可能高估约18%，财报前承压。",
-   "ai_analysis": {
-    "impact": "PayPal股价与估值承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注财报与支付板块估值修正。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-30T08:10:28Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1101,9 +1327,9 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "More than 1,300 fined for possessing alternative smoking products since ban",
+   "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
    "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
-   "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and Alcohol Control Office said on Friday that it had conducted about 490 inspections from November 15 to 28 and from December 1",
+   "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and Alcohol Control Office said on Friday that it had carried out about 490 inspections in an operation code-named “Kinetic”, fr",
    "published_at": "2027-01-01T07:58:09Z",
    "category_hint": "trade",
    "score_hint": 48,
@@ -1800,6 +2026,18 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
+   "title_zh": "特朗普称暂无对伊朗立即行动计划",
+   "summary_zh": "特朗普表示暂无立即对伊朗采取行动的计划，但指责伊朗行为不当，德黑兰称已做好应对准备。",
+   "ai_analysis": {
+    "impact": "美伊紧张局势仍存不确定性。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注原油、黄金与航运风险溢价。"
+   },
+   "financial_impact": "中东紧张或推升原油与避险资产波动。",
+   "ai_enriched": true,
    "id": "053b0877ad49",
    "place": "Tehran",
    "region": "Middle East",
@@ -1811,21 +2049,9 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "中东紧张或推升原油与避险资产波动。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T06:13:43Z",
-   "title_zh": "特朗普称暂无对伊朗立即行动计划",
-   "summary_zh": "特朗普表示暂无立即对伊朗采取行动的计划，但指责伊朗行为不当，德黑兰称已做好应对准备。",
-   "ai_analysis": {
-    "impact": "美伊紧张局势仍存不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注原油、黄金与航运风险溢价。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-30T06:13:43Z"
   },
   {
    "source": "gh_aljazeera",
@@ -2347,7 +2573,7 @@
    "source_name": "SCMP",
    "title": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
-   "summary": "The Hong Kong government should focus on nurturing young professionals in its consultation on the review and reform of a fund supporting the film sector, experts have said, adding that the grants are vital to bringing new blood into the industry. However, other industry figures have called on officials to prioritise speaking to large-scale film investors, wh",
+   "summary": "The Hong Kong government should focus on nurturing young professionals in its review and reform of a fund supporting the film sector, experts have said, adding that the grants are vital to bringing new blood into the industry. However, other industry figures have called on officials to prioritise speaking to large-scale film investors, who say a commercially",
    "published_at": "2027-01-01T05:08:44Z",
    "category_hint": "trade",
    "score_hint": 53,
@@ -7549,6 +7775,77 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
+   "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+   "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
+   "published_at": "2026-12-31T22:15:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Rithm跌幅超大盘",
+   "summary_zh": "Rithm收于8.28美元，较前一日下跌2.24%。",
+   "ai_analysis": {
+    "impact": "抵押贷款相关板块走弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率敏感型金融股。"
+   },
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "1c5cce4fdab3",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:04Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
+   "summary": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
+   "published_at": "2026-12-31T22:15:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Teladoc跌幅超大盘",
+   "summary_zh": "Teladoc收于7.72美元，较前一日下跌1.91%。",
+   "ai_analysis": {
+    "impact": "远程医疗板块情绪偏弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "healthcare"
+    ],
+    "action": "关注医疗科技板块表现。"
+   },
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "5e6837884028",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:04Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
    "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
    "url": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
    "summary": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
@@ -7621,42 +7918,6 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
-   "summary": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
-   "published_at": "2026-12-31T22:15:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Teladoc跌幅超大盘",
-   "summary_zh": "Teladoc收于7.72美元，较前一日下跌1.91%。",
-   "ai_analysis": {
-    "impact": "远程医疗板块情绪偏弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "healthcare"
-    ],
-    "action": "关注医疗科技板块表现。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "5e6837884028",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
    "title": "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know",
    "url": "https://finance.yahoo.com/markets/stocks/articles/oneok-inc-oke-dips-more-221504869.html?.tsrc=rss",
    "summary": "Oneok Inc. (OKE) closed at $92.98 in the latest trading session, marking a -2.02% move from the prior day.",
@@ -7714,41 +7975,6 @@
    "financial_impact": "个股短期承压。",
    "ai_enriched": true,
    "id": "fd19e19b462e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
-   "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
-   "published_at": "2026-12-31T22:15:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Rithm跌幅超大盘",
-   "summary_zh": "Rithm收于8.28美元，较前一日下跌2.24%。",
-   "ai_analysis": {
-    "impact": "抵押贷款相关板块走弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率敏感型金融股。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "1c5cce4fdab3",
    "place": null,
    "region": null,
    "lat": null,
@@ -44002,223 +44228,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-28T19:01:07Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
-   "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
-   "summary": "",
-   "published_at": "2026-12-30T19:00:54Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "韩国阻止Naver以110亿美元收购加密货币交易所运营商",
-   "summary_zh": "韩国监管机构阻止Naver对加密货币交易所运营商的110亿美元收购案。",
-   "ai_analysis": {
-    "impact": "韩国加密行业监管趋严。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注韩国科技股与加密资产监管风险。"
-   },
-   "financial_impact": "监管收紧或压制韩国科技与加密相关资产估值，影响外资流入。",
-   "ai_enriched": true,
-   "id": "0b82fd31e7aa",
-   "place": "South Korea",
-   "region": "East Asia",
-   "lat": 35.9078,
-   "lng": 127.7669,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T19:00:54Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-   "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
-   "summary": "",
-   "published_at": "2026-12-30T19:00:43Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "美国法官叫停Kalshi与Coinbase股票永续合约",
-   "summary_zh": "美国法官阻止Kalshi与Coinbase推出股票类永续合约。",
-   "ai_analysis": {
-    "impact": "监管风险上升，股票永续合约合规路径受阻。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注裁决理由与上诉进展，评估加密衍生品平台风险。"
-   },
-   "financial_impact": "或抑制加密衍生品创新与相关交易量，影响有限。",
-   "ai_enriched": true,
-   "id": "dc3b4dd09fd6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T19:00:43Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Initial jobless claims headline Thursday’s economic calendar on New Year’s Eve",
-   "url": "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724",
-   "summary": "",
-   "published_at": "2026-12-30T19:00:43Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "9ed7cc583564",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "或影响利率预期与美元走势。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T19:00:43Z",
-   "title_zh": "初请失业金数据领衔跨年夜经济日历",
-   "summary_zh": "周四跨年夜经济日历以美国初请失业金数据为主。",
-   "ai_analysis": {
-    "impact": "关注外汇与全球股指。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "macro"
-    ],
-    "action": "关注数据公布后的利率与汇率反应。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Banks tighten cyber defences amid wave of year-end attacks",
-   "url": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
-   "summary": "",
-   "published_at": "2026-12-30T19:00:31Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "title_zh": "年末攻击潮下银行加强网络防御",
-   "summary_zh": "面对年末攻击潮，银行收紧网络安全防御。",
-   "ai_analysis": {
-    "impact": "利好网络安全板块。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "cyber"
-    ],
-    "action": "关注银行IT安全预算与安全股。"
-   },
-   "financial_impact": "或推升金融业网络安全支出。",
-   "ai_enriched": true,
-   "id": "bd964fd45741",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T19:00:31Z"
-  },
-  {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "China Challenges U.S. AI Dominance With New Global Organization",
-   "url": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
-   "summary": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this past July, held its first plenary meeting on December 19 in Shanghai, bringing together over 300 representatives from 38 nations, including Kaz",
-   "published_at": "2026-12-30T19:00:00Z",
-   "category_hint": "resources",
-   "score_hint": 58,
-   "domain": "resources",
-   "title_zh": "中国成立全球AI合作组织挑战美国主导地位",
-   "summary_zh": "中国于2026年底推动世界人工智能合作组织（WAICO）落地，12月19日在上海召开首次全体会议，38国300余名代表参会，意在争夺全球AI治理话语权。",
-   "ai_analysis": {
-    "impact": "中美AI主导权竞争加剧，科技与关键矿产板块波动上升。",
-    "direction": "watch",
-    "cross_domain": [
-     "tech",
-     "trade",
-     "resources"
-    ],
-    "action": "跟踪WAICO成员扩容与标准制定进展，评估对半导体出口管制与矿产供应链的影响。"
-   },
-   "financial_impact": "AI治理格局变化或影响半导体供应链与科技股估值，能源矿产需求预期亦受牵动。",
-   "ai_enriched": true,
-   "id": "306a41e07408",
-   "place": "Shanghai",
-   "region": "East Asia",
-   "lat": 31.2304,
-   "lng": 121.4737,
-   "financial_assets": [
-    "原油与能源",
-    "AI 与半导体",
-    "全球主要股指",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T19:00:00Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushing-p-190000803.html?.tsrc=rss",
-   "summary": "AI-driven demand has propelled Micron and SanDisk higher in 2026. Can strong earnings, tight supply and rising memory demand sustain their rally in 2027?",
-   "published_at": "2026-12-30T19:00:00Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "title_zh": "2026年跑赢标普500且仍有巨大上涨空间的两只AI股票",
-   "summary_zh": "AI驱动的需求推动美光和闪迪在2026年走高。强劲的盈利、紧张的供应和不断增长的存储需求能否支撑它们在2027年的涨势？",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、AI 与半导体（全球）。",
-   "id": "5f07e432a351",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T19:00:00Z",
-   "ai_enriched": false
   }
  ]
 }

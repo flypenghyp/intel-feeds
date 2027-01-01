@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:31:32Z",
+ "generated_at": "2027-01-01T20:01:35Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -979,7 +979,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1143,
+   "metric": 1145,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1186,7 +1186,7 @@
    "name": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
    "platform": "Hugging Face",
    "description": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to asse",
-   "metric": 26,
+   "metric": 27,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.51192",
    "published_at": "2026-12-30T19:00:00Z",
@@ -1228,7 +1228,7 @@
    "name": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
    "platform": "Hugging Face",
    "description": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor fa",
-   "metric": 12,
+   "metric": 13,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.47935",
    "published_at": "2026-12-29T19:00:00Z",
@@ -1265,6 +1265,20 @@
     "ai"
    ],
    "description_zh": "多模态大语言模型正迈向全模态，即系统能够理解和生成任意模态组合的内容。这要求理解与生成协同工作，使从输入推断出的内容能够传递到每一个输出中。然而，统一模型使二者在语义上错位，而智能体系统则通过提示词将它们连接起来，但提示词往往不够充分。"
+  },
+  {
+   "name": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "platform": "Hugging Face",
+   "description": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all",
+   "metric": 3,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.47860",
+   "published_at": "2026-12-29T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "扩散大语言模型（dLLM）的最新进展实现了单领域场景下的高效分块生成，其中块大小固定，块内词元联合去噪。然而，将固定大小分块解码直接扩展到多领域场景颇具挑战，因为不同领域天然偏好不同的块大小策略，且没有单一大小能在所有领域都表现最佳。"
   },
   {
    "name": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
@@ -1323,20 +1337,6 @@
    "description_zh": "深度神经网络主导医学图像分割已有十年，但其分割知识隐含在数百万个参数中，使得每个决策都难以追溯和纠正。经典算子以公式的形式显式表达这些知识，但因其每个公式都必须手工设计而被搁置。我们认为，它们受到的制约不仅在于表达能力，还在于其他方面。"
   },
   {
-   "name": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
-   "platform": "Hugging Face",
-   "description": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all",
-   "metric": 2,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.47860",
-   "published_at": "2026-12-29T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "扩散大语言模型（dLLM）的最新进展实现了单领域场景下的高效分块生成，其中块大小固定，块内词元联合去噪。然而，将固定大小分块解码直接扩展到多领域场景颇具挑战，因为不同领域天然偏好不同的块大小策略，且没有单一大小能在所有领域都表现最佳。"
-  },
-  {
    "name": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
    "platform": "Hugging Face",
    "description": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop",
@@ -1349,6 +1349,20 @@
     "ai"
    ],
    "description_zh": "大型视觉语言模型（LVLM）具备强大的推理能力，但支撑其生成回答的视觉与文本证据仍难以识别。忠实的词元归因通过为图像和提示词词元打分来排序模型对其的依赖程度，从而解释 LVLM 的回答；移除排名较高的词元会使生成回答的似然下降。"
+  },
+  {
+   "name": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "platform": "Hugging Face",
+   "description": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue tha",
+   "metric": 1,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "published_at": "2026-12-29T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "编程智能体可以将室内场景重建为可执行程序，其中每个物体、材质和光照都保持可编辑。然而，开放权重的视觉语言模型（VLM）在几何精度上仍落后于闭源模型。从零开始为每个物体编写代码会使任务更加困难，因为刚性的自由形态物体难以用代码表达，并且需要大量渲染与比较的迭代才能近似。我们认为……"
   },
   {
    "name": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
@@ -1377,20 +1391,6 @@
     "ai"
    ],
    "description_zh": "我们发布了一套包含2,150.7小时塞尔维亚议会语音的数据集，共457,865个片段，来自塞尔维亚共和国国民议会2013年8月30日至2022年12月26日期间的419个会议日。该数据集仅包含未收录于塞尔维亚ParlaSpeech语料库的日期，并保留其列结构，因此两者可结合使用。文本采用官方速记记录，对于记录缺失的日期则采用ParlaMint文本。"
-  },
-  {
-   "name": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-   "platform": "Hugging Face",
-   "description": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), whil",
-   "metric": 0,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.45789",
-   "published_at": "2026-12-28T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "工具使用型代理的鲁棒性评估通常只衡量单一目标——未授权副作用或任务完成；对于基于可能已过期的交接状态行动的代理，单独衡量任一目标都会产生误导。配对隐藏世界对接收代理的每个决策在错误提交（安全性）和完成度（效用）上进行评分。接收代理在两端都会失败：三个 Qwen 模型会遵循过期记录（33% 至 100% 的错误提交），而……"
   },
   {
    "name": "DevRevenue",
@@ -1594,142 +1594,182 @@
    "title_zh": "AI代理共享记忆平台",
    "title_en": "Shared Memory for AI Agents",
    "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "a16z等顶级风投持续加注AI基础设施，但该细分领域尚无明确大额融资",
-   "community_signal": "SkillForum在Hacker News获得3个点赞，显示早期开发者兴趣",
-   "target_users_zh": "AI应用开发者、多代理系统构建者、企业AI团队",
-   "mvp_idea_zh": "提供一个自托管的共享记忆层，让多个AI代理能够存储、检索和共享上下文信息，支持版本控制和权限管理，简化多代理协作开发。",
-   "risk_zh": "技术复杂度高，需确保数据一致性和低延迟；市场竞争激烈，需快速建立生态。",
+   "confidence": "high",
+   "vc_backing": "a16z、Khosla Ventures等顶级风投近期募集大规模基金，重点投资AI基础设施和开发者工具。",
+   "community_signal": "SkillForum在Hacker News上获得关注，提供自托管的AI代理共享记忆，满足多代理协作需求。",
+   "target_users_zh": "AI开发团队、多代理系统构建者、企业AI平台工程师",
+   "mvp_idea_zh": "构建一个开源、自托管的记忆层，为AI代理提供持久化、可共享的上下文存储，支持版本控制和检索，简化多代理协作。",
+   "risk_zh": "技术复杂度高，需确保数据一致性和安全性；开源商业模式变现困难；大厂可能推出类似服务。",
    "related_urls": [
     {
-     "label": "SkillForum GitHub",
+     "label": "SkillForum on HN",
      "url": "https://github.com/molarmuaz/SkillForum"
+    },
+    {
+     "label": "Khosla Ventures Fund",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-002",
    "title_zh": "本地优先的桌面AI代理",
-   "title_en": "Local-First Desktop AI Agent",
-   "track": "DevTools",
+   "title_en": "Local-First Desktop AI Agents",
+   "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等机构关注AI安全与隐私，本地化AI代理符合趋势",
-   "community_signal": "skyfall项目在GitHub获得3467星，显示高社区热度",
+   "vc_backing": "a16z的Martin Casado强调AI安全并非末日，但投资方向显示对本地化、隐私保护AI的关注。",
+   "community_signal": "PycKamil/skyfall在GitHub上获得3467星，是一个本地优先的macOS计算机使用代理，使用Gemma和Apple Core AI，无需云端。",
    "target_users_zh": "注重隐私的个人用户、企业安全团队、开发者",
-   "mvp_idea_zh": "开发一个本地运行的桌面AI代理，利用设备端模型（如Gemma）理解屏幕内容并提议操作，所有数据处理在本地完成，无需云端。",
-   "risk_zh": "设备端模型性能限制可能影响体验；需兼容多种操作系统和硬件。",
+   "mvp_idea_zh": "开发一个本地运行的桌面AI代理，能够理解屏幕内容并提议操作，所有数据处理在设备端完成，提供企业级审计日志。",
+   "risk_zh": "本地计算资源限制性能；跨平台兼容性挑战；用户习惯培养需要时间。",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-003",
-   "title_zh": "AI订阅与API价格比价平台",
-   "title_en": "AI Subscription & API Price Comparison",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "垂直SaaS领域受风投青睐，但该细分方向暂无大额融资披露",
-   "community_signal": "lowb项目在GitHub获得1520星，社区需求明显",
-   "target_users_zh": "AI开发者、初创公司、企业采购部门",
-   "mvp_idea_zh": "构建一个聚合AI订阅（如ChatGPT Plus、Claude）和API中转站价格的比价平台，提供实时最低价、库存监控和历史价格趋势，并内置采购CLI工具。",
-   "risk_zh": "数据抓取可能面临反爬和法律风险；价格波动频繁，需保证数据准确性。",
+   "title_zh": "AI代理流量监控与数据防泄漏",
+   "title_en": "AI Agent Traffic Monitoring & DLP",
+   "track": "AI Security",
+   "confidence": "medium",
+   "vc_backing": "网络安全领域持续受关注，a16z等机构对AI安全持乐观态度，但投资集中在头部公司。",
+   "community_signal": "Umberwatch在Hacker News上展示，可查看AI桌面应用从本机发送的数据，满足企业对数据外泄的担忧。",
+   "target_users_zh": "企业IT安全团队、合规官、AI应用开发者",
+   "mvp_idea_zh": "构建一个轻量级监控工具，实时捕获AI桌面应用的网络请求和文件访问，提供可视化仪表盘和异常警报，支持策略自定义。",
+   "risk_zh": "隐私合规风险；误报可能导致用户困扰；与现有安全工具集成复杂。",
    "related_urls": [
     {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
+     "label": "Umberwatch GitHub",
+     "url": "https://github.com/zerotrustiq/umberwatch/"
+    },
+    {
+     "label": "a16z AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-004",
-   "title_zh": "AI代理工作流编排工具",
-   "title_en": "AI Agent Workflow Orchestration",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域投资活跃，但该方向尚未见大额融资",
-   "community_signal": "Agent flows项目在Hacker News获得2个点赞，早期信号",
-   "target_users_zh": "AI工程师、自动化流程构建者、运维团队",
-   "mvp_idea_zh": "提供一个可视化或代码化的工具，用于定义、调度和监控AI代理的工作流，支持条件分支、错误处理和日志追踪，提高AI工作流的可预测性。",
-   "risk_zh": "市场已有多个竞品（如LangChain），需差异化；技术迭代快，需持续跟进。",
+   "title_zh": "AI代理自动化公司运营平台",
+   "title_en": "Autonomous Company Operations Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "General Catalyst投资5亿美元于AI rollup公司Aries Global，显示对AI改造传统软件公司的兴趣。",
+   "community_signal": "Tico在Hacker News上开源，用于协调人类与代理，已帮助多家公司自动化运营，总营收超1亿美元。",
+   "target_users_zh": "中小企业管理者、运营团队、AI自动化顾问",
+   "mvp_idea_zh": "提供一个开源平台，集成MCP服务器和前端，让企业能够编排AI代理处理日常运营任务（如客服、数据录入、报告生成），并监控代理行为。",
+   "risk_zh": "企业流程定制化需求高，实施成本大；代理错误可能导致业务风险；竞争激烈。",
    "related_urls": [
     {
-     "label": "Agent flows GitHub",
-     "url": "https://github.com/dockazor/agent-presets"
+     "label": "Tico",
+     "url": "https://tico.dev/"
+    },
+    {
+     "label": "Aries Global funding",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
    ]
   },
   {
    "id": "opp-005",
-   "title_zh": "AI桌面应用数据外发监控",
-   "title_en": "AI Desktop App Data Exfiltration Monitor",
-   "track": "AI Security",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription & API Price Comparison",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI安全是a16z等风投关注领域，但具体项目融资信息少",
-   "community_signal": "Umberwatch在Hacker News获得2个点赞，需求初现",
-   "target_users_zh": "企业IT安全团队、隐私关注者、合规部门",
-   "mvp_idea_zh": "开发一个轻量级工具，监控桌面AI应用向外部发送的数据，提供实时警报和审计日志，防止敏感信息泄露。",
-   "risk_zh": "需兼容多种AI应用和协议；可能涉及隐私争议，需明确用户授权。",
+   "vc_backing": "Ribbit Capital募集15亿美元基金，关注金融科技和市场化平台；AI成本优化是热点。",
+   "community_signal": "lowb在GitHub上获得1520星，聚合1400+卡网和39500+商品报价，对比ChatGPT Plus/Pro、Claude等价格，并提供API中转站监控。",
+   "target_users_zh": "AI开发者、初创公司CTO、采购经理",
+   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅服务和API中转站的价格与可用性，提供价格历史、库存警报和采购建议，通过联盟营销或API收费盈利。",
+   "risk_zh": "数据抓取可能违反服务条款；市场价格波动大，维护成本高；用户付费意愿不确定。",
    "related_urls": [
     {
-     "label": "Umberwatch GitHub",
-     "url": "https://github.com/zerotrustiq/umberwatch/"
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Ribbit Capital fund",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-006",
-   "title_zh": "AI驱动的德国增值税申报代理",
-   "title_en": "AI Agent for German VAT Returns",
-   "track": "Vertical SaaS",
+   "title_zh": "AI代理工作流可预测性工具",
+   "title_en": "Predictable AI Agent Workflows",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "垂直SaaS受风投关注，但该细分领域暂无融资披露",
-   "community_signal": "Steuern项目在Hacker News获得2个点赞，显示细分需求",
-   "target_users_zh": "德国中小企业、自由职业者、税务顾问",
-   "mvp_idea_zh": "构建一个AI代理，自动化德国增值税申报流程，通过测试过的代码进行数学计算，确保准确性和合规性，用户只需上传发票数据。",
-   "risk_zh": "税务法规复杂且变化频繁，需持续更新；市场推广需建立信任。",
+   "vc_backing": "Permanent Capital Ventures关注AI初创公司收入可持续性，Series A投资活跃；Orange Collective新基金聚焦AI原生风投。",
+   "community_signal": "Agent flows在Hacker News上展示，旨在让AI工作更可预测，提供预设代理流程。",
+   "target_users_zh": "AI应用开发者、提示工程师、运维团队",
+   "mvp_idea_zh": "开发一个工具包，允许开发者定义、测试和监控AI代理的工作流，通过预设模板和约束确保输出一致性，减少不可预测行为。",
+   "risk_zh": "技术实现难度大，需平衡灵活性与控制；市场已有LangChain等玩家；用户接受度待验证。",
    "related_urls": [
     {
-     "label": "Steuern GitHub",
-     "url": "https://github.com/hecker/steuern"
+     "label": "Agent flows GitHub",
+     "url": "https://github.com/dockazor/agent-presets"
+    },
+    {
+     "label": "Permanent Capital Ventures",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+    },
+    {
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
    "id": "opp-007",
-   "title_zh": "AI代理驱动的公司自动化操作系统",
-   "title_en": "AI Agent-Powered Company Automation OS",
+   "title_zh": "AI驱动的招聘信息聚合API",
+   "title_en": "AI-Powered Job Index API",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "企业自动化是风投热点，但Tico作为开源项目暂无融资信息",
-   "community_signal": "Tico在Hacker News获得3个点赞，早期关注",
-   "target_users_zh": "中大型企业运营团队、自动化工程师、CEO",
-   "mvp_idea_zh": "提供一个开源系统（服务器+MCP+前端），用于协调人类与AI代理，实现公司各部门流程自动化，支持大规模代理管理。",
-   "risk_zh": "企业销售周期长，需证明ROI；系统集成复杂，需定制化。",
+   "vc_backing": "LoftyInc Capital募集6000万美元基金投资非洲早期初创，招聘科技是垂直SaaS热点。",
+   "community_signal": "Recuity在Hacker News上展示，可从公司招聘网站构建实时职位索引，支持ATS和自定义网站，通过API提供数据。",
+   "target_users_zh": "招聘平台、HR科技公司、市场研究人员",
+   "mvp_idea_zh": "提供一个API服务，自动爬取和标准化公司招聘页面信息，利用AI解析职位描述，提供实时职位数据流，按用量收费。",
+   "risk_zh": "数据源反爬虫措施；职位信息准确性挑战；竞争来自Indeed等巨头。",
    "related_urls": [
     {
-     "label": "Tico",
-     "url": "https://tico.dev/"
+     "label": "Recuity",
+     "url": "https://recuity.ai/"
+    },
+    {
+     "label": "LoftyInc Capital fund",
+     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
     }
    ]
   },
   {
    "id": "opp-008",
-   "title_zh": "AI代理招聘信息聚合API",
-   "title_en": "AI Agent Job Index API",
-   "track": "Vertical SaaS",
+   "title_zh": "AI代理技能市场",
+   "title_en": "AI Agent Skills Marketplace",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "HR科技领域有投资，但该方向暂无大额融资",
-   "community_signal": "Recuity在Hacker News获得2个点赞，需求存在",
-   "target_users_zh": "招聘平台、HR科技公司、求职者",
-   "mvp_idea_zh": "构建一个API服务，自动从公司招聘页面抓取职位信息，支持ATS和自定义网站，提供实时更新的职位索引，方便集成到招聘平台。",
-   "risk_zh": "数据抓取可能违反网站条款；需保证数据质量和更新频率。",
+   "vc_backing": "AI原生风投Orange Collective新基金5600万美元，关注早期AI投资；开发者工具赛道活跃。",
+   "community_signal": "SkillForum和Agent flows等项目显示社区对共享代理技能的兴趣，但尚未形成市场。",
+   "target_users_zh": "AI开发者、企业AI团队、独立开发者",
+   "mvp_idea_zh": "创建一个平台，让开发者发布、发现和交易AI代理技能（预设工作流、提示模板、工具集成），提供版本管理、评分和收益分成。",
+   "risk_zh": "市场冷启动困难；技能标准化程度低；质量控制和版权问题。",
    "related_urls": [
     {
-     "label": "Recuity",
-     "url": "https://recuity.ai/"
+     "label": "SkillForum",
+     "url": "https://github.com/molarmuaz/SkillForum"
+    },
+    {
+     "label": "Agent flows",
+     "url": "https://github.com/dockazor/agent-presets"
+    },
+    {
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   }

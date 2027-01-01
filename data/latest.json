@@ -1,11 +1,13 @@
 {
- "generated_at": "2027-01-01T19:30:54Z",
+ "generated_at": "2027-01-01T20:01:11Z",
  "count": 1200,
- "fresh": 697,
- "ok_sources": 37,
+ "fresh": 667,
+ "ok_sources": 35,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "ReliefWeb: empty body HTTP 202",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -284,9 +286,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -384,9 +386,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -511,6 +513,152 @@
  ],
  "items": [
   {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Why Rubrik Stock Surged 17.6% This Week",
+   "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
+   "summary": "It wasn't only cyber breaches that drew investors to this cybersecurity specialist.",
+   "published_at": "2027-01-01T19:38:13Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "a3ea9f831028",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "网络安全板块情绪升温，或带动相关科技股与股指波动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:38:13Z",
+   "title_zh": "Rubrik股价本周飙升17.6%的原因",
+   "summary_zh": "吸引投资者关注这家网络安全公司的不仅是网络攻击事件。",
+   "ai_analysis": {
+    "impact": "网络安全个股走强，可能外溢至科技板块。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "technology"
+    ],
+    "action": "跟踪网络安全板块资金流向与财报指引。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | Israel Can’t Afford to Withdraw From Syria",
+   "url": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews",
+   "summary": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
+   "published_at": "2027-01-01T19:35:00Z",
+   "category_hint": "finance",
+   "score_hint": 52,
+   "domain": "finance",
+   "id": "1cd629a78042",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "中东地缘风险溢价或维持，扰动避险资产与能源价格。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:35:00Z",
+   "title_zh": "观点：以色列无法承受从叙利亚撤军",
+   "summary_zh": "以联合国维和部队取代以军将重现“平静”的幻觉，而这一幻觉在加沙已付出沉重代价。",
+   "ai_analysis": {
+    "impact": "中东局势不确定性上升，避险需求可能增强。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military",
+     "geopolitics"
+    ],
+    "action": "关注中东局势对黄金、原油及区域股指的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | Notable & Quotable: Mencken Looks Ahead in 1927",
+   "url": "https://www.wsj.com/opinion/notable-quotable-mencken-looks-ahead-in-1927-ea37cdda?mod=rss_worldnews",
+   "summary": "‘When it comes to future prospects . . . we Americanos have it all over the other peoples of the earth.’",
+   "published_at": "2027-01-01T19:32:00Z",
+   "category_hint": "finance",
+   "score_hint": 52,
+   "domain": "finance",
+   "id": "7c0429f3cfa3",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "历史评论类内容，对金融市场无直接传导。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:32:00Z",
+   "title_zh": "观点：值得注意与引用——门肯1927年展望未来",
+   "summary_zh": "“谈到未来前景……我们美国人胜过地球上其他所有民族。”",
+   "ai_analysis": {
+    "impact": "无实质市场影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "无需采取行动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+   "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "published_at": "2027-01-01T19:23:44Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "43211e277d4f",
+   "place": "Jerusalem",
+   "region": "Middle East",
+   "lat": 31.7683,
+   "lng": 35.2137,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "巴以冲突升级风险或推升避险资产并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:23:44Z",
+   "title_zh": "耶路撒冷日报：以军车辆试图碾压记者",
+   "summary_zh": "耶路撒冷日报报道，以色列军队车辆试图碾压记者。",
+   "ai_analysis": {
+    "impact": "地缘冲突事件加剧，避险情绪可能升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "geopolitics",
+     "finance"
+    ],
+    "action": "关注黄金、原油及中东航运风险溢价。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_nyt",
    "source_name": "NYT World",
    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
@@ -520,20 +668,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "26ac326437d3",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "贸易摩擦升级可能推升避险情绪并扰动能源与股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T19:19:33Z",
    "title_zh": "特朗普升级对加贸易战，卡尼考虑反制",
    "summary_zh": "白宫提高加拿大汽车关税，许多加拿大人表示宁愿坚守立场也不屈服于胁迫。",
    "ai_analysis": {
@@ -544,6 +678,59 @@
      "military"
     ],
     "action": "关注黄金与能源走势，警惕股指波动。"
+   },
+   "financial_impact": "贸易摩擦升级可能推升避险情绪并扰动能源与股指。",
+   "ai_enriched": true,
+   "id": "26ac326437d3",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:19:33Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+   "summary": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
+   "published_at": "2027-01-01T19:15:02Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "6e393017d0b1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "委内瑞拉政治动荡或影响原油供应预期与避险情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:15:02Z",
+   "title_zh": "委内瑞拉反对派领袖马查多呼吁抗议要求举行选举",
+   "summary_zh": "玛丽亚·科里纳·马查多试图向该国临时政府施压，要求承诺举行总统选举。",
+   "ai_analysis": {
+    "impact": "产油国政治风险上升，油价波动可能加大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "geopolitics",
+     "finance",
+     "energy"
+    ],
+    "action": "跟踪委内瑞拉局势与原油供应预期变化。"
    },
    "ai_enriched": true
   },
@@ -622,6 +809,45 @@
    "expires_at": "2027-06-30T19:12:43Z"
   },
   {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+   "summary": "",
+   "published_at": "2027-01-01T19:11:44Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "cf476c9c3a0d",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "关键矿产"
+   ],
+   "financial_impact": "铜关税或推升铜价与关键矿产板块波动，影响相关个股与外汇。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:11:44Z",
+   "title_zh": "美国宣布15%关税后高盛点名其首选铜业股",
+   "summary_zh": "美国宣布15%关税后，高盛公布其首选铜业股票。",
+   "ai_analysis": {
+    "impact": "铜贸易政策变化利好部分铜业股，扰动关键矿产供应链。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "trade",
+     "commodities"
+    ],
+    "action": "关注铜价、关税细则及高盛推荐标的走势。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -631,6 +857,18 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
+   "title_zh": "英国外交部称已临时撤出驻伊朗使馆人员",
+   "summary_zh": "特朗普称目前没有针对伊朗的“迫在眉睫”计划，此前有报道称他正考虑重启打击。",
+   "ai_analysis": {
+    "impact": "中东局势不确定性上升，能源与航运风险溢价增加。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪原油与黄金，关注航运运价变化。"
+   },
+   "financial_impact": "地缘紧张可能推升避险与油价，并扰动海运运价。",
+   "ai_enriched": true,
    "id": "17a65475ef9c",
    "place": "Iran",
    "region": "Middle East",
@@ -642,21 +880,9 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "地缘紧张可能推升避险与油价，并扰动海运运价。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T19:10:11Z",
-   "title_zh": "英国外交部称已临时撤出驻伊朗使馆人员",
-   "summary_zh": "特朗普称目前没有针对伊朗的“迫在眉睫”计划，此前有报道称他正考虑重启打击。",
-   "ai_analysis": {
-    "impact": "中东局势不确定性上升，能源与航运风险溢价增加。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪原油与黄金，关注航运运价变化。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-30T19:10:11Z"
   },
   {
    "source": "gh_ars",
@@ -668,19 +894,6 @@
    "category_hint": "tech",
    "score_hint": 50,
    "domain": "tech",
-   "id": "1fdbdad86271",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "financial_impact": "对短期金融市场影响有限，或影响量子科技长期预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T19:01:50Z",
    "title_zh": "奇特量子涡旋可用肥皂泡建模",
    "summary_zh": "描述肥皂溶液绕过障碍物流动的数学与量子行为相符。",
    "ai_analysis": {
@@ -691,7 +904,20 @@
     ],
     "action": "关注量子计算相关长期主题。"
    },
-   "ai_enriched": true
+   "financial_impact": "对短期金融市场影响有限，或影响量子科技长期预期。",
+   "ai_enriched": true,
+   "id": "1fdbdad86271",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:01:50Z"
   },
   {
    "source": "gh_investing",
@@ -703,20 +929,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "eab5b952bd8e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "数据与美联储表态可能影响利率、外汇与股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T19:00:49Z",
    "title_zh": "周一经济事件：制造业PMI与美联储巴尔讲话",
    "summary_zh": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
    "ai_analysis": {
@@ -727,7 +939,21 @@
     ],
     "action": "关注PMI与美联储官员表态。"
    },
-   "ai_enriched": true
+   "financial_impact": "数据与美联储表态可能影响利率、外汇与股指。",
+   "ai_enriched": true,
+   "id": "eab5b952bd8e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:00:49Z"
   },
   {
    "source": "gh_nyt",
@@ -928,20 +1154,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "25677d7d2af2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "社会压力可能推升避险需求并扰动能源与股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:37:02Z",
    "title_zh": "全球生活成本危机持续会怎样？",
    "summary_zh": "各国政府正应对国际危机带来的国内冲击。",
    "ai_analysis": {
@@ -952,7 +1164,21 @@
     ],
     "action": "关注通胀与政策应对，配置避险资产。"
    },
-   "ai_enriched": true
+   "financial_impact": "社会压力可能推升避险需求并扰动能源与股指。",
+   "ai_enriched": true,
+   "id": "25677d7d2af2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:37:02Z"
   },
   {
    "source": "gh_yahoo",
@@ -964,20 +1190,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "0967c68e6176",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "盈利增长预期支撑半导体与成长股，可能带动股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T18:36:24Z",
    "title_zh": "观点：博通、美光与英伟达明年表现或强劲",
    "summary_zh": "Talkington称博通、美光与英伟达2027年将表现良好，因市场盈利增长集中于此；分析师预计美光EPS翻倍以上，英伟达与博通增长约70%。",
    "ai_analysis": {
@@ -988,7 +1200,21 @@
     ],
     "action": "关注半导体龙头盈利兑现情况。"
    },
-   "ai_enriched": true
+   "financial_impact": "盈利增长预期支撑半导体与成长股，可能带动股指。",
+   "ai_enriched": true,
+   "id": "0967c68e6176",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:36:24Z"
   },
   {
    "source": "gh_ft",
@@ -44108,224 +44334,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-28T23:29:19Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Trump Considers Blocking Somalis From Sending Money Home",
-   "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-   "summary": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
-   "published_at": "2026-12-30T23:24:58Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "特朗普威胁禁止美国向索马里汇款",
-   "summary_zh": "特朗普宣布计划禁止美国向索马里汇款，称资金流向恐怖分子但未提供证据，此举将威胁数百万人的重要现金来源。",
-   "ai_analysis": {
-    "impact": "汇款禁令将冲击索马里侨汇经济，并可能加剧地区安全与人道风险。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注禁令细则与执行范围，评估对侨汇渠道及相关金融敞口的影响。"
-   },
-   "financial_impact": "地缘与安全政策可能推升避险情绪，关注黄金、原油与全球股指。",
-   "ai_enriched": true,
-   "id": "865428c171d7",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T23:24:58Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
-   "url": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
-   "summary": "Microsoft still has a strong outlook despite a weak 2026.",
-   "published_at": "2026-12-30T23:20:02Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "微软2026年股价落后，2027年能否追赶？",
-   "summary_zh": "尽管2026年表现疲弱，微软前景仍被看好。",
-   "ai_analysis": {
-    "impact": "微软估值修复预期或支撑科技板块。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注微软财报与AI业务进展。"
-   },
-   "financial_impact": "科技龙头预期影响股指与外汇。",
-   "ai_enriched": true,
-   "id": "abbfdbd37868",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:20:02Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US",
-   "published_at": "2026-12-30T23:18:16Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "乌克兰在新年停火前夕遭大规模导弹和无人机袭击",
-   "summary_zh": "基辅称莫斯科针对能源、供暖和水基础设施发动袭击，涉及50多枚导弹和350架无人机。俄罗斯在乌克兰发动大规模导弹和无人机袭击，正值纪念圣诞和新年的三次短暂停火中第二次停火前夕，该停火原定于周三晚些时候开始。据乌克兰总统……",
-   "ai_analysis": {
-    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Ukraine）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Ukraine）。",
-   "id": "56fee2a72263",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T23:18:16Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "The 'quiet' Indian films that made a mark in 2026",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-   "published_at": "2026-12-30T23:17:53Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "2026年印度低调影片取得突破",
-   "summary_zh": "印度电影业今年多部小成本影片意外赢得观众青睐。",
-   "ai_analysis": {
-    "impact": "文化娱乐领域，金融影响微弱。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "无需特别操作。"
-   },
-   "financial_impact": "对金融市场影响有限。",
-   "ai_enriched": true,
-   "id": "a28f48856440",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T23:17:53Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Innovate Corp. extends forbearance period on note defaults to January 8",
-   "url": "https://www.investing.com/news/sec-filings/innovate-corp-extends-forbearance-period-on-note-defaults-to-january-8-93CH-5108289",
-   "summary": "",
-   "published_at": "2026-12-30T23:14:41Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "53587e057661",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "信用违约风险上升，或影响高收益债情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:14:41Z",
-   "title_zh": "Innovate Corp.将票据违约宽限期延至1月8日",
-   "summary_zh": "Innovate Corp.延长票据违约宽限期至1月8日。",
-   "ai_analysis": {
-    "impact": "公司债务风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注违约进展与相关债券。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Wallace & Gromit creator and F1 star among UK New Year honourees",
-   "url": "https://www.scmp.com/news/world/europe/article/3379870/wallace-gromit-creator-nick-park-knighted-king-charles-new-year-honours",
-   "summary": "Nick Park, the Oscar-winning creator of beloved animated characters including Wallace & Gromit, received a knighthood from King Charles in the traditional New Year honours list announced on Wednesday. The list also rewards top figures from the worlds of sports and music, along with the rabbi at Heaton Park synagogue in northern England who held the doors shu",
-   "published_at": "2026-12-30T23:12:09Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "《超级无敌掌门狗》创作者尼克·帕克获封爵士",
-   "summary_zh": "奥斯卡得主尼克·帕克在英国新年授勋名单中获封爵士，名单还表彰体育、音乐界人士。",
-   "ai_analysis": {
-    "impact": "文化荣誉事件，金融影响微弱。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "无需特别操作。"
-   },
-   "financial_impact": "对金融市场影响有限。",
-   "ai_enriched": true,
-   "id": "780391d8b6b6",
-   "place": "United Kingdom",
-   "region": "Europe",
-   "lat": 55.3781,
-   "lng": -3.436,
-   "financial_assets": [
-    "黄金与避险",
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T23:12:09Z"
   }
  ]
 }

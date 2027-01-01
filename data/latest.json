@@ -1,12 +1,15 @@
 {
- "generated_at": "2027-01-01T12:30:53Z",
+ "generated_at": "2027-01-01T13:01:14Z",
  "count": 1200,
- "fresh": 669,
- "ok_sources": 36,
+ "fresh": 599,
+ "ok_sources": 33,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
   "GDACS: The read operation timed out",
-  "UN News: not well-formed (invalid token): line 1, column 0"
+  "ReliefWeb: empty body HTTP 202",
+  "UN News: not well-formed (invalid token): line 1, column 0",
+  "SCMP: HTTP Error 429: Too Many Requests",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -285,9 +288,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -325,9 +328,9 @@
    "domain": "trade",
    "url": "https://www.scmp.com/rss/91/feed",
    "homepage": "https://www.scmp.com",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gh_nikkei",
@@ -385,9 +388,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -511,6 +514,223 @@
   }
  ],
  "items": [
+  {
+   "source": "gh_verge",
+   "source_name": "The Verge",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+   "published_at": "2027-01-01T13:00:00Z",
+   "category_hint": "ai",
+   "score_hint": 50,
+   "domain": "ai",
+   "id": "c6fd94d5401c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "financial_impact": "合规成本上升，AI与半导体板块估值或重定价。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T13:00:00Z",
+   "title_zh": "2027年新科技法规落地",
+   "summary_zh": "多州新规限制算法推荐、要求前沿AI模型公司披露透明度并约束深度伪造，AI与社交媒体合规成本上升。",
+   "ai_analysis": {
+    "impact": "监管趋严，科技企业合规支出增加。",
+    "direction": "watch",
+    "cross_domain": [
+     "ai",
+     "finance"
+    ],
+    "action": "跟踪各州立法细则与AI公司披露要求。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
+   "url": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
+   "summary": "Despite some recent speed bumps, technology stocks continue to outperform the broader market.",
+   "published_at": "2027-01-01T12:51:01Z",
+   "category_hint": "finance",
+   "score_hint": 60,
+   "domain": "finance",
+   "id": "70e3892f85b6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "科技龙头回调将直接拖累相关ETF与指数。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T12:51:01Z",
+   "title_zh": "先锋ETF近45%仓位集中于苹果、英伟达与微软",
+   "summary_zh": "科技股持续跑赢大盘，但集中度风险突出，单一板块波动将放大ETF净值波动。",
+   "ai_analysis": {
+    "impact": "集中度风险上升，科技股波动传导至指数。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "ai"
+    ],
+    "action": "关注科技龙头财报与指数集中度变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Breakfast News: The 2026 Stock Market in 9 Charts",
+   "url": "https://www.fool.com/investing/breakfast-news/2027/01/01/breakfast-news/?.tsrc=rss",
+   "summary": "From a late-year rally to a new set of leaders, 2026 in charts.",
+   "published_at": "2027-01-01T12:50:02Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "0ff618e9b255",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "板块轮动影响股指与资金流向。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:50:02Z",
+   "title_zh": "2026年股市九图回顾",
+   "summary_zh": "年末反弹与领涨板块轮动显示市场结构变化，需关注新领导板块的持续性。",
+   "ai_analysis": {
+    "impact": "市场领涨结构切换，波动或加大。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪领涨板块轮动与年末资金流向。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+   "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a part",
+   "published_at": "2027-01-01T12:43:08Z",
+   "category_hint": "trade",
+   "score_hint": 54,
+   "domain": "trade",
+   "id": "943c9b2e424c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "无实质金融影响。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:43:08Z",
+   "title_zh": "年终回顾：错过的快乐与88顶归还假发",
+   "summary_zh": "年终轻松话题，未涉及实质贸易或政策信息，对市场影响有限。",
+   "ai_analysis": {
+    "impact": "无实质市场影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "无需特别操作。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "How Much Further Could Take-Two Stock Fall?",
+   "url": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
+   "summary": "Take-Two Interactive Software stock closed at about $206 on Wednesday, December 30, about 20% below its highest close of the past year. It lost about 13% in the past month while the S&P 500 was flat, so a market-wide sell-off would come on top of that slide. How far has Take-Two dropped when the whole market fell, and how long did it take to come back.",
+   "published_at": "2027-01-01T12:32:43Z",
+   "category_hint": "finance",
+   "score_hint": 61,
+   "domain": "finance",
+   "id": "fc54e85ecf23",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "个股下行风险加大，或拖累游戏板块。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T12:32:43Z",
+   "title_zh": "Take-Two股价还能跌多少",
+   "summary_zh": "Take-Two股价较年内高点回落约20%，近一月跌13%而标普持平，市场普跌将叠加其跌幅。",
+   "ai_analysis": {
+    "impact": "个股弱势，市场回调时跌幅可能放大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注财报与大盘回调时的相对跌幅。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
+   "url": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31?.tsrc=rss",
+   "summary": "AST SpaceMobile stock lost about 66% of its value over the past year, while the S&P 500 gained about 8%. If the fall has you rethinking AST SpaceMobile stock, the puzzling part is that the business did not shrink over that year. What grew more in dollars was the cost of building it, while the bet at the heart of the company stayed the same.",
+   "published_at": "2027-01-01T12:32:43Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "c1ebe297d4d9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "高债务与资本开支压力加大融资风险。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:32:43Z",
+   "title_zh": "ASTS股价跌66%而债务膨胀",
+   "summary_zh": "AST SpaceMobile一年跌约66%，业务未收缩但建设成本与债务上升，核心押注未变。",
+   "ai_analysis": {
+    "impact": "股价承压，债务与资本开支风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注债务水平、融资进展与现金流。"
+   },
+   "ai_enriched": true
+  },
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
@@ -659,6 +879,41 @@
    "expires_at": null
   },
   {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+   "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+   "summary": "",
+   "published_at": "2027-01-01T12:13:25Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "7eb671342180",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:13:25Z",
+   "title_zh": "Travala推出2027年旅游促销与创作者挑战",
+   "summary_zh": "旅游平台促销活动，属商业营销信息，对宏观金融市场影响有限。",
+   "ai_analysis": {
+    "impact": "营销活动，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "无需特别操作。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Indian-administered Kashmir mourns avalanche victims",
@@ -668,20 +923,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "49cc5435ae50",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘与灾害事件可能小幅推升避险需求，对能源与股指影响有限。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "印控克什米尔为雪崩遇难者哀悼",
    "summary_zh": "印控克什米尔民众为一场造成多人死亡的严重雪崩遇难者举行葬礼祈祷。",
    "ai_analysis": {
@@ -693,7 +934,21 @@
     ],
     "action": "关注避险资产与地区安全动态，暂无需调整仓位。"
    },
-   "ai_enriched": true
+   "financial_impact": "地缘与灾害事件可能小幅推升避险需求，对能源与股指影响有限。",
+   "ai_enriched": true,
+   "id": "49cc5435ae50",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_ars",
@@ -854,21 +1109,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "1b57f4e5e25f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "海运运价",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "非洲之角冲突可能扰动红海航运与能源运输，推升避险与运价。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T11:59:41Z",
    "title_zh": "埃塞俄比亚难以实现的地区霸权追求",
    "summary_zh": "亚的斯亚贝巴一边积极支持对苏丹作战的武装力量，一边呼吁对话，缺乏可信度。",
    "ai_analysis": {
@@ -881,7 +1121,22 @@
     ],
     "action": "关注红海航运运价、原油与黄金避险走势，评估供应链敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "非洲之角冲突可能扰动红海航运与能源运输，推升避险与运价。",
+   "ai_enriched": true,
+   "id": "1b57f4e5e25f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T11:59:41Z"
   },
   {
    "source": "gh_guardian",
@@ -999,7 +1254,7 @@
    "source_name": "Guardian World",
    "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
    "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "summary": "At least 65 people have been ⁠killed by avalanche that ​buried Gund Gul Sheikh in Indian-administered Kashmir Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village ",
+   "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the G",
    "published_at": "2027-01-01T11:52:54Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -43983,265 +44238,6 @@
      "finance"
     ],
     "action": "关注消费板块与餐饮同店销售。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Long Before Castro, Dictators Ruled Cuba",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
-   "summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
-   "published_at": "2026-12-30T20:43:14Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "早在卡斯特罗之前，独裁者曾统治古巴",
-   "summary_zh": "美国对古巴的打击受到部分古巴裔美国人欢迎，历史学家称那段时期对许多古巴人并不美好。",
-   "ai_analysis": {
-    "impact": "古巴局势历史背景，市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "military"
-    ],
-    "action": "关注古巴局势后续发展。"
-   },
-   "financial_impact": "地缘政治叙事影响避险情绪，影响有限。",
-   "ai_enriched": true,
-   "id": "b7f0f53a22f3",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "利率与债市",
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T20:43:14Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Fed minutes point to greater reliance on repo operations for money market pressure",
-   "url": "https://www.investing.com/news/economy-news/fed-minutes-point-to-greater-reliance-on-repo-operations-for-money-market-pressure-5107803",
-   "summary": "",
-   "published_at": "2026-12-30T20:42:23Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "a483872563ba",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "影响短端利率与流动性预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T20:42:23Z",
-   "title_zh": "美联储会议纪要显示货币市场压力下更依赖回购操作",
-   "summary_zh": "美联储会议纪要指出，面对货币市场压力将更多依赖回购操作。",
-   "ai_analysis": {
-    "impact": "货币市场流动性管理趋紧。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注回购利率与美联储流动性工具。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-   "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-   "published_at": "2026-12-30T20:41:40Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "哥伦比亚三名士兵在无人机袭击中丧生，归咎于反叛组织",
-   "summary_zh": "哥伦比亚总统指责古巴支持涉嫌发动袭击的组织，地区安全局势紧张。",
-   "ai_analysis": {
-    "impact": "拉美地缘风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注黄金避险与拉美局势。"
-   },
-   "financial_impact": "或推升避险情绪并扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "0a6749b8cfa5",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "黄金与避险",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-   "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-   "published_at": "2026-12-30T20:40:36Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "以色列空袭的黎波里，为6月以来黎巴嫩北部首次袭击",
-   "summary_zh": "以军称打击真主党武器运输，黎巴嫩军方称未发现武器。",
-   "ai_analysis": {
-    "impact": "黎以冲突外溢风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注原油与黄金避险走势。"
-   },
-   "financial_impact": "中东避险情绪升温，油价与黄金或受支撑。",
-   "ai_enriched": true,
-   "id": "482d4e76cea9",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T20:40:36Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Behind Trump’s Western Hemisphere Power Play",
-   "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
-   "published_at": "2026-12-30T20:39:46Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "特朗普西半球权力布局背后",
-   "summary_zh": "特朗普以“唐罗主义”扩展门罗主义，为在古巴等地采取军事行动提供理由。",
-   "ai_analysis": {
-    "impact": "西半球军事风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注原油、黄金与拉美相关资产。"
-   },
-   "financial_impact": "地缘冲突或推升避险并扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "237b7216f5bc",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "黄金与避险",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T20:39:46Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Midcap biotech sector outlook: sentiment, fundamentals, and stock pick",
-   "url": "https://www.investing.com/news/stock-market-news/midcap-biotech-sector-outlook-sentiment-fundamentals-and-stock-pick-93CH-5107808",
-   "summary": "",
-   "published_at": "2026-12-30T20:38:18Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "67c2867eb04b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "影响生物科技板块资金流向。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T20:38:18Z",
-   "title_zh": "中型生物科技板块展望：情绪、基本面与选股",
-   "summary_zh": "分析中型生物科技板块的市场情绪、基本面及个股选择。",
-   "ai_analysis": {
-    "impact": "生物科技估值分化。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注生物科技板块基本面与选股。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "IonQ valuation and catalysts: quantum growth priced at 29x forward sales",
-   "url": "https://www.investing.com/news/stock-market-news/ionq-valuation-and-catalysts-quantum-growth-priced-at-29x-forward-sales-93CH-5107806",
-   "summary": "",
-   "published_at": "2026-12-30T20:37:52Z",
-   "category_hint": "finance",
-   "score_hint": 65,
-   "domain": "finance",
-   "id": "edf21fe7d393",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "量子计算概念股估值波动加大。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T20:37:52Z",
-   "title_zh": "IonQ估值与催化剂：量子增长按29倍远期销售定价",
-   "summary_zh": "IonQ估值处于29倍远期销售，市场关注量子计算增长催化剂。",
-   "ai_analysis": {
-    "impact": "高估值科技股对情绪敏感。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "关注量子计算板块估值与催化剂。"
    },
    "ai_enriched": true
   }

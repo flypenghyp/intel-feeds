@@ -1,13 +1,10 @@
 {
- "generated_at": "2027-01-01T20:01:11Z",
+ "generated_at": "2027-01-01T20:15:39Z",
  "count": 1200,
- "fresh": 667,
- "ok_sources": 35,
+ "fresh": 737,
+ "ok_sources": 38,
  "errors": [
-  "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "Splash247: HTTP Error 403: Forbidden"
+  "MIT Tech Review: not well-formed (invalid token): line 262, column 245"
  ],
  "sources_meta": [
   {
@@ -276,9 +273,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "error",
-   "count": 0,
-   "error": "The read operation timed out"
+   "status": "ok",
+   "count": 40,
+   "error": ""
   },
   {
    "id": "gh_reliefweb",
@@ -286,9 +283,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -386,9 +383,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -513,6 +510,119 @@
  ],
  "items": [
   {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "published_at": "2027-01-01T20:09:27Z",
+   "category_hint": "military",
+   "score_hint": 70,
+   "domain": "military",
+   "title_zh": "以色列空袭致加沙13名巴勒斯坦人死亡",
+   "summary_zh": "救援人员称以色列空袭造成加沙13名巴勒斯坦人死亡，自以色列总理艾森科特上任以来袭击近乎每日发生。",
+   "ai_analysis": {
+    "impact": "中东冲突持续，避险情绪升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注黄金与原油避险交易。"
+   },
+   "financial_impact": "或推升黄金避险需求并扰动原油与能源价格。",
+   "ai_enriched": true,
+   "id": "f712e67b9f04",
+   "place": "Gaza",
+   "region": "Middle East",
+   "lat": 31.5,
+   "lng": 34.4667,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:09:27Z"
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | Democrats, Trump and War Powers",
+   "url": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews",
+   "summary": "Bill Clinton’s use of force against al Qaeda in 1998, and the reaction to it, is a lesson for today.",
+   "published_at": "2027-01-01T20:02:00Z",
+   "category_hint": "finance",
+   "score_hint": 62,
+   "domain": "finance",
+   "id": "62bff60ac103",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "战争权力争议可能影响地缘风险溢价，传导至股指、利率与外汇。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:02:00Z",
+   "title_zh": "观点｜民主党人、特朗普与战争权力",
+   "summary_zh": "文章回顾1998年克林顿对基地组织动用武力及其引发的反应，认为这对当下具有借鉴意义。",
+   "ai_analysis": {
+    "impact": "地缘政治与政策不确定性上升，避险情绪可能阶段性升温。",
+    "direction": "watch",
+    "cross_domain": [
+     "geopolitics",
+     "policy"
+    ],
+    "action": "关注地缘风险溢价与避险资产波动，控制仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+   "published_at": "2027-01-01T20:00:17Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "以色列空袭加沙致14人死亡",
+   "summary_zh": "加沙卫生官员称，以色列空袭造成14人死亡，为总理加迪·艾森科特上月上任以来最高死亡人数之一；以军称袭击目标为武装分子。",
+   "ai_analysis": {
+    "impact": "地缘冲突升级，推升黄金避险需求并扰动原油与航运。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "shipping"
+    ],
+    "action": "关注黄金、原油及航运运价波动，控制风险敞口。"
+   },
+   "financial_impact": "避险情绪升温，能源与航运风险溢价上升。",
+   "ai_enriched": true,
+   "id": "12d2b7271aa7",
+   "place": "Gaza",
+   "region": "Middle East",
+   "lat": 31.5,
+   "lng": 34.4667,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Why Rubrik Stock Surged 17.6% This Week",
@@ -522,19 +632,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "a3ea9f831028",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "网络安全板块情绪升温，或带动相关科技股与股指波动。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T19:38:13Z",
    "title_zh": "Rubrik股价本周飙升17.6%的原因",
    "summary_zh": "吸引投资者关注这家网络安全公司的不仅是网络攻击事件。",
    "ai_analysis": {
@@ -546,7 +643,20 @@
     ],
     "action": "跟踪网络安全板块资金流向与财报指引。"
    },
-   "ai_enriched": true
+   "financial_impact": "网络安全板块情绪升温，或带动相关科技股与股指波动。",
+   "ai_enriched": true,
+   "id": "a3ea9f831028",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:38:13Z"
   },
   {
    "source": "gh_wsj",
@@ -558,19 +668,6 @@
    "category_hint": "finance",
    "score_hint": 52,
    "domain": "finance",
-   "id": "1cd629a78042",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "中东地缘风险溢价或维持，扰动避险资产与能源价格。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T19:35:00Z",
    "title_zh": "观点：以色列无法承受从叙利亚撤军",
    "summary_zh": "以联合国维和部队取代以军将重现“平静”的幻觉，而这一幻觉在加沙已付出沉重代价。",
    "ai_analysis": {
@@ -583,7 +680,20 @@
     ],
     "action": "关注中东局势对黄金、原油及区域股指的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "中东地缘风险溢价或维持，扰动避险资产与能源价格。",
+   "ai_enriched": true,
+   "id": "1cd629a78042",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:35:00Z"
   },
   {
    "source": "gh_wsj",
@@ -595,19 +705,6 @@
    "category_hint": "finance",
    "score_hint": 52,
    "domain": "finance",
-   "id": "7c0429f3cfa3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "历史评论类内容，对金融市场无直接传导。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T19:32:00Z",
    "title_zh": "观点：值得注意与引用——门肯1927年展望未来",
    "summary_zh": "“谈到未来前景……我们美国人胜过地球上其他所有民族。”",
    "ai_analysis": {
@@ -618,7 +715,20 @@
     ],
     "action": "无需采取行动。"
    },
-   "ai_enriched": true
+   "financial_impact": "历史评论类内容，对金融市场无直接传导。",
+   "ai_enriched": true,
+   "id": "7c0429f3cfa3",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:32:00Z"
   },
   {
    "source": "gh_aljazeera",
@@ -630,20 +740,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "43211e277d4f",
-   "place": "Jerusalem",
-   "region": "Middle East",
-   "lat": 31.7683,
-   "lng": 35.2137,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "巴以冲突升级风险或推升避险资产并扰动能源与航运。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T19:23:44Z",
    "title_zh": "耶路撒冷日报：以军车辆试图碾压记者",
    "summary_zh": "耶路撒冷日报报道，以色列军队车辆试图碾压记者。",
    "ai_analysis": {
@@ -656,7 +752,21 @@
     ],
     "action": "关注黄金、原油及中东航运风险溢价。"
    },
-   "ai_enriched": true
+   "financial_impact": "巴以冲突升级风险或推升避险资产并扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "43211e277d4f",
+   "place": "Jerusalem",
+   "region": "Middle East",
+   "lat": 31.7683,
+   "lng": 35.2137,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:23:44Z"
   },
   {
    "source": "gh_nyt",
@@ -705,20 +815,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "6e393017d0b1",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "委内瑞拉政治动荡或影响原油供应预期与避险情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T19:15:02Z",
    "title_zh": "委内瑞拉反对派领袖马查多呼吁抗议要求举行选举",
    "summary_zh": "玛丽亚·科里纳·马查多试图向该国临时政府施压，要求承诺举行总统选举。",
    "ai_analysis": {
@@ -732,7 +828,21 @@
     ],
     "action": "跟踪委内瑞拉局势与原油供应预期变化。"
    },
-   "ai_enriched": true
+   "financial_impact": "委内瑞拉政治动荡或影响原油供应预期与避险情绪。",
+   "ai_enriched": true,
+   "id": "6e393017d0b1",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:15:02Z"
   },
   {
    "source": "gh_nyt",
@@ -818,21 +928,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "cf476c9c3a0d",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指",
-    "关键矿产"
-   ],
-   "financial_impact": "铜关税或推升铜价与关键矿产板块波动，影响相关个股与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T19:11:44Z",
    "title_zh": "美国宣布15%关税后高盛点名其首选铜业股",
    "summary_zh": "美国宣布15%关税后，高盛公布其首选铜业股票。",
    "ai_analysis": {
@@ -845,7 +940,22 @@
     ],
     "action": "关注铜价、关税细则及高盛推荐标的走势。"
    },
-   "ai_enriched": true
+   "financial_impact": "铜关税或推升铜价与关键矿产板块波动，影响相关个股与外汇。",
+   "ai_enriched": true,
+   "id": "cf476c9c3a0d",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T19:11:44Z"
   },
   {
    "source": "gh_bbc",
@@ -1509,44 +1619,6 @@
    "expires_at": "2027-06-30T18:04:32Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-   "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
-   "published_at": "2027-01-01T18:04:27Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "以色列空袭加沙致14人死亡",
-   "summary_zh": "加沙卫生官员称，以色列空袭造成14人死亡，为总理加迪·艾森科特上月上任以来最高死亡人数之一；以军称袭击目标为武装分子。",
-   "ai_analysis": {
-    "impact": "地缘冲突升级，推升黄金避险需求并扰动原油与航运。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "energy",
-     "shipping"
-    ],
-    "action": "关注黄金、原油及航运运价波动，控制风险敞口。"
-   },
-   "financial_impact": "避险情绪升温，能源与航运风险溢价上升。",
-   "ai_enriched": true,
-   "id": "12d2b7271aa7",
-   "place": "Gaza",
-   "region": "Middle East",
-   "lat": 31.5,
-   "lng": 34.4667,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:04:27Z"
-  },
-  {
    "source": "gh_verge",
    "source_name": "The Verge",
    "title": "Google raises Pixel 11 prices by up to $350",
@@ -1619,6 +1691,43 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T18:02:45Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "How Much Risk is AI Market Concentration Posing?",
+   "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+   "summary": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+   "published_at": "2027-01-01T18:00:00Z",
+   "category_hint": "finance",
+   "score_hint": 61,
+   "domain": "finance",
+   "id": "c4f6caa6e272",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "AI板块集中度与估值风险可能放大股指波动，并影响外汇与利率预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:00:00Z",
+   "title_zh": "AI市场集中度带来多大风险？",
+   "summary_zh": "马丁·佩尔蒂埃在新书《穿越风暴投资》节选中讨论市场集中度与新兴估值风险。",
+   "ai_analysis": {
+    "impact": "AI与半导体权重集中，估值回调风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "equity",
+     "technology"
+    ],
+    "action": "评估AI板块集中度敞口，设置止损与对冲。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_oilprice",
@@ -2713,44 +2822,6 @@
    "expires_at": "2027-06-30T16:30:47Z"
   },
   {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "published_at": "2027-01-01T16:22:45Z",
-   "category_hint": "military",
-   "score_hint": 70,
-   "domain": "military",
-   "title_zh": "以色列空袭致加沙13名巴勒斯坦人死亡",
-   "summary_zh": "救援人员称以色列空袭造成加沙13名巴勒斯坦人死亡，自以色列总理艾森科特上任以来袭击近乎每日发生。",
-   "ai_analysis": {
-    "impact": "中东冲突持续，避险情绪升温。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注黄金与原油避险交易。"
-   },
-   "financial_impact": "或推升黄金避险需求并扰动原油与能源价格。",
-   "ai_enriched": true,
-   "id": "f712e67b9f04",
-   "place": "Gaza",
-   "region": "Middle East",
-   "lat": 31.5,
-   "lng": 34.4667,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T16:22:45Z"
-  },
-  {
    "source": "gh_ars",
    "source_name": "Ars Technica",
    "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
@@ -3004,9 +3075,9 @@
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
    "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven me",
+   "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven me",
    "published_at": "2027-01-01T15:56:35Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -10688,9 +10759,9 @@
   {
    "source": "gh_ft",
    "source_name": "Financial Times",
-   "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+   "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
    "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-   "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+   "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
    "published_at": "2027-01-01T05:00:19Z",
    "category_hint": "finance",
    "score_hint": 64,
@@ -44261,79 +44332,6 @@
     "action": "关注合并后整合与网络安全板块估值。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Brazil top court justice rejects sentence reduction for Bolsonaro over coup plot",
-   "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
-   "summary": "A Brazilian Supreme Court justice on Wednesday rejected a request to reduce former president Jair Bolsonaro’s 27-year sentence for plotting a coup, despite the approval of a law designed to reduce such punishments. “Because the legal requirements have not been met, I am upholding the sentence imposed on Jair Messias Bolsonaro in full,” Justice Alexandre de M",
-   "published_at": "2026-12-30T23:30:00Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "巴西最高法院驳回博索纳罗减刑请求",
-   "summary_zh": "巴西最高法院法官驳回前总统博索纳罗因策划政变被判27年监禁的减刑申请，尽管相关减刑法已获通过。",
-   "ai_analysis": {
-    "impact": "巴西政治风险上升，或扰动雷亚尔与股指。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注巴西资产与政策走向。"
-   },
-   "financial_impact": "政治不确定性或影响巴西政策连续性与外资信心。",
-   "ai_enriched": true,
-   "id": "79a267967105",
-   "place": "Brazil",
-   "region": "Americas",
-   "lat": -14.235,
-   "lng": -51.9253,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:30:00Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-   "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-   "published_at": "2026-12-30T23:29:19Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "以色列总统谴责针对巴勒斯坦公民袭击后的种族主义",
-   "summary_zh": "以色列总统赫尔佐格向以色列巴勒斯坦公民表示，对任何形式的种族主义“零容忍”。",
-   "ai_analysis": {
-    "impact": "以色列内部族群紧张或加剧地区风险溢价。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources"
-    ],
-    "action": "关注以色列安全局势与能源、避险资产反应。"
-   },
-   "financial_impact": "地缘紧张或推升避险与能源波动，关注黄金、原油与股指。",
-   "ai_enriched": true,
-   "id": "0848bfa2700e",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T23:29:19Z"
   }
  ]
 }

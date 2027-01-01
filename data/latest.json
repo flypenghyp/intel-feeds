@@ -1,13 +1,12 @@
 {
- "generated_at": "2027-01-01T18:01:18Z",
+ "generated_at": "2027-01-01T18:31:13Z",
  "count": 1200,
- "fresh": 645,
- "ok_sources": 34,
+ "fresh": 667,
+ "ok_sources": 35,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
   "GDACS: The read operation timed out",
   "ReliefWeb: empty body HTTP 202",
-  "UN News: not well-formed (invalid token): line 1, column 0",
   "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
@@ -297,9 +296,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "error",
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "status": "ok",
+   "count": 22,
+   "error": ""
   },
   {
    "id": "gh_noaa",
@@ -475,11 +474,11 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
+   "url": "http://www.meteor.com",
    "homepage": "https://news.ycombinator.com",
-   "status": "error",
-   "count": 0,
-   "error": "The read operation timed out"
+   "status": "ok",
+   "count": 25,
+   "error": ""
   },
   {
    "id": "opp_github",
@@ -514,76 +513,40 @@
  ],
  "items": [
   {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
-   "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
-   "summary": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infra",
-   "published_at": "2027-01-01T18:00:00Z",
-   "category_hint": "resources",
-   "score_hint": 59,
-   "domain": "resources",
-   "id": "a4bf1b856eaa",
-   "place": "Mexico",
-   "region": "Americas",
-   "lat": 23.6345,
-   "lng": -102.5528,
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+   "published_at": "2027-01-01T18:19:04Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "155d0ce4b682",
+   "place": "Yemen",
+   "region": "Middle East",
+   "lat": 15.5527,
+   "lng": 48.5164,
    "financial_assets": [
+    "黄金与避险",
     "原油与能源",
-    "利率与债市",
-    "关键矿产"
-   ],
-   "financial_impact": "能源与矿产格局变化可能影响原油、工业金属价格与通胀预期。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:00:00Z",
-   "title_zh": "墨西哥在多年油气主导后押注数十亿美元发展可再生能源",
-   "summary_zh": "墨西哥正推进可再生能源装机扩张，但此前数年主要聚焦油气开发，目前在清洁能源转型上落后于多个国家。近期政策调整与新增投资有望加快转型，前提是电网基础设施能够跟上。",
-   "ai_analysis": {
-    "impact": "中长期或改变墨西哥能源结构与关键矿产投资节奏，短期对油价影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "resources",
-     "energy",
-     "macro"
-    ],
-    "action": "跟踪墨西哥可再生能源招标、电网投资及关键矿产政策进展。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_techcrunch",
-   "source_name": "TechCrunch",
-   "title": "How to regain control of your feed if you’re sticking with social media",
-   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-   "published_at": "2027-01-01T18:00:00Z",
-   "category_hint": "tech",
-   "score_hint": 46,
-   "domain": "tech",
-   "id": "ade22c93c6bf",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
     "全球主要股指"
    ],
-   "financial_impact": "对具体资产价格无直接财务影响。",
+   "financial_impact": "地缘冲突或推升避险情绪并扰动能源与航运。",
    "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T18:00:00Z",
-   "title_zh": "仍在使用社交媒体时如何重新掌控信息流",
-   "summary_zh": "彻底退出社交媒体并不容易，但若对信息流感到疲惫又不愿完全放弃，可采取措施重新掌控信息流，使其重新为自己服务。",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:19:04Z",
+   "title_zh": "也门政府指控胡塞武装炮击塔伊兹清真寺",
+   "summary_zh": "也门军方称已在俯瞰塔伊兹的山区马什拉和哈德南发动反攻。",
    "ai_analysis": {
-    "impact": "属消费科技与平台治理话题，对成长股与供应链预期影响有限。",
-    "direction": "watch",
+    "impact": "中东冲突升级风险上升，黄金与原油波动加大。",
+    "direction": "risk-up",
     "cross_domain": [
-     "tech",
-     "media"
+     "military",
+     "energy",
+     "shipping"
     ],
-    "action": "关注平台算法与内容治理政策变化对用户留存的影响。"
+    "action": "关注黄金、原油及航运运价波动。"
    },
    "ai_enriched": true
   },
@@ -593,7 +556,7 @@
    "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
    "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-   "published_at": "2027-01-01T17:58:41Z",
+   "published_at": "2027-01-01T18:14:21Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
@@ -621,7 +584,337 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T17:58:41Z"
+   "expires_at": "2027-06-30T18:14:21Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "published_at": "2027-01-01T18:10:34Z",
+   "category_hint": "finance",
+   "score_hint": 69,
+   "domain": "finance",
+   "id": "72ffd718b676",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "地缘紧张或影响外汇、股指与债市情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:10:34Z",
+   "title_zh": "美情报高官阐述古巴无人机项目，特朗普面临打击正当性压力",
+   "summary_zh": "美国情报机构负责人称哈瓦那加速无人机研发部分属防御性质，且缺乏先进部件。",
+   "ai_analysis": {
+    "impact": "美古紧张局势升温，市场关注军事行动风险。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪美古局势及避险资产反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+   "url": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
+   "summary": "If you’re investing for the long-term future, “today” is almost always a good day to buy the S&P 500.",
+   "published_at": "2027-01-01T18:05:02Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "407b76dc80f5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "对股指长期配置情绪有支撑作用。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:05:02Z",
+   "title_zh": "担忧市场高估？历史表明这是最明智的长期策略",
+   "summary_zh": "若为长期投资，几乎任何时候买入标普500都是好时机。",
+   "ai_analysis": {
+    "impact": "市场估值担忧下，长期买入观点偏正面。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "维持长期定投，避免择时。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Why Arqit Quantum Stock Surged 21% This Week",
+   "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/?.tsrc=rss",
+   "summary": "The encryption specialist had no news of its own. Its tiny sales and big losses are the bigger story.",
+   "published_at": "2027-01-01T18:05:01Z",
+   "category_hint": "finance",
+   "score_hint": 50,
+   "domain": "finance",
+   "id": "bf69bbe673a9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "量子加密概念股波动加剧，或带动AI与半导体板块情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:05:01Z",
+   "title_zh": "Arqit Quantum股价本周飙升21%的原因",
+   "summary_zh": "该加密公司并无自身消息，其微薄销售与巨额亏损才是更重要的故事。",
+   "ai_analysis": {
+    "impact": "个股投机性上涨，基本面薄弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "ai"
+    ],
+    "action": "警惕概念股回调风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "TechCreate Group names Susan Lim as financial controller",
+   "url": "https://www.investing.com/news/company-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5109710",
+   "summary": "",
+   "published_at": "2027-01-01T18:04:32Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "58f42f9890a8",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "公司治理变动，对市场影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:04:32Z",
+   "title_zh": "TechCreate Group任命Susan Lim为财务总监",
+   "summary_zh": "TechCreate Group names Susan Lim as financial controller",
+   "ai_analysis": {
+    "impact": "人事任命属常规披露。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注后续财务披露。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+   "published_at": "2027-01-01T18:04:27Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "以色列空袭加沙致14人死亡",
+   "summary_zh": "加沙卫生官员称，以色列空袭造成14人死亡，为总理加迪·艾森科特上月上任以来最高死亡人数之一；以军称袭击目标为武装分子。",
+   "ai_analysis": {
+    "impact": "地缘冲突升级，推升黄金避险需求并扰动原油与航运。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "shipping"
+    ],
+    "action": "关注黄金、原油及航运运价波动，控制风险敞口。"
+   },
+   "financial_impact": "避险情绪升温，能源与航运风险溢价上升。",
+   "ai_enriched": true,
+   "id": "12d2b7271aa7",
+   "place": "Gaza",
+   "region": "Middle East",
+   "lat": 31.5,
+   "lng": 34.4667,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:04:27Z"
+  },
+  {
+   "source": "gh_verge",
+   "source_name": "The Verge",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]",
+   "published_at": "2027-01-01T18:03:32Z",
+   "category_hint": "ai",
+   "score_hint": 51,
+   "domain": "ai",
+   "id": "4db02d5414d5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "financial_impact": "或推升消费电子成本与通胀预期，影响科技股。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:03:32Z",
+   "title_zh": "谷歌将Pixel 11系列价格上调最高350美元",
+   "summary_zh": "谷歌上调Pixel 11全系售价，512GB版从1019美元涨至1099美元；Pixel 11 Pro基础版256GB从1099美元起跳。",
+   "ai_analysis": {
+    "impact": "硬件涨价反映成本压力，利好营收但或抑制需求。",
+    "direction": "watch",
+    "cross_domain": [
+     "ai",
+     "finance"
+    ],
+    "action": "关注消费电子涨价对需求与科技股影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+   "url": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
+   "summary": "The bond fund built for safety has stumbled worse than a fund of wild growth stocks since 2021. Change the starting date, though, and the verdict flips, which reveals what risk actually means for your portfolio.",
+   "published_at": "2027-01-01T18:02:45Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "b848bcb37e41",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "利率与债市波动加大，影响资产配置。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:02:45Z",
+   "title_zh": "“安全”美债五年表现逊于Cathie Wood的ARK基金",
+   "summary_zh": "自2021年以来，为安全而设的债券基金表现比激进成长股基金更差；但换起始日期结论反转，揭示组合风险真义。",
+   "ai_analysis": {
+    "impact": "债券避险属性受质疑，利率风险凸显。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "审视久期风险，分散配置。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_oilprice",
+   "source_name": "OilPrice",
+   "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+   "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+   "summary": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infra",
+   "published_at": "2027-01-01T18:00:00Z",
+   "category_hint": "resources",
+   "score_hint": 59,
+   "domain": "resources",
+   "title_zh": "墨西哥在多年油气主导后押注数十亿美元发展可再生能源",
+   "summary_zh": "墨西哥正推进可再生能源装机扩张，但此前数年主要聚焦油气开发，目前在清洁能源转型上落后于多个国家。近期政策调整与新增投资有望加快转型，前提是电网基础设施能够跟上。",
+   "ai_analysis": {
+    "impact": "中长期或改变墨西哥能源结构与关键矿产投资节奏，短期对油价影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "resources",
+     "energy",
+     "macro"
+    ],
+    "action": "跟踪墨西哥可再生能源招标、电网投资及关键矿产政策进展。"
+   },
+   "financial_impact": "能源与矿产格局变化可能影响原油、工业金属价格与通胀预期。",
+   "ai_enriched": true,
+   "id": "a4bf1b856eaa",
+   "place": "Mexico",
+   "region": "Americas",
+   "lat": 23.6345,
+   "lng": -102.5528,
+   "financial_assets": [
+    "原油与能源",
+    "利率与债市",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:00:00Z"
+  },
+  {
+   "source": "gh_techcrunch",
+   "source_name": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "published_at": "2027-01-01T18:00:00Z",
+   "category_hint": "tech",
+   "score_hint": 46,
+   "domain": "tech",
+   "title_zh": "仍在使用社交媒体时如何重新掌控信息流",
+   "summary_zh": "彻底退出社交媒体并不容易，但若对信息流感到疲惫又不愿完全放弃，可采取措施重新掌控信息流，使其重新为自己服务。",
+   "ai_analysis": {
+    "impact": "属消费科技与平台治理话题，对成长股与供应链预期影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "tech",
+     "media"
+    ],
+    "action": "关注平台算法与内容治理政策变化对用户留存的影响。"
+   },
+   "financial_impact": "对具体资产价格无直接财务影响。",
+   "ai_enriched": true,
+   "id": "ade22c93c6bf",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T18:00:00Z"
   },
   {
    "source": "gh_scmp",
@@ -633,19 +926,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "53e3404f531c",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘紧张可能影响外汇市场与全球股指风险偏好。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T17:57:19Z",
    "title_zh": "美国情报称古巴与尼加拉瓜依赖中国无人机系统",
    "summary_zh": "美国解密情报评估称，古巴高度依赖中国发展军用无人机系统，以应对潜在美国军事行动；古巴与尼加拉瓜均依赖外部支持。白宫借此回应民主党对特朗普本周对古巴行动的批评。",
    "ai_analysis": {
@@ -657,6 +937,54 @@
      "geopolitics"
     ],
     "action": "跟踪美方对古巴制裁与对华技术出口管制动向。"
+   },
+   "financial_impact": "地缘紧张可能影响外汇市场与全球股指风险偏好。",
+   "ai_enriched": true,
+   "id": "53e3404f531c",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:57:19Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+   "summary": "",
+   "published_at": "2027-01-01T17:54:10Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "20e00406ffc7",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "反映科技与消费板块分化。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T17:54:10Z",
+   "title_zh": "思科为2026年道指30成分股最佳，耐克最差",
+   "summary_zh": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "ai_analysis": {
+    "impact": "道指成分股表现分化明显。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注板块轮动与个股分化。"
    },
    "ai_enriched": true
   },
@@ -670,21 +998,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "a97fed93f817",
-   "place": "Beijing",
-   "region": "East Asia",
-   "lat": 39.9042,
-   "lng": 116.4074,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "黄金与避险",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险情绪可能推升黄金，扰动原油与海运运价。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T17:42:13Z",
    "title_zh": "美国情报评估称古巴依赖中国发展无人机",
    "summary_zh": "新报告披露哈瓦那与北京军事关系日益紧密，正值外界对美国相关行动质疑升温之际。",
    "ai_analysis": {
@@ -697,7 +1010,22 @@
     ],
     "action": "关注加勒比地区军事动态及对航运与避险资产的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险情绪可能推升黄金，扰动原油与海运运价。",
+   "ai_enriched": true,
+   "id": "a97fed93f817",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:42:13Z"
   },
   {
    "source": "gh_bbc",
@@ -737,6 +1065,43 @@
    "expires_at": "2027-06-30T17:37:50Z"
   },
   {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Iran plans regional meeting as fears rise of new US military strikes",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+   "summary": "Foreign ministry says five nations expected in Tehran to discuss ‘shared threats and challenges’",
+   "published_at": "2027-01-01T17:36:34Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "f3bfaa25a587",
+   "place": "Tehran",
+   "region": "Middle East",
+   "lat": 35.6892,
+   "lng": 51.389,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "中东紧张或推升原油与避险资产。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:36:34Z",
+   "title_zh": "伊朗计划召开地区会议，美军事打击担忧升温",
+   "summary_zh": "伊朗外交部称五国预计齐聚德黑兰，讨论“共同威胁与挑战”。",
+   "ai_analysis": {
+    "impact": "美伊冲突风险上升，能源市场敏感。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "关注原油、黄金及地区外交进展。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
@@ -746,20 +1111,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "6fcca62ff033",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "局部灾害对全球资产价格影响有限，或短暂推升避险情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T17:33:51Z",
    "title_zh": "印控克什米尔两起雪崩致72人死亡，救援持续",
    "summary_zh": "雪崩导致Gund Gul Sheikh与Abdulahan村庄被隔绝，仍有大量人员失踪。",
    "ai_analysis": {
@@ -771,7 +1122,21 @@
     ],
     "action": "关注灾情救援进展及对当地基础设施的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "局部灾害对全球资产价格影响有限，或短暂推升避险情绪。",
+   "ai_enriched": true,
+   "id": "6fcca62ff033",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:33:51Z"
   },
   {
    "source": "gh_aljazeera",
@@ -783,20 +1148,6 @@
    "category_hint": "military",
    "score_hint": 66,
    "domain": "military",
-   "id": "713a43538bb5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "或扰动局部大宗商品与航运，对全球资产影响有限。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "新年洪灾与山体滑坡袭击印度尼西亚",
    "summary_zh": "洪灾与山体滑坡已影响印尼至少六个省份，造成至少五人死亡。",
    "ai_analysis": {
@@ -809,7 +1160,21 @@
     ],
     "action": "跟踪灾情对印尼棕榈油、煤炭等出口运输的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "或扰动局部大宗商品与航运，对全球资产影响有限。",
+   "ai_enriched": true,
+   "id": "713a43538bb5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_aljazeera",
@@ -821,20 +1186,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "c72b7d12c142",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "中东紧张局势或推升黄金与原油避险溢价。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T17:06:40Z",
    "title_zh": "约旦河西岸以色列定居者袭击致两名巴勒斯坦儿童受伤",
    "summary_zh": "巴勒斯坦红新月会称，两名幼童遭以色列定居者喷射胡椒喷雾后受伤。",
    "ai_analysis": {
@@ -846,7 +1197,21 @@
     ],
     "action": "关注中东局势升级对原油与黄金避险需求的影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "中东紧张局势或推升黄金与原油避险溢价。",
+   "ai_enriched": true,
+   "id": "c72b7d12c142",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T17:06:40Z"
   },
   {
    "source": "gh_yahoo",
@@ -3111,44 +3476,6 @@
   {
    "source": "gh_nyt",
    "source_name": "NYT World",
-   "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-   "summary": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
-   "published_at": "2027-01-01T14:23:49Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "以色列空袭加沙致14人死亡",
-   "summary_zh": "加沙卫生官员称，以色列空袭造成14人死亡，为总理加迪·艾森科特上月上任以来最高死亡人数之一；以军称袭击目标为武装分子。",
-   "ai_analysis": {
-    "impact": "地缘冲突升级，推升黄金避险需求并扰动原油与航运。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "energy",
-     "shipping"
-    ],
-    "action": "关注黄金、原油及航运运价波动，控制风险敞口。"
-   },
-   "financial_impact": "避险情绪升温，能源与航运风险溢价上升。",
-   "ai_enriched": true,
-   "id": "12d2b7271aa7",
-   "place": "Gaza",
-   "region": "Middle East",
-   "lat": 31.5,
-   "lng": 34.4667,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T14:23:49Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
    "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
    "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
    "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
@@ -5199,6 +5526,41 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T12:32:43Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+   "url": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+   "summary": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+   "published_at": "2027-01-01T12:30:09Z",
+   "category_hint": "finance",
+   "score_hint": 54,
+   "domain": "finance",
+   "id": "26eab27f9c7a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "文化娱乐新闻，对金融市场无直接影响。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:30:09Z",
+   "title_zh": "演员Lesley Manville：“我不想蹑手蹑脚地进入角色”",
+   "summary_zh": "这位舞台与银幕明星谈Mike Leigh如何改变其职业生涯，以及即将出演《八月：奥色治郡》的直觉。",
+   "ai_analysis": {
+    "impact": "无显著金融影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "无需特别行动。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_scmp",
@@ -9690,6 +10052,42 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T05:00:35Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+   "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+   "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+   "published_at": "2027-01-01T05:00:19Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "154761a0c53a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "美古冲突升级或扰动避险与能源市场。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T05:00:19Z",
+   "title_zh": "特朗普重燃迈阿密古巴流亡者数十年梦想",
+   "summary_zh": "对哈瓦那的空袭重燃推翻该岛共产主义政府的希望。",
+   "ai_analysis": {
+    "impact": "地缘政治风险上升，古巴相关资产承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注美古局势及避险资产。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_ft",
@@ -43910,406 +44308,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-28T22:59:35Z"
-  },
-  {
-   "source": "gh_verge",
-   "source_name": "The Verge",
-   "title": "The EPA won’t pull the plug on its online archive just yet",
-   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-   "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on [&#8230;]",
-   "published_at": "2026-12-30T22:59:07Z",
-   "category_hint": "ai",
-   "score_hint": 46,
-   "domain": "ai",
-   "title_zh": "美国环保署暂缓关闭在线档案库",
-   "summary_zh": "美国环保署原定12月31日关闭可检索的历史档案库，现决定暂缓，数十个健康与环境组织此前反对该计划。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "ai",
-     "policy"
-    ],
-    "action": "关注后续档案政策与数据获取风险。"
-   },
-   "financial_impact": "对市场影响有限，主要涉及环境数据可得性与合规风险。",
-   "ai_enriched": true,
-   "id": "96841d53f4b5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:59:07Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "EagleRock Land files merger update and pro forma financials tied to Texas Pacific deal",
-   "url": "https://www.investing.com/news/sec-filings/eaglerock-land-files-merger-update-and-pro-forma-financials-tied-to-texas-pacific-deal-93CH-5108248",
-   "summary": "",
-   "published_at": "2026-12-30T22:52:49Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "14871163c51c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "交易进展可能影响相关资产估值与并购套利定价。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:52:49Z",
-   "title_zh": "EagleRock Land提交与Texas Pacific交易的合并更新及备考财务数据",
-   "summary_zh": "公司提交合并协议更新及备考财务数据，涉及与Texas Pacific的交易。",
-   "ai_analysis": {
-    "impact": "中低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "mna"
-    ],
-    "action": "跟踪交易审批与备考财务披露。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Iron Horse Acquisition II Corp. amends merger agreement with Electra Vehicles",
-   "url": "https://www.investing.com/news/sec-filings/iron-horse-acquisition-ii-corp-amends-merger-agreement-with-electra-vehicles-93CH-5108244",
-   "summary": "",
-   "published_at": "2026-12-30T22:48:54Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "b9caba2a3a4b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "合并条款变化影响SPAC估值与赎回风险。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:48:54Z",
-   "title_zh": "Iron Horse Acquisition II修订与Electra Vehicles的合并协议",
-   "summary_zh": "SPAC公司修订与Electra Vehicles的合并协议，交易条款可能调整。",
-   "ai_analysis": {
-    "impact": "中低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "mna"
-    ],
-    "action": "关注修订条款与股东投票结果。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_bleeping",
-   "source_name": "BleepingComputer",
-   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-   "published_at": "2026-12-30T22:47:28Z",
-   "category_hint": "cyber",
-   "score_hint": 84,
-   "domain": "cyber",
-   "title_zh": "NSA确认ECC、DSA与Diffie-Hellman加密存在弱点",
-   "summary_zh": "美国政府警告AI实验室的数学发现使部分广泛使用的加密算法面临风险，包括保护网页流量、软件与远程登录的椭圆曲线加密。",
-   "ai_analysis": {
-    "impact": "高",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "ai",
-     "finance"
-    ],
-    "action": "评估加密资产与关键基础设施的迁移与对冲需求。"
-   },
-   "financial_impact": "可能推动网络安全与加密升级支出，冲击金融基础设施风险偏好。",
-   "ai_enriched": true,
-   "id": "96baec53a3da",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险",
-    "AI 与半导体"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-   "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.",
-   "published_at": "2026-12-30T22:46:57Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "利物浦逆转10人阿斯顿维拉5-2",
-   "summary_zh": "利物浦在维拉公园26分钟0-2落后，因明斯上半场末被罚下而逆转取胜。",
-   "ai_analysis": {
-    "impact": "无",
-    "direction": "watch",
-    "cross_domain": [
-     "sports"
-    ],
-    "action": "无需行动。"
-   },
-   "financial_impact": "体育赛事新闻，对金融市场无实质影响。",
-   "ai_enriched": true,
-   "id": "57266011a403",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T22:46:57Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "What Did Rubrik Show Before Its Stock Took Off?",
-   "url": "https://www.trefis.com/stock/rbrk/articles/640228/what-did-rubrik-show-before-its-stock-took-off/2026-12-30?.tsrc=rss",
-   "summary": "Rubrik stock returned about 90% between December 26, 2025 and December 29, 2026, nearly doubling an owner's money while the S&P 500 returned about 8%. Over that year the company, which sells software that keeps backup data out of attackers' reach and restores it after a cyberattack, kept growing fast while its losses shrank. The question is whether that was ",
-   "published_at": "2026-12-30T22:46:50Z",
-   "category_hint": "finance",
-   "score_hint": 66,
-   "domain": "finance",
-   "title_zh": "Rubrik股价大涨前的表现",
-   "summary_zh": "Rubrik股价一年内涨约90%，远超标普500约8%的回报，公司增长快、亏损收窄。",
-   "ai_analysis": {
-    "impact": "网络安全股表现强劲。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注估值与增长持续性。"
-   },
-   "financial_impact": "网络安全板块受关注，估值风险需留意。",
-   "ai_enriched": true,
-   "id": "c2078010125d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T22:46:50Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Airbnb CEO Brian Chesky sells $37.9 million in stock",
-   "url": "https://www.investing.com/news/insider-trading-news/airbnb-ceo-brian-chesky-sells-379-million-in-stock-93CH-5108241",
-   "summary": "",
-   "published_at": "2026-12-30T22:46:14Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "7d572f5ed5df",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "高管减持可能引发短期情绪波动，但属常规交易。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:46:14Z",
-   "title_zh": "Airbnb首席执行官Brian Chesky出售3790万美元股票",
-   "summary_zh": "公司高管减持股票，规模较大。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注后续减持计划与股价反应。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "ANI Pharmaceuticals CFO sells $223,383 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/ani-pharmaceuticals-cfo-sells-223383-in-company-stock-93CH-5108240",
-   "summary": "",
-   "published_at": "2026-12-30T22:46:13Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "346f3511fa03",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "规模较小，对股价影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:46:13Z",
-   "title_zh": "ANI Pharmaceuticals首席财务官出售22.3万美元股票",
-   "summary_zh": "公司CFO减持公司股票。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "常规跟踪内部人交易。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Willamette Valley Vineyards CEO buys $17,647 in stock",
-   "url": "https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-ceo-buys-17647-in-stock-93CH-5108236",
-   "summary": "",
-   "published_at": "2026-12-30T22:45:48Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "2add97df55ac",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "规模很小，信号意义有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:45:48Z",
-   "title_zh": "Willamette Valley Vineyards首席执行官买入1.76万美元股票",
-   "summary_zh": "公司CEO增持公司股票。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "常规跟踪内部人交易。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Samsara director sells $433,347 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/samsara-director-sells-433347-in-company-stock-93CH-5108235",
-   "summary": "",
-   "published_at": "2026-12-30T22:45:47Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "6211b20fd9bb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "中等规模减持，可能带来短期情绪压力。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:45:47Z",
-   "title_zh": "Samsara董事出售43.3万美元股票",
-   "summary_zh": "公司董事减持公司股票。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "equity"
-    ],
-    "action": "关注后续减持与股价表现。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "CitroTech Inc. appoints Carr, Riggs & Ingram as new auditor after dismissal of WWC",
-   "url": "https://www.investing.com/news/sec-filings/citrotech-inc-appoints-carr-riggs--ingram-as-new-auditor-after-dismissal-of-wwc-93CH-5108212",
-   "summary": "",
-   "published_at": "2026-12-30T22:44:40Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "e6d8f8b4fde0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "审计师变更可能引发治理与财务披露关注。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T22:44:40Z",
-   "title_zh": "CitroTech解聘WWC后任命Carr, Riggs & Ingram为新审计师",
-   "summary_zh": "公司更换审计机构，此前解聘WWC。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "governance"
-    ],
-    "action": "关注审计意见与财务重述风险。"
-   },
-   "ai_enriched": true
   }
  ]
 }

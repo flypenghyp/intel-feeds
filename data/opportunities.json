@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:31:21Z",
+ "generated_at": "2027-01-01T16:01:43Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -690,7 +690,7 @@
    "name": "PhotoBomb3D – Print any image and fold it into a 3D cube",
    "platform": "Hacker News",
    "description": "Hey Hacker News community, I just thought I&#x27;d share a fun project with you guys that I made for myself. Try me here: https:&#x2F;&#x2F;henrygetz.github.io&#x2F;PhotoBomb3D&#x2F; I&#x27;ve always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine&#x27;s head into a cube map, and then an origami water bomb. Since nothing online had",
-   "metric": 45,
+   "metric": 47,
    "metric_label": "points",
    "url": "https://henrygetz.github.io/PhotoBomb3D/",
    "published_at": "2027-01-01T06:00:27Z",
@@ -900,7 +900,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3460,
+   "metric": 3461,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -920,7 +920,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3047,
+   "metric": 3048,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -979,7 +979,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1134,
+   "metric": 1135,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -999,7 +999,7 @@
    "name": "DominikScholz/walzer",
    "platform": "GitHub",
    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-   "metric": 1066,
+   "metric": 1067,
    "metric_label": "stars",
    "url": "https://github.com/DominikScholz/walzer",
    "published_at": "2026-12-07T22:52:50Z",
@@ -1591,85 +1591,45 @@
  "opportunities": [
   {
    "id": "opp-001",
-   "title_zh": "AI代理变更审计与合规工具",
-   "title_en": "AI Agent Change Audit & Compliance Tool",
-   "track": "DevTools",
+   "title_zh": "AI代理安全审计与合规平台",
+   "title_en": "AI Agent Security Audit & Compliance Platform",
+   "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z、General Catalyst等顶级风投持续加注AI安全与开发工具领域，近期Aries Global获5亿美元融资，显示资本对AI改造传统软件及安全合规的高度关注。",
-   "community_signal": "Hacker News上SilentDiff项目（审计AI编码代理的变更）和Umberwatch（监控AI桌面应用数据外发）获得关注，GitHub上skyfall（本地优先的计算机使用代理）获3460星，反映开发者对AI代理透明度和安全性的强烈需求。",
-   "target_users_zh": "企业开发团队、安全合规官、AI平台工程团队",
-   "mvp_idea_zh": "构建一个开源CLI工具，自动对比AI编码代理（如Claude Code、Codex）的意图与实际代码变更，生成审计日志和风险报告，支持与GitHub Actions集成。",
-   "risk_zh": "大厂可能内置类似功能（如GitHub Copilot审计），开源项目商业化路径不清晰，需快速建立社区标准。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，近期有相关讨论和投资布局。",
+   "community_signal": "Hacker News上多个项目如SilentDiff、Umberwatch等关注AI代理行为审计与数据外发监控，社区讨论活跃。",
+   "target_users_zh": "企业安全团队、AI开发团队、合规负责人",
+   "mvp_idea_zh": "开发一个轻量级工具，监控和审计AI编码代理（如Claude Code、Cursor）的代码变更，对比用户指令与实际修改，生成审计日志和风险报告。",
+   "risk_zh": "技术门槛较高，需要深入理解AI代理行为；大厂可能快速跟进；企业销售周期长。",
    "related_urls": [
+    {
+     "label": "a16z Martin Casado on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
     {
      "label": "SilentDiff on HN",
      "url": "https://cozec.github.io/silentdiff/"
     },
     {
-     "label": "Umberwatch on HN",
+     "label": "Umberwatch on GitHub",
      "url": "https://github.com/zerotrustiq/umberwatch/"
-    },
-    {
-     "label": "skyfall on GitHub",
-     "url": "https://github.com/PycKamil/skyfall"
     }
    ]
   },
   {
    "id": "opp-002",
-   "title_zh": "本地优先的AI桌面代理平台",
-   "title_en": "Local-First AI Desktop Agent Platform",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z的Martin Casado高调投资AI并构建个人AI世界，General Catalyst领投Aries Global 5亿美元，显示资本对AI代理和本地化部署的浓厚兴趣。",
-   "community_signal": "GitHub上skyfall（本地macOS计算机使用代理，基于Gemma和Apple Core AI）获3460星，konyok（Rust本地LLM推理引擎，性能超llama.cpp 2倍）获818星，表明开发者对本地AI代理和高效推理的强烈需求。",
-   "target_users_zh": "隐私敏感型企业、开发者、Mac重度用户",
-   "mvp_idea_zh": "开发一个本地优先的桌面AI代理框架，支持屏幕理解、自动化操作，并集成本地LLM（如Gemma），提供插件市场和企业级管理控制台。",
-   "risk_zh": "苹果、微软可能推出原生竞品，本地模型性能与云端的差距，企业销售周期长。",
+   "vc_backing": "DevTools领域风投活跃，如Permanent Capital Ventures关注AI初创收入持续性，Ribbit Capital新基金等。",
+   "community_signal": "GitHub上skyfall项目获得3461星，支持本地AI代理；Hacker News上也有相关讨论。",
+   "target_users_zh": "开发者、隐私敏感用户、企业IT部门",
+   "mvp_idea_zh": "构建一个本地运行的桌面AI代理，利用设备端模型（如Gemma）理解屏幕内容并提议操作，数据不上云，提供隐私保护和自动化工作流。",
+   "risk_zh": "本地模型性能限制；与操作系统集成复杂；用户习惯培养需要时间。",
    "related_urls": [
     {
      "label": "skyfall on GitHub",
      "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-     "label": "konyok on GitHub",
-     "url": "https://github.com/oy-ai/konyok"
-    }
-   ]
-  },
-  {
-   "id": "opp-003",
-   "title_zh": "AI订阅与API价格比价及采购平台",
-   "title_en": "AI Subscription & API Price Comparison and Procurement Platform",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Ribbit Capital募集15亿美元新基金，Khosla Ventures申请募集超60亿美元，显示资本对垂直SaaS和金融科技基础设施的持续看好。",
-   "community_signal": "GitHub上lowb项目（AI订阅卡网比价、API中转站监控）获1520星，聚合1400+卡网和39500+商品报价，反映市场对AI服务成本透明和采购优化的迫切需求。",
-   "target_users_zh": "AI初创公司、企业采购部门、开发者",
-   "mvp_idea_zh": "构建一个实时比价平台，监控主流AI服务（ChatGPT、Claude、Gemini等）的订阅价格和API中转站可用率，提供价格历史、库存预警和自动采购CLI。",
-   "risk_zh": "数据爬取可能面临反爬和法律风险，价格波动频繁导致数据维护成本高，盈利模式依赖佣金或订阅。",
-   "related_urls": [
-    {
-     "label": "lowb on GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
-    }
-   ]
-  },
-  {
-   "id": "opp-004",
-   "title_zh": "AI原生风险投资研究平台",
-   "title_en": "AI-Native Venture Capital Research Platform",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Orange Collective募集5600万美元新基金，采用AI驱动的持续研究和主动尽调；Permanent Capital Ventures强调评估AI初创公司收入持续性，显示VC对AI原生投资工具的需求。",
-   "community_signal": "Hacker News上venturenews.fyi（AI代理每日内容发现）和10k蒙特卡洛模拟项目获得关注，反映投资研究自动化的社区兴趣。",
-   "target_users_zh": "风险投资机构、家族办公室、企业战略投资部门",
-   "mvp_idea_zh": "开发一个AI驱动的投资研究平台，自动抓取和分析初创公司数据、融资信号和社区讨论，生成尽调报告和投资备忘录，支持协作和决策跟踪。",
-   "risk_zh": "数据源分散且质量参差不齐，VC机构对AI生成内容的信任度低，销售周期长。",
-   "related_urls": [
-    {
-     "label": "Orange Collective fund",
-     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     },
     {
      "label": "Permanent Capital Ventures strategy",
@@ -1678,20 +1638,68 @@
    ]
   },
   {
-   "id": "opp-005",
-   "title_zh": "AI驱动的长视频编辑工具",
-   "title_en": "AI-Powered Long-Form Video Editing Tool",
+   "id": "opp-003",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription & API Price Comparison Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Vertical SaaS受风投青睐，如Sequoia投资印度创始人、Khosla Ventures新基金等。",
+   "community_signal": "GitHub上lowb项目获得1520星，聚合1400+卡网和39500+商品报价，提供价格历史和可用率监控。",
+   "target_users_zh": "AI开发者、企业采购、AI爱好者",
+   "mvp_idea_zh": "创建一个比价平台，实时监控各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供历史趋势和采购建议，内置CLI工具。",
+   "risk_zh": "数据抓取可能面临反爬；市场价格波动大；盈利模式依赖广告或佣金。",
+   "related_urls": [
+    {
+     "label": "lowb on GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    }
+   ]
+  },
+  {
+   "id": "opp-004",
+   "title_zh": "AI原生风险投资研究平台",
+   "title_en": "AI-Native VC Research Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Sequoia、General Catalyst等持续投资AI应用层，Aries Global获5亿美元非稀释融资用于AI改造软件公司，显示资本对AI重塑传统工作流的信心。",
-   "community_signal": "Hacker News上autoeditor.app（解决AI长视频编辑问题）获得关注，显示创作者对高效长视频编辑工具的迫切需求。",
-   "target_users_zh": "视频创作者、媒体公司、教育机构",
-   "mvp_idea_zh": "构建一个AI辅助的长视频编辑平台，支持自动剪辑、字幕生成、场景检测和内容摘要，提供协作和版本管理功能。",
-   "risk_zh": "Adobe、剪映等巨头可能快速跟进，长视频处理对算力要求高，用户付费意愿需验证。",
+   "vc_backing": "Orange Collective募集5600万美元基金，采用AI驱动研究；Khosla Ventures等也在布局。",
+   "community_signal": "Hacker News上有项目如10k Montecarlo Simulations of the Future，利用AI代理模拟经济；社区对AI辅助投资研究兴趣浓厚。",
+   "target_users_zh": "风险投资机构、企业战略部门、投资分析师",
+   "mvp_idea_zh": "开发一个AI驱动的投研平台，自动抓取和分析初创公司数据、市场趋势，生成投资备忘录和尽职调查报告，支持持续监控。",
+   "risk_zh": "数据质量和准确性挑战；与现有投研工具竞争；需要建立信任。",
+   "related_urls": [
+    {
+     "label": "Orange Collective AI-native VC",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "10k Montecarlo Simulations",
+     "url": "https://doomanalysis.com/"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
+   "title_zh": "AI长视频编辑助手",
+   "title_en": "AI Long-Form Video Editing Assistant",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Vertical SaaS领域风投活跃，如Planet A新基金关注社会影响科技。",
+   "community_signal": "Hacker News上autoeditor.app项目针对AI长视频编辑痛点，获得关注。",
+   "target_users_zh": "视频创作者、自媒体、企业市场部门",
+   "mvp_idea_zh": "打造一个AI编辑工具，专注于长视频（如播客、教程）的自动剪辑、字幕生成、章节划分和精彩片段提取，简化后期流程。",
+   "risk_zh": "视频处理计算成本高；市场竞争激烈（如Descript）；需要强大的AI模型支持。",
    "related_urls": [
     {
      "label": "autoeditor.app on HN",
      "url": "https://www.autoeditor.app/"
+    },
+    {
+     "label": "Planet A fund",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
     }
    ]
   },
@@ -1701,59 +1709,63 @@
    "title_en": "AI Agent Website Optimization & Audit Tool",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "a16z、Khosla Ventures等顶级风投持续加注AI基础设施和开发者工具，Orange Collective的AI原生投资策略也关注早期DevTools。",
-   "community_signal": "GitHub上agent-web-ranker（零依赖CLI，审计网站对AI爬虫、MCP、SEO和GEO的优化）获关注，作者称可帮助网站进入AI代理排名前1%。",
-   "target_users_zh": "网站运营者、SEO专家、开发者",
-   "mvp_idea_zh": "开发一个CLI工具和仪表板，审计网站对AI代理的友好度（包括MCP支持、结构化数据、爬虫可访问性），提供优化建议和排名追踪。",
-   "risk_zh": "标准尚未统一，大厂可能推出类似功能，工具同质化竞争激烈。",
+   "vc_backing": "DevTools受风投关注，如LoftyInc Capital新基金投资非洲早期初创。",
+   "community_signal": "GitHub上agent-web-ranker项目提供零依赖CLI，审计网站对AI爬虫和MCP的兼容性，帮助网站在AI代理排名中提升。",
+   "target_users_zh": "网站开发者、SEO专家、数字营销人员",
+   "mvp_idea_zh": "开发一个工具，分析网站对AI代理（如MCP、AI爬虫）的友好度，提供优化建议和排名追踪，帮助网站在AI搜索时代获得可见性。",
+   "risk_zh": "标准尚未统一；市场教育成本高；大厂可能内置类似功能。",
    "related_urls": [
     {
      "label": "agent-web-ranker on GitHub",
      "url": "https://github.com/fritzpaz/agent-web-ranker"
+    },
+    {
+     "label": "LoftyInc Capital fund",
+     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
     }
    ]
   },
   {
    "id": "opp-007",
-   "title_zh": "AI驱动的企业软件收购与改造平台",
-   "title_en": "AI-Driven Enterprise Software Rollup & Transformation Platform",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global提供5亿美元非稀释融资，用于收购成熟软件公司并用AI改造，显示资本对AI rollup模式的高度认可。",
-   "community_signal": "Crunchbase数据显示2026年AI和生物科技推动十亿美元级并购激增，73家风投支持的私营公司以10亿美元以上估值被收购，反映市场对AI改造传统软件的强烈兴趣。",
-   "target_users_zh": "私募股权公司、企业软件公司、运营团队",
-   "mvp_idea_zh": "构建一个AI改造平台，帮助收购方快速评估目标软件公司的AI升级潜力，自动化代码现代化、客户支持增强和数据分析功能注入。",
-   "risk_zh": "整合难度大，文化冲突，AI改造效果难以量化，需要深厚的行业专长。",
+   "title_zh": "AI代理睡眠时间利用平台",
+   "title_en": "AI Agent Sleep-Time Utilization Platform",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域风投活跃，如T. Rowe Price募集8.8亿美元投资后期初创。",
+   "community_signal": "GitHub上sleepytoken项目获得3048星，利用闲置AI令牌在睡眠时自动将笔记转化为项目。",
+   "target_users_zh": "开发者、AI重度用户、生产力爱好者",
+   "mvp_idea_zh": "构建一个平台，在用户空闲时自动调用AI代理处理积压任务（如代码生成、文档整理），最大化利用AI订阅额度，提升生产力。",
+   "risk_zh": "依赖第三方AI服务条款；任务质量难以保证；用户隐私顾虑。",
    "related_urls": [
     {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+     "label": "sleepytoken on GitHub",
+     "url": "https://github.com/erkamyaman/sleepytoken"
     },
     {
-     "label": "Billion-dollar acquisitions surge",
-     "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
+     "label": "T. Rowe Price late-stage fund",
+     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     }
    ]
   },
   {
    "id": "opp-008",
-   "title_zh": "AI安全与社交工程防御平台",
-   "title_en": "AI Security & Social Engineering Defense Platform",
-   "track": "AI Security",
+   "title_zh": "AI驱动的家谱记录搜索平台",
+   "title_en": "AI-Powered Genealogy Record Search Platform",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "a16z的Martin Casado讨论AI安全，虽然他认为网络安全不是最担心的，但AI驱动的攻击（如朝鲜黑客利用AI和社交工程）正成为焦点，资本对AI安全解决方案兴趣上升。",
-   "community_signal": "TechCrunch报道朝鲜黑客利用AI和社交工程攻击加密交易所，造成63亿美元损失，凸显AI安全防御的紧迫性；社区对AI代理安全（如Umberwatch）的关注也反映需求。",
-   "target_users_zh": "金融机构、加密货币交易所、企业安全团队",
-   "mvp_idea_zh": "开发一个AI驱动的社交工程防御平台，模拟攻击者行为，检测异常通信和访问模式，提供实时警报和员工培训。",
-   "risk_zh": "安全市场信任门槛高，需要权威认证和成功案例，攻击手法不断演变，产品需持续迭代。",
+   "vc_backing": "Vertical SaaS受风投关注，如Sequoia对Stripe的专项基金显示对垂直领域信心。",
+   "community_signal": "Hacker News上Genealogy MCP项目处理4亿TB历史记录，利用AI进行OCR和结构化，社区反响积极。",
+   "target_users_zh": "家谱研究者、历史学者、家族办公室",
+   "mvp_idea_zh": "开发一个家谱搜索平台，利用AI从海量历史档案（人口普查、教会记录等）中提取和索引信息，提供智能搜索和关系匹配。",
+   "risk_zh": "数据获取和版权问题；OCR准确率挑战；小众市场但付费意愿可能较高。",
    "related_urls": [
     {
-     "label": "North Korean crypto hacks",
-     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+     "label": "Genealogy MCP on HN",
+     "url": "https://novag3.com/"
     },
     {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+     "label": "Sequoia Stripe-only fund",
+     "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:01:36Z",
+ "generated_at": "2027-01-01T22:31:26Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -690,7 +690,7 @@
    "name": "OoOpsie – Out-of-order pipeline simulator and interactive explorer",
    "platform": "Hacker News",
    "description": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my retirement plan except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie has more details)",
-   "metric": 64,
+   "metric": 87,
    "metric_label": "points",
    "url": "https://ooopsie.dev/",
    "published_at": "2027-01-01T13:29:19Z",
@@ -920,7 +920,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3061,
+   "metric": 3065,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -1197,6 +1197,20 @@
    "description_zh": "我们旨在充分释放世界-动作模型（WAM）的潜力，将其丰富的物理交互视频知识和语言基础能力迁移到机器人动作中，尤其是在泛化到未见任务方面。我们的方法基于两个洞见：（1）让WAM想象成功的视频未来也能改进其动作预测；（2）想象视频的正确性更容易被评估……"
   },
   {
+   "name": "MetaEnv: Learning to Build an Agent-Native World",
+   "platform": "Hugging Face",
+   "description": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraint",
+   "metric": 21,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.39189",
+   "published_at": "2026-12-22T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "当前大量人工智能智能体研究关注智能体如何适应现实世界，但现实世界未必适合人工智能智能体。本文提出一种替代视角：世界本身可以被改造，以更好地支持人工智能智能体。我们提出“智能体化世界优化”这一新的优化范式，将面向人类的环境所构成的互联生态系统调整为适应智能体独特能力与约束的形态。"
+  },
+  {
    "name": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
    "platform": "Hugging Face",
    "description": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program",
@@ -1209,20 +1223,6 @@
     "ai"
    ],
    "description_zh": "失败的试验揭示了视觉-语言-动作（VLA）策略的薄弱之处，但没有提供更优动作的示例。我们提出 RoboITT，一种在失败试验的两个时间点进行重放的后训练方法。主动接管在首次可见错误之前教授预防；被动接管在错误出现时教授恢复。我们重置并重放到选定状态。在仿真中，冻结的策略或程序……"
-  },
-  {
-   "name": "MetaEnv: Learning to Build an Agent-Native World",
-   "platform": "Hugging Face",
-   "description": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraint",
-   "metric": 14,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.39189",
-   "published_at": "2026-12-22T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "当前大量人工智能智能体研究关注智能体如何适应现实世界，但现实世界未必适合人工智能智能体。本文提出一种替代视角：世界本身可以被改造，以更好地支持人工智能智能体。我们提出“智能体化世界优化”这一新的优化范式，将面向人类的环境所构成的互联生态系统调整为适应智能体独特能力与约束的形态。"
   },
   {
    "name": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
@@ -1242,7 +1242,7 @@
    "name": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
    "platform": "Hugging Face",
    "description": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ",
-   "metric": 7,
+   "metric": 8,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.49973",
    "published_at": "2026-12-30T19:00:00Z",
@@ -1309,6 +1309,20 @@
    "description_zh": "深度神经网络主导医学图像分割已有十年，但其分割知识隐含在数百万个参数中，使得每个决策都难以追溯和纠正。经典算子以公式的形式显式表达这些知识，但因其每个公式都必须手工设计而被搁置。我们认为，它们受到的制约不仅在于表达能力，还在于其他方面。"
   },
   {
+   "name": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+   "platform": "Hugging Face",
+   "description": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is",
+   "metric": 2,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.49429",
+   "published_at": "2026-12-29T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "我们发布了一套包含2,150.7小时塞尔维亚议会语音的数据集，共457,865个片段，来自塞尔维亚共和国国民议会2013年8月30日至2022年12月26日期间的419个会议日。该数据集仅包含未收录于塞尔维亚ParlaSpeech语料库的日期，并保留其列结构，因此两者可结合使用。文本采用官方速记记录，对于记录缺失的日期则采用ParlaMint文本。"
+  },
+  {
    "name": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
    "platform": "Hugging Face",
    "description": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop",
@@ -1349,20 +1363,6 @@
     "ai"
    ],
    "description_zh": "DINOv3的多裁剪方案使高分辨率医学图像上的持续自监督学习成本高昂。我们提出PAVE（配对非对称视图，用于高效持续自监督学习），它去除了局部裁剪，将掩码全局视图与重叠的全上下文视图配对，并为两者复用同一网格的教师块目标。在掩码视图中，学生模型仅编码可见块，并采用一种轻量级……"
-  },
-  {
-   "name": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-   "platform": "Hugging Face",
-   "description": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.49429",
-   "published_at": "2026-12-29T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "我们发布了一套包含2,150.7小时塞尔维亚议会语音的数据集，共457,865个片段，来自塞尔维亚共和国国民议会2013年8月30日至2022年12月26日期间的419个会议日。该数据集仅包含未收录于塞尔维亚ParlaSpeech语料库的日期，并保留其列结构，因此两者可结合使用。文本采用官方速记记录，对于记录缺失的日期则采用ParlaMint文本。"
   },
   {
    "name": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
@@ -1590,154 +1590,194 @@
  ],
  "opportunities": [
   {
-   "id": "opp-001",
-   "title_zh": "AI代理共享记忆平台",
-   "title_en": "Shared Memory Platform for AI Agents",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "a16z等顶级风投持续加注AI基础设施，但该细分领域尚未出现明确领跑者。",
-   "community_signal": "Hacker News上SkillForum项目获得关注，显示开发者对自托管、共享AI代理记忆的需求。",
-   "target_users_zh": "AI应用开发者、企业AI团队、多代理系统构建者",
-   "mvp_idea_zh": "提供一个自托管的记忆存储与检索服务，支持多AI代理共享上下文，提供API和SDK，简化代理间的知识传递。",
-   "risk_zh": "技术门槛不高，易被云厂商或现有AI平台集成；需要解决数据隐私和同步一致性问题。",
-   "related_urls": [
-    {
-     "label": "SkillForum on HN",
-     "url": "https://github.com/molarmuaz/SkillForum"
-    }
-   ]
-  },
-  {
-   "id": "opp-002",
-   "title_zh": "本地优先的桌面AI代理",
-   "title_en": "Local-First Desktop AI Agent",
+   "id": "opp-1",
+   "title_zh": "AI驱动的企业软件收购与改造平台",
+   "title_en": "AI-Powered Enterprise Software Rollup Platform",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z等机构关注AI安全与隐私，本地化AI代理符合趋势；但直接竞品较少。",
-   "community_signal": "GitHub上skyfall项目获得3471星，表明开发者对本地运行、隐私保护的桌面代理有强烈兴趣。",
-   "target_users_zh": "注重隐私的个人用户、企业安全团队、开发者",
-   "mvp_idea_zh": "构建一个macOS桌面代理，利用本地LLM（如Gemma）理解屏幕内容并提议操作，所有数据处理在本地完成，提供可定制的工作流。",
-   "risk_zh": "本地LLM性能限制可能影响体验；需要与操作系统深度集成，技术复杂度高；商业模式待验证。",
+   "vc_backing": "General Catalyst 向 Aries Global 提供了 5 亿美元非稀释性资金，用于收购并改造传统软件公司。",
+   "community_signal": "Hacker News 上 Tico 项目（开源自治公司系统）获得关注，显示企业自动化需求。",
+   "target_users_zh": "私募股权公司、企业软件运营商、寻求 AI 转型的传统软件公司。",
+   "mvp_idea_zh": "构建一个 AI 改造平台，自动分析收购目标的技术栈，并生成现代化改造方案，包括代码迁移、云原生重构和 AI 功能注入。",
+   "risk_zh": "整合风险高，传统软件技术债务复杂，AI 改造效果难以标准化，且需要大量资本支持。",
    "related_urls": [
     {
-     "label": "skyfall GitHub",
-     "url": "https://github.com/PycKamil/skyfall"
+     "label": "TechCrunch: Aries Global 获 5 亿美元",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+     "label": "Hacker News: Tico – 运行自治公司",
+     "url": "https://tico.dev/"
     }
    ]
   },
   {
-   "id": "opp-003",
-   "title_zh": "AI订阅与API价格监控平台",
-   "title_en": "AI Subscription & API Price Tracker",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "暂无直接风投信号，但AI成本优化是热点，可能吸引早期投资。",
-   "community_signal": "GitHub上lowb项目获得1520星，聚合了1400+卡网和170+API中转站数据，显示市场对价格透明度的需求。",
-   "target_users_zh": "AI开发者、初创公司CTO、采购决策者",
-   "mvp_idea_zh": "提供一个比价平台，实时监控各大AI服务（ChatGPT、Claude、Gemini等）的订阅价格和API中转站可用性，提供价格历史、告警和采购建议。",
-   "risk_zh": "数据爬取可能面临法律风险；价格变动频繁，维护成本高；盈利模式依赖广告或佣金，可能影响中立性。",
-   "related_urls": [
-    {
-     "label": "lowb GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
-    }
-   ]
-  },
-  {
-   "id": "opp-004",
-   "title_zh": "AI代理评估与基准测试工具",
-   "title_en": "AI Agent Evaluation & Benchmarking Toolkit",
+   "id": "opp-2",
+   "title_zh": "AI代理共享记忆与自托管平台",
+   "title_en": "Shared Self-Hosted Memory for AI Agents",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "AI评估是投资热点，但具体项目融资信息较少；Permanent Capital Ventures强调评估AI收入持续性，间接利好评估工具。",
-   "community_signal": "Hacker News上Pivot Bench项目提供已知最优解的谜题来测试代理，GitHub上WorldAAKit提供世界模型评估工具，显示需求。",
-   "target_users_zh": "AI研究员、企业AI团队、代理开发者",
-   "mvp_idea_zh": "构建一个标准化评估平台，提供多种任务（如谜题、游戏、现实场景）的基准测试，自动评分并生成代理性能报告，支持自定义测试集。",
-   "risk_zh": "评估标准难以统一，可能面临碎片化；大厂可能推出免费工具；需要持续更新测试集以保持相关性。",
+   "vc_backing": "Orange Collective 新设 5600 万美元基金，专注于 AI 原生风险投资，可能关注此类基础设施。",
+   "community_signal": "Hacker News 上 SkillForum 项目（AI 代理共享自托管记忆）获得关注，GitHub 上 skyfall（本地优先计算机使用代理）获得 3471 星。",
+   "target_users_zh": "AI 开发者、企业 AI 团队、需要多代理协作的自动化工作流构建者。",
+   "mvp_idea_zh": "提供一个自托管的记忆层，让多个 AI 代理共享上下文和知识，支持版本控制、权限管理和检索增强生成（RAG）。",
+   "risk_zh": "技术门槛较高，需要解决数据一致性、安全性和扩展性问题；市场竞争激烈，已有多个开源方案。",
    "related_urls": [
     {
-     "label": "Pivot Bench",
+     "label": "Hacker News: SkillForum",
+     "url": "https://github.com/molarmuaz/SkillForum"
+    },
+    {
+     "label": "GitHub: skyfall",
+     "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "TechCrunch: Orange Collective 新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    }
+   ]
+  },
+  {
+   "id": "opp-3",
+   "title_zh": "AI订阅与API中转价格比较平台",
+   "title_en": "AI Subscription & API Relay Price Comparison Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Ribbit Capital 正在募集 15 亿美元基金，关注金融科技，可能对定价透明度感兴趣。",
+   "community_signal": "GitHub 上 lowb 项目获得 1520 星，聚合了 1400+ 卡网和 170+ API 中转站的价格与可用率数据。",
+   "target_users_zh": "AI 开发者、初创公司、需要采购 AI 订阅和 API 的企业。",
+   "mvp_idea_zh": "构建一个实时比价平台，监控各大 AI 服务（ChatGPT、Claude、Gemini 等）的订阅价格和 API 中转站可用性，提供价格历史、库存预警和采购建议。",
+   "risk_zh": "数据抓取可能面临反爬和法律风险；市场价格波动大，需要持续维护；盈利模式依赖佣金或订阅，竞争激烈。",
+   "related_urls": [
+    {
+     "label": "GitHub: lowb",
+     "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "TechCrunch: Ribbit Capital 新基金",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    }
+   ]
+  },
+  {
+   "id": "opp-4",
+   "title_zh": "本地优先的AI桌面代理与隐私监控",
+   "title_en": "Local-First AI Desktop Agent & Privacy Monitor",
+   "track": "AI Security",
+   "confidence": "medium",
+   "vc_backing": "a16z 的 Martin Casado 对 AI 安全持乐观态度，但该领域投资活跃；Khosla Ventures 募集 60 亿美元可能关注。",
+   "community_signal": "GitHub 上 skyfall（本地优先 macOS 代理）获 3471 星；Umberwatch 项目监控 AI 桌面应用发送的数据。",
+   "target_users_zh": "注重隐私的企业用户、开发者、安全团队。",
+   "mvp_idea_zh": "开发一个本地运行的 AI 代理，结合隐私监控功能，实时显示哪些数据被发送到云端，并提供本地模型执行选项。",
+   "risk_zh": "技术复杂度高，需要兼容多种操作系统和 AI 应用；用户教育成本高；与大型云厂商的竞争。",
+   "related_urls": [
+    {
+     "label": "GitHub: skyfall",
+     "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "Hacker News: Umberwatch",
+     "url": "https://github.com/zerotrustiq/umberwatch/"
+    },
+    {
+     "label": "TechCrunch: a16z 谈 AI 安全",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    }
+   ]
+  },
+  {
+   "id": "opp-5",
+   "title_zh": "AI代理评估与基准测试平台",
+   "title_en": "AI Agent Evaluation & Benchmarking Platform",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "Permanent Capital Ventures 关注 AI 初创公司的收入可持续性，评估工具可能受益。",
+   "community_signal": "Hacker News 上 Pivot Bench 项目提供已知最优解的谜题来评估 AI 代理；GitHub 上 WorldAAKit 提供世界模型评估工具包。",
+   "target_users_zh": "AI 开发者、企业 AI 团队、研究机构。",
+   "mvp_idea_zh": "构建一个标准化基准测试平台，提供多种任务（如编程、推理、规划）的评估套件，并支持自定义测试和持续集成。",
+   "risk_zh": "评估标准难以统一，AI 模型快速迭代可能导致基准过时；市场竞争激烈，已有多个开源和商业方案。",
+   "related_urls": [
+    {
+     "label": "Hacker News: Pivot Bench",
      "url": "https://pivotthegame.com/bench/"
     },
     {
-     "label": "WorldAAKit GitHub",
+     "label": "GitHub: WorldAAKit",
      "url": "https://github.com/MassLab-SII/WorldAAKit"
-    }
-   ]
-  },
-  {
-   "id": "opp-005",
-   "title_zh": "AI代理工作流编排平台",
-   "title_en": "AI Agent Workflow Orchestration Platform",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "AI代理是风投热点，但工作流编排领域已有玩家；Orange Collective等新基金关注AI原生投资。",
-   "community_signal": "Hacker News上Tico项目（开源自治公司系统）和Agent flows项目获得关注，显示对代理协调和可预测性的需求。",
-   "target_users_zh": "企业自动化团队、AI运维工程师、多代理系统开发者",
-   "mvp_idea_zh": "提供一个可视化工作流编排工具，让用户定义多代理协作流程，支持条件分支、错误处理和监控，确保代理行为可预测。",
-   "risk_zh": "竞争激烈，已有Zapier、Make等集成平台可能扩展；技术复杂度高，需要处理代理间通信和状态管理。",
-   "related_urls": [
-    {
-     "label": "Tico",
-     "url": "https://tico.dev/"
     },
     {
-     "label": "Agent flows GitHub",
-     "url": "https://github.com/dockazor/agent-presets"
+     "label": "Crunchbase: Permanent Capital Ventures 投资策略",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     }
    ]
   },
   {
-   "id": "opp-006",
-   "title_zh": "AI桌面应用数据泄露监控",
-   "title_en": "AI Desktop App Data Leak Monitor",
-   "track": "AI Security",
-   "confidence": "medium",
-   "vc_backing": "a16z等关注AI安全，但具体投资信号较少；网络安全是长期热点。",
-   "community_signal": "Hacker News上Umberwatch项目获得关注，显示用户对AI桌面应用数据外传的担忧。",
-   "target_users_zh": "企业安全团队、隐私意识强的个人用户、合规官",
-   "mvp_idea_zh": "开发一个轻量级监控工具，实时检测AI桌面应用（如ChatGPT桌面版、本地代理）发送的数据，提供可视化报告和告警，防止敏感信息泄露。",
-   "risk_zh": "需要深入操作系统网络层，技术难度大；可能被AI应用厂商视为对抗性工具；隐私合规要求高。",
-   "related_urls": [
-    {
-     "label": "Umberwatch GitHub",
-     "url": "https://github.com/zerotrustiq/umberwatch/"
-    }
-   ]
-  },
-  {
-   "id": "opp-007",
-   "title_zh": "AI代理任务市场与自动化平台",
-   "title_en": "AI Agent Task Marketplace & Automation",
+   "id": "opp-6",
+   "title_zh": "AI驱动的招聘信息聚合与索引API",
+   "title_en": "AI-Powered Job Indexing & Aggregation API",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI自动化是风投重点，但任务市场模式尚不成熟；General Catalyst投资AI rollup显示对自动化整合的兴趣。",
-   "community_signal": "GitHub上sleepytoken项目（利用空闲token自动生成项目）获得3061星，显示对自动化任务执行的强烈兴趣。",
-   "target_users_zh": "自由职业者、小企业主、开发者",
-   "mvp_idea_zh": "创建一个平台，用户发布任务（如写代码、设计、数据分析），AI代理竞标并执行，平台提供质量评估和支付保障。",
-   "risk_zh": "任务质量难以保证，可能产生纠纷；需要构建信任机制和争议解决流程；竞争来自现有自由职业平台。",
+   "vc_backing": "LoftyInc Capital 新设 6000 万美元基金，关注非洲早期初创企业，招聘技术可能受益。",
+   "community_signal": "Hacker News 上 Recuity 项目通过爬取公司招聘网站构建实时职位索引，并提供 API。",
+   "target_users_zh": "招聘平台、HR 科技公司、求职者、企业招聘团队。",
+   "mvp_idea_zh": "提供一个 API，自动爬取并索引公司官网的招聘信息，支持自定义过滤和实时更新，帮助招聘平台丰富职位数据。",
+   "risk_zh": "数据爬取可能违反网站条款；需要处理反爬机制；市场竞争激烈，已有大型招聘聚合平台。",
    "related_urls": [
     {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
+     "label": "Hacker News: Recuity",
+     "url": "https://recuity.ai/"
+    },
+    {
+     "label": "TechCrunch: LoftyInc Capital 新基金",
+     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
     }
    ]
   },
   {
-   "id": "opp-008",
-   "title_zh": "AI音乐与音频创作工具",
-   "title_en": "AI Music & Audio Creation Toolkit",
-   "track": "DevTools",
+   "id": "opp-7",
+   "title_zh": "AI原生风险投资研究平台",
+   "title_en": "AI-Native Venture Capital Research Platform",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI生成内容是投资热点，但音乐领域已有Suno等玩家；Ribbit Capital新基金可能关注fintech，但AI音频也有机会。",
-   "community_signal": "GitHub上walzer项目（用JS写歌，Rust/WASM引擎）获得1071星，显示开发者对轻量级音乐编程工具的兴趣。",
-   "target_users_zh": "音乐制作人、游戏开发者、内容创作者",
-   "mvp_idea_zh": "提供一个基于浏览器的音乐创作环境，用户通过简单代码或自然语言描述生成音乐，支持导出和集成到游戏/视频中。",
-   "risk_zh": "版权问题复杂；大厂如Google Magenta可能推出竞品；技术门槛高，需要高质量的音频生成模型。",
+   "vc_backing": "Orange Collective 采用 AI 原生风险投资方法，专注于主动尽职调查和持续 AI 研究，并募集了 5600 万美元基金。",
+   "community_signal": "Hacker News 上 F1 News 等网站使用代理进行每日内容发现，显示自动化研究趋势。",
+   "target_users_zh": "风险投资机构、企业战略投资部门、家族办公室。",
+   "mvp_idea_zh": "构建一个 AI 驱动的投资研究平台，自动抓取和分析初创公司数据（融资、团队、产品、市场），生成投资备忘录和尽职调查报告。",
+   "risk_zh": "数据质量和准确性挑战；VC 行业对 AI 的接受度不一；竞争来自传统数据提供商（如 Crunchbase、PitchBook）。",
    "related_urls": [
     {
-     "label": "walzer GitHub",
-     "url": "https://github.com/DominikScholz/walzer"
+     "label": "TechCrunch: Orange Collective 新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "Hacker News: F1 News",
+     "url": "https://f1news.fyi/"
+    }
+   ]
+  },
+  {
+   "id": "opp-8",
+   "title_zh": "AI代理的自动化工作流编排平台",
+   "title_en": "Automated Workflow Orchestration for AI Agents",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "Khosla Ventures 募集 60 亿美元，可能关注 AI 基础设施；a16z 的 Martin Casado 对 AI 代理有浓厚兴趣。",
+   "community_signal": "Hacker News 上 Agent flows 项目使 AI 工作更可预测；GitHub 上 sleepytoken 项目利用空闲 AI 令牌自动生成项目。",
+   "target_users_zh": "AI 开发者、自动化工程师、企业 IT 团队。",
+   "mvp_idea_zh": "提供一个可视化工作流编排工具，让用户定义多步骤 AI 代理任务，支持条件分支、错误处理和监控，并集成常用 AI 服务。",
+   "risk_zh": "技术复杂，需要处理代理之间的协调和状态管理；市场竞争激烈，已有 LangChain、Zapier 等玩家。",
+   "related_urls": [
+    {
+     "label": "Hacker News: Agent flows",
+     "url": "https://github.com/dockazor/agent-presets"
+    },
+    {
+     "label": "GitHub: sleepytoken",
+     "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+     "label": "TechCrunch: Khosla Ventures 新基金",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   }

@@ -1,11 +1,13 @@
 {
- "generated_at": "2027-01-01T22:00:58Z",
+ "generated_at": "2027-01-01T22:31:06Z",
  "count": 1200,
- "fresh": 696,
- "ok_sources": 37,
+ "fresh": 667,
+ "ok_sources": 35,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "ReliefWeb: empty body HTTP 202",
+  "Splash247: HTTP Error 403: Forbidden"
  ],
  "sources_meta": [
   {
@@ -284,9 +286,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "ok",
-   "count": 20,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "empty body HTTP 202"
   },
   {
    "id": "gh_unnews",
@@ -295,7 +297,7 @@
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
    "status": "ok",
-   "count": 22,
+   "count": 23,
    "error": ""
   },
   {
@@ -384,9 +386,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "gh_scdive",
@@ -511,6 +513,81 @@
  ],
  "items": [
   {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
+   "url": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+   "summary": "The president has been considering a new wave of attacks, which could reignite the unpopular war.",
+   "published_at": "2027-01-01T22:21:00Z",
+   "category_hint": "finance",
+   "score_hint": 62,
+   "domain": "finance",
+   "id": "4ff5f91cf26d",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险情绪升温，黄金与美债受益，股指承压，油价与外汇波动加大。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:21:00Z",
+   "title_zh": "特朗普与国安团队会商伊朗，潜在打击临近",
+   "summary_zh": "特朗普正考虑对伊朗发动新一轮打击，可能重启不受欢迎的战争，地缘风险上升。",
+   "ai_analysis": {
+    "impact": "中东冲突风险上升，避险资产走强，风险资产承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military"
+    ],
+    "action": "增配黄金与避险资产，对冲股指下行风险，关注油价与外汇波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "published_at": "2027-01-01T22:20:53Z",
+   "category_hint": "military",
+   "score_hint": 70,
+   "domain": "military",
+   "title_zh": "以色列空袭致加沙13名巴勒斯坦人死亡",
+   "summary_zh": "救援人员称以色列空袭造成加沙13名巴勒斯坦人死亡，自以色列总理艾森科特上任以来袭击近乎每日发生。",
+   "ai_analysis": {
+    "impact": "中东冲突持续，避险情绪升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注黄金与原油避险交易。"
+   },
+   "financial_impact": "或推升黄金避险需求并扰动原油与能源价格。",
+   "ai_enriched": true,
+   "id": "f712e67b9f04",
+   "place": "Gaza",
+   "region": "Middle East",
+   "lat": 31.5,
+   "lng": 34.4667,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险",
+    "原油与能源"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:20:53Z"
+  },
+  {
    "source": "gh_scmp",
    "source_name": "SCMP",
    "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
@@ -520,20 +597,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "6c49cf0555ee",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "气候异常可能强化碳政策与贸易壁垒预期，影响跨境资本流动与避险资产配置。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T22:00:18Z",
    "title_zh": "南极出现16.6摄氏度高温：本·霍顿重返最冷大陆的警示",
    "summary_zh": "气候科学家本杰明·霍顿原本预期在南极冰盖会收到冻伤警告，却遭遇16.6摄氏度高温，不得不摘下帽子、手套并脱掉外套。作为香港城市大学能源与环境学院院长，他在本应是地球最冷之地的经历引发对气候变化的关注。",
    "ai_analysis": {
@@ -546,7 +609,21 @@
     ],
     "action": "关注气候政策动向及黄金、外汇与股指的避险反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "气候异常可能强化碳政策与贸易壁垒预期，影响跨境资本流动与避险资产配置。",
+   "ai_enriched": true,
+   "id": "6c49cf0555ee",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:00:18Z"
   },
   {
    "source": "gh_oilprice",
@@ -558,19 +635,6 @@
    "category_hint": "resources",
    "score_hint": 54,
    "domain": "resources",
-   "id": "8c937a603bf1",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "原油与能源",
-    "关键矿产"
-   ],
-   "financial_impact": "外交与国防政策不确定性可能影响能源、关键矿产价格及通胀预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T22:00:00Z",
    "title_zh": "民主党准备挑战特朗普对美国外交政策的主导",
    "summary_zh": "第120届美国国会将于1月3日宣誓就职，民主党将控制参众两院，拥有数十年来最大的众议院多数和自2009年以来最大的参议院多数，在华盛顿围绕特朗普外交与国防政策的争论中开辟新战线。",
    "ai_analysis": {
@@ -582,6 +646,201 @@
      "resources"
     ],
     "action": "跟踪国会立法进展及原油、关键矿产价格反应。"
+   },
+   "financial_impact": "外交与国防政策不确定性可能影响能源、关键矿产价格及通胀预期。",
+   "ai_enriched": true,
+   "id": "8c937a603bf1",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "原油与能源",
+    "关键矿产"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T22:00:00Z"
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer, 37, after ",
+   "published_at": "2027-01-01T21:59:00Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "95fee147e034",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "属地方治安事件，对贸易与金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:59:00Z",
+   "title_zh": "西澳女子遇袭身亡，嫌疑人已被拘押",
+   "summary_zh": "西澳发生严重袭击事件，一名女子死亡、另一人住院，公众协助警方抓获37岁嫌疑人。",
+   "ai_analysis": {
+    "impact": "地方治安事件，宏观与市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "维持关注，无需调整仓位。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "published_at": "2027-01-01T21:57:45Z",
+   "category_hint": "finance",
+   "score_hint": 69,
+   "domain": "finance",
+   "title_zh": "美情报高官阐述古巴无人机项目，特朗普面临打击正当性压力",
+   "summary_zh": "美国情报机构负责人称哈瓦那加速无人机研发部分属防御性质，且缺乏先进部件。",
+   "ai_analysis": {
+    "impact": "美古紧张局势升温，市场关注军事行动风险。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪美古局势及避险资产反应。"
+   },
+   "financial_impact": "地缘紧张或影响外汇、股指与债市情绪。",
+   "ai_enriched": true,
+   "id": "72ffd718b676",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:57:45Z"
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military ac",
+   "published_at": "2027-01-01T21:56:51Z",
+   "category_hint": "trade",
+   "score_hint": 63,
+   "domain": "trade",
+   "title_zh": "美或考虑重启对伊打击，伊朗周边外交活动密集",
+   "summary_zh": "英国撤出外交人员、以色列军队高度戒备，德黑兰与邻国展开磋商；报道称特朗普与白宫高层上周讨论重启对伊军事行动选项，引发局势升级担忧。",
+   "ai_analysis": {
+    "impact": "美伊军事冲突风险上升，可能推高原油风险溢价、扰动霍尔木兹海峡航运，并引发全球风险资产波动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "trade",
+     "energy",
+     "fx"
+    ],
+    "action": "关注原油与海运运价，评估股指与外汇敞口，适度增配黄金等避险资产。"
+   },
+   "financial_impact": "油价与海运运价或上行，避险资产走强，股指承压。",
+   "ai_enriched": true,
+   "id": "79730323f917",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:56:51Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+   "url": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss",
+   "summary": "Crocs turned a mocked foam clog into one of the market's great comeback stories, yet a closer look at the timeline reveals a stretch where investors barely gained. Where did the momentum go, and is the stock cheap or a trap?",
+   "published_at": "2027-01-01T21:55:40Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "d7d03acc4bb9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "个股层面影响为主，对大盘传导有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:55:40Z",
+   "title_zh": "Crocs十年回报超17倍，但中途曾长期停滞",
+   "summary_zh": "Crocs从被嘲笑的泡沫洞洞鞋逆袭为市场大赢家，但期间有相当长一段投资者几乎无收益，需判断当前估值是便宜还是陷阱。",
+   "ai_analysis": {
+    "impact": "消费股个案，关注估值与增长可持续性。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "评估估值与增长动能，谨慎追高。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+   "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+   "summary": "",
+   "published_at": "2027-01-01T21:54:27Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "45fd331bd4ff",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "机构选股信号可能带动相关板块资金流入。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:54:27Z",
+   "title_zh": "花旗公布美国多元行业与工程建筑首选股",
+   "summary_zh": "花旗发布美国多元行业及工程建筑板块的股票首选名单。",
+   "ai_analysis": {
+    "impact": "板块资金流向信号，关注工业与建筑股。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪相关板块资金流向与评级变化。"
    },
    "ai_enriched": true
   },
@@ -595,6 +854,18 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
+   "title_zh": "华尔街各大机构2027年标普500目标价汇总",
+   "summary_zh": "高盛看至8700点，摩根大通看至7700点。在2026年末表现疲软之后，另有16家华尔街机构的目标价出炉。",
+   "ai_analysis": {
+    "impact": "市场预期分化，股指波动风险上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "对比机构目标价与当前点位，评估股指回调风险。"
+   },
+   "financial_impact": "机构目标价分歧可能传导至股指、利率与外汇市场波动。",
+   "ai_enriched": true,
    "id": "64fac8515218",
    "place": "Wall Street",
    "region": "North America",
@@ -605,19 +876,44 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "机构目标价分歧可能传导至股指、利率与外汇市场波动。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-30T21:50:35Z",
-   "title_zh": "华尔街各大机构2027年标普500目标价汇总",
-   "summary_zh": "高盛看至8700点，摩根大通看至7700点。在2026年末表现疲软之后，另有16家华尔街机构的目标价出炉。",
+   "expires_at": "2027-06-30T21:50:35Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Several injured after truck explodes in New York",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+   "published_at": "2027-01-01T21:49:52Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "812e4b17031c",
+   "place": "New York",
+   "region": "North America",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险需求上升，能源与股指短期波动加大。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:49:52Z",
+   "title_zh": "纽约卡车爆炸致多人受伤",
+   "summary_zh": "元旦曼哈顿一辆厢式卡车爆炸，至少8人受伤、2人重伤，安全风险上升。",
    "ai_analysis": {
-    "impact": "市场预期分化，股指波动风险上升。",
-    "direction": "watch",
+    "impact": "城市安全事件，避险情绪升温。",
+    "direction": "risk-up",
     "cross_domain": [
+     "military",
      "finance"
     ],
-    "action": "对比机构目标价与当前点位，评估股指回调风险。"
+    "action": "关注避险资产与能源价格，警惕股指短期波动。"
    },
    "ai_enriched": true
   },
@@ -659,6 +955,43 @@
    "expires_at": "2027-06-30T21:48:47Z"
   },
   {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "New year storm hits California",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+   "published_at": "2027-01-01T21:46:06Z",
+   "category_hint": "military",
+   "score_hint": 56,
+   "domain": "military",
+   "id": "30998ff896a4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "能源、农业与航运可能受扰动，保险损失上升。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:46:06Z",
+   "title_zh": "新年风暴袭击加州",
+   "summary_zh": "持续数日的冬季风暴导致南加州多地发布洪水预警。",
+   "ai_analysis": {
+    "impact": "极端天气扰动能源、农业与航运。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "weather",
+     "finance"
+    ],
+    "action": "关注能源与航运价格及保险损失。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
@@ -668,19 +1001,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "0c2641f85fd7",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "个股大幅波动可能影响生物医药板块与相关股指情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T21:35:34Z",
    "title_zh": "Moderna被称将成全球最有价值药企，礼来是拦路虎",
    "summary_zh": "要点：Moderna（MRNA）12月31日收于255.01美元，2026年累计上涨约765%。史蒂夫·韦斯称其将成为全球最有价值的制药公司，但礼来构成竞争障碍。",
    "ai_analysis": {
@@ -691,7 +1011,20 @@
     ],
     "action": "关注Moderna与礼来的竞争进展及估值回调风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "个股大幅波动可能影响生物医药板块与相关股指情绪。",
+   "ai_enriched": true,
+   "id": "0c2641f85fd7",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:35:34Z"
   },
   {
    "source": "gh_yahoo",
@@ -703,20 +1036,6 @@
    "category_hint": "finance",
    "score_hint": 55,
    "domain": "finance",
-   "id": "07d546e6e0bb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "AI对传统服务业的替代预期可能影响相关个股与板块估值。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T21:33:45Z",
    "title_zh": "报税季将至：五年前投入H&R Block的1000美元已翻倍有余",
    "summary_zh": "H&R Block股价从AI担忧引发的春季低迷反弹至11月高点，但某段回报窗口表现突出。这家估值偏低的报税巨头能否继续跑赢市场，同时机器人正觊觎其最简单的报税业务。",
    "ai_analysis": {
@@ -728,7 +1047,21 @@
     ],
     "action": "关注AI报税工具进展及H&R Block业绩指引。"
    },
-   "ai_enriched": true
+   "financial_impact": "AI对传统服务业的替代预期可能影响相关个股与板块估值。",
+   "ai_enriched": true,
+   "id": "07d546e6e0bb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:33:45Z"
   },
   {
    "source": "gh_nyt",
@@ -777,21 +1110,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "f8233e434cb9",
-   "place": "France",
-   "region": "Europe",
-   "lat": 46.2276,
-   "lng": 2.2137,
-   "financial_assets": [
-    "关键矿产",
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "安全事件可能推升避险情绪并扰动能源与航运预期。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T21:27:54Z",
    "title_zh": "法国警方调查致数十人受伤的新年爆炸事件",
    "summary_zh": "法国北部新年前夜发生爆炸，造成36人受伤，警方正在检查残骸并展开调查。",
    "ai_analysis": {
@@ -803,7 +1121,22 @@
     ],
     "action": "关注事件定性及黄金、原油的避险反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "安全事件可能推升避险情绪并扰动能源与航运预期。",
+   "ai_enriched": true,
+   "id": "f8233e434cb9",
+   "place": "France",
+   "region": "Europe",
+   "lat": 46.2276,
+   "lng": 2.2137,
+   "financial_assets": [
+    "关键矿产",
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:27:54Z"
   },
   {
    "source": "gh_yahoo",
@@ -815,19 +1148,6 @@
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "id": "cb15ac502688",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "稀土与关键矿产板块受贸易摩擦驱动，可能影响相关股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T21:20:02Z",
    "title_zh": "Critical Metals股价本周飙升27%的原因",
    "summary_zh": "随着美国与中国贸易紧张升级，投资者对稀土类股票尤其青睐。",
    "ai_analysis": {
@@ -840,7 +1160,20 @@
     ],
     "action": "跟踪中美贸易措施及稀土供应链政策变化。"
    },
-   "ai_enriched": true
+   "financial_impact": "稀土与关键矿产板块受贸易摩擦驱动，可能影响相关股指与外汇。",
+   "ai_enriched": true,
+   "id": "cb15ac502688",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:20:02Z"
   },
   {
    "source": "gh_verge",
@@ -1067,46 +1400,6 @@
    "expires_at": "2027-06-30T20:35:52Z"
   },
   {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military ac",
-   "published_at": "2027-01-01T20:35:00Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "美或考虑重启对伊打击，伊朗周边外交活动密集",
-   "summary_zh": "英国撤出外交人员、以色列军队高度戒备，德黑兰与邻国展开磋商；报道称特朗普与白宫高层上周讨论重启对伊军事行动选项，引发局势升级担忧。",
-   "ai_analysis": {
-    "impact": "美伊军事冲突风险上升，可能推高原油风险溢价、扰动霍尔木兹海峡航运，并引发全球风险资产波动。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "trade",
-     "energy",
-     "fx"
-    ],
-    "action": "关注原油与海运运价，评估股指与外汇敞口，适度增配黄金等避险资产。"
-   },
-   "financial_impact": "油价与海运运价或上行，避险资产走强，股指承压。",
-   "ai_enriched": true,
-   "id": "79730323f917",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:35:00Z"
-  },
-  {
    "source": "gh_nyt",
    "source_name": "NYT World",
    "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
@@ -1286,44 +1579,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T20:11:27Z"
-  },
-  {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "published_at": "2027-01-01T20:09:27Z",
-   "category_hint": "military",
-   "score_hint": 70,
-   "domain": "military",
-   "title_zh": "以色列空袭致加沙13名巴勒斯坦人死亡",
-   "summary_zh": "救援人员称以色列空袭造成加沙13名巴勒斯坦人死亡，自以色列总理艾森科特上任以来袭击近乎每日发生。",
-   "ai_analysis": {
-    "impact": "中东冲突持续，避险情绪升温。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注黄金与原油避险交易。"
-   },
-   "financial_impact": "或推升黄金避险需求并扰动原油与能源价格。",
-   "ai_enriched": true,
-   "id": "f712e67b9f04",
-   "place": "Gaza",
-   "region": "Middle East",
-   "lat": 31.5,
-   "lng": 34.4667,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "黄金与避险",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:09:27Z"
   },
   {
    "source": "gh_dw",
@@ -2101,43 +2356,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T18:36:24Z"
-  },
-  {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-   "published_at": "2027-01-01T18:31:22Z",
-   "category_hint": "finance",
-   "score_hint": 69,
-   "domain": "finance",
-   "title_zh": "美情报高官阐述古巴无人机项目，特朗普面临打击正当性压力",
-   "summary_zh": "美国情报机构负责人称哈瓦那加速无人机研发部分属防御性质，且缺乏先进部件。",
-   "ai_analysis": {
-    "impact": "美古紧张局势升温，市场关注军事行动风险。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪美古局势及避险资产反应。"
-   },
-   "financial_impact": "地缘紧张或影响外汇、股指与债市情绪。",
-   "ai_enriched": true,
-   "id": "72ffd718b676",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:31:22Z"
   },
   {
    "source": "gh_guardian",
@@ -7369,6 +7587,41 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T12:00:00Z"
+  },
+  {
+   "source": "gh_unnews",
+   "source_name": "UN News",
+   "title": "The tour guides who open the UN’s doors to the world",
+   "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+   "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+   "published_at": "2027-01-01T12:00:00Z",
+   "category_hint": "weather",
+   "score_hint": 48,
+   "domain": "weather",
+   "id": "92c80d92e0ea",
+   "place": "New York",
+   "region": "North America",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "financial_impact": "人文报道，无直接金融市场影响。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:00:00Z",
+   "title_zh": "联合国导游向世界敞开大门",
+   "summary_zh": "1962年一名访客从纽约联合国总部寄出明信片，讲述各国人士齐聚维护和平、帮助儿童的故事。",
+   "ai_analysis": {
+    "impact": "人文类报道，无实质市场影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "weather"
+    ],
+    "action": "无需操作。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_aljazeera",
@@ -44095,257 +44348,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T00:03:21Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "S. Korea CPI inflation quickens in Dec, keeping pressure on central bank",
-   "url": "https://www.investing.com/news/economic-indicators/s-korea-cpi-inflation-quickens-in-dec-keeping-pressure-on-central-bank-5108374",
-   "summary": "",
-   "published_at": "2026-12-31T00:03:01Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "b38838a43fd4",
-   "place": "South Korea",
-   "region": "East Asia",
-   "lat": 35.9078,
-   "lng": 127.7669,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "通胀上行或强化加息预期，关注利率与债市、外汇市场、全球主要股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:03:01Z",
-   "title_zh": "韩国12月CPI通胀加速，央行承压",
-   "summary_zh": "韩国12月CPI通胀回升，加大韩国央行货币政策压力。",
-   "ai_analysis": {
-    "impact": "韩元与债券收益率或波动，央行政策空间收窄。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注韩国央行利率决议与通胀数据。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-   "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-   "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers will have the right to claim unfair dismissal after six month",
-   "published_at": "2026-12-31T00:01:34Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "数百万工人周五起获得更强的不公平解雇保护",
-   "summary_zh": "英国《就业权利法》继续实施，约600万工人工作满六个月即可主张不公平解雇。",
-   "ai_analysis": {
-    "impact": "雇主解雇门槛提高，劳动力成本与合规负担增加。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注英国就业法规实施对企业成本的影响。"
-   },
-   "financial_impact": "用工成本上升或影响企业盈利与英镑，关注外汇市场与全球主要股指。",
-   "ai_enriched": true,
-   "id": "187c476da27a",
-   "place": "United Kingdom",
-   "region": "Europe",
-   "lat": 55.3781,
-   "lng": -3.436,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:01:34Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Meta COO Javier Olivan sells $1.06 million in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/meta-coo-javier-olivan-sells-106-million-in-company-stock-93CH-5108373",
-   "summary": "",
-   "published_at": "2026-12-31T00:01:23Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "eb7666a8c00b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "高管减持或压制科技股情绪，关注全球主要股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:01:23Z",
-   "title_zh": "Meta首席运营官Javier Olivan出售106万美元公司股票",
-   "summary_zh": "Meta高管减持106万美元股票，或引发市场对内部人信心的关注。",
-   "ai_analysis": {
-    "impact": "减持规模有限，但可能影响投资者对科技板块的情绪。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪Meta内部人交易与股价表现。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Landmark Bancorp director Jim Lewis sells $13,470 in stock",
-   "url": "https://www.investing.com/news/insider-trading-news/landmark-bancorp-director-jim-lewis-sells-13470-in-stock-93CH-5108372",
-   "summary": "",
-   "published_at": "2026-12-31T00:01:07Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "b7beb69e6715",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持规模有限，对市场影响较小，关注全球主要股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:01:07Z",
-   "title_zh": "Landmark Bancorp董事Jim Lewis出售13,470美元股票",
-   "summary_zh": "Landmark Bancorp董事小额减持股票，规模较小。",
-   "ai_analysis": {
-    "impact": "内部人小额减持，信号意义有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注银行股内部人交易动向。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Japan Post Holdings sells $1.24 million in Aflac stock",
-   "url": "https://www.investing.com/news/insider-trading-news/japan-post-holdings-sells-124-million-in-aflac-stock-93CH-5108371",
-   "summary": "",
-   "published_at": "2026-12-31T00:01:06Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "bf7714b91377",
-   "place": "Japan",
-   "region": "East Asia",
-   "lat": 36.2048,
-   "lng": 138.2529,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "减持或影响Aflac股价情绪，关注外汇市场与全球主要股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:01:06Z",
-   "title_zh": "日本邮政控股出售124万美元Aflac股票",
-   "summary_zh": "日本邮政控股减持Aflac股票，或反映其投资组合调整。",
-   "ai_analysis": {
-    "impact": "机构减持规模中等，或反映资产配置再平衡。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪日本邮政投资组合调整与Aflac股价。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Hong Kong lights up skies with its largest-ever drone show",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-   "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-   "published_at": "2026-12-31T00:00:45Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "香港以史上最大规模无人机表演点亮夜空",
-   "summary_zh": "香港在维多利亚港上演5000架无人机表演，创纪录规模。",
-   "ai_analysis": {
-    "impact": "文旅活动提升城市形象与消费，但军事关联有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注香港文旅消费与活动经济效应。"
-   },
-   "financial_impact": "大型活动或提振旅游与消费情绪，关注全球主要股指、原油与能源。",
-   "ai_enriched": true,
-   "id": "b4e14c2210ea",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T00:00:45Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
-   "url": "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma",
-   "summary": "While Japan has the manufacturing expertise to meet its goal of producing 80,000 drones a year by 2030, analysts say finding enough peacetime buyers to keep factories running could prove a far bigger problem. Stockpiling drones is also risky, they warn, as the war in Ukraine has shown how quickly the technology evolves and renders older models obsolete. Loca",
-   "published_at": "2026-12-31T00:00:21Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "日本无人机扩产面临保质期风险与军舰两难",
-   "summary_zh": "日本具备年产8万架无人机的制造能力，但分析人士指出，和平时期买家不足、工厂难以维持运转是更大难题；同时乌克兰战争显示无人机技术迭代迅速，囤积库存易迅速过时。",
-   "ai_analysis": {
-    "impact": "日本无人机产能扩张面临需求与库存贬值风险，或影响军工板块预期。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "trade"
-    ],
-    "action": "跟踪日本国防采购与无人机出口政策变化。"
-   },
-   "financial_impact": "国防订单与军工供应链预期可能波动，关注避险资产与主要股指。",
-   "ai_enriched": true,
-   "id": "4ee5a85f8743",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T00:00:21Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:15:51Z",
+ "generated_at": "2027-01-01T20:31:12Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -900,7 +900,7 @@
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3467,
+   "metric": 3468,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -1186,7 +1186,7 @@
    "name": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
    "platform": "Hugging Face",
    "description": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to asse",
-   "metric": 29,
+   "metric": 30,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.51192",
    "published_at": "2026-12-30T19:00:00Z",
@@ -1590,146 +1590,194 @@
  ],
  "opportunities": [
   {
-   "id": "opp-1",
+   "id": "opp-001",
    "title_zh": "AI代理共享记忆平台",
    "title_en": "Shared Memory for AI Agents",
    "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "无直接VC信号，但AI基础设施是投资热点",
-   "community_signal": "SkillForum项目在Hacker News展示，获得3个点赞",
-   "target_users_zh": "AI开发者、团队",
-   "mvp_idea_zh": "提供一个自托管的共享记忆库，让多个AI代理可以存储和检索上下文，支持团队协作。",
-   "risk_zh": "技术复杂度高，需要解决数据一致性和隐私问题；市场竞争激烈。",
+   "confidence": "high",
+   "vc_backing": "a16z、General Catalyst等顶级风投持续加注AI基础设施，Orange Collective新基金专注AI原生投资",
+   "community_signal": "SkillForum在Hacker News展示，获得早期关注；GitHub上类似项目如skyfall等获得高星",
+   "target_users_zh": "AI应用开发者、企业AI团队",
+   "mvp_idea_zh": "提供一个自托管的共享记忆库，让多个AI代理可以存储和检索上下文，支持版本控制和权限管理，通过API和SDK集成。",
+   "risk_zh": "技术复杂度高，需要确保数据一致性和低延迟；大厂可能推出类似服务形成竞争。",
    "related_urls": [
     {
-     "label": "SkillForum",
+     "label": "SkillForum on HN",
      "url": "https://github.com/molarmuaz/SkillForum"
+    },
+    {
+     "label": "Orange Collective fund",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     }
    ]
   },
   {
-   "id": "opp-2",
-   "title_zh": "本地优先的桌面AI代理",
-   "title_en": "Local-First Desktop AI Agent",
+   "id": "opp-002",
+   "title_zh": "本地优先的AI桌面代理",
+   "title_en": "Local-First AI Desktop Agent",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z关注AI安全，但无直接对应投资",
-   "community_signal": "skyfall项目在GitHub获得3467星",
-   "target_users_zh": "注重隐私的个人用户、开发者",
-   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并提议操作，所有数据处理在设备上完成，无需云端。",
-   "risk_zh": "性能优化挑战，需兼容多种操作系统；用户习惯培养。",
+   "vc_backing": "a16z关注AI安全，Martin Casado认为AI安全并非末日；数据隐私需求推动本地化方案",
+   "community_signal": "skyfall项目在GitHub获得3468星，Umberwatch监控AI桌面应用数据发送，显示社区对本地AI代理的兴趣",
+   "target_users_zh": "注重隐私的个人用户、企业安全团队",
+   "mvp_idea_zh": "开发一个本地运行的AI代理，理解屏幕内容并提议操作，所有数据处理在设备端完成，提供可视化监控面板显示数据流向。",
+   "risk_zh": "本地计算资源限制性能；用户习惯云端服务，教育市场成本高。",
    "related_urls": [
     {
-     "label": "skyfall",
+     "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+     "label": "Umberwatch GitHub",
+     "url": "https://github.com/zerotrustiq/umberwatch/"
+    },
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-3",
+   "id": "opp-003",
    "title_zh": "AI订阅与API价格比较平台",
    "title_en": "AI Subscription & API Price Comparison",
    "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "无直接VC信号，但AI成本优化是热点",
-   "community_signal": "lowb项目在GitHub获得1520星",
-   "target_users_zh": "AI开发者、企业采购",
-   "mvp_idea_zh": "聚合各大AI订阅和API中转站的价格与可用率，提供比价和采购建议，内置采购CLI。",
-   "risk_zh": "数据抓取和维护成本高；价格变动频繁，需实时更新。",
+   "confidence": "high",
+   "vc_backing": "Vertical SaaS受风投青睐，Sequoia等机构投资印度SaaS；成本优化是企业刚需",
+   "community_signal": "lowb项目在GitHub获得1520星，聚合1400+卡网和39500+商品报价，显示市场需求",
+   "target_users_zh": "开发者、AI团队、企业采购",
+   "mvp_idea_zh": "构建一个比价平台，实时监控各大AI服务（ChatGPT、Claude、Gemini等）的订阅价格和API中转站可用率，提供价格历史和采购建议。",
+   "risk_zh": "数据抓取可能面临反爬虫和法律风险；价格变动频繁，维护成本高。",
    "related_urls": [
     {
-     "label": "lowb",
+     "label": "lowb GitHub",
      "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     }
    ]
   },
   {
-   "id": "opp-4",
-   "title_zh": "AI代理自动化公司运营系统",
-   "title_en": "Autonomous Company Operations System",
-   "track": "Vertical SaaS",
+   "id": "opp-004",
+   "title_zh": "AI代理工作流编排工具",
+   "title_en": "AI Agent Workflow Orchestration",
+   "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "无直接VC信号，但AI自动化是投资趋势",
-   "community_signal": "Tico项目在Hacker News展示，获得3个点赞",
-   "target_users_zh": "中小企业管理者",
-   "mvp_idea_zh": "开源系统，协调人类与AI代理，自动化公司各部门工作流，支持大规模代理管理。",
-   "risk_zh": "集成复杂，需要适配不同公司流程；安全与权限控制。",
+   "vc_backing": "DevTools领域投资活跃，Permanent Capital Ventures关注AI收入持续性；Orange Collective投资AI原生工具",
+   "community_signal": "Agent flows项目在HN展示，Tico开源系统用于管理大规模代理，显示需求",
+   "target_users_zh": "AI开发者、运维团队",
+   "mvp_idea_zh": "提供一个可视化工具，让用户定义AI代理的工作流，支持条件分支、错误处理和监控，确保代理行为可预测。",
+   "risk_zh": "市场竞争激烈，已有LangChain等玩家；需要快速迭代以保持优势。",
    "related_urls": [
+    {
+     "label": "Agent flows GitHub",
+     "url": "https://github.com/dockazor/agent-presets"
+    },
     {
      "label": "Tico",
      "url": "https://tico.dev/"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI桌面应用数据外发监控",
-   "title_en": "AI Desktop App Data Exfiltration Monitor",
-   "track": "AI Security",
-   "confidence": "medium",
-   "vc_backing": "a16z关注AI安全，但无直接对应投资",
-   "community_signal": "Umberwatch项目在Hacker News展示，获得2个点赞",
-   "target_users_zh": "企业安全团队、隐私关注者",
-   "mvp_idea_zh": "监控AI桌面应用发送的数据，提供可视化和告警，防止敏感信息泄露。",
-   "risk_zh": "需要深入系统底层，兼容性挑战；误报率控制。",
-   "related_urls": [
+    },
     {
-     "label": "Umberwatch",
-     "url": "https://github.com/zerotrustiq/umberwatch/"
+     "label": "Permanent Capital Ventures",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     }
    ]
   },
   {
-   "id": "opp-6",
-   "title_zh": "AI代理工作流预设库",
-   "title_en": "AI Agent Workflow Presets",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "无直接VC信号，但开发者工具受关注",
-   "community_signal": "Agent flows项目在Hacker News展示，获得2个点赞",
-   "target_users_zh": "AI开发者、团队",
-   "mvp_idea_zh": "提供可复用的AI代理工作流预设，使AI行为更可预测，支持自定义和分享。",
-   "risk_zh": "标准化难度大；需要生态支持。",
-   "related_urls": [
-    {
-     "label": "Agent flows",
-     "url": "https://github.com/dockazor/agent-presets"
-    }
-   ]
-  },
-  {
-   "id": "opp-7",
+   "id": "opp-005",
    "title_zh": "AI驱动的招聘信息聚合API",
    "title_en": "AI-Powered Job Index API",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "无直接VC信号，但HR科技是垂直SaaS热点",
-   "community_signal": "Recuity项目在Hacker News展示，获得2个点赞",
-   "target_users_zh": "招聘平台、HR科技公司",
-   "mvp_idea_zh": "通过API提供公司招聘网站上的职位信息，自动爬取和更新，支持ATS和自定义网站。",
-   "risk_zh": "爬虫合规性问题；数据准确性维护。",
+   "vc_backing": "Vertical SaaS受关注，Ribbit Capital新基金聚焦金融科技；招聘科技是垂直SaaS热点",
+   "community_signal": "Recuity在HN展示，提供从公司招聘网站抓取职位的API，获得早期反馈",
+   "target_users_zh": "招聘平台、HR科技公司、求职者",
+   "mvp_idea_zh": "构建一个API服务，自动从公司招聘页面抓取职位信息，标准化后通过API提供，支持实时更新和筛选。",
+   "risk_zh": "数据抓取可能违反网站条款；需要处理反爬虫机制；市场竞争者多。",
    "related_urls": [
     {
      "label": "Recuity",
      "url": "https://recuity.ai/"
+    },
+    {
+     "label": "Ribbit Capital fund",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
-   "id": "opp-8",
-   "title_zh": "AI代理驱动的德国增值税申报",
-   "title_en": "AI Agent for German VAT Returns",
-   "track": "Vertical SaaS",
+   "id": "opp-006",
+   "title_zh": "AI代理安全监控与审计",
+   "title_en": "AI Agent Security Monitoring & Audit",
+   "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "无直接VC信号，但垂直SaaS受关注",
-   "community_signal": "Steuern项目在Hacker News展示，获得2个点赞",
-   "target_users_zh": "德国中小企业、自由职业者",
-   "mvp_idea_zh": "利用AI代理自动化德国增值税申报流程，数学计算在测试过的代码中完成，确保准确性。",
-   "risk_zh": "法规复杂，需持续更新；本地化要求高。",
+   "vc_backing": "AI安全是a16z关注领域，尽管Casado认为不是末日，但企业需求真实；网络安全投资增长",
+   "community_signal": "Umberwatch项目监控AI桌面应用数据外发，获得关注；朝鲜黑客利用AI进行攻击的新闻提升安全意识",
+   "target_users_zh": "企业安全团队、AI应用开发者",
+   "mvp_idea_zh": "开发一个监控工具，实时检测AI代理的数据访问和网络请求，提供审计日志和异常警报，防止数据泄露。",
+   "risk_zh": "技术挑战大，需要深度集成操作系统；误报可能影响用户体验。",
    "related_urls": [
     {
-     "label": "Steuern",
-     "url": "https://github.com/hecker/steuern"
+     "label": "Umberwatch GitHub",
+     "url": "https://github.com/zerotrustiq/umberwatch/"
+    },
+    {
+     "label": "North Korean AI hacks",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    }
+   ]
+  },
+  {
+   "id": "opp-007",
+   "title_zh": "AI音乐与音频生成引擎",
+   "title_en": "AI Music & Audio Generation Engine",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools投资活跃，Khosla Ventures募集60亿美元新基金；创意工具是AI应用热点",
+   "community_signal": "walzer项目在GitHub获得1071星，提供JavaScript音乐编写和Rust/WASM引擎，AI优先",
+   "target_users_zh": "音乐制作人、游戏开发者、内容创作者",
+   "mvp_idea_zh": "提供一个基于浏览器的音乐创作工具，用户通过简单代码生成音乐，并可在任何应用中播放，支持AI辅助作曲。",
+   "risk_zh": "音乐版权问题复杂；技术门槛高，需要吸引开发者社区。",
+   "related_urls": [
+    {
+     "label": "walzer GitHub",
+     "url": "https://github.com/DominikScholz/walzer"
+    },
+    {
+     "label": "Khosla Ventures fund",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    }
+   ]
+  },
+  {
+   "id": "opp-008",
+   "title_zh": "AI代理任务自动化平台",
+   "title_en": "AI Agent Task Automation Platform",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "Vertical SaaS受风投关注，General Catalyst投资AI rollup；企业自动化需求旺盛",
+   "community_signal": "sleepytoken项目在GitHub获得3052星，利用闲置AI令牌自动生成项目；Tico用于自动化公司运营",
+   "target_users_zh": "中小企业、创业团队",
+   "mvp_idea_zh": "创建一个平台，让用户定义重复性任务（如数据录入、报告生成），由AI代理自动执行，支持定时触发和人工审核。",
+   "risk_zh": "任务多样性导致定制化需求高；需要确保代理的准确性和可靠性。",
+   "related_urls": [
+    {
+     "label": "sleepytoken GitHub",
+     "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+     "label": "Tico",
+     "url": "https://tico.dev/"
+    },
+    {
+     "label": "General Catalyst AI rollup",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     }
    ]
   }

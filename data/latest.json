@@ -1,10 +1,11 @@
 {
- "generated_at": "2027-01-01T20:15:39Z",
+ "generated_at": "2027-01-01T20:30:54Z",
  "count": 1200,
- "fresh": 737,
- "ok_sources": 38,
+ "fresh": 696,
+ "ok_sources": 37,
  "errors": [
-  "MIT Tech Review: not well-formed (invalid token): line 262, column 245"
+  "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -74,7 +75,7 @@
    "url": "https://www.twz.com/feed",
    "homepage": "https://www.twz.com",
    "status": "ok",
-   "count": 11,
+   "count": 10,
    "error": ""
   },
   {
@@ -273,9 +274,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "gh_reliefweb",
@@ -510,6 +511,149 @@
  ],
  "items": [
   {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+   "published_at": "2027-01-01T20:25:15Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "克什米尔致命雪崩前村民曾警告上方危险",
+   "summary_zh": "印度救援人员已找到5名幸存者和40多具遗体。当地居民称，地方政府此前忽视了在附近山脊修建防护屏障的请求。",
+   "ai_analysis": {
+    "impact": "地缘与灾害风险上升，关注黄金、原油及全球股指。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注避险资产与能源价格波动。"
+   },
+   "financial_impact": "避险情绪可能升温，扰动能源与航运。",
+   "ai_enriched": true,
+   "id": "4e2f5247ce6b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:25:15Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
+   "url": "https://www.fool.com/investing/2027/01/01/history-says-this-etf-could-make-you-a-millionaire-heres-how/?.tsrc=rss",
+   "summary": "This tech-heavy ETF has delivered impressive returns for the past 13 years. But could it keep generating those big gains long enough to give you $1 million?",
+   "published_at": "2027-01-01T20:20:02Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "97e6131c8366",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能影响科技股与全球股指资金流向，间接传导至利率与外汇。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T20:20:02Z",
+   "title_zh": "历史表明这只ETF或能让你成为百万富翁",
+   "summary_zh": "这只科技股重仓ETF过去13年回报亮眼，但能否持续产生足以积累百万美元的收益存疑。",
+   "ai_analysis": {
+    "impact": "科技板块资金配置与风险偏好信号。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪该ETF资金流与科技股估值，勿追高。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+   "url": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+   "summary": "Stocks still finished 2026 with a gain, but a rare losing streak has investors wondering what 2027 will bring.",
+   "published_at": "2027-01-01T20:12:24Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "1d57a50e166a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "可能加大股指波动，影响利率预期与外汇市场。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T20:12:24Z",
+   "title_zh": "标普500年末连跌四个月，1941年以来首次",
+   "summary_zh": "美股全年仍收涨，但罕见的连续四个月下跌令投资者担忧2027年走势。",
+   "ai_analysis": {
+    "impact": "美股动能转弱，风险偏好或降温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注股指期货与波动率，适度降低风险敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "published_at": "2027-01-01T20:11:27Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "伊朗将主办地区大国会谈，特朗普权衡打击",
+   "summary_zh": "伊朗外交部称将与埃及、巴基斯坦、卡塔尔、沙特和土耳其官员在德黑兰会晤，特朗普正考虑重启打击。",
+   "ai_analysis": {
+    "impact": "原油与避险资产波动风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注原油与黄金避险配置。"
+   },
+   "financial_impact": "中东局势紧张可能推升油价与避险需求。",
+   "ai_enriched": true,
+   "id": "1a82df211bc5",
+   "place": "Pakistan",
+   "region": "South Asia",
+   "lat": 30.3753,
+   "lng": 69.3451,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:11:27Z"
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
@@ -548,6 +692,42 @@
    "expires_at": "2027-06-30T20:09:27Z"
   },
   {
+   "source": "gh_dw",
+   "source_name": "DW World",
+   "title": "Murder of 9-year-old Roma girl shocks Hungary",
+   "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
+   "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
+   "published_at": "2027-01-01T20:03:00Z",
+   "category_hint": "trade",
+   "score_hint": 46,
+   "domain": "trade",
+   "id": "c77e631bf6d2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "社会与政治紧张可能影响匈牙利政策预期与跨境资本流动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T20:03:00Z",
+   "title_zh": "匈牙利9岁罗姆女孩遇害引发震动",
+   "summary_zh": "匈牙利罗姆女孩遇害案唤起对右翼恐怖分子连环杀人案的记忆，总理马扎尔正应对反罗姆主义问题。",
+   "ai_analysis": {
+    "impact": "中东欧政治风险上升，或扰动外汇与股指。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注匈牙利政治与欧盟资金相关动态。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_wsj",
    "source_name": "WSJ World",
    "title": "Opinion | Democrats, Trump and War Powers",
@@ -557,20 +737,6 @@
    "category_hint": "finance",
    "score_hint": 62,
    "domain": "finance",
-   "id": "62bff60ac103",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "战争权力争议可能影响地缘风险溢价，传导至股指、利率与外汇。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T20:02:00Z",
    "title_zh": "观点｜民主党人、特朗普与战争权力",
    "summary_zh": "文章回顾1998年克林顿对基地组织动用武力及其引发的反应，认为这对当下具有借鉴意义。",
    "ai_analysis": {
@@ -581,6 +747,56 @@
      "policy"
     ],
     "action": "关注地缘风险溢价与避险资产波动，控制仓位。"
+   },
+   "financial_impact": "战争权力争议可能影响地缘风险溢价，传导至股指、利率与外汇。",
+   "ai_enriched": true,
+   "id": "62bff60ac103",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:02:00Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Thousands take part in Dutch new year dive into sea",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+   "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+   "published_at": "2027-01-01T20:00:43Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "271e063be79f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场无实质影响。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T20:00:43Z",
+   "title_zh": "数千人参加荷兰新年北海跳水活动",
+   "summary_zh": "逾万人按年度传统跳入北海迎接新年，属社会文化活动。",
+   "ai_analysis": {
+    "impact": "无显著金融或地缘影响。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "无需采取金融行动。"
    },
    "ai_enriched": true
   },
@@ -621,6 +837,80 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+   "published_at": "2027-01-01T19:59:05Z",
+   "category_hint": "military",
+   "score_hint": 70,
+   "domain": "military",
+   "id": "83ff28f58889",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险",
+    "原油与能源"
+   ],
+   "financial_impact": "东非地缘紧张或推升避险需求，扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:59:05Z",
+   "title_zh": "埃塞俄比亚总理指责未具名“外部势力”利用苏丹战争",
+   "summary_zh": "喀土穆指控埃塞俄比亚通过RSF袭击苏丹，亚的斯亚贝巴否认。",
+   "ai_analysis": {
+    "impact": "地区冲突风险上升，避险资产或受支撑。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注黄金与原油波动，评估东非敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "published_at": "2027-01-01T19:52:32Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "7f0d2f06287d",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "属局部治安事件，对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T19:52:32Z",
+   "title_zh": "得州新年庆祝鸣枪致1死8伤",
+   "summary_zh": "得州多地鸣枪事件中数名儿童被坠落子弹所伤。",
+   "ai_analysis": {
+    "impact": "社会安全事件，无显著市场传导。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "无需采取金融行动。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_yahoo",
@@ -1218,43 +1508,6 @@
    "expires_at": "2027-06-30T18:38:00Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-   "published_at": "2027-01-01T18:37:27Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "克什米尔致命雪崩前村民曾警告上方危险",
-   "summary_zh": "印度救援人员已找到5名幸存者和40多具遗体。当地居民称，地方政府此前忽视了在附近山脊修建防护屏障的请求。",
-   "ai_analysis": {
-    "impact": "地缘与灾害风险上升，关注黄金、原油及全球股指。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注避险资产与能源价格波动。"
-   },
-   "financial_impact": "避险情绪可能升温，扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "4e2f5247ce6b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:37:27Z"
-  },
-  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "What might happen if the global cost of living crisis continues?",
@@ -1476,42 +1729,6 @@
    "expires_at": "2027-06-30T18:18:02Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-   "published_at": "2027-01-01T18:14:21Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "伊朗将主办地区大国会谈，特朗普权衡打击",
-   "summary_zh": "伊朗外交部称将与埃及、巴基斯坦、卡塔尔、沙特和土耳其官员在德黑兰会晤，特朗普正考虑重启打击。",
-   "ai_analysis": {
-    "impact": "原油与避险资产波动风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注原油与黄金避险配置。"
-   },
-   "financial_impact": "中东局势紧张可能推升油价与避险需求。",
-   "ai_enriched": true,
-   "id": "1a82df211bc5",
-   "place": "Pakistan",
-   "region": "South Asia",
-   "lat": 30.3753,
-   "lng": 69.3451,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:14:21Z"
-  },
-  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
@@ -1702,20 +1919,6 @@
    "category_hint": "finance",
    "score_hint": 61,
    "domain": "finance",
-   "id": "c4f6caa6e272",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "AI板块集中度与估值风险可能放大股指波动，并影响外汇与利率预期。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T18:00:00Z",
    "title_zh": "AI市场集中度带来多大风险？",
    "summary_zh": "马丁·佩尔蒂埃在新书《穿越风暴投资》节选中讨论市场集中度与新兴估值风险。",
    "ai_analysis": {
@@ -1727,7 +1930,21 @@
     ],
     "action": "评估AI板块集中度敞口，设置止损与对冲。"
    },
-   "ai_enriched": true
+   "financial_impact": "AI板块集中度与估值风险可能放大股指波动，并影响外汇与利率预期。",
+   "ai_enriched": true,
+   "id": "c4f6caa6e272",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T18:00:00Z"
   },
   {
    "source": "gh_oilprice",
@@ -44120,218 +44337,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-28T23:44:12Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "BranchOut Food elects directors and approves proposals at annual meeting",
-   "url": "https://www.investing.com/news/sec-filings/branchout-food-elects-directors-and-approves-proposals-at-annual-meeting-93CH-5108357",
-   "summary": "",
-   "published_at": "2026-12-30T23:42:33Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "913072296216",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "常规治理事项影响有限，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:42:33Z",
-   "title_zh": "BranchOut Food年会选举董事并通过提案",
-   "summary_zh": "BranchOut Food在年度会议上选举董事并批准相关提案。",
-   "ai_analysis": {
-    "impact": "公司治理结果中性。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注公司后续经营披露。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Limoneira redeems Series B-2 preferred stock in Arizona land deal",
-   "url": "https://www.investing.com/news/company-news/limoneira-redeems-series-b2-preferred-stock-in-arizona-land-deal-93CH-5108355",
-   "summary": "",
-   "published_at": "2026-12-30T23:40:36Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "2d0ef10753f5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "资本结构调整或影响公司财务，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:40:36Z",
-   "title_zh": "Limoneira在亚利桑那土地交易中赎回B-2优先股",
-   "summary_zh": "Limoneira在亚利桑那州土地交易中赎回B-2系列优先股。",
-   "ai_analysis": {
-    "impact": "优先股赎回反映资本运作，影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注交易对资产负债表的影响。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Brighthouse Financial amends revolving credit agreement, extends maturity date",
-   "url": "https://www.investing.com/news/sec-filings/brighthouse-financial-amends-revolving-credit-agreement-extends-maturity-date-93CH-5108354",
-   "summary": "",
-   "published_at": "2026-12-30T23:38:41Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "859969bf9647",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "融资安排变化或影响信用与流动性预期，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:38:41Z",
-   "title_zh": "Brighthouse Financial修订循环信贷协议并延长期限",
-   "summary_zh": "Brighthouse Financial修订循环信贷协议并延长到期日。",
-   "ai_analysis": {
-    "impact": "信贷期限延长缓解再融资压力。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注公司信用评级与融资成本。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
-   "url": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353",
-   "summary": "",
-   "published_at": "2026-12-30T23:36:17Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "493d81a57159",
-   "place": "South Korea",
-   "region": "East Asia",
-   "lat": 35.9078,
-   "lng": 127.7669,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "financial_impact": "通胀与紧缩预期影响韩元、债市与股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:36:17Z",
-   "title_zh": "韩国2026年通胀升至2.7%，维持紧缩倾向",
-   "summary_zh": "韩国2026年通胀加速至2.7%，使政策维持紧缩倾向。",
-   "ai_analysis": {
-    "impact": "通胀回升强化紧缩预期，韩元与利率波动加大。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注韩国央行利率决议与通胀数据。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "InPoint Commercial Real Estate Income announces common stock distributions",
-   "url": "https://www.investing.com/news/sec-filings/inpoint-commercial-real-estate-income-announces-common-stock-distributions-93CH-5108351",
-   "summary": "",
-   "published_at": "2026-12-30T23:34:42Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "f3e103622287",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "分红安排影响REIT收益率预期，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:34:42Z",
-   "title_zh": "InPoint Commercial Real Estate Income宣布普通股分红",
-   "summary_zh": "InPoint Commercial Real Estate Income宣布普通股分红。",
-   "ai_analysis": {
-    "impact": "常规分红公告，影响中性。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注分红可持续性与地产资产质量。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Varonis Systems completes merger with Proofpoint, delists from Nasdaq",
-   "url": "https://www.investing.com/news/sec-filings/varonis-systems-completes-merger-with-proofpoint-delists-from-nasdaq-93CH-5108349",
-   "summary": "",
-   "published_at": "2026-12-30T23:31:13Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "377fcd86913f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "并购退市或影响网络安全板块估值，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:31:13Z",
-   "title_zh": "Varonis Systems完成与Proofpoint合并并从纳斯达克退市",
-   "summary_zh": "Varonis Systems完成与Proofpoint的合并，并从纳斯达克退市。",
-   "ai_analysis": {
-    "impact": "行业整合推进，相关个股流动性变化。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注合并后整合与网络安全板块估值。"
-   },
-   "ai_enriched": true
   }
  ]
 }

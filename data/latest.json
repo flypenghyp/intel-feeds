@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T23:30:52Z",
+ "generated_at": "2027-01-01T00:01:04Z",
  "count": 1200,
- "fresh": 701,
+ "fresh": 697,
  "ok_sources": 38,
  "errors": [
   "GDACS: The read operation timed out"
@@ -14,7 +14,7 @@
    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
    "homepage": "https://www.cisa.gov",
    "status": "ok",
-   "count": 35,
+   "count": 32,
    "error": ""
   },
   {
@@ -214,7 +214,7 @@
    "url": "https://finance.yahoo.com/news/rssindex",
    "homepage": "https://finance.yahoo.com",
    "status": "ok",
-   "count": 20,
+   "count": 19,
    "error": ""
   },
   {
@@ -471,17 +471,17 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "http://www.meteor.com",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
    "homepage": "https://news.ycombinator.com",
-   "status": "ok",
-   "count": 25,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "opp_github",
    "name": "GitHub Rising AI Repos",
    "domain": "ai",
-   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-12-01&sort=stars&order=desc&per_page=20",
+   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-12-02&sort=stars&order=desc&per_page=20",
    "homepage": "https://github.com",
    "status": "ok",
    "count": 20,
@@ -510,12 +510,197 @@
  ],
  "items": [
   {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
+   "url": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
+   "summary": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly sophisticated tools. Maybank Singapore disclosed on Sunday that about 1,160 customers had been affected by the breach, includi",
+   "published_at": "2027-01-01T00:00:16Z",
+   "category_hint": "trade",
+   "score_hint": 68,
+   "domain": "trade",
+   "id": "b76c76e3972c",
+   "place": "Singapore",
+   "region": "Southeast Asia",
+   "lat": 1.3521,
+   "lng": 103.8198,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "financial_impact": "可能削弱对新加坡金融基础设施与银行体系的信心，扰动跨境资金流动与区域股指、外汇情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T00:00:16Z",
+   "title_zh": "超越钓鱼攻击：马来亚银行新加坡网络攻击揭示的银行业风险",
+   "summary_zh": "马来亚银行新加坡遭网络攻击，攻击者绕过安全校验转走客户资金，约1160名客户受影响，凸显网络犯罪工具日益精密、银行入侵手法不断演化。",
+   "ai_analysis": {
+    "impact": "银行网络安全风险上升，客户信任与监管审查压力加大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade"
+    ],
+    "action": "关注新加坡银行股、金融基础设施相关资产及监管后续措施。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_oilprice",
+   "source_name": "OilPrice",
+   "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+   "summary": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025, the first one in 17 years), was a qualified success. Dozens of eligible companies sat out the auction and only 5 of the 20 blocks on offer",
+   "published_at": "2027-01-01T00:00:00Z",
+   "category_hint": "resources",
+   "score_hint": 59,
+   "domain": "resources",
+   "id": "08b4346a3606",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "关键矿产"
+   ],
+   "financial_impact": "可能抑制利比亚原油增产预期，影响全球原油供给与能源价格。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T00:00:00Z",
+   "title_zh": "利比亚石油复兴面临信心危机",
+   "summary_zh": "利比亚拥有非洲最大已探明原油储量及大量未勘探区域，但2月启动的17年来首轮许可招标仅20个区块中5个成交，数十家合格企业缺席，反映投资者信心不足。",
+   "ai_analysis": {
+    "impact": "利比亚油气投资前景承压，供给恢复节奏或慢于预期。",
+    "direction": "watch",
+    "cross_domain": [
+     "resources",
+     "finance"
+    ],
+    "action": "跟踪利比亚招标结果与原油供给预期变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "US stocks close out year with worst final trading day since 2015",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015",
+   "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in US Treasury yields added to pressures. The S&P 500 Index fell for a fourth straight day on Thurs",
+   "published_at": "2026-12-31T23:57:17Z",
+   "category_hint": "trade",
+   "score_hint": 68,
+   "domain": "trade",
+   "id": "908087bbebbc",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "原油与能源",
+    "利率与债市",
+    "海运运价",
+    "关键矿产",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "关税、铜价、油价与美债收益率共振，可能推升通胀预期并压制全球股指与风险资产。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T23:57:17Z",
+   "title_zh": "美股以2015年以来最差年末交易日收官",
+   "summary_zh": "美股年末最后一个交易日创十余年最差表现，投资者消化新一轮通胀触发因素：美国新关税推升铜价、伊朗军事打击报道推高油价，美债收益率飙升加剧压力，标普500连续第四日下跌。",
+   "ai_analysis": {
+    "impact": "通胀与地缘风险叠加，市场波动加剧。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "resources",
+     "finance",
+     "military"
+    ],
+    "action": "关注铜、原油、美债收益率及股指联动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
+   "url": "https://www.investing.com/news/economy-news/norfolk-southern-reaches-165-million-settlements-tied-to-2023-ohio-train-derailment-5109565",
+   "summary": "",
+   "published_at": "2026-12-31T23:54:15Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "57dad231fc5a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "一次性和解支出影响公司利润与现金流，对铁路板块情绪略有扰动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:54:15Z",
+   "title_zh": "诺福克南方公司就2023年俄亥俄州列车脱轨事故达成1.65亿美元和解",
+   "summary_zh": "诺福克南方公司就2023年俄亥俄州列车脱轨事故达成总额1.65亿美元的和解协议。",
+   "ai_analysis": {
+    "impact": "事故法律成本落地，公司财务负担明确。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注公司后续财报中的和解费用确认。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Atlantic American extends deadline for financial statement delivery under credit agreement",
+   "url": "https://www.investing.com/news/sec-filings/atlantic-american-extends-deadline-for-financial-statement-delivery-under-credit-agreement-93CH-5109568",
+   "summary": "",
+   "published_at": "2026-12-31T23:51:14Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "320e9d9c1b9f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "反映公司财务报告或合规压力，可能影响其融资条件与信用评估。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:51:14Z",
+   "title_zh": "Atlantic American延长信贷协议下财务报表交付期限",
+   "summary_zh": "Atlantic American根据信贷协议延长了财务报表的交付截止期限。",
+   "ai_analysis": {
+    "impact": "公司治理与财务披露风险需关注。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪公司后续报表披露与信贷条款变化。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "published_at": "2026-12-31T23:26:28Z",
+   "published_at": "2026-12-31T23:49:15Z",
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
@@ -544,7 +729,471 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-29T23:26:28Z"
+   "expires_at": "2027-06-29T23:49:15Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+   "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+   "summary": "",
+   "published_at": "2026-12-31T23:48:22Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "3e9ab0687d6e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "全年涨幅与年末回调并存，反映市场动能减弱，影响股指配置情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:48:22Z",
+   "title_zh": "标普500指数2026年全年上涨，但最后四个月下跌",
+   "summary_zh": "标普500指数2026年全年录得上涨，但最后四个月出现回落。",
+   "ai_analysis": {
+    "impact": "美股涨势放缓，年末回调信号值得关注。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注美股动能与板块轮动变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
+   "url": "https://www.investing.com/news/sec-filings/endra-life-sciences-amends-merger-agreement-extends-closing-deadline-93CH-5109564",
+   "summary": "",
+   "published_at": "2026-12-31T23:46:49Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "ab0489c744b0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "交易交割延期可能增加不确定性，影响公司股价与融资安排。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:46:49Z",
+   "title_zh": "Endra Life Sciences修订合并协议并延长交割期限",
+   "summary_zh": "Endra Life Sciences修订合并协议并延长交易交割截止日期。",
+   "ai_analysis": {
+    "impact": "并购交易推进存在不确定性。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪合并交易进展与交割条件。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Beta Technologies CEO Kyle Clark sells $669,831 in company stock",
+   "url": "https://www.investing.com/news/insider-trading-news/beta-technologies-ceo-kyle-clark-sells-669831-in-company-stock-93CH-5109563",
+   "summary": "",
+   "published_at": "2026-12-31T23:46:15Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "3f9a2997ee7e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "内部人减持可能影响市场对公司前景的信心与股价表现。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:46:15Z",
+   "title_zh": "Beta Technologies首席执行官Kyle Clark出售66.98万美元公司股票",
+   "summary_zh": "Beta Technologies首席执行官Kyle Clark出售价值669,831美元的公司股票。",
+   "ai_analysis": {
+    "impact": "内部人减持信号需关注。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注后续内部人交易披露与股价反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Saba Capital buys $16,668 in BNY Mellon Strategic Municipals",
+   "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-16668-in-bny-mellon-strategic-municipals-93CH-5109562",
+   "summary": "",
+   "published_at": "2026-12-31T23:45:44Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "b7498950ad42",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "利率与债市"
+   ],
+   "financial_impact": "规模较小，对市政债基金价格影响有限，但反映机构持仓动向。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:45:44Z",
+   "title_zh": "Saba Capital买入1.6668万美元BNY Mellon Strategic Municipals",
+   "summary_zh": "Saba Capital买入价值16,668美元的BNY Mellon Strategic Municipals。",
+   "ai_analysis": {
+    "impact": "机构持仓变动信号，影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注市政债基金后续持仓披露。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+   "summary": "",
+   "published_at": "2026-12-31T23:42:56Z",
+   "category_hint": "finance",
+   "score_hint": 61,
+   "domain": "finance",
+   "title_zh": "美国将加拿大乘用车关税由25%上调至35%",
+   "summary_zh": "美国将加拿大乘用车进口关税从25%提高至35%，贸易摩擦进一步升级。",
+   "ai_analysis": {
+    "impact": "北美汽车贸易成本上升，跨境资本流动受扰。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "跟踪关税细则与车企成本传导，关注加元及汽车板块。"
+   },
+   "financial_impact": "关税上调或压制北美汽车股并影响加元与相关股指。",
+   "ai_enriched": true,
+   "id": "4cc69274a4a0",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T23:42:56Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+   "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+   "published_at": "2026-12-31T23:41:46Z",
+   "category_hint": "finance",
+   "score_hint": 69,
+   "domain": "finance",
+   "title_zh": "加拿大面临特朗普关税最后期限",
+   "summary_zh": "新年伊始，针对加拿大汽车行业的新关税即将生效。",
+   "ai_analysis": {
+    "impact": "贸易摩擦升级，加拿大汽车业承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪关税生效细节与汽车供应链影响。"
+   },
+   "financial_impact": "或影响加元、汽车供应链与股指。",
+   "ai_enriched": true,
+   "id": "efd86905d83e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T23:41:46Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "New Providence Acquisition Corp. III shareholders approve auditor and re-elect directors",
+   "url": "https://www.investing.com/news/sec-filings/new-providence-acquisition-corp-iii-shareholders-approve-auditor-and-reelect-directors-93CH-5109545",
+   "summary": "",
+   "published_at": "2026-12-31T23:41:23Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "aa95aac3826c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "常规公司治理事项，对股价与融资影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:41:23Z",
+   "title_zh": "New Providence Acquisition Corp. III股东批准审计师并重选董事",
+   "summary_zh": "New Providence Acquisition Corp. III股东批准审计师任命并重选董事。",
+   "ai_analysis": {
+    "impact": "SPAC治理事项，影响中性。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注SPAC后续合并进展。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+   "summary": "",
+   "published_at": "2026-12-31T23:39:26Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "9bea04eba957",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "AI相关板块波动影响亚洲股指与半导体产业链资金流向。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:39:26Z",
+   "title_zh": "2026年亚洲股市盘点：AI交易摇摆中谁领涨谁落后",
+   "summary_zh": "2026年亚洲股市在AI交易反复摇摆的背景下表现分化，领涨与落后市场差距明显。",
+   "ai_analysis": {
+    "impact": "亚洲市场分化，AI主题波动加大。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注AI与半导体板块资金流向及区域股指表现。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "iSpecimen stockholders approve director election, reverse split, and move to Nevada",
+   "url": "https://www.investing.com/news/sec-filings/ispecimen-stockholders-approve-director-election-reverse-split-and-move-to-nevada-93CH-5109543",
+   "summary": "",
+   "published_at": "2026-12-31T23:37:08Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "46175c28a3f4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "反向拆股与迁址可能影响股价流动性与公司治理结构。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:37:08Z",
+   "title_zh": "iSpecimen股东批准董事选举、反向拆股及迁址内华达州",
+   "summary_zh": "iSpecimen股东批准董事选举、反向拆股以及公司迁址内华达州。",
+   "ai_analysis": {
+    "impact": "公司资本结构调整，股价波动风险上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注反向拆股生效后股价与流动性变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | Trump Plays With Fire on Taiwan",
+   "url": "https://www.wsj.com/opinion/donald-trump-taiwan-china-xi-jinping-683bfd71?mod=rss_worldnews",
+   "summary": "His recent comments suggest he is changing U.S. policy to favor China.",
+   "published_at": "2026-12-31T23:34:00Z",
+   "category_hint": "finance",
+   "score_hint": 52,
+   "domain": "finance",
+   "id": "17ec59c8f667",
+   "place": "Taiwan",
+   "region": "East Asia",
+   "lat": 25.033,
+   "lng": 121.5654,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "台海政策不确定性可能扰动区域股指、外汇与避险资产情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:34:00Z",
+   "title_zh": "评论：特朗普在台湾问题上玩火",
+   "summary_zh": "评论认为特朗普近期言论暗示美国政策正转向有利于中国，涉及台湾问题。",
+   "ai_analysis": {
+    "impact": "地缘政治风险上升，台海相关资产波动加大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military"
+    ],
+    "action": "关注美国对台政策表态与台海相关资产反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+   "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+   "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
+   "published_at": "2026-12-31T23:33:45Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "7fce2c9942d6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "拉美政治与腐败风险事件可能影响区域投资信心与避险情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T23:33:45Z",
+   "title_zh": "巴拿马前总统里卡多·马蒂内利因奥德布雷希特丑闻被判入狱",
+   "summary_zh": "曾于2009至2014年执政的巴拿马前总统里卡多·马蒂内利因奥德布雷希特腐败案被定罪判刑。",
+   "ai_analysis": {
+    "impact": "拉美治理风险事件，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注巴拿马政治与投资环境后续变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | Why Colombia Sees Cuba Clearly",
+   "url": "https://www.wsj.com/opinion/colombia-u-n-ambassador-mauricio-gaona-cuba-7c9c0a83?mod=rss_worldnews",
+   "summary": "Terrorists allied with Havana killed the ambassador’s father.",
+   "published_at": "2026-12-31T23:32:00Z",
+   "category_hint": "finance",
+   "score_hint": 62,
+   "domain": "finance",
+   "id": "f1eb5289ce8d",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "古巴与哥伦比亚关系紧张可能影响区域政治风险情绪，对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T23:32:00Z",
+   "title_zh": "评论：为何哥伦比亚看清古巴",
+   "summary_zh": "评论称与哈瓦那结盟的恐怖分子杀害了哥伦比亚大使的父亲。",
+   "ai_analysis": {
+    "impact": "区域政治摩擦，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注拉美区域政治关系变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+   "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment tow",
+   "published_at": "2026-12-31T23:30:03Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "id": "9e69d61f5002",
+   "place": "United Kingdom",
+   "region": "Europe",
+   "lat": 55.3781,
+   "lng": -3.436,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "英国生活成本与能源价格政策可能影响英镑、英国股指与通胀预期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:30:03Z",
+   "title_zh": "伯纳姆称应对生活成本危机是2027年计划核心",
+   "summary_zh": "英国首相伯纳姆在新年致辞中表示政府已“完成表态”，将应对生活成本危机作为2027年计划核心，但未提及能源价格上限上调。",
+   "ai_analysis": {
+    "impact": "英国政策不确定性上升，关注能源价格上限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注英国能源价格政策与英镑、股指反应。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_nyt",
@@ -583,6 +1232,82 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T23:25:46Z"
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previou",
+   "published_at": "2026-12-31T23:20:27Z",
+   "category_hint": "trade",
+   "score_hint": 68,
+   "domain": "trade",
+   "id": "8020f86b46e2",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "关税上调推升北美汽车成本与通胀预期，扰动加元、汽车股与供应链。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-29T23:20:27Z",
+   "title_zh": "特朗普将加拿大汽车及零部件关税上调至35%，贸易战重燃",
+   "summary_zh": "白宫宣布特朗普将加拿大乘用车及汽车零部件关税从25%上调至35%，重启贸易战，但未达到此前威胁的翻倍水平。",
+   "ai_analysis": {
+    "impact": "北美贸易摩擦升级，汽车产业链承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注加拿大反制措施、加元与汽车板块表现。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss",
+   "summary": "On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.",
+   "published_at": "2026-12-31T23:19:46Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "c8191d2f711f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "油价上涨推升航空燃油成本，压缩航空公司利润率，航空股承压。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T23:19:46Z",
+   "title_zh": "12月31日股市：油价飙升挤压航空利润率，捷蓝航空跌13%",
+   "summary_zh": "12月31日捷蓝航空股价大跌，因航空燃油成本上升，叠加高做空比例加剧波动。",
+   "ai_analysis": {
+    "impact": "航空板块利润率承压，波动加大。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "resources"
+    ],
+    "action": "关注油价走势与航空股盈利预期变化。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_wsj",
@@ -799,44 +1524,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T23:06:10Z"
-  },
-  {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-   "summary": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
-   "published_at": "2026-12-31T23:05:22Z",
-   "category_hint": "finance",
-   "score_hint": 74,
-   "domain": "finance",
-   "title_zh": "加拿大面临特朗普关税最后期限",
-   "summary_zh": "新年伊始，针对加拿大汽车行业的新关税即将生效。",
-   "ai_analysis": {
-    "impact": "贸易摩擦升级，加拿大汽车业承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪关税生效细节与汽车供应链影响。"
-   },
-   "financial_impact": "或影响加元、汽车供应链与股指。",
-   "ai_enriched": true,
-   "id": "efd86905d83e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
   },
   {
    "source": "gh_ft",
@@ -1783,6 +2470,41 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
+   "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+   "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
+   "published_at": "2026-12-31T22:15:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Rithm跌幅超大盘",
+   "summary_zh": "Rithm收于8.28美元，较前一日下跌2.24%。",
+   "ai_analysis": {
+    "impact": "抵押贷款相关板块走弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率敏感型金融股。"
+   },
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "1c5cce4fdab3",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:04Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
    "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
    "url": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
    "summary": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
@@ -1819,42 +2541,6 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
-   "summary": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
-   "published_at": "2026-12-31T22:15:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Teladoc跌幅超大盘",
-   "summary_zh": "Teladoc收于7.72美元，较前一日下跌1.91%。",
-   "ai_analysis": {
-    "impact": "远程医疗板块情绪偏弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "healthcare"
-    ],
-    "action": "关注医疗科技板块表现。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "5e6837884028",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
    "title": "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today",
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-clearway-energy-cwen-dipped-221504655.html?.tsrc=rss",
    "summary": "Clearway Energy (CWEN) concluded the recent trading session at $32.05, signifying a -1.29% move from its prior day's close.",
@@ -1876,6 +2562,42 @@
    "financial_impact": "个股短期承压。",
    "ai_enriched": true,
    "id": "3b3a921e58ec",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:04Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
+   "summary": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
+   "published_at": "2026-12-31T22:15:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Teladoc跌幅超大盘",
+   "summary_zh": "Teladoc收于7.72美元，较前一日下跌1.91%。",
+   "ai_analysis": {
+    "impact": "远程医疗板块情绪偏弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "healthcare"
+    ],
+    "action": "关注医疗科技板块表现。"
+   },
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "5e6837884028",
    "place": null,
    "region": null,
    "lat": null,
@@ -1963,41 +2685,6 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
-   "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
-   "published_at": "2026-12-31T22:15:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Rithm跌幅超大盘",
-   "summary_zh": "Rithm收于8.28美元，较前一日下跌2.24%。",
-   "ai_analysis": {
-    "impact": "抵押贷款相关板块走弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率敏感型金融股。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "1c5cce4fdab3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
    "title": "Why ATI (ATI) Dipped More Than Broader Market Today",
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-ati-ati-dipped-more-221504104.html?.tsrc=rss",
    "summary": "In the latest trading session, ATI (ATI) closed at $215.17, marking a -3.39% move from the previous day.",
@@ -2030,41 +2717,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T22:15:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
-   "summary": "Annaly Capital Management (NLY) closed at $17.1 in the latest trading session, marking a -3.77% move from the prior day.",
-   "published_at": "2026-12-31T22:15:03Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Annaly Capital跌幅超大盘",
-   "summary_zh": "Annaly Capital收于17.1美元，较前一日下跌3.77%。",
-   "ai_analysis": {
-    "impact": "抵押REIT受利率预期拖累。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率与MBS市场走势。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "6e4dd9a21848",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:03Z"
   },
   {
    "source": "gh_yahoo",
@@ -2104,25 +2756,26 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Dynatrace (DT) Dips More Than Broader Market: What You Should Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dynatrace-dt-dips-more-broader-221503223.html?.tsrc=rss",
-   "summary": "Dynatrace (DT) closed the most recent trading day at $54.87, moving 1.08% from the previous trading session.",
+   "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
+   "summary": "Annaly Capital Management (NLY) closed at $17.1 in the latest trading session, marking a -3.77% move from the prior day.",
    "published_at": "2026-12-31T22:15:03Z",
    "category_hint": "finance",
    "score_hint": 51,
    "domain": "finance",
-   "title_zh": "Dynatrace（DT）跌幅超过大盘：投资者须知",
-   "summary_zh": "Dynatrace（DT）在最近一个交易日收于54.87美元，较前一交易日变动1.08%。",
+   "title_zh": "Annaly Capital跌幅超大盘",
+   "summary_zh": "Annaly Capital收于17.1美元，较前一日下跌3.77%。",
    "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-    "direction": "watch",
+    "impact": "抵押REIT受利率预期拖累。",
+    "direction": "risk-up",
     "cross_domain": [
      "finance"
     ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+    "action": "关注利率与MBS市场走势。"
    },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
-   "id": "13e7f1f1e085",
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "6e4dd9a21848",
    "place": null,
    "region": null,
    "lat": null,
@@ -2133,8 +2786,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:03Z",
-   "ai_enriched": false
+   "expires_at": "2027-06-29T22:15:03Z"
   },
   {
    "source": "gh_yahoo",
@@ -2158,6 +2810,41 @@
    },
    "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "id": "e64cee633a7d",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:03Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Dynatrace (DT) Dips More Than Broader Market: What You Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dynatrace-dt-dips-more-broader-221503223.html?.tsrc=rss",
+   "summary": "Dynatrace (DT) closed the most recent trading day at $54.87, moving 1.08% from the previous trading session.",
+   "published_at": "2026-12-31T22:15:03Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Dynatrace（DT）跌幅超过大盘：投资者须知",
+   "summary_zh": "Dynatrace（DT）在最近一个交易日收于54.87美元，较前一交易日变动1.08%。",
+   "ai_analysis": {
+    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
+   "id": "13e7f1f1e085",
    "place": null,
    "region": null,
    "lat": null,
@@ -2561,42 +3248,6 @@
   {
    "source": "gh_investing",
    "source_name": "Investing.com",
-   "title": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
-   "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-   "summary": "",
-   "published_at": "2026-12-31T22:06:21Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "美国将加拿大乘用车关税由25%上调至35%",
-   "summary_zh": "美国将加拿大乘用车进口关税从25%提高至35%，贸易摩擦进一步升级。",
-   "ai_analysis": {
-    "impact": "北美汽车贸易成本上升，跨境资本流动受扰。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪关税细则与车企成本传导，关注加元及汽车板块。"
-   },
-   "financial_impact": "关税上调或压制北美汽车股并影响加元与相关股指。",
-   "ai_enriched": true,
-   "id": "4cc69274a4a0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:06:21Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
    "title": "Acura Pharmaceuticals extends key agreements and receives additional funding",
    "url": "https://www.investing.com/news/sec-filings/acura-pharmaceuticals-extends-key-agreements-and-receives-additional-funding-93CH-5109351",
    "summary": "",
@@ -2812,10 +3463,10 @@
    "source_name": "BBC World",
    "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
    "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
    "published_at": "2026-12-31T22:01:34Z",
    "category_hint": "military",
-   "score_hint": 65,
+   "score_hint": 60,
    "domain": "military",
    "title_zh": "全球新年庆祝活动：烟花、无人机与钟声",
    "summary_zh": "亚洲和中东多地（含阿联酋）迎来2027年，全球举行烟花、无人机表演与敲钟庆祝活动。",
@@ -2836,10 +3487,10 @@
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "利率与债市",
+    "外汇市场",
+    "全球主要股指",
     "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
+    "原油与能源"
    ],
    "retention": "180d",
    "signal_level": "medium",
@@ -43552,654 +44203,6 @@
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
    "ai_enriched": false
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-   "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-   "published_at": "2026-12-30T15:56:32Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "伊拉克距离掌控亲伊朗的卡塔布真主党还有多远？",
-   "summary_zh": "巴格达与卡塔布真主党推进解除武装谈判，显示将民兵纳入国家控制的进展。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（Lebanon）。",
-   "id": "0776528c15a7",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T15:56:32Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "US Petroleum Inventories See Major Growth As Year Ends",
-   "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-   "summary": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 428.3 million barrels, according to government data, which is 1% above the five-year average for thi",
-   "published_at": "2026-12-30T15:56:00Z",
-   "category_hint": "resources",
-   "score_hint": 59,
-   "domain": "resources",
-   "title_zh": "美国原油库存年末大幅增加",
-   "summary_zh": "美国能源信息署数据显示，截至12月25日当周，美国原油库存增加500万桶，商业库存升至4.283亿桶，较五年均值高1%。",
-   "ai_analysis": {
-    "impact": "原油供应宽松，短期油价承压。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "resources",
-     "finance"
-    ],
-    "action": "关注油价与能源板块波动，警惕库存继续累积。"
-   },
-   "financial_impact": "原油库存上升或压制油价，影响能源股与通胀预期。",
-   "ai_enriched": true,
-   "id": "67737a928ff5",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "原油与能源",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T15:56:00Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Norway stocks lower at close of trade; Oslo OBX down 0.13%",
-   "url": "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-013-5107574",
-   "summary": "",
-   "published_at": "2026-12-30T15:55:28Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "1cee659306df",
-   "place": "Oslo",
-   "region": "Europe",
-   "lat": 59.9139,
-   "lng": 10.7522,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Oslo）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:55:28Z",
-   "title_zh": "挪威股市收盘下跌，奥斯陆OBX指数跌0.13%",
-   "summary_zh": "挪威股市收盘走低，奥斯陆OBX指数下跌0.13%。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Oslo）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "Opinion | Cubans Would Welcome the Overthrow of Their Regime",
-   "url": "https://www.wsj.com/opinion/cubans-would-welcome-the-overthrow-of-their-regime-6eaff8cf?mod=rss_worldnews",
-   "summary": "Warnings about the risks of U.S. intervention in Havana are overly pessimistic.",
-   "published_at": "2026-12-30T15:55:00Z",
-   "category_hint": "finance",
-   "score_hint": 62,
-   "domain": "finance",
-   "title_zh": "评论：古巴人将欢迎政权更迭",
-   "summary_zh": "文章认为，对美国干预哈瓦那风险的警告过于悲观。",
-   "ai_analysis": {
-    "impact": "美古关系不确定性上升，避险情绪或升温。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "跟踪美国对古巴政策动向及避险资产反应。"
-   },
-   "financial_impact": "地缘政治风险或影响避险资产与新兴市场情绪。",
-   "ai_enriched": true,
-   "id": "46e7e560b188",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T15:55:00Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "New Year ceasefire goes into effect after Ukraine and Russia swap POWs",
-   "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
-   "summary": "The second two-day holiday ceasefire between Russia ⁠and Ukraine went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts while Ukraine also launched strikes. Russia’s Defence Ministry acknowledged that the ceasefire had gone into effect at 2100 GMT (5am Thursday H",
-   "published_at": "2026-12-30T15:53:31Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "俄乌互换350名战俘，双方仍相互攻击",
-   "summary_zh": "俄乌在美阿联酋斡旋下于白俄罗斯互换各350名战俘，此前双方发动远程打击，另一次节日停火尚未到来。",
-   "ai_analysis": {
-    "impact": "地缘风险未解，市场避险需求维持。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "military"
-    ],
-    "action": "关注停火进展及黄金、能源价格反应。"
-   },
-   "financial_impact": "冲突持续或支撑避险资产与能源价格。",
-   "ai_enriched": true,
-   "id": "c27ae7ff94ca",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T15:53:31Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "EHang stock rises after receiving first eVTOL operator cert abroad",
-   "url": "https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
-   "summary": "",
-   "published_at": "2026-12-30T15:53:11Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "1dfa3a1b210c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "低空经济商业化推进，利好相关成长股情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:53:11Z",
-   "title_zh": "亿航智能获首个海外eVTOL运营证，股价上涨",
-   "summary_zh": "亿航智能获得首个海外电动垂直起降飞行器运营证书，股价上涨。",
-   "ai_analysis": {
-    "impact": "eVTOL海外运营取得突破。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "关注低空经济产业链及订单进展。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Aptera Motors stock falls after $10M share offering at discount",
-   "url": "https://www.investing.com/news/stock-market-news/aptera-motors-stock-falls-after-10m-share-offering-at-discount-5107569",
-   "summary": "",
-   "published_at": "2026-12-30T15:51:09Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "c9dc138d83a5",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "折价融资稀释股东权益，短期股价承压。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:51:09Z",
-   "title_zh": "Aptera Motors折价发行1000万美元股票，股价下跌",
-   "summary_zh": "Aptera Motors以折价方式发行1000万美元股票，股价下跌。",
-   "ai_analysis": {
-    "impact": "公司融资能力与现金流受关注。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "警惕小盘股折价融资带来的稀释风险。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Core & Main stock hits 52-week low at 36.98 USD",
-   "url": "https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3698-usd-93CH-5107568",
-   "summary": "",
-   "published_at": "2026-12-30T15:50:17Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "457b89e69c4f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "个股走弱反映建筑与工业需求预期偏弱。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:50:17Z",
-   "title_zh": "Core & Main股价创52周新低至36.98美元",
-   "summary_zh": "Core & Main股价跌至52周低点36.98美元。",
-   "ai_analysis": {
-    "impact": "工业分销板块情绪承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注公司基本面与行业需求变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Greece stocks higher at close of trade; Athens General Composite up 0.07%",
-   "url": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
-   "summary": "",
-   "published_at": "2026-12-30T15:50:03Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "f1c1ab60ba6c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "欧洲边缘市场情绪小幅改善。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:50:03Z",
-   "title_zh": "希腊股市收高，雅典综合指数涨0.07%",
-   "summary_zh": "希腊股市收盘上涨，雅典综合指数上涨0.07%。",
-   "ai_analysis": {
-    "impact": "希腊股市温和上行。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪欧洲股市与主权债利差。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Matador Resources (MTDR) Upgraded Full-Year Production and CapEx Guidance Following Record Quarter",
-   "url": "https://finance.yahoo.com/energy/articles/matador-resources-mtdr-upgraded-full-154741748.html?.tsrc=rss",
-   "summary": "Alpha Wealth Funds, LLC, an investment management company, released its Q3 2026 investor letter for the “Insiders Fund”. A copy of the letter can be downloaded here. The Fund lost 3.99% in September, declining 1.39% for the third quarter and 0.65% YTD, compared to the S&P 500’s returns of -0.40%, 2.03%, and 12.75%, respectively. Performance […]",
-   "published_at": "2026-12-30T15:47:41Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "Matador Resources创纪录季度后上调全年产量与资本开支指引",
-   "summary_zh": "Matador Resources在创纪录季度后上调全年产量和资本开支指引。",
-   "ai_analysis": {
-    "impact": "公司运营表现强劲。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance",
-     "resources"
-    ],
-    "action": "关注油气产量与资本开支执行情况。"
-   },
-   "financial_impact": "产量上调利好能源股，但资本开支增加或影响自由现金流。",
-   "ai_enriched": true,
-   "id": "c5045032fadc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:47:41Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Ameris Bancorp stock hits 52-week low at $68.08",
-   "url": "https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-6808-93CH-5107565",
-   "summary": "",
-   "published_at": "2026-12-30T15:47:09Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "1b2a8630b2e6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "区域银行股走弱或反映信贷与利率压力。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:47:09Z",
-   "title_zh": "Ameris Bancorp股价创52周新低至68.08美元",
-   "summary_zh": "Ameris Bancorp股价跌至52周低点68.08美元。",
-   "ai_analysis": {
-    "impact": "银行板块情绪偏弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注区域银行资产质量与净息差。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Nomura’s Ashley set to join Marex in Laser Digital deal - Bloomberg",
-   "url": "https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
-   "summary": "",
-   "published_at": "2026-12-30T15:46:50Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "7c003bdf0a9f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "数字资产领域人才流动或影响相关业务布局。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:46:50Z",
-   "title_zh": "野村Ashley将加入Marex，涉Laser Digital交易",
-   "summary_zh": "据彭博报道，野村的Ashley将加入Marex，涉及Laser Digital交易。",
-   "ai_analysis": {
-    "impact": "机构数字资产竞争加剧。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "跟踪数字资产机构业务动向。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Appian stock reaches 52-week high at 58.88 USD",
-   "url": "https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
-   "summary": "",
-   "published_at": "2026-12-30T15:46:39Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "ed293609cc8c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "软件股走强反映企业自动化需求预期改善。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:46:39Z",
-   "title_zh": "Appian股价创52周新高至58.88美元",
-   "summary_zh": "Appian股价升至52周高点58.88美元。",
-   "ai_analysis": {
-    "impact": "公司股价表现强劲。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance",
-     "tech"
-    ],
-    "action": "关注软件板块估值与订单增长。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_techcrunch",
-   "source_name": "TechCrunch",
-   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-   "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-   "published_at": "2026-12-30T15:43:18Z",
-   "category_hint": "tech",
-   "score_hint": 46,
-   "domain": "tech",
-   "title_zh": "节后犒赏自己？Oura Ring 5与RingConn Gen 3对比",
-   "summary_zh": "两款智能戒指各有优势，差异可能决定哪款更适合用户。",
-   "ai_analysis": {
-    "impact": "智能穿戴市场竞争加剧。",
-    "direction": "watch",
-    "cross_domain": [
-     "tech",
-     "finance"
-    ],
-    "action": "关注可穿戴设备销量与供应链。"
-   },
-   "financial_impact": "可穿戴设备竞争或影响消费电子与半导体需求。",
-   "ai_enriched": true,
-   "id": "3dfcfe52c967",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:43:18Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/recent-share-price-decline-creating-154206310.html?.tsrc=rss",
-   "summary": "Alpha Wealth Funds, LLC, an investment management company, released its Q3 2026 investor letter for the “Insiders Fund”. A copy of the letter can be downloaded here. The Fund lost 3.99% in September, declining 1.39% for the third quarter and 0.65% YTD, compared to the S&P 500’s returns of -0.40%, 2.03%, and 12.75%, respectively. Performance […]",
-   "published_at": "2026-12-30T15:42:06Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "title_zh": "雅培股价近期下跌是否带来机会？",
-   "summary_zh": "Alpha Wealth Funds在投资者信中讨论雅培股价下跌是否创造买入机会。",
-   "ai_analysis": {
-    "impact": "个股回调引发价值讨论。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注雅培基本面与估值水平。"
-   },
-   "financial_impact": "医疗保健股估值波动或吸引资金关注。",
-   "ai_enriched": true,
-   "id": "7073fcfaa24c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:42:06Z"
-  },
-  {
-   "source": "gh_gcaptain",
-   "source_name": "gCaptain",
-   "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
-   "url": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
-   "summary": "A vehicle carrier has reportedly been struck by an unidentified projectile in the Gulf of Oman, sparking an onboard fire in the latest attack on commercial shipping amid the ongoing...",
-   "published_at": "2026-12-30T15:41:39Z",
-   "category_hint": "supply",
-   "score_hint": 69,
-   "domain": "supply",
-   "title_zh": "阿联酋海岸附近一艘汽车运输船遭袭起火",
-   "summary_zh": "据报道，一艘汽车运输船在阿曼湾被不明抛射物击中，船上起火。这是持续局势下针对商业航运的最新袭击。",
-   "ai_analysis": {
-    "impact": "航运与供应链中断可能推升运价并影响交付周期；关注海运运价、原油与能源（全球）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "supply",
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "航运与供应链中断可能推升运价并影响交付周期；关注海运运价、原油与能源（全球）。",
-   "id": "8a646cac3327",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T15:41:39Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_mining",
-   "source_name": "Mining.com",
-   "title": "Anglo American commits $100 million to urgent Chile relief",
-   "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
-   "summary": "The funding comes as spills from Anglo’s Los Bronces copper mine have impacted water supply in Chile.",
-   "published_at": "2026-12-30T15:40:58Z",
-   "category_hint": "resources",
-   "score_hint": 52,
-   "domain": "resources",
-   "title_zh": "英美资源承诺1亿美元用于智利紧急救援",
-   "summary_zh": "英美资源Los Bronces铜矿泄漏影响智利供水，公司承诺1亿美元紧急救援资金。",
-   "ai_analysis": {
-    "impact": "铜供应扰动风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "resources",
-     "finance"
-    ],
-    "action": "关注铜价与矿山复产进展。"
-   },
-   "financial_impact": "铜矿事故或影响铜供应与公司声誉，增加合规成本。",
-   "ai_enriched": true,
-   "id": "4ca97f14dca4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T15:40:58Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-   "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist Democrats, days before six DSA members elected in Nove",
-   "published_at": "2026-12-30T15:37:27Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "美国民主社会主义者赞扬古巴政权引发部分民主党人批评",
-   "summary_zh": "美国民主社会主义者组织称古巴政府是“美国资本主义的替代方案”，引发中间派民主党人批评。",
-   "ai_analysis": {
-    "impact": "政治议题升温，政策不确定性增加。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪美国对古巴政策与选举政治动向。"
-   },
-   "financial_impact": "美国政治分歧或影响对古巴政策预期。",
-   "ai_enriched": true,
-   "id": "c08a7f44fcbb",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T15:37:27Z"
   }
  ]
 }

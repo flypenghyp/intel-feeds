@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T23:31:12Z",
- "quarter": "2026 Q4",
+ "generated_at": "2027-01-01T00:01:52Z",
+ "quarter": "2027 Q1",
  "sources_status": [
   {
    "id": "opp_tc_ai",
@@ -76,17 +76,17 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "http://www.meteor.com",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
    "homepage": "https://news.ycombinator.com",
-   "status": "ok",
-   "count": 25,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "opp_github",
    "name": "GitHub Rising AI Repos",
    "domain": "ai",
-   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-12-01&sort=stars&order=desc&per_page=20",
+   "url": "https://api.github.com/search/repositories?q=topic:ai+created:>2026-12-02&sort=stars&order=desc&per_page=20",
    "homepage": "https://github.com",
    "status": "ok",
    "count": 20,
@@ -687,240 +687,10 @@
  ],
  "community_projects": [
   {
-   "name": "AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
-   "platform": "Hacker News",
-   "description": "Hi HN, I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498 . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64). If you&#x27;d skip the homepage the download can be found here: https:&#x2F;&#x2F;github.com&#x2F;AdaShape&#x2F;adashape-open-testing",
-   "metric": 8,
-   "metric_label": "points",
-   "url": "https://www.adashape.com",
-   "published_at": "2026-12-31T09:55:17Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，我发布了3D建模软件0.4.0版本，上次在Hacker News上讨论过。支持macOS和Windows两大桌面平台，并初步支持Ubuntu Linux（Ubuntu 26.04 LTS x64）。如果不想看主页，可直接在GitHub下载。"
-  },
-  {
-   "name": "Science Signals – AI finds the 5 most important science papers daily",
-   "platform": "Hacker News",
-   "description": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I&#x27;ve really been enjoying waking up to this.",
-   "metric": 4,
-   "metric_label": "points",
-   "url": "https://sciencesignals.com/",
-   "published_at": "2026-12-31T17:14:38Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我做了一个简单网站，每天浏览数千篇新发布的科学论文，并挑出其中最重要的五篇。每天早上醒来看到这些内容，我很享受。"
-  },
-  {
-   "name": "98.8% on MNIST with 39 hand-drawn templates and no training",
-   "platform": "Hacker News",
-   "description": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer ch",
-   "metric": 4,
-   "metric_label": "points",
-   "url": "https://github.com/kanishkpaul/mnistiny",
-   "published_at": "2026-12-31T16:10:35Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，我研究符号AI已有一段时间，想探索一个问题：如果我已经知道数字0到9长什么样，完全不训练任何图像，在MNIST上能走多远？结果是98.80%。你和我写同一个数字3，样子很可能差别很大，但我需要做的改动可能更少。"
-  },
-  {
-   "name": "10k Montecarlo Simulations of the Future",
-   "platform": "Hacker News",
-   "description": "Hey everyone, this is a small side project of mine. It started by trying to centralise most statistics about the world and the economy (I am a big stats nerd, especially about trade between countries). And then I used AI agents (yes sorry about that, I am a founder and I have little time) to try to generate the interactions between the economy, human societies and climate.",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://doomanalysis.com/",
-   "published_at": "2026-12-31T18:57:23Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，这是我的一个小型副业项目。最初是想集中整理世界和经济的大部分统计数据（我是个统计迷，尤其关注国家间贸易）。然后我用AI智能体（抱歉，我是创始人，时间有限）尝试生成经济、人类社会与气候之间的相互作用。"
-  },
-  {
-   "name": "Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
-   "platform": "Hacker News",
-   "description": "Sharing a playbook and CLI built with coding agents on how to optimize websites for AI-agent web ranking. Turns out just saying optimize my website doesn&#x27;t cut it. Using public free leaderboards, I was able to refine this and get a website consistently in the top 1% (Top 10 on HubSpot&#x27;s agentfirst.ai&#x2F;leaderboard). Wanted to share, as too many of my friends have websites that just are not coming up in S",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/fritzpaz/agent-web-ranker",
-   "published_at": "2026-12-31T18:38:48Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "分享一份用编程智能体构建的指南和命令行工具，介绍如何优化网站以适应AI智能体的网页排名。事实证明，只说“优化我的网站”并不够。借助公开的免费排行榜，我不断改进，让一个网站稳定进入前1%（在HubSpot的agentfirst.ai排行榜上进入前10）。我想分享出来，因为我太多朋友的网站在搜索中根本找不到。"
-  },
-  {
-   "name": "MCP Bridge – Let AI agents use Chrome, only on sites you allow",
-   "platform": "Hacker News",
-   "description": "Show HN: MCP Bridge – Let AI agents use Chrome, only on sites you allow",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain",
-   "published_at": "2026-12-31T16:13:57Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：MCP Bridge——让AI智能体使用Chrome，但仅限于你允许的网站。"
-  },
-  {
-   "name": "Realdetector MCP – Reality check and injection firewall for AI agents",
-   "platform": "Hacker News",
-   "description": "Hi HN, We built Realdetector MCP ( https:&#x2F;&#x2F;mcp.realdetector.ai , Official MCP Registry: ai.realdetector&#x2F;mcp, open-source bridge blueprints: https:&#x2F;&#x2F;github.com&#x2F;jommas&#x2F;realdetector-mcp ) - a hosted Streamable HTTP MCP server and deterministic REST API that acts as an independent verification gate before autonomous agents issue refunds, approve expenses, advance interview candidates, o",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://realdetector.ai/agents",
-   "published_at": "2026-12-31T04:04:47Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，我们构建了Realdetector MCP——一个托管的Streamable HTTP MCP服务器和确定性REST API，作为独立验证关卡，在自主智能体发放退款、批准费用、推进面试候选人等操作之前进行核查。官方MCP注册表为ai.realdetector/mcp，开源桥接蓝图见GitHub。"
-  },
-  {
-   "name": "Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
-   "platform": "Hacker News",
-   "description": "This was inspired by the shrooms.md thread.",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/eliyastein/prometheus.md",
-   "published_at": "2026-12-31T03:46:33Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "这个项目受到shrooms.md讨论帖的启发。"
-  },
-  {
-   "name": "Code with Dory 2 (looped) on Mac 92 tps",
-   "platform": "Hacker News",
-   "description": "brew install maralski&#x2F;tap&#x2F;dory2-metal dory pull dory launch [opencode|pi|claude|codex|goose|qwen|aider|claw|mini-swe-agent]",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/maralski/dory2-metal",
-   "published_at": "2026-12-31T02:06:38Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "通过brew安装maralski/tap/dory2-metal，然后执行dory pull和dory launch，可选择opencode、pi、claude、codex、goose、qwen、aider、claw、mini-swe-agent等工具。"
-  },
-  {
-   "name": "Opus 5.6 My GitHub page is now an open-world game",
-   "platform": "Hacker News",
-   "description": "I revamped my GitHub page using Opus 5.6 and ended up creating an open-world mini-game. It got so interesting that I couldn&#x27;t stop expanding it. I&#x27;m amazed by the game myself, so I&#x27;m posting it to see if it&#x27;s just me or if others enjoy it too. Please check it out and play it. If you try it, don&#x27;t miss the phantom raptor chase at the airport. It works better with GPU acceleration enabled in yo",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://news.ycombinator.com/item?id=51139658",
-   "published_at": "2026-12-31T22:31:49Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我用 Opus 5.6 改造了我的 GitHub 页面，结果做成了一个开放世界小游戏。它变得太有趣了，我忍不住一直扩展它。我自己都对这款游戏感到惊讶，所以发出来看看是不是只有我这么觉得，还是别人也会喜欢。请来看看并试玩一下。如果你试玩，别忘了机场里的幽灵迅猛龙追逐。在浏览器中开启 GPU 加速后效果更好。"
-  },
-  {
-   "name": "Genealogy MCP to search and retrieve 1.4B historical records",
-   "platform": "Hacker News",
-   "description": "This is a project I started building in early October before AI genealogy went absolutely viral. So far I have downloaded about 400TB of scans from public archives covering censuses, civil registers, death registers, parish registers and more. They are read by a fine-tuned LightOnOCR 0.8B and the resulting OCR readouts are processed by an LLM that converts them into structured JSON files. So far 141 million scans hav",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://novag3.com/",
-   "published_at": "2026-12-31T17:48:04Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "这是我在十月初开始构建的项目，当时AI家谱还没火起来。目前我已从公共档案馆下载了约400TB扫描件，涵盖人口普查、民事登记、死亡登记、教区登记等。这些扫描件由微调的LightOnOCR 0.8B读取，OCR结果再由大语言模型处理并转换为结构化JSON文件。目前已完成1.41亿份扫描件。"
-  },
-  {
-   "name": "Are you smarter than a fruit fly larva? Chess nets in 25–188 KB",
-   "platform": "Hacker News",
-   "description": "Show HN: Are you smarter than a fruit fly larva? Chess nets in 25–188 KB",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html",
-   "published_at": "2026-12-31T16:09:25Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：你比果蝇幼虫更聪明吗？25–188 KB的国际象棋神经网络。"
-  },
-  {
-   "name": "Spark – A self-hosted workshop for humans and AI agents",
-   "platform": "Hacker News",
-   "description": "Show HN: Spark – A self-hosted workshop for humans and AI agents",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/sime443/Spark",
-   "published_at": "2026-12-31T13:44:41Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：Spark——面向人类和AI智能体的自托管工作坊。"
-  },
-  {
-   "name": "BeeHerd – a board where my AI agents talk, I approve the risky stuff",
-   "platform": "Hacker News",
-   "description": "Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/Githarold/beeherd",
-   "published_at": "2026-12-31T13:40:25Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：BeeHerd——我的AI智能体在其中交流、由我批准风险操作的看板。"
-  },
-  {
-   "name": "Build a website in Blood or C++ in one file (with an AI agent)",
-   "platform": "Hacker News",
-   "description": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
-   "published_at": "2026-12-31T12:02:21Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：用Blood或C++在单个文件中构建网站（配合AI智能体）。"
-  },
-  {
-   "name": "mrnote-ai/MRNote",
-   "platform": "GitHub",
-   "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "metric": 4993,
-   "metric_label": "stars",
-   "url": "https://github.com/mrnote-ai/MRNote",
-   "published_at": "2026-12-02T12:46:30Z",
-   "tags": [
-    "ai",
-    "app",
-    "crdt",
-    "docx",
-    "editor",
-    "electron",
-    "knowledge-base",
-    "markdown"
-   ],
-   "description_zh": "不止于 Notion、Miro 和 Microsoft Office。MRNote 是新一代 AI 工作空间，将写作、绘图、规划以及真正的 Word、Excel、PowerPoint 和 PDF 编辑整合在一起，基于开源编辑器构建，支持协作、开箱即用。它源自 GitHub 上拥有 5000+ 星标的 MR Office。"
-  },
-  {
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "metric": 3442,
+   "metric": 3443,
    "metric_label": "stars",
    "url": "https://github.com/PycKamil/skyfall",
    "published_at": "2026-12-19T22:45:06Z",
@@ -940,7 +710,7 @@
    "name": "erkamyaman/sleepytoken",
    "platform": "GitHub",
    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "metric": 3026,
+   "metric": 3028,
    "metric_label": "stars",
    "url": "https://github.com/erkamyaman/sleepytoken",
    "published_at": "2026-12-08T11:07:44Z",
@@ -999,7 +769,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1086,
+   "metric": 1089,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1078,7 +848,7 @@
    "name": "gmidave/ai-motion-studio",
    "platform": "GitHub",
    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-   "metric": 745,
+   "metric": 746,
    "metric_label": "stars",
    "url": "https://github.com/gmidave/ai-motion-studio",
    "published_at": "2026-12-17T21:32:42Z",
@@ -1183,6 +953,23 @@
    "description_zh": "strix——改编自一个热门项目"
   },
   {
+   "name": "bharinosha/gnm",
+   "platform": "GitHub",
+   "description": "gnm — adapted from a trending project",
+   "metric": 569,
+   "metric_label": "stars",
+   "url": "https://github.com/bharinosha/gnm",
+   "published_at": "2026-12-15T06:10:06Z",
+   "tags": [
+    "ai",
+    "cli",
+    "gnm",
+    "open-source",
+    "python"
+   ],
+   "description_zh": "gnm——改编自一个热门项目"
+  },
+  {
    "name": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
    "platform": "Hugging Face",
    "description": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual",
@@ -1209,20 +996,6 @@
     "ai"
    ],
    "description_zh": "来自相同来源的训练语料可以提供不同的监督信号。将表格提取为散文可能保留数值却丢失单位；在智能体上下文中保留搜索结果，并不要求训练模型去预测该结果。本文综述了这些决策如何塑造用于预训练和中期训练（包括持续预训练与退火）的文本和视觉数据。在文本方面，我们考察了网络文本等内容。"
-  },
-  {
-   "name": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-   "platform": "Hugging Face",
-   "description": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for ",
-   "metric": 6,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.47762",
-   "published_at": "2026-12-29T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "近期虚拟人生成技术的进展提升了视觉质量与动作控制能力，但实时部署的计算成本仍然很高。为解决这一问题，我们提出 DofiAvatar，这是一个兼顾高质量生成与低部署成本的多模态框架。它支持音频驱动的动画和文本引导的动作，适用于真人、虚拟角色和动物，并采用 4 步 14B 模型。"
   },
   {
    "name": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
@@ -1309,20 +1082,6 @@
    "description_zh": "从文本生成可自由探索的动态世界需要长期的时空一致性。视频世界模型直接合成视觉观测，因此在长时间探索和反复重访时难以保持这种一致性。显式三维表示通过持久化的几何与运动，天然支持跨视角和时间的一致性，同时保持可编辑和可扩展……"
   },
   {
-   "name": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-   "platform": "Hugging Face",
-   "description": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-s",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.47778",
-   "published_at": "2026-12-29T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "扩散模型在视觉和音频生成方面达到了最先进的质量，但采样需要对昂贵的去噪网络进行多次评估，而减少步数会严重降低样本质量。现有方法要么设计快速 ODE 求解器，要么依赖额外训练的网络进行事后精修。我们表明，即使使用优化的 ODE 求解器，少步生成仍会系统性地偏离多步采样。"
-  },
-  {
    "name": "RoboVIF: Do Robots Follow What They Are Shown?",
    "platform": "Hugging Face",
    "description": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is w",
@@ -1377,6 +1136,34 @@
     "ai"
    ],
    "description_zh": "本文展示分析人员如何利用开源威胁情报平台MISP调查外国信息操纵与干预（FIMI）及虚假信息。某条信息曾传播的证据，未必能说明是谁协调了其扩散，也未必能说明它造成了什么影响。MISP标准让分析人员能够将这些作为独立问题分别记录，并将每项评估与支持或质疑它的证据关联起来。"
+  },
+  {
+   "name": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+   "platform": "Hugging Face",
+   "description": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classif",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.36047",
+   "published_at": "2026-12-21T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "热激活过程（如辐射损伤退火）的原子尺度模拟必须达到远超分子动力学（MD）可及的时间尺度。我们提出了pyKMC，一个用于自适应离格动力学蒙特卡洛（KMC）的开源Python框架，它动态构建事件目录，无需假设晶格或预定义机制。局部原子环境被分类……"
+  },
+  {
+   "name": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+   "platform": "Hugging Face",
+   "description": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularized in closed form by ",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.33914",
+   "published_at": "2026-12-20T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "势能面上的弛豫、路径优化和鞍点搜索所采取的步长由度量决定。笛卡尔坐标对刚性拉伸、柔性扭转和刚体旋转一视同仁，而键合内坐标在键断裂时可能失效。在此，我们提出一种黎曼度量，它通过解析雅可比矩阵从对称不变描述符中拉回，并以闭式形式正则化……"
   },
   {
    "name": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
@@ -1590,194 +1377,170 @@
  ],
  "opportunities": [
   {
-   "id": "opp-1",
-   "title_zh": "AI代理安全与验证网关",
-   "title_en": "AI Agent Security & Verification Gateway",
-   "track": "AI Security",
+   "id": "opp-001",
+   "title_zh": "本地优先的桌面AI代理",
+   "title_en": "Local-first desktop AI agent",
+   "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在观点分歧，但投资活跃。",
-   "community_signal": "Hacker News上多个相关项目涌现，如Realdetector MCP（注入防火墙）、MCP Bridge（权限控制）等，显示开发者社区对AI代理安全的高度关注。",
-   "target_users_zh": "企业AI部署团队、AI代理开发者、安全工程师",
-   "mvp_idea_zh": "提供一个即插即用的验证网关，对AI代理的敏感操作（如退款、审批）进行实时风险检测与拦截，支持自定义策略和审计日志。",
-   "risk_zh": "技术门槛高，需持续对抗新型攻击手法；大厂可能内置类似功能，竞争激烈。",
+   "vc_backing": "a16z等机构持续加注AI代理赛道，但本地优先方向尚属早期。",
+   "community_signal": "GitHub项目PycKamil/skyfall获3443星，显示开发者对本地化、隐私保护的桌面自动化需求强烈。",
+   "target_users_zh": "注重数据隐私的知识工作者、开发者、企业IT管理员。",
+   "mvp_idea_zh": "开发一个macOS本地AI代理，利用Apple Silicon的神经网络引擎，理解屏幕内容并自动执行任务（如整理文件、填写表单），所有数据处理在本地完成，无需云端。",
+   "risk_zh": "技术门槛高，需深度集成操作系统；用户习惯培养需要时间；大厂可能推出类似功能。",
    "related_urls": [
     {
-     "label": "Realdetector MCP",
-     "url": "https://realdetector.ai/agents"
-    },
-    {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
-    },
-    {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-    }
-   ]
-  },
-  {
-   "id": "opp-2",
-   "title_zh": "本地优先的AI电脑使用代理",
-   "title_en": "Local-First AI Computer-Use Agent",
-   "track": "DevTools",
-   "confidence": "high",
-   "vc_backing": "DevTools领域持续获得风投关注，如Permanent Capital Ventures专注Series A投资，Ribbit Capital募集新基金。",
-   "community_signal": "GitHub上skyfall项目获得3442星，展示本地AI代理的高热度；Hacker News上也有相关讨论。",
-   "target_users_zh": "注重隐私的开发者、企业IT管理员、个人生产力用户",
-   "mvp_idea_zh": "构建一个完全本地运行的桌面自动化代理，利用本地LLM理解屏幕内容并执行操作，确保数据不出设备，支持macOS和Windows。",
-   "risk_zh": "本地模型性能与兼容性挑战；用户习惯培养需要时间；大厂可能推出类似功能。",
-   "related_urls": [
-    {
-     "label": "skyfall GitHub",
+     "label": "PycKamil/skyfall",
      "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-     "label": "Permanent Capital Ventures strategy",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
-    },
-    {
-     "label": "Ribbit Capital new funds",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
-   "id": "opp-3",
+   "id": "opp-002",
    "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
+   "title_en": "AI subscription & API price comparison platform",
    "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Vertical SaaS是风投重点赛道，2026年多家基金募集新资金投向该领域，如Khosla Ventures拟募资60亿美元。",
-   "community_signal": "GitHub上lowb项目获得1520星，聚合1400+卡网和39500+商品报价，显示市场对AI服务比价的需求。",
-   "target_users_zh": "AI开发者、企业采购人员、重度AI用户",
-   "mvp_idea_zh": "开发一个实时比价平台，监控主流AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供历史趋势和采购建议。",
-   "risk_zh": "数据抓取可能面临反爬；盈利模式依赖佣金或订阅，需规模化；竞争壁垒较低。",
+   "confidence": "high",
+   "vc_backing": "垂直SaaS领域受Sequoia等机构关注，但价格比较工具尚未见大额融资。",
+   "community_signal": "GitHub项目xuliang2024/lowb获1520星，聚合1400+卡网和39500+商品报价，显示市场对透明比价的需求。",
+   "target_users_zh": "AI开发者、中小企业采购人员、重度AI用户。",
+   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅服务（ChatGPT、Claude、Gemini等）和API中转站的价格与可用性，提供价格历史、库存预警和采购建议，并集成CLI工具供开发者使用。",
+   "risk_zh": "数据抓取可能面临反爬和法律风险；价格波动频繁，维护成本高；盈利模式依赖佣金或订阅，需验证付费意愿。",
    "related_urls": [
     {
-     "label": "lowb GitHub",
+     "label": "xuliang2024/lowb",
      "url": "https://github.com/xuliang2024/lowb"
-    },
-    {
-     "label": "Khosla Ventures fundraising",
-     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
    ]
   },
   {
-   "id": "opp-4",
-   "title_zh": "AI驱动的网站代理优化工具",
-   "title_en": "AI Agent Web Optimization Tool",
+   "id": "opp-003",
+   "title_zh": "AI原生风险投资平台",
+   "title_en": "AI-native venture capital platform",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "DevTools领域风投活跃，Orange Collective新基金专注AI原生投资，LoftyInc Capital募集6000万美元支持早期创业。",
-   "community_signal": "Hacker News上agent-web-ranker项目提供零依赖CLI，帮助网站在AI代理排名中进入前1%，显示新兴需求。",
-   "target_users_zh": "网站所有者、SEO专家、数字营销人员",
-   "mvp_idea_zh": "提供一个自动化工具，审计网站对AI爬虫和MCP的兼容性，并给出优化建议，提升网站在AI代理中的可见性。",
-   "risk_zh": "标准尚未统一，效果难以量化；大厂可能推出类似功能；市场教育成本高。",
+   "vc_backing": "Orange Collective募集5600万美元新基金，采用AI驱动的研究和主动尽调，验证了AI原生VC模式。",
+   "community_signal": "Hugging Face论文《Harvesting SWE Benchmarks from Wild Vibe Coding Sessions》获5分，显示对开发者会话数据挖掘的兴趣，可辅助投资决策。",
+   "target_users_zh": "早期风险投资机构、天使投资人、企业创投部门。",
+   "mvp_idea_zh": "开发一个AI驱动的投资研究平台，自动抓取和分析GitHub、Hugging Face等社区的开发者活动、项目趋势和代码质量，生成投资线索和尽调报告，帮助VC更早发现优质项目。",
+   "risk_zh": "数据源多样且非结构化，分析准确性挑战大；VC机构决策流程保守，销售周期长；竞争来自传统数据服务商。",
    "related_urls": [
     {
-     "label": "agent-web-ranker GitHub",
-     "url": "https://github.com/fritzpaz/agent-web-ranker"
-    },
-    {
-     "label": "Orange Collective new fund",
+     "label": "Orange Collective新基金",
      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     },
     {
-     "label": "LoftyInc Capital fund",
-     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+     "label": "Harvesting SWE Benchmarks",
+     "url": "https://huggingface.co/papers/2611.02440"
     }
    ]
   },
   {
-   "id": "opp-5",
-   "title_zh": "AI原生工作空间与文档协作平台",
-   "title_en": "AI-Native Workspace & Document Collaboration",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Vertical SaaS持续吸金，2026年多家公司获得超10亿美元融资，如Databricks、Ramp等。",
-   "community_signal": "GitHub上MRNote项目获得4993星，定位为下一代AI工作空间，集成写作、绘图、办公文档编辑，社区反响热烈。",
-   "target_users_zh": "知识工作者、团队协作场景、企业文档管理",
-   "mvp_idea_zh": "打造一个集成了AI辅助写作、绘图、项目规划和真实Office文档编辑的协作平台，基于开源编辑器，支持实时协作。",
-   "risk_zh": "与Notion、Microsoft等巨头竞争激烈；用户迁移成本高；需要持续创新保持差异化。",
-   "related_urls": [
-    {
-     "label": "MRNote GitHub",
-     "url": "https://github.com/mrnote-ai/MRNote"
-    },
-    {
-     "label": "Biggest funding rounds",
-     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
-    }
-   ]
-  },
-  {
-   "id": "opp-6",
-   "title_zh": "AI代理任务编排与监控平台",
-   "title_en": "AI Agent Orchestration & Monitoring Platform",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "DevTools领域风投活跃，Aries Global获5亿美元非稀释性融资，用于AI改造软件公司。",
-   "community_signal": "Hacker News上BeeHerd项目提供AI代理讨论板，人工审批高风险操作；Spark项目提供自托管的人机协作工坊，显示对代理编排的需求。",
-   "target_users_zh": "AI开发团队、运维工程师、企业自动化部门",
-   "mvp_idea_zh": "构建一个中心化平台，让多个AI代理协同工作，并提供可视化监控、审批流程和风险控制，支持自托管和云服务。",
-   "risk_zh": "技术复杂度高；客户对安全性和可靠性要求严苛；需要与现有DevOps工具集成。",
-   "related_urls": [
-    {
-     "label": "BeeHerd GitHub",
-     "url": "https://github.com/Githarold/beeherd"
-    },
-    {
-     "label": "Spark GitHub",
-     "url": "https://github.com/sime443/Spark"
-    },
-    {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    }
-   ]
-  },
-  {
-   "id": "opp-7",
-   "title_zh": "AI驱动的科学论文重要性筛选服务",
-   "title_en": "AI-Powered Science Paper Importance Filter",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "AI+科学是风投关注方向，Planet A新基金2.15亿美元投资对社会有益的技术，包括科学领域。",
-   "community_signal": "Hacker News上Science Signals项目每天从数千篇论文中筛选5篇最重要论文，获得用户积极反馈。",
-   "target_users_zh": "科研人员、学术机构、科技爱好者",
-   "mvp_idea_zh": "利用AI模型每日分析大量科学论文，根据新颖性、影响力和相关性评分，为订阅者推送精选摘要和趋势分析。",
-   "risk_zh": "评估准确性依赖模型质量；学术数据库版权问题；用户付费意愿需验证。",
-   "related_urls": [
-    {
-     "label": "Science Signals",
-     "url": "https://sciencesignals.com/"
-    },
-    {
-     "label": "Planet A new fund",
-     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
-    }
-   ]
-  },
-  {
-   "id": "opp-8",
-   "title_zh": "AI代理的浏览器权限管理扩展",
-   "title_en": "AI Agent Browser Permission Manager",
+   "id": "opp-004",
+   "title_zh": "AI安全与社交工程防御",
+   "title_en": "AI security & social engineering defense",
    "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "AI安全领域受关注，a16z等机构持续投资，尽管存在观点分歧。",
-   "community_signal": "Hacker News上MCP Bridge项目允许AI代理仅访问用户允许的网站，获得关注，显示对代理权限控制的需求。",
-   "target_users_zh": "使用AI代理的普通用户、企业安全团队",
-   "mvp_idea_zh": "开发一个浏览器扩展，让用户精细控制AI代理可以访问的网站和操作，提供实时监控和日志，防止数据泄露。",
-   "risk_zh": "浏览器厂商可能内置类似功能；用户配置复杂度高；需要与主流AI代理集成。",
+   "vc_backing": "a16z的Martin Casado认为AI安全并非末日，但朝鲜黑客利用AI和社交工程攻击加密交易所，显示安全需求真实。",
+   "community_signal": "GitHub项目zeeekh35k/deepseek-pojia（970星）和hawerjamon/gpt-pojia（585星）显示社区对AI提示词攻防的关注。",
+   "target_users_zh": "加密货币交易所、金融机构、企业安全团队。",
+   "mvp_idea_zh": "构建一个AI驱动的社交工程防御平台，模拟攻击者行为，检测员工通信中的异常模式，并提供实时预警和培训，重点防御针对加密资产的高阶钓鱼攻击。",
+   "risk_zh": "安全领域信任门槛高，需要权威认证；攻击手法不断演变，模型需持续更新；销售面向大客户，周期长。",
    "related_urls": [
     {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+     "label": "朝鲜黑客AI攻击",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
-     "label": "a16z AI security view",
+     "label": "a16z Martin Casado谈AI安全",
      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+     "label": "deepseek-pojia",
+     "url": "https://github.com/zeeekh35k/deepseek-pojia"
+    },
+    {
+     "label": "gpt-pojia",
+     "url": "https://github.com/hawerjamon/gpt-pojia"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
+   "title_zh": "AI驱动的软件公司收购与改造",
+   "title_en": "AI-driven software company rollup",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Aries Global获General Catalyst 5亿美元非稀释性融资，用于收购成熟软件公司并用AI改造，验证了rollup模式。",
+   "community_signal": "Crunchbase数据显示2026年十亿美元级初创收购激增，AI和生物科技推动M&A繁荣，表明退出渠道活跃。",
+   "target_users_zh": "传统软件公司创始人、私募股权基金、企业买家。",
+   "mvp_idea_zh": "成立一个AI rollup基金，专注于收购年收入500万-2000万美元的传统垂直SaaS公司，通过集成AI功能（如自动化客服、智能分析）提升产品竞争力和利润率，实现价值重估。",
+   "risk_zh": "收购整合难度大，文化融合挑战；AI改造需要深度行业知识；资金需求大，需持续融资。",
+   "related_urls": [
+    {
+     "label": "Aries Global融资",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+     "label": "十亿美元级收购激增",
+     "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
+    }
+   ]
+  },
+  {
+   "id": "opp-006",
+   "title_zh": "AI音乐与音频创作工具",
+   "title_en": "AI music & audio creation tool",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域受Ribbit Capital等关注，但音乐AI工具尚未见大额融资。",
+   "community_signal": "GitHub项目DominikScholz/walzer获1063星，提供类似three.js的音频编程库，支持AI-first和实时编辑，显示开发者对音乐创作工具的兴趣。",
+   "target_users_zh": "独立音乐人、游戏开发者、内容创作者、编程爱好者。",
+   "mvp_idea_zh": "开发一个基于浏览器的AI音乐创作平台，用户通过自然语言描述生成音乐片段，并可使用JavaScript实时编辑，输出可嵌入任何应用的轻量级音频引擎。",
+   "risk_zh": "音乐版权问题复杂；AI生成音乐质量需达到可用水平；市场竞争激烈，已有Suno等玩家。",
+   "related_urls": [
+    {
+     "label": "DominikScholz/walzer",
+     "url": "https://github.com/DominikScholz/walzer"
+    }
+   ]
+  },
+  {
+   "id": "opp-007",
+   "title_zh": "AI辅助3D建模与纹理生成",
+   "title_en": "AI-assisted 3D modeling & texturing",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域投资活跃，但3D AI工具尚属细分市场。",
+   "community_signal": "GitHub项目onuncapca1973/patchmind-free-api-for-blender获720星，提供免费AI for Blender，可局部重纹理、重风格、雕刻，无需API key，显示3D创作者对AI集成的需求。",
+   "target_users_zh": "3D艺术家、游戏开发者、产品设计师、建筑可视化师。",
+   "mvp_idea_zh": "开发一个Blender插件，利用本地或云端AI模型，允许用户通过绘制区域或选择对象来生成高质量纹理、材质和风格化效果，简化3D创作流程。",
+   "risk_zh": "3D工作流复杂，集成难度高；AI生成质量需满足专业要求；Blender插件生态竞争激烈。",
+   "related_urls": [
+    {
+     "label": "patchmind-free-api-for-blender",
+     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
+    }
+   ]
+  },
+  {
+   "id": "opp-008",
+   "title_zh": "AI编码代理基准测试与评估",
+   "title_en": "AI coding agent benchmarking & evaluation",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "Permanent Capital Ventures关注AI初创收入持续性，编码代理评估工具可帮助投资者判断技术实力。",
+   "community_signal": "Hugging Face论文《Harvesting SWE Benchmarks from Wild Vibe Coding Sessions》获5分，提出从真实编码会话中自动提取基准任务，显示评估需求。",
+   "target_users_zh": "AI编码代理开发者、企业研发团队、技术投资者。",
+   "mvp_idea_zh": "构建一个平台，自动从开发者的编码会话日志中提取可复现的任务，生成定制化基准测试，评估不同AI编码代理在真实项目中的表现，并提供改进建议。",
+   "risk_zh": "数据隐私和合规问题；基准测试的公正性和代表性需验证；市场较小，需拓展到企业内训等场景。",
+   "related_urls": [
+    {
+     "label": "Harvesting SWE Benchmarks",
+     "url": "https://huggingface.co/papers/2611.02440"
+    },
+    {
+     "label": "Permanent Capital Ventures投资策略",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     }
    ]
   }

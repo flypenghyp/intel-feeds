@@ -1,10 +1,11 @@
 {
- "generated_at": "2027-01-01T12:22:12Z",
+ "generated_at": "2027-01-01T12:30:53Z",
  "count": 1200,
- "fresh": 709,
- "ok_sources": 37,
+ "fresh": 669,
+ "ok_sources": 36,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
+  "GDACS: The read operation timed out",
   "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
@@ -274,9 +275,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "gh_reliefweb",
@@ -513,6 +514,43 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
+   "title": "US AI models are pulling ahead, but Beijing still has an edge",
+   "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+   "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence ",
+   "published_at": "2027-01-01T12:30:06Z",
+   "category_hint": "trade",
+   "score_hint": 52,
+   "domain": "trade",
+   "id": "04a734930822",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "financial_impact": "AI竞争格局变化可能影响半导体出口管制与关税预期，扰动跨境资本流动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:30:06Z",
+   "title_zh": "美国AI模型再度领先，但北京仍有优势",
+   "summary_zh": "美国AI模型再次拉开与中国同行的差距。两年前DeepSeek的R1在多项推理测试中追平OpenAI的o1；到2026年7月，中国最强模型（月之暗面Kimi K3）在Artificial Analysis智能指数上距领先者（Claude Fable 5）仅差3分。",
+   "ai_analysis": {
+    "impact": "中美AI差距收窄但美方仍领先，出口管制与政策博弈风险持续。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "tech"
+    ],
+    "action": "跟踪AI模型排名与出口管制政策，关注半导体板块与跨境资金流向。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
    "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
    "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
    "summary": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule in a speech made public for the first time on New Year’s Day. It was published a day after the Standing Committee of the National People’s Congress, the top legislative body, removed the former Shan",
@@ -520,20 +558,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "69bcb26d68a9",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "反腐与政策不确定性可能影响市场信心与跨境资本流动。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T12:19:15Z",
    "title_zh": "习近平警告腐败可能导致亡党",
    "summary_zh": "习近平在新年公开的讲话中警告，若不能有效反腐，可能拖累经济、引发社会动荡甚至威胁党的执政地位；此前全国人大常委会罢免了前山西官员。",
    "ai_analysis": {
@@ -545,7 +569,21 @@
     ],
     "action": "关注政策信号与避险资产配置。"
    },
-   "ai_enriched": true
+   "financial_impact": "反腐与政策不确定性可能影响市场信心与跨境资本流动。",
+   "ai_enriched": true,
+   "id": "69bcb26d68a9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T12:19:15Z"
   },
   {
    "source": "gh_nyt",
@@ -557,6 +595,18 @@
    "category_hint": "military",
    "score_hint": 55,
    "domain": "military",
+   "title_zh": "全球冲突持续，教宗良十四世呼吁和平",
+   "summary_zh": "教宗在新年呼吁世界和谐，批评当今世界过度崇拜权力。",
+   "ai_analysis": {
+    "impact": "避险情绪温和上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "跟踪地缘局势与能源价格。"
+   },
+   "financial_impact": "地缘冲突可能推升避险需求并扰动能源与航运。",
+   "ai_enriched": true,
    "id": "7321ed85756c",
    "place": null,
    "region": null,
@@ -568,21 +618,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "地缘冲突可能推升避险需求并扰动能源与航运。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T12:17:10Z",
-   "title_zh": "全球冲突持续，教宗良十四世呼吁和平",
-   "summary_zh": "教宗在新年呼吁世界和谐，批评当今世界过度崇拜权力。",
-   "ai_analysis": {
-    "impact": "避险情绪温和上升。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "跟踪地缘局势与能源价格。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-06-30T12:17:10Z"
   },
   {
    "source": "gh_bbc",
@@ -594,6 +632,18 @@
    "category_hint": "military",
    "score_hint": 66,
    "domain": "military",
+   "title_zh": "瑞士滑雪胜地致命火灾一周年",
+   "summary_zh": "幸存者与遇难者家属在克朗-蒙塔纳集会，纪念新年庆祝活动中造成41人死亡的火灾一周年。",
+   "ai_analysis": {
+    "impact": "社会事件，市场影响中性。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "无需特别操作。"
+   },
+   "financial_impact": "对金融市场影响有限。",
+   "ai_enriched": true,
    "id": "cd59a89dc0f6",
    "place": null,
    "region": null,
@@ -604,19 +654,44 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "对金融市场影响有限。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Indian-administered Kashmir mourns avalanche victims",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+   "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+   "published_at": "2027-01-01T12:01:22Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "49cc5435ae50",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘与灾害事件可能小幅推升避险需求，对能源与股指影响有限。",
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null,
-   "title_zh": "瑞士滑雪胜地致命火灾一周年",
-   "summary_zh": "幸存者与遇难者家属在克朗-蒙塔纳集会，纪念新年庆祝活动中造成41人死亡的火灾一周年。",
+   "title_zh": "印控克什米尔为雪崩遇难者哀悼",
+   "summary_zh": "印控克什米尔民众为一场造成多人死亡的严重雪崩遇难者举行葬礼祈祷。",
    "ai_analysis": {
-    "impact": "社会事件，市场影响中性。",
+    "impact": "局部灾害事件，市场影响偏情绪面，需关注是否引发地区安全局势升级。",
     "direction": "watch",
     "cross_domain": [
-     "finance"
+     "military",
+     "geopolitics"
     ],
-    "action": "无需特别操作。"
+    "action": "关注避险资产与地区安全动态，暂无需调整仓位。"
    },
    "ai_enriched": true
   },
@@ -630,6 +705,19 @@
    "category_hint": "tech",
    "score_hint": 75,
    "domain": "tech",
+   "title_zh": "实体AI大年伴随放缓警示信号",
+   "summary_zh": "实体AI趋势正在重塑工作、战争与机器人供应链，但出现可能放缓的警示信号。",
+   "ai_analysis": {
+    "impact": "科技板块波动加大。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "cyber"
+    ],
+    "action": "关注AI与半导体板块回调风险。"
+   },
+   "financial_impact": "可能影响成长股估值与半导体供应链预期。",
+   "ai_enriched": true,
    "id": "5085c481458e",
    "place": null,
    "region": null,
@@ -643,22 +731,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "可能影响成长股估值与半导体供应链预期。",
    "retention": "permanent",
    "signal_level": "high",
-   "expires_at": null,
-   "title_zh": "实体AI大年伴随放缓警示信号",
-   "summary_zh": "实体AI趋势正在重塑工作、战争与机器人供应链，但出现可能放缓的警示信号。",
-   "ai_analysis": {
-    "impact": "科技板块波动加大。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "cyber"
-    ],
-    "action": "关注AI与半导体板块回调风险。"
-   },
-   "ai_enriched": true
+   "expires_at": null
   },
   {
    "source": "gh_investing",
@@ -670,19 +745,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "54bb6db4a037",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "加密市场信心或受冲击，风险偏好可能下降。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T12:00:54Z",
    "title_zh": "币安钱包因安全事件暂停加密中继服务",
    "summary_zh": "币安钱包在发生安全事件后暂停加密中继服务。",
    "ai_analysis": {
@@ -693,7 +755,20 @@
     ],
     "action": "关注加密资产波动与平台风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "加密市场信心或受冲击，风险偏好可能下降。",
+   "ai_enriched": true,
+   "id": "54bb6db4a037",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:00:54Z"
   },
   {
    "source": "gh_guardian",
@@ -705,20 +780,6 @@
    "category_hint": "trade",
    "score_hint": 52,
    "domain": "trade",
-   "id": "c425ecf7cb62",
-   "place": "London",
-   "region": "Europe",
-   "lat": 51.5074,
-   "lng": -0.1278,
-   "financial_assets": [
-    "AI 与半导体",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "financial_impact": "可能影响教育科技投资与AI应用预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T12:00:19Z",
    "title_zh": "美国AI学校集团拟在伦敦开设分校",
    "summary_zh": "以AI应用替代传统教师的美国私立学校集团Alpha School计划2027年在伦敦开设分校。",
    "ai_analysis": {
@@ -729,7 +790,21 @@
     ],
     "action": "跟踪AI教育商业化进展。"
    },
-   "ai_enriched": true
+   "financial_impact": "可能影响教育科技投资与AI应用预期。",
+   "ai_enriched": true,
+   "id": "c425ecf7cb62",
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "financial_assets": [
+    "AI 与半导体",
+    "全球主要股指",
+    "外汇市场"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T12:00:19Z"
   },
   {
    "source": "gh_dw",
@@ -741,6 +816,18 @@
    "category_hint": "trade",
    "score_hint": 51,
    "domain": "trade",
+   "title_zh": "日本能否打破中国稀土控制",
+   "summary_zh": "在中日领土与安全争端背景下，日本正推动建立本土稀土供应链。",
+   "ai_analysis": {
+    "impact": "稀土与关键矿产价格波动风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注关键矿产与供应链替代标的。"
+   },
+   "financial_impact": "关键矿产供应格局变化可能影响相关价格与制造业成本。",
+   "ai_enriched": true,
    "id": "a12b595a6ecf",
    "place": "Beijing",
    "region": "East Asia",
@@ -753,19 +840,46 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "关键矿产供应格局变化可能影响相关价格与制造业成本。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-30T12:00:00Z",
-   "title_zh": "日本能否打破中国稀土控制",
-   "summary_zh": "在中日领土与安全争端背景下，日本正推动建立本土稀土供应链。",
+   "expires_at": "2027-06-30T12:00:00Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Ethiopia’s elusive quest for regional hegemony",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+   "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+   "published_at": "2027-01-01T11:59:41Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "1b57f4e5e25f",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "非洲之角冲突可能扰动红海航运与能源运输，推升避险与运价。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T11:59:41Z",
+   "title_zh": "埃塞俄比亚难以实现的地区霸权追求",
+   "summary_zh": "亚的斯亚贝巴一边积极支持对苏丹作战的武装力量，一边呼吁对话，缺乏可信度。",
    "ai_analysis": {
-    "impact": "稀土与关键矿产价格波动风险上升。",
+    "impact": "地区冲突外溢风险上升，可能影响红海航运与周边稳定。",
     "direction": "risk-up",
     "cross_domain": [
-     "finance"
+     "military",
+     "geopolitics",
+     "shipping"
     ],
-    "action": "关注关键矿产与供应链替代标的。"
+    "action": "关注红海航运运价、原油与黄金避险走势，评估供应链敞口。"
    },
    "ai_enriched": true
   },
@@ -779,21 +893,6 @@
    "category_hint": "trade",
    "score_hint": 53,
    "domain": "trade",
-   "id": "17ac9a28e113",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "对金融市场无实质影响。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T11:58:39Z",
    "title_zh": "飞镖选手截肢脚趾拍出5000英镑",
    "summary_zh": "前冠军Bobby George保存27年的截肢脚趾在体育纪念品市场以5000英镑成交。",
    "ai_analysis": {
@@ -806,7 +905,22 @@
     ],
     "action": "无需操作。"
    },
-   "ai_enriched": true
+   "financial_impact": "对金融市场无实质影响。",
+   "ai_enriched": true,
+   "id": "17ac9a28e113",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T11:58:39Z"
   },
   {
    "source": "gh_yahoo",
@@ -818,20 +932,6 @@
    "category_hint": "finance",
    "score_hint": 61,
    "domain": "finance",
-   "id": "1a160b110e58",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "强化长期持有策略，对市场情绪影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T11:56:02Z",
    "title_zh": "巴菲特2013年言论：离场风险巨大",
    "summary_zh": "伯克希尔长期股价表现说明择时交易风险不值得承担。",
    "ai_analysis": {
@@ -842,7 +942,21 @@
     ],
     "action": "维持长期配置思路。"
    },
-   "ai_enriched": true
+   "financial_impact": "强化长期持有策略，对市场情绪影响有限。",
+   "ai_enriched": true,
+   "id": "1a160b110e58",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T11:56:02Z"
   },
   {
    "source": "gh_bbc",
@@ -890,19 +1004,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "ec0b6eaa61ea",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "区域性灾害，对全球市场影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T11:52:54Z",
    "title_zh": "克什米尔雪崩村庄救援受阻",
    "summary_zh": "印控克什米尔Gund Gul Sheikh村雪崩已致至少65人死亡，深雪与低温阻碍救援。",
    "ai_analysis": {
@@ -914,7 +1015,20 @@
     ],
     "action": "关注区域风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "区域性灾害，对全球市场影响有限。",
+   "ai_enriched": true,
+   "id": "ec0b6eaa61ea",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T11:52:54Z"
   },
   {
    "source": "gh_aljazeera",
@@ -926,20 +1040,6 @@
    "category_hint": "military",
    "score_hint": 66,
    "domain": "military",
-   "id": "1d093f2f9f9a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "区域性灾害，对市场影响有限。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "印尼苏拉威西山洪致至少4人死亡",
    "summary_zh": "搜救队仍在寻找13名失踪居民。",
    "ai_analysis": {
@@ -952,7 +1052,21 @@
     ],
     "action": "无需特别操作。"
    },
-   "ai_enriched": true
+   "financial_impact": "区域性灾害，对市场影响有限。",
+   "ai_enriched": true,
+   "id": "1d093f2f9f9a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_scmp",
@@ -975,6 +1089,8 @@
     ],
     "action": "关注监管动向。"
    },
+   "financial_impact": "监管讨论对市场影响有限。",
+   "ai_enriched": true,
    "id": "b26a7ceaba04",
    "place": "United States",
    "region": "North America",
@@ -985,11 +1101,9 @@
     "全球主要股指",
     "外汇市场"
    ],
-   "financial_impact": "监管讨论对市场影响有限。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T11:49:36Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-30T11:49:36Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1011,6 +1125,8 @@
     ],
     "action": "关注相关制裁与政策风险。"
    },
+   "financial_impact": "可能影响区域政策预期与相关制裁风险。",
+   "ai_enriched": true,
    "id": "bd4e120ba6de",
    "place": "Beijing",
    "region": "East Asia",
@@ -1021,11 +1137,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "可能影响区域政策预期与相关制裁风险。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T11:49:00Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-30T11:49:00Z"
   },
   {
    "source": "gh_bbc",
@@ -1037,20 +1151,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "8dc02889dc5c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "对市场无实质影响。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T11:47:07Z",
    "title_zh": "全球各地庆祝新年",
    "summary_zh": "世界各地民众以多彩活动迎接2027年。",
    "ai_analysis": {
@@ -1063,7 +1163,21 @@
     ],
     "action": "无需操作。"
    },
-   "ai_enriched": true
+   "financial_impact": "对市场无实质影响。",
+   "ai_enriched": true,
+   "id": "8dc02889dc5c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T11:47:07Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1087,6 +1201,8 @@
     ],
     "action": "无需操作。"
    },
+   "financial_impact": "对市场无实质影响。",
+   "ai_enriched": true,
    "id": "263d1e218cd4",
    "place": null,
    "region": null,
@@ -1097,11 +1213,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "对市场无实质影响。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T11:37:19Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-30T11:37:19Z"
   },
   {
    "source": "gh_investing",
@@ -1160,6 +1274,8 @@
     ],
     "action": "评估定投风险与配置。"
    },
+   "financial_impact": "投资教育类内容，对市场影响有限。",
+   "ai_enriched": true,
    "id": "abf54e68447e",
    "place": null,
    "region": null,
@@ -1171,11 +1287,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "投资教育类内容，对市场影响有限。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-06-30T11:35:01Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-30T11:35:01Z"
   },
   {
    "source": "gh_nyt",
@@ -1197,6 +1311,8 @@
     ],
     "action": "关注原油与黄金避险配置。"
    },
+   "financial_impact": "中东局势紧张可能推升油价与避险需求。",
+   "ai_enriched": true,
    "id": "1a82df211bc5",
    "place": "Pakistan",
    "region": "South Asia",
@@ -1207,11 +1323,9 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "中东局势紧张可能推升油价与避险需求。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T11:31:28Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-30T11:31:28Z"
   },
   {
    "source": "gh_investing",
@@ -1272,6 +1386,8 @@
     ],
     "action": "关注网络安全板块机会。"
    },
+   "financial_impact": "网络安全支出与相关板块或受益。",
+   "ai_enriched": true,
    "id": "7eb745acd846",
    "place": null,
    "region": null,
@@ -1283,11 +1399,9 @@
     "利率与债市",
     "AI 与半导体"
    ],
-   "financial_impact": "网络安全支出与相关板块或受益。",
    "retention": "permanent",
    "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": true
+   "expires_at": null
   },
   {
    "source": "gh_scmp",
@@ -1345,6 +1459,8 @@
     ],
     "action": "关注AI安全事件与相关公司风险。"
    },
+   "financial_impact": "AI安全风险事件可能冲击相关企业信誉与板块情绪。",
+   "ai_enriched": true,
    "id": "90eb99858eda",
    "place": null,
    "region": null,
@@ -1355,11 +1471,9 @@
     "全球主要股指",
     "AI 与半导体"
    ],
-   "financial_impact": "AI安全风险事件可能冲击相关企业信誉与板块情绪。",
    "retention": "permanent",
    "signal_level": "high",
-   "expires_at": null,
-   "ai_enriched": true
+   "expires_at": null
   },
   {
    "source": "gh_ft",
@@ -1382,6 +1496,8 @@
     ],
     "action": "关注AI监管进展与合规成本。"
    },
+   "financial_impact": "合规成本上升可能影响AI企业盈利预期。",
+   "ai_enriched": true,
    "id": "9b4f7b8553a5",
    "place": "New York",
    "region": "North America",
@@ -1394,11 +1510,9 @@
     "海运运价",
     "原油与能源"
    ],
-   "financial_impact": "合规成本上升可能影响AI企业盈利预期。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-06-30T11:17:08Z",
-   "ai_enriched": true
+   "expires_at": "2027-06-30T11:17:08Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1422,6 +1536,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
    "id": "0a23f37048cf",
    "place": null,
    "region": null,
@@ -1432,7 +1547,6 @@
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T11:15:34Z",
@@ -1710,6 +1824,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "id": "b316fa42d180",
    "place": null,
    "region": null,
@@ -1719,7 +1834,6 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T11:00:09Z",
@@ -2743,6 +2857,7 @@
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
+   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "id": "4e7b51316729",
    "place": null,
    "region": null,
@@ -2752,7 +2867,6 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T09:30:08Z",
@@ -44130,115 +44244,6 @@
     "action": "关注量子计算板块估值与催化剂。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Greece to enforce social media ban for under-15s from January 1",
-   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-   "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
-   "published_at": "2026-12-30T20:35:04Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "希腊自1月1日起对15岁以下实施社交媒体禁令",
-   "summary_zh": "澳大利亚、英国、意大利、法国和挪威等国已实施或宣布类似禁令。",
-   "ai_analysis": {
-    "impact": "全球青少年社媒监管趋严。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "tech"
-    ],
-    "action": "关注社媒监管对平台用户数据影响。"
-   },
-   "financial_impact": "或影响社交媒体平台用户增长预期。",
-   "ai_enriched": true,
-   "id": "87d9c6503ffd",
-   "place": "Australia",
-   "region": "Oceania",
-   "lat": -25.2744,
-   "lng": 133.7751,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T20:35:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-   "url": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
-   "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
-   "published_at": "2026-12-30T20:35:03Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "标普500指数2026年收官较纪录低5%，2027年前是否应卖出",
-   "summary_zh": "标普500指数12月29日较10月6日纪录低5.4%，投资者关注是否减仓。",
-   "ai_analysis": {
-    "impact": "市场情绪谨慎，回调风险受关注。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注美股仓位与回调风险。"
-   },
-   "financial_impact": "影响美股仓位与资金流向。",
-   "ai_enriched": true,
-   "id": "4e1a4d85c231",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T20:35:03Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Trump was briefed on Israeli intelligence about Cuba, sources tell Reuters",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
-   "summary": "US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter. Two of the people said that the intelligence suggested that one of the targets could be Trump’s Mar-a-Lago residen",
-   "published_at": "2026-12-30T20:31:34Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "消息称特朗普曾获以色列情报显示古巴威胁",
-   "summary_zh": "情报显示伊朗向古巴交付无人机，可能用于袭击美国目标。",
-   "ai_analysis": {
-    "impact": "地缘政治紧张升级。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "military"
-    ],
-    "action": "关注美古关系与避险资产。"
-   },
-   "financial_impact": "美古及中东地缘风险或影响市场情绪。",
-   "ai_enriched": true,
-   "id": "ec4dc4aec209",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-28T20:31:34Z"
   }
  ]
 }

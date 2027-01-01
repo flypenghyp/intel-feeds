@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:31:25Z",
+ "generated_at": "2027-01-01T01:01:48Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -960,7 +960,7 @@
    "name": "aporiafox/AI-Xue",
    "platform": "GitHub",
    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-   "metric": 1192,
+   "metric": 1193,
    "metric_label": "stars",
    "url": "https://github.com/aporiafox/AI-Xue",
    "published_at": "2026-12-04T04:57:01Z",
@@ -979,7 +979,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1090,
+   "metric": 1092,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1058,7 +1058,7 @@
    "name": "gmidave/ai-motion-studio",
    "platform": "GitHub",
    "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
-   "metric": 746,
+   "metric": 747,
    "metric_label": "stars",
    "url": "https://github.com/gmidave/ai-motion-studio",
    "published_at": "2026-12-17T21:32:42Z",
@@ -1481,6 +1481,19 @@
    "description_zh": "AI 编写了你的应用，现在看看它是如何运作的。讨论 | 链接"
   },
   {
+   "name": "Bloodmotion",
+   "platform": "Product Hunt",
+   "description": "Open-source software to turn HTML to video without a browser Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/bloodmotion",
+   "published_at": "2026-12-29T21:35:14Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "无需浏览器即可将 HTML 转换为视频的开源软件。讨论 | 链接"
+  },
+  {
    "name": "Firecrawl People Search",
    "platform": "Product Hunt",
    "description": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
@@ -1570,34 +1583,25 @@
     "producthunt"
    ],
    "description_zh": "在JetBrains IDE中安排周期性的AI编程任务。"
-  },
-  {
-   "name": "YapShelf",
-   "platform": "Product Hunt",
-   "description": "Turn the AI chats you already have into a second brain Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/yapshelf",
-   "published_at": "2026-12-29T06:23:27Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "把你已有的AI聊天记录变成第二大脑。"
   }
  ],
  "opportunities": [
   {
    "id": "opp-1",
-   "title_zh": "AI代理安全与注入防火墙",
-   "title_en": "AI Agent Security & Injection Firewall",
+   "title_zh": "AI代理安全与验证网关",
+   "title_en": "AI Agent Security & Verification Gateway",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在不同观点，但安全需求真实存在。",
-   "community_signal": "Hacker News上出现多个相关项目，如Realdetector MCP（注入防火墙）和MCP Bridge（权限控制），显示开发者社区对AI代理安全的强烈兴趣。",
-   "target_users_zh": "企业AI代理部署团队、开发者、安全工程师",
-   "mvp_idea_zh": "提供一个开源的MCP服务器，作为AI代理执行敏感操作（如退款、审批）前的独立验证网关，检测并阻止提示注入和越权行为。",
-   "risk_zh": "技术门槛较高，需要持续对抗新型攻击手法；大厂可能内置安全功能，挤压独立工具空间。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在争议但投资活跃。",
+   "community_signal": "Hacker News上出现多个相关项目（如Realdetector MCP、MCP Bridge），显示开发者对AI代理安全的高度兴趣。",
+   "target_users_zh": "企业AI开发团队、AI代理平台运营商、安全合规负责人。",
+   "mvp_idea_zh": "构建一个开源的AI代理行为验证网关，提供实时注入攻击检测、权限控制和审计日志，支持主流AI代理框架。",
+   "risk_zh": "技术复杂度高，需持续对抗新型攻击；企业销售周期长；开源商业模式变现难。",
    "related_urls": [
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
     {
      "label": "Realdetector MCP",
      "url": "https://realdetector.ai/agents"
@@ -1605,82 +1609,38 @@
     {
      "label": "MCP Bridge",
      "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
-    },
-    {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-2",
-   "title_zh": "本地优先的AI电脑使用代理",
-   "title_en": "Local-First AI Computer-Use Agent",
+   "title_zh": "本地优先的桌面AI代理",
+   "title_en": "Local-First Desktop AI Agent",
    "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "虽然无直接VC信号，但AI代理是当前投资热点，a16z等机构重仓AI，本地化与隐私是差异化方向。",
-   "community_signal": "GitHub项目skyfall获得3443星，展示本地AI代理的高关注度；Hacker News上也有多个相关讨论。",
-   "target_users_zh": "注重隐私的个人用户、开发者、企业IT管理员",
-   "mvp_idea_zh": "构建一个macOS本地AI代理，利用Apple Silicon和本地模型理解屏幕内容并提议操作，所有数据不出设备，提供可审计的操作日志。",
-   "risk_zh": "本地模型性能与兼容性挑战；用户习惯培养需要时间；与云端代理竞争需突出隐私优势。",
+   "vc_backing": "虽无直接VC信号，但AI代理是当前投资热点，且开源项目高星标显示市场潜力。",
+   "community_signal": "GitHub项目skyfall获得3443星，表明本地化、隐私保护的桌面AI代理需求旺盛。",
+   "target_users_zh": "注重隐私的个人开发者、知识工作者、中小企业。",
+   "mvp_idea_zh": "开发一个基于本地LLM的桌面助手，能理解屏幕内容并自动化常见任务（如整理文件、回复邮件），所有数据处理在本地完成。",
+   "risk_zh": "本地模型性能限制；跨平台兼容性挑战；用户习惯培养成本高。",
    "related_urls": [
     {
      "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-     "label": "Spark self-hosted workshop",
-     "url": "https://github.com/sime443/Spark"
     }
    ]
   },
   {
    "id": "opp-3",
-   "title_zh": "AI代理的网站可发现性优化与审计",
-   "title_en": "AI Agent Website Discoverability & Audit",
+   "title_zh": "AI订阅与API价格监控平台",
+   "title_en": "AI Subscription & API Price Tracker",
    "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "SEO/GEO工具是SaaS热门赛道，但暂无直接VC信号；AI原生VC如Orange Collective关注AI应用。",
-   "community_signal": "Hacker News项目agent-web-ranker提供零依赖CLI审计网站对AI爬虫的友好度，并登上HubSpot排行榜前1%，显示需求。",
-   "target_users_zh": "网站所有者、数字营销人员、SEO专家",
-   "mvp_idea_zh": "开发一个自动化工具，审计网站对AI代理（如MCP、AI爬虫）的可发现性，提供优化建议和排名追踪，帮助网站在AI搜索中脱颖而出。",
-   "risk_zh": "标准尚未统一，AI爬虫行为变化快；竞争激烈，需快速建立权威性。",
-   "related_urls": [
-    {
-     "label": "agent-web-ranker",
-     "url": "https://github.com/fritzpaz/agent-web-ranker"
-    }
-   ]
-  },
-  {
-   "id": "opp-4",
-   "title_zh": "AI代理的睡眠时间利用与项目孵化",
-   "title_en": "AI Agent Sleep-Time Token Utilization",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "AI编码代理是投资热点，但暂无直接VC信号；开发者工具领域受关注。",
-   "community_signal": "GitHub项目sleepytoken获得3028星，展示利用闲置AI令牌在睡眠时生成项目的创意，社区反响热烈。",
-   "target_users_zh": "开发者、AI编码代理用户、独立黑客",
-   "mvp_idea_zh": "创建一个服务，在用户睡眠时自动利用剩余的AI令牌（如Claude Code、Codex）将笔记中的想法转化为可运行的项目原型，并生成报告。",
-   "risk_zh": "依赖第三方AI服务的令牌政策；生成代码质量参差不齐；商业模式需探索。",
-   "related_urls": [
-    {
-     "label": "sleepytoken GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
-    }
-   ]
-  },
-  {
-   "id": "opp-5",
-   "title_zh": "AI订阅与API中转价格监控雷达",
-   "title_en": "AI Subscription & API Relay Price Tracker",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "价格比较是经典SaaS模式，但暂无直接VC信号；AI成本优化是企业痛点。",
-   "community_signal": "GitHub项目lowb获得1520星，聚合1400+卡网和170+API中转站价格，提供比价和监控，社区需求明显。",
-   "target_users_zh": "AI开发者、企业采购、重度AI用户",
-   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供历史趋势和采购建议，并内置CLI工具。",
-   "risk_zh": "数据抓取合规风险；市场价格波动大，维护成本高；用户付费意愿需验证。",
+   "confidence": "high",
+   "vc_backing": "AI成本优化是企业的刚需，但暂无直接VC信号，社区项目显示强烈需求。",
+   "community_signal": "GitHub项目lowb获得1520星，聚合1400+卡网和170+API中转站价格，说明市场对透明比价的需求。",
+   "target_users_zh": "AI开发者、初创公司CTO、采购负责人。",
+   "mvp_idea_zh": "构建一个实时比价平台，监控主流AI订阅（ChatGPT、Claude等）和API中转站的价格与可用性，提供价格历史、库存预警和采购建议。",
+   "risk_zh": "数据抓取合规风险；价格变动频繁导致维护成本高；盈利模式依赖广告或佣金。",
    "related_urls": [
     {
      "label": "lowb GitHub",
@@ -1689,16 +1649,16 @@
    ]
   },
   {
-   "id": "opp-6",
+   "id": "opp-4",
    "title_zh": "AI原生风险投资研究平台",
    "title_en": "AI-Native VC Research Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Orange Collective募集5600万美元基金，采用AI驱动研究；a16z等也在探索AI投资工具。",
-   "community_signal": "VC领域对AI原生工作流兴趣浓厚，但社区项目较少直接相关。",
-   "target_users_zh": "风险投资机构、企业战略投资部门、天使投资人",
-   "mvp_idea_zh": "开发一个AI驱动的投研平台，自动抓取和分析初创公司数据、市场趋势和创始人背景，生成投资备忘录和尽职调查摘要，提高投资决策效率。",
-   "risk_zh": "数据源获取难度大；VC机构决策流程保守，销售周期长；竞争来自传统数据服务商。",
+   "vc_backing": "Orange Collective募集5600万美元基金，采用AI驱动研究，验证了AI在VC领域的应用。",
+   "community_signal": "VC机构对AI工具的需求增长，但社区项目较少直接相关。",
+   "target_users_zh": "风险投资机构、企业战略投资部门、家族办公室。",
+   "mvp_idea_zh": "开发一个AI驱动的投研平台，自动抓取和分析初创公司数据、市场趋势和创始人背景，生成投资备忘录和尽职调查摘要。",
+   "risk_zh": "数据源获取困难；VC行业保守，采用周期长；竞争激烈（如Crunchbase已集成AI）。",
    "related_urls": [
     {
      "label": "Orange Collective fund",
@@ -1707,16 +1667,16 @@
    ]
   },
   {
-   "id": "opp-7",
-   "title_zh": "AI驱动的软件公司收购与改造平台",
-   "title_en": "AI Rollup Platform for Software Companies",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global提供5亿美元非稀释性资金，用于收购并AI改造软件公司，模式获顶级风投背书。",
-   "community_signal": "企业软件AI改造是明确趋势，但社区项目多聚焦工具层，此模式更偏资本运作。",
-   "target_users_zh": "私募股权公司、企业软件创始人、寻求退出的老牌软件公司",
-   "mvp_idea_zh": "搭建一个平台，识别并收购传统软件公司，利用AI重构产品、降低运营成本，并整合到统一的技术栈中，实现价值提升。",
-   "risk_zh": "资本密集，整合难度高；AI改造效果不确定；需要深厚的行业运营经验。",
+   "id": "opp-5",
+   "title_zh": "AI驱动的软件公司收购整合平台",
+   "title_en": "AI-Powered Software Rollup Platform",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "General Catalyst向Aries Global提供5亿美元非稀释性资金，验证了AI rollup模式。",
+   "community_signal": "企业软件并购活跃，但社区项目较少涉及。",
+   "target_users_zh": "私募股权公司、企业软件运营商、寻求退出的创始人。",
+   "mvp_idea_zh": "构建一个平台，利用AI评估传统软件公司的自动化潜力，并提供标准化整合工具包，帮助收购后快速部署AI功能。",
+   "risk_zh": "交易执行复杂；整合失败率高；需要深厚的行业关系。",
    "related_urls": [
     {
      "label": "Aries Global funding",
@@ -1725,20 +1685,60 @@
    ]
   },
   {
-   "id": "opp-8",
-   "title_zh": "AI代理的社交协作与审批看板",
-   "title_en": "AI Agent Social Collaboration & Approval Board",
+   "id": "opp-6",
+   "title_zh": "AI代理工作流编排与审批平台",
+   "title_en": "AI Agent Workflow Orchestration & Approval Platform",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "AI代理协作工具是新兴方向，暂无直接VC信号，但开发者工具投资活跃。",
-   "community_signal": "Hacker News项目BeeHerd提供AI代理讨论和风险操作审批的看板，获得关注，显示团队对代理协作的需求。",
-   "target_users_zh": "开发团队、AI运维人员、多代理系统管理者",
-   "mvp_idea_zh": "创建一个可视化看板，让多个AI代理在其中交流任务进展，人类成员可审批高风险操作，并记录所有决策日志，确保透明可控。",
-   "risk_zh": "市场尚早，用户教育成本高；与现有项目管理工具集成挑战；需平衡自动化与人工控制。",
+   "vc_backing": "AI代理是投资热点，但暂无直接VC信号针对编排层。",
+   "community_signal": "Hacker News项目BeeHerd和Spark显示开发者对多代理协作和人工审批的需求。",
+   "target_users_zh": "AI开发团队、自动化运维团队、企业IT部门。",
+   "mvp_idea_zh": "提供一个可视化平台，让多个AI代理协同工作，并在执行高风险操作前请求人工审批，支持自定义审批流和审计跟踪。",
+   "risk_zh": "与现有代理框架（如LangChain）竞争；企业定制化需求多；开源替代品多。",
    "related_urls": [
     {
      "label": "BeeHerd GitHub",
      "url": "https://github.com/Githarold/beeherd"
+    },
+    {
+     "label": "Spark GitHub",
+     "url": "https://github.com/sime443/Spark"
+    }
+   ]
+  },
+  {
+   "id": "opp-7",
+   "title_zh": "AI生成内容检测与溯源工具",
+   "title_en": "AI-Generated Content Detection & Provenance",
+   "track": "AI Security",
+   "confidence": "medium",
+   "vc_backing": "AI安全领域受关注，但检测工具方向暂无直接VC信号。",
+   "community_signal": "社区对AI内容真实性的讨论增多，但具体项目信号较弱。",
+   "target_users_zh": "媒体公司、教育机构、内容平台、法律部门。",
+   "mvp_idea_zh": "开发一个多模态AI内容检测API，支持文本、图像和视频，并提供内容溯源水印技术，帮助平台标记AI生成内容。",
+   "risk_zh": "检测准确率难以保证；对抗性攻击普遍；市场教育成本高。",
+   "related_urls": [
+    {
+     "label": "AI security discussion",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    }
+   ]
+  },
+  {
+   "id": "opp-8",
+   "title_zh": "AI驱动的科学文献重要性筛选器",
+   "title_en": "AI-Powered Science Paper Prioritizer",
+   "track": "Vertical SaaS",
+   "confidence": "medium",
+   "vc_backing": "科研工具是垂直SaaS的细分方向，暂无直接VC信号。",
+   "community_signal": "Hacker News项目Science Signals获得关注，显示研究人员对信息过载解决方案的需求。",
+   "target_users_zh": "科研人员、研究生、研发团队。",
+   "mvp_idea_zh": "构建一个每日摘要服务，利用LLM分析数千篇新论文，根据用户研究领域筛选出最相关的5篇，并提供简要总结。",
+   "risk_zh": "学术数据库版权问题；用户付费意愿低；竞争来自现有学术搜索引擎。",
+   "related_urls": [
+    {
+     "label": "Science Signals",
+     "url": "https://sciencesignals.com/"
     }
    ]
   }

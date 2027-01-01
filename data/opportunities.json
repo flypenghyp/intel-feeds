@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:01:33Z",
+ "generated_at": "2027-01-01T04:31:15Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -979,7 +979,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1100,
+   "metric": 1104,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1019,7 +1019,7 @@
    "name": "zeeekh35k/deepseek-pojia",
    "platform": "GitHub",
    "description": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
-   "metric": 970,
+   "metric": 974,
    "metric_label": "stars",
    "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "published_at": "2026-12-23T22:15:33Z",
@@ -1131,7 +1131,7 @@
    "name": "hawerjamon/gpt-pojia",
    "platform": "GitHub",
    "description": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
-   "metric": 587,
+   "metric": 592,
    "metric_label": "stars",
    "url": "https://github.com/hawerjamon/gpt-pojia",
    "published_at": "2026-12-23T22:16:27Z",
@@ -1166,7 +1166,7 @@
    "name": "kyegomez/Open-Neon",
    "platform": "GitHub",
    "description": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Experts backbone with Gemma 4's hybrid attention",
-   "metric": 571,
+   "metric": 572,
    "metric_label": "stars",
    "url": "https://github.com/kyegomez/Open-Neon",
    "published_at": "2026-12-15T04:44:22Z",
@@ -1186,7 +1186,7 @@
    "name": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
    "platform": "Hugging Face",
    "description": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual simi",
-   "metric": 4,
+   "metric": 9,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.44359",
    "published_at": "2026-12-28T19:00:00Z",
@@ -1209,6 +1209,20 @@
     "ai"
    ],
    "description_zh": "场景图最初用于描述图像中的物体及其相互关系。此后研究者将其扩展到多视角观察的环境、随时间变化的场景，以及具身智能体进行规划和行动的状态。多模态基础模型无需显式场景图即可回答关于物体、属性及其关系的问题，因此……"
+  },
+  {
+   "name": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+   "platform": "Hugging Face",
+   "description": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during tra",
+   "metric": 2,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.49296",
+   "published_at": "2026-12-29T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "自回归视频生成器依赖先前生成的帧来维持时间连续性，但这种缓存的历史也会将生成误差传播到未来的预测中。为防止模型过度依赖不完美的历史，我们提出了 Dropout Forcing，这是一种用于长时程视频生成的简单历史正则化方法。该方法在训练过程中直接丢弃固定子集的历史键值（KV）令牌。"
   },
   {
    "name": "Image Generation Is Not Pixel Reconstruction",
@@ -1279,20 +1293,6 @@
     "ai"
    ],
    "description_zh": "数据集蒸馏（DD）将大型数据集压缩为紧凑的合成数据集，有望以一小部分训练成本获得相当的性能。这将使超参数优化和神经架构搜索即使对日益庞大的基础模型也变得可行。近期的DD方法报告了令人印象深刻的准确率，但数据集蒸馏是否真正兑现了其承诺？我们认为仅凭准确率是不够的。"
-  },
-  {
-   "name": "RoboVIF: Do Robots Follow What They Are Shown?",
-   "platform": "Hugging Face",
-   "description": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is w",
-   "metric": 1,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.35352",
-   "published_at": "2026-12-20T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "演示既能传达做什么，也能传达怎么做，包括难以用语言表达的空间和程序细节。我们正式研究视觉指令遵循（VIF）：推断视觉演示所传达的任务要求，并在智能体自身环境中完成这些要求。机器人可以在完全不遵循演示的情况下完成熟悉的任务。真正的考验在于……"
   },
   {
    "name": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
@@ -1497,19 +1497,6 @@
    "description_zh": "为每个编码智能体和工作树提供一台云端机器。讨论 | 链接"
   },
   {
-   "name": "Bloodmotion",
-   "platform": "Product Hunt",
-   "description": "Open-source software to turn HTML to video without a browser Discussion | Link",
-   "metric": 0,
-   "metric_label": "featured",
-   "url": "https://www.producthunt.com/products/bloodmotion",
-   "published_at": "2026-12-29T21:35:14Z",
-   "tags": [
-    "producthunt"
-   ],
-   "description_zh": "无需浏览器即可将 HTML 转换为视频的开源软件。讨论 | 链接"
-  },
-  {
    "name": "Firecrawl People Search",
    "platform": "Product Hunt",
    "description": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
@@ -1586,21 +1573,38 @@
     "producthunt"
    ],
    "description_zh": "通过链接分享实时编程智能体会话。"
+  },
+  {
+   "name": "GitHub Copilot Automations for JetBrains",
+   "platform": "Product Hunt",
+   "description": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
+   "metric": 0,
+   "metric_label": "featured",
+   "url": "https://www.producthunt.com/products/github-copilot",
+   "published_at": "2026-12-29T07:13:40Z",
+   "tags": [
+    "producthunt"
+   ],
+   "description_zh": "在 JetBrains IDE 中安排周期性的 AI 编程任务。讨论 | 链接"
   }
  ],
  "opportunities": [
   {
-   "id": "opp-1",
+   "id": "opp-001",
    "title_zh": "AI代理安全与验证网关",
    "title_en": "AI Agent Security & Verification Gateway",
    "track": "AI Security",
    "confidence": "high",
-   "vc_backing": "a16z等顶级风投关注AI安全，但认为需务实解决方案；近期有多个相关项目获社区关注。",
-   "community_signal": "Hacker News上多个项目（如Realdetector MCP、Igotchu）展示了对AI代理进行安全审计和注入防护的需求，GitHub上也有相关工具获得高星。",
-   "target_users_zh": "部署自主AI代理的企业（金融、客服、HR等），需要确保代理行为安全合规的团队。",
-   "mvp_idea_zh": "提供一个即插即用的MCP服务器，对AI代理的关键操作（如退款、审批）进行实时验证和注入攻击防护，并生成审计日志。",
-   "risk_zh": "技术门槛高，需持续对抗新型攻击；大厂可能内置类似功能；企业销售周期长。",
+   "vc_backing": "a16z等顶级风投持续关注AI安全领域，尽管存在争议，但投资活跃。",
+   "community_signal": "Hacker News上多个项目（如Realdetector MCP、Igotchu）显示开发者对AI代理安全审计和注入防护的需求强烈。",
+   "target_users_zh": "企业AI开发团队、安全工程师、AI代理平台运营商",
+   "mvp_idea_zh": "提供一个即插即用的MCP服务器，对AI代理的敏感操作（如退款、审批）进行实时验证和注入攻击防护，并生成审计日志。",
+   "risk_zh": "技术门槛高，需持续对抗新型攻击；大厂可能内置类似功能。",
    "related_urls": [
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
     {
      "label": "Realdetector MCP",
      "url": "https://realdetector.ai/agents"
@@ -1608,83 +1612,51 @@
     {
      "label": "Igotchu",
      "url": "https://abhijeeth12.github.io/igotchu/"
-    },
-    {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-2",
-   "title_zh": "AI代理浏览器权限管控",
-   "title_en": "AI Agent Browser Permission Control",
+   "id": "opp-002",
+   "title_zh": "AI代理的网站优化与审计工具",
+   "title_en": "AI Agent Website Optimization & Audit Tool",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "DevTools领域持续受风投关注，但此细分方向暂无直接大额融资案例。",
-   "community_signal": "Hacker News上MCP Bridge项目获得关注，允许AI代理仅访问用户允许的网站，解决安全与隐私顾虑。",
-   "target_users_zh": "使用AI代理进行网页自动化（如数据采集、测试）的开发者和企业安全团队。",
-   "mvp_idea_zh": "开发一个浏览器扩展，让用户为AI代理设置网站访问白名单，并监控代理的网页操作，防止越权访问。",
-   "risk_zh": "浏览器厂商可能推出原生功能；用户习惯培养需要时间；技术实现需兼容多种代理框架。",
+   "vc_backing": "DevTools领域持续受风投关注，如Permanent Capital Ventures专注AI初创收入持续性。",
+   "community_signal": "Hacker News上Zero-dependency工具和Igotchu等项目表明，优化网站以适应AI爬虫和代理的需求正在增长。",
+   "target_users_zh": "网站所有者、SEO专家、数字营销人员",
+   "mvp_idea_zh": "开发一个CLI工具，自动审计网站对AI代理的友好性（包括MCP支持、结构化数据、爬虫可访问性），并提供优化建议和排名追踪。",
+   "risk_zh": "市场教育成本高，需证明AI代理流量带来的实际价值；竞争可能来自传统SEO工具。",
    "related_urls": [
     {
-     "label": "MCP Bridge",
-     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
-    }
-   ]
-  },
-  {
-   "id": "opp-3",
-   "title_zh": "AI代码变更审计工具",
-   "title_en": "AI Code Change Audit Tool",
-   "track": "DevTools",
-   "confidence": "high",
-   "vc_backing": "DevTools是风投热点，AI代码审计符合趋势；General Catalyst等机构关注AI改造传统软件。",
-   "community_signal": "Hacker News上SilentDiff项目获得关注，用于审计AI编码代理的变更与用户请求的差异，防止意外修改。",
-   "target_users_zh": "使用AI编码助手（如GitHub Copilot、Cursor）的软件开发团队，尤其是对代码质量要求高的企业。",
-   "mvp_idea_zh": "构建一个工具，自动对比AI代理生成的代码变更与用户原始需求，标记出未请求的修改，并集成到CI/CD流程中。",
-   "risk_zh": "需与主流编码助手深度集成；误报可能影响用户体验；市场竞争激烈。",
-   "related_urls": [
-    {
-     "label": "SilentDiff",
-     "url": "https://cozec.github.io/silentdiff/"
+     "label": "Permanent Capital Ventures",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     },
     {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-    }
-   ]
-  },
-  {
-   "id": "opp-4",
-   "title_zh": "AI代理网站优化与排名工具",
-   "title_en": "AI Agent Website Optimization & Ranking Tool",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "Vertical SaaS受风投青睐，但此细分方向暂无直接融资案例；SEO/GEO是新兴需求。",
-   "community_signal": "Hacker News上agent-web-ranker项目获得关注，提供CLI工具审计网站对AI爬虫和MCP的友好度，并优化排名。",
-   "target_users_zh": "希望被AI代理发现和推荐的企业网站所有者、SEO专家和数字营销人员。",
-   "mvp_idea_zh": "提供一个SaaS平台，分析网站对AI代理的可访问性，给出优化建议（如结构化数据、MCP集成），并跟踪在AI代理中的排名。",
-   "risk_zh": "标准尚未统一，效果难以量化；大厂可能推出类似服务；客户教育成本高。",
-   "related_urls": [
-    {
-     "label": "agent-web-ranker",
+     "label": "Agent Web Ranker",
      "url": "https://github.com/fritzpaz/agent-web-ranker"
+    },
+    {
+     "label": "Igotchu",
+     "url": "https://abhijeeth12.github.io/igotchu/"
     }
    ]
   },
   {
-   "id": "opp-5",
-   "title_zh": "本地优先的AI桌面代理",
-   "title_en": "Local-First AI Desktop Agent",
-   "track": "DevTools",
+   "id": "opp-003",
+   "title_zh": "本地优先的桌面AI代理",
+   "title_en": "Local-First Desktop AI Agent",
+   "track": "AI Agents",
    "confidence": "high",
-   "vc_backing": "本地AI和隐私计算受关注，但此方向暂无大额融资；社区项目热度高。",
-   "community_signal": "GitHub上skyfall项目获得3445星，是一个基于Gemma和Apple Core AI的本地macOS计算机使用代理，强调数据不离开设备。",
-   "target_users_zh": "注重隐私的Mac用户、开发者、企业员工，需要自动化桌面任务但不愿使用云服务。",
-   "mvp_idea_zh": "开发一个本地运行的桌面代理，理解屏幕内容并执行自动化操作（如文件整理、数据录入），所有处理在设备端完成。",
-   "risk_zh": "性能受设备限制；跨平台支持难；用户对自动化信任度需培养。",
+   "vc_backing": "AI代理是风投热点，a16z等机构积极布局。",
+   "community_signal": "GitHub上skyfall项目获得3445星，显示对本地化、隐私保护的桌面自动化代理有强烈兴趣。",
+   "target_users_zh": "注重隐私的个人用户、开发者、企业IT管理员",
+   "mvp_idea_zh": "构建一个基于本地LLM的桌面代理，理解屏幕内容并自动执行任务（如文件整理、数据录入），所有数据留在本地。",
+   "risk_zh": "本地LLM性能限制；跨平台兼容性挑战；用户习惯培养。",
    "related_urls": [
+    {
+     "label": "a16z on AI",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
     {
      "label": "skyfall",
      "url": "https://github.com/PycKamil/skyfall"
@@ -1692,17 +1664,43 @@
    ]
   },
   {
-   "id": "opp-6",
+   "id": "opp-004",
+   "title_zh": "AI编码代理的变更审计工具",
+   "title_en": "AI Coding Agent Change Audit Tool",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "DevTools领域投资活跃，如Orange Collective新基金专注AI原生风投。",
+   "community_signal": "Hacker News上SilentDiff项目显示开发者需要审计AI编码代理所做的更改与预期是否一致。",
+   "target_users_zh": "软件开发团队、DevOps工程师、技术负责人",
+   "mvp_idea_zh": "提供一个工具，自动对比AI编码代理生成的代码变更与用户指令，标记出未请求的修改，并集成到CI/CD流程中。",
+   "risk_zh": "需与主流编码代理（如GitHub Copilot）集成；误报可能影响用户体验。",
+   "related_urls": [
+    {
+     "label": "Orange Collective",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "SilentDiff",
+     "url": "https://cozec.github.io/silentdiff/"
+    }
+   ]
+  },
+  {
+   "id": "opp-005",
    "title_zh": "AI订阅与API价格比较平台",
    "title_en": "AI Subscription & API Price Comparison Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "暂无直接风投信号，但AI成本优化是热点；社区项目显示需求。",
-   "community_signal": "GitHub上lowb项目获得1520星，聚合1400+卡网和39500+商品报价，对比ChatGPT、Claude等订阅价格和API中转站可用率。",
-   "target_users_zh": "AI开发者、团队采购者、重度AI用户，需要优化AI工具订阅和API成本。",
-   "mvp_idea_zh": "构建一个比价平台，实时监控各AI订阅和API中转站的价格与可用性，提供采购建议和自动切换功能。",
-   "risk_zh": "数据收集难度大；价格变动频繁；商业模式依赖佣金或订阅，用户付费意愿不确定。",
+   "vc_backing": "Vertical SaaS受风投青睐，如Sequoia投资印度创始人。",
+   "community_signal": "GitHub上lowb项目获得1520星，聚合了1400+卡网和39500+商品报价，显示市场对AI服务比价的需求。",
+   "target_users_zh": "AI开发者、初创公司、企业采购部门",
+   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供采购建议和价格历史。",
+   "risk_zh": "数据收集难度大；价格变动频繁；盈利模式依赖佣金或订阅。",
    "related_urls": [
+    {
+     "label": "Sequoia India fund",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    },
     {
      "label": "lowb",
      "url": "https://github.com/xuliang2024/lowb"
@@ -1710,35 +1708,65 @@
    ]
   },
   {
-   "id": "opp-7",
-   "title_zh": "AI长文编辑助手",
-   "title_en": "AI Long-Form Editing Assistant",
-   "track": "Vertical SaaS",
+   "id": "opp-006",
+   "title_zh": "AI驱动的长文编辑助手",
+   "title_en": "AI-Powered Long-Form Editing Assistant",
+   "track": "AI Applications",
    "confidence": "medium",
-   "vc_backing": "内容创作工具受风投关注，但此细分方向暂无直接融资；社区有需求信号。",
-   "community_signal": "Hacker News上autoeditor.app项目获得关注，声称解决AI长文编辑的痛点。",
-   "target_users_zh": "作家、编辑、内容营销人员、学术研究者等需要处理长文档的专业人士。",
-   "mvp_idea_zh": "开发一个AI编辑工具，专注于长文档的结构优化、连贯性检查和风格统一，提供交互式修改建议。",
-   "risk_zh": "与通用AI写作工具竞争；用户对AI编辑质量要求高；需大量训练数据。",
+   "vc_backing": "AI应用层投资活跃，如Khosla Ventures新基金。",
+   "community_signal": "Hacker News上AutoEditor项目针对AI长文编辑的痛点，获得关注。",
+   "target_users_zh": "内容创作者、编辑、记者、营销人员",
+   "mvp_idea_zh": "开发一个AI编辑工具，专注于长文档的结构优化、连贯性检查和风格统一，支持多人协作和版本对比。",
+   "risk_zh": "竞争激烈（如Grammarly、Notion AI）；需在长文本处理上建立技术壁垒。",
    "related_urls": [
     {
-     "label": "autoeditor.app",
+     "label": "Khosla Ventures",
+     "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    },
+    {
+     "label": "AutoEditor",
      "url": "https://www.autoeditor.app/"
     }
    ]
   },
   {
-   "id": "opp-8",
-   "title_zh": "AI代理记忆增强层",
-   "title_en": "AI Agent Memory Augmentation Layer",
-   "track": "DevTools",
+   "id": "opp-007",
+   "title_zh": "AI代理的浏览器安全桥接",
+   "title_en": "Secure Browser Bridge for AI Agents",
+   "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "AI基础设施受风投关注，但记忆层细分方向暂无大额融资；社区项目显示探索。",
-   "community_signal": "Hacker News上Reweave项目获得关注，为LLM添加记忆层编码器，解决对话AI的记忆问题。",
-   "target_users_zh": "构建对话AI应用的开发者，需要长期记忆和上下文连贯性的团队。",
-   "mvp_idea_zh": "提供一个API或SDK，为LLM应用添加可扩展的记忆层，支持长期记忆存储和检索，提升对话连贯性。",
-   "risk_zh": "技术实现复杂；与现有LLM集成需适配；大厂可能推出类似功能。",
+   "vc_backing": "AI安全是风投关注点，a16z等有布局。",
+   "community_signal": "Hacker News上MCP Bridge项目允许AI代理在用户许可的网站上使用Chrome，显示对安全控制的需求。",
+   "target_users_zh": "企业IT管理员、AI代理开发者、安全团队",
+   "mvp_idea_zh": "提供一个浏览器扩展和本地服务，让AI代理只能访问用户白名单中的网站，并记录所有操作，防止数据泄露。",
+   "risk_zh": "浏览器厂商可能推出类似功能；需确保扩展的安全性和性能。",
    "related_urls": [
+    {
+     "label": "a16z on AI security",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+     "label": "MCP Bridge",
+     "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+    }
+   ]
+  },
+  {
+   "id": "opp-008",
+   "title_zh": "AI代理的长期记忆层",
+   "title_en": "Long-Term Memory Layer for AI Agents",
+   "track": "AI Infrastructure",
+   "confidence": "medium",
+   "vc_backing": "AI基础设施受风投关注，如T. Rowe Price投资晚期初创。",
+   "community_signal": "Hacker News上Reweave项目针对对话AI的记忆问题，显示对记忆增强LLM的兴趣。",
+   "target_users_zh": "AI应用开发者、聊天机器人公司、企业客服系统",
+   "mvp_idea_zh": "提供一个API服务，为LLM应用添加可扩展的长期记忆层，支持记忆的存储、检索和更新，提升对话连贯性。",
+   "risk_zh": "技术复杂，需平衡记忆准确性和延迟；大厂可能提供类似解决方案。",
+   "related_urls": [
+    {
+     "label": "T. Rowe Price fund",
+     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
     {
      "label": "Reweave",
      "url": "https://cosenselabs.com/"

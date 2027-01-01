@@ -1,14 +1,11 @@
 {
- "generated_at": "2027-01-01T21:31:04Z",
+ "generated_at": "2027-01-01T22:00:58Z",
  "count": 1200,
- "fresh": 644,
- "ok_sources": 34,
+ "fresh": 696,
+ "ok_sources": 37,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "UN News: not well-formed (invalid token): line 1, column 0",
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -287,9 +284,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -297,9 +294,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "error",
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "status": "ok",
+   "count": 22,
+   "error": ""
   },
   {
    "id": "gh_noaa",
@@ -387,9 +384,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -514,6 +511,338 @@
  ],
  "items": [
   {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
+   "url": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
+   "summary": "Climate scientist Benjamin Horton expected frostbite warnings when he stepped onto an Antarctic ice sheet, not temperatures of 16.6 degrees Celsius (61.89 Fahrenheit) that had him taking off his hat, gloves and jacket. In what is supposed to be the coldest place on Earth, the dean of the school of energy and environment at City University of Hong Kong photog",
+   "published_at": "2027-01-01T22:00:18Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "6c49cf0555ee",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "气候异常可能强化碳政策与贸易壁垒预期，影响跨境资本流动与避险资产配置。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T22:00:18Z",
+   "title_zh": "南极出现16.6摄氏度高温：本·霍顿重返最冷大陆的警示",
+   "summary_zh": "气候科学家本杰明·霍顿原本预期在南极冰盖会收到冻伤警告，却遭遇16.6摄氏度高温，不得不摘下帽子、手套并脱掉外套。作为香港城市大学能源与环境学院院长，他在本应是地球最冷之地的经历引发对气候变化的关注。",
+   "ai_analysis": {
+    "impact": "气候风险叙事升温，或影响政策与市场情绪。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "resources",
+     "finance"
+    ],
+    "action": "关注气候政策动向及黄金、外汇与股指的避险反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_oilprice",
+   "source_name": "OilPrice",
+   "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+   "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+   "summary": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years w",
+   "published_at": "2027-01-01T22:00:00Z",
+   "category_hint": "resources",
+   "score_hint": 54,
+   "domain": "resources",
+   "id": "8c937a603bf1",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "原油与能源",
+    "关键矿产"
+   ],
+   "financial_impact": "外交与国防政策不确定性可能影响能源、关键矿产价格及通胀预期。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T22:00:00Z",
+   "title_zh": "民主党准备挑战特朗普对美国外交政策的主导",
+   "summary_zh": "第120届美国国会将于1月3日宣誓就职，民主党将控制参众两院，拥有数十年来最大的众议院多数和自2009年以来最大的参议院多数，在华盛顿围绕特朗普外交与国防政策的争论中开辟新战线。",
+   "ai_analysis": {
+    "impact": "美国政策博弈加剧，能源与矿产供应链预期波动。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "military",
+     "resources"
+    ],
+    "action": "跟踪国会立法进展及原油、关键矿产价格反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Every major Wall Street S&P 500 price target for 2027",
+   "url": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+   "summary": "Goldman sees 8,700 and JPMorgan sees 7,700. Here’s where 16 other Wall Street targets land after a rough end to 2026.",
+   "published_at": "2027-01-01T21:50:35Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "64fac8515218",
+   "place": "Wall Street",
+   "region": "North America",
+   "lat": 40.7074,
+   "lng": -74.0113,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "机构目标价分歧可能传导至股指、利率与外汇市场波动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:50:35Z",
+   "title_zh": "华尔街各大机构2027年标普500目标价汇总",
+   "summary_zh": "高盛看至8700点，摩根大通看至7700点。在2026年末表现疲软之后，另有16家华尔街机构的目标价出炉。",
+   "ai_analysis": {
+    "impact": "市场预期分化，股指波动风险上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "对比机构目标价与当前点位，评估股指回调风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "published_at": "2027-01-01T21:48:47Z",
+   "category_hint": "military",
+   "score_hint": 56,
+   "domain": "military",
+   "title_zh": "龙卷风袭击洛杉矶，强风暴扰乱加州新年庆祝",
+   "summary_zh": "南加州面临持续强降雨、大风与潜在洪水，新年活动受扰。",
+   "ai_analysis": {
+    "impact": "局部供应链与能源设施受扰，市场情绪偏谨慎。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪灾情与能源供应，关注保险与航运风险。"
+   },
+   "financial_impact": "灾害或扰动能源与保险，推升避险需求。",
+   "ai_enriched": true,
+   "id": "616f10f19979",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:48:47Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+   "url": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc&.tsrc=rss",
+   "summary": "Key TakeawaysModerna (MRNA) closed at $255. 01 on December 31 after gaining approximately 765% in 2026.",
+   "published_at": "2027-01-01T21:35:34Z",
+   "category_hint": "finance",
+   "score_hint": 46,
+   "domain": "finance",
+   "id": "0c2641f85fd7",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "个股大幅波动可能影响生物医药板块与相关股指情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:35:34Z",
+   "title_zh": "Moderna被称将成全球最有价值药企，礼来是拦路虎",
+   "summary_zh": "要点：Moderna（MRNA）12月31日收于255.01美元，2026年累计上涨约765%。史蒂夫·韦斯称其将成为全球最有价值的制药公司，但礼来构成竞争障碍。",
+   "ai_analysis": {
+    "impact": "高估值个股波动加剧，板块情绪敏感。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注Moderna与礼来的竞争进展及估值回调风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+   "url": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
+   "summary": "H&R Block's stock swung from a spring slump driven by AI fears to a November high, yet one window of returns stands out. Can a tax-prep giant trading at a bargain multiple keep outrunning the market while robots eye its simplest returns?",
+   "published_at": "2027-01-01T21:33:45Z",
+   "category_hint": "finance",
+   "score_hint": 55,
+   "domain": "finance",
+   "id": "07d546e6e0bb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "financial_impact": "AI对传统服务业的替代预期可能影响相关个股与板块估值。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:33:45Z",
+   "title_zh": "报税季将至：五年前投入H&R Block的1000美元已翻倍有余",
+   "summary_zh": "H&R Block股价从AI担忧引发的春季低迷反弹至11月高点，但某段回报窗口表现突出。这家估值偏低的报税巨头能否继续跑赢市场，同时机器人正觊觎其最简单的报税业务。",
+   "ai_analysis": {
+    "impact": "AI替代叙事影响传统服务股估值。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "ai"
+    ],
+    "action": "关注AI报税工具进展及H&R Block业绩指引。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+   "published_at": "2027-01-01T21:28:26Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "title_zh": "特朗普升级对加贸易战，卡尼考虑反制",
+   "summary_zh": "白宫提高加拿大汽车关税，许多加拿大人表示宁愿坚守立场也不屈服于胁迫。",
+   "ai_analysis": {
+    "impact": "加美贸易冲突加剧，避险资产受支撑，汽车与能源供应链承压。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "military"
+    ],
+    "action": "关注黄金与能源走势，警惕股指波动。"
+   },
+   "financial_impact": "贸易摩擦升级可能推升避险情绪并扰动能源与股指。",
+   "ai_enriched": true,
+   "id": "26ac326437d3",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:28:26Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "French police investigate new year explosion that injured dozens",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+   "published_at": "2027-01-01T21:27:54Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "f8233e434cb9",
+   "place": "France",
+   "region": "Europe",
+   "lat": 46.2276,
+   "lng": 2.2137,
+   "financial_assets": [
+    "关键矿产",
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "安全事件可能推升避险情绪并扰动能源与航运预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:27:54Z",
+   "title_zh": "法国警方调查致数十人受伤的新年爆炸事件",
+   "summary_zh": "法国北部新年前夜发生爆炸，造成36人受伤，警方正在检查残骸并展开调查。",
+   "ai_analysis": {
+    "impact": "欧洲安全风险上升，避险资产或受支撑。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注事件定性及黄金、原油的避险反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+   "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+   "summary": "As U.S. trade tensions with China escalate, investors found rare-earth stocks especially alluring.",
+   "published_at": "2027-01-01T21:20:02Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "id": "cb15ac502688",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "稀土与关键矿产板块受贸易摩擦驱动，可能影响相关股指与外汇。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T21:20:02Z",
+   "title_zh": "Critical Metals股价本周飙升27%的原因",
+   "summary_zh": "随着美国与中国贸易紧张升级，投资者对稀土类股票尤其青睐。",
+   "ai_analysis": {
+    "impact": "中美贸易摩擦推升稀土股热度。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "resources",
+     "finance"
+    ],
+    "action": "跟踪中美贸易措施及稀土供应链政策变化。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_verge",
    "source_name": "The Verge",
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -523,20 +852,6 @@
    "category_hint": "ai",
    "score_hint": 60,
    "domain": "ai",
-   "id": "51d23a277cd2",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "或加剧AI硬件与数据安全担忧，短期扰动AI与半导体板块情绪。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T21:08:31Z",
    "title_zh": "Plaud承认黑客可能访问用户私人录音与对话",
    "summary_zh": "AI语音记录设备品牌Plaud宣布发生数据泄露，黑客可能已获取用户的完整录音、转录文本及AI摘要，涉及隐私与数据安全风险。",
    "ai_analysis": {
@@ -548,7 +863,21 @@
     ],
     "action": "关注Plaud及同类AI硬件厂商的合规与安全披露，评估AI与半导体板块情绪波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "或加剧AI硬件与数据安全担忧，短期扰动AI与半导体板块情绪。",
+   "ai_enriched": true,
+   "id": "51d23a277cd2",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T21:08:31Z"
   },
   {
    "source": "gh_bbc",
@@ -1362,43 +1691,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-30T19:23:44Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-   "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-   "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
-   "published_at": "2027-01-01T19:19:33Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "特朗普升级对加贸易战，卡尼考虑反制",
-   "summary_zh": "白宫提高加拿大汽车关税，许多加拿大人表示宁愿坚守立场也不屈服于胁迫。",
-   "ai_analysis": {
-    "impact": "加美贸易冲突加剧，避险资产受支撑，汽车与能源供应链承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "military"
-    ],
-    "action": "关注黄金与能源走势，警惕股指波动。"
-   },
-   "financial_impact": "贸易摩擦升级可能推升避险情绪并扰动能源与股指。",
-   "ai_enriched": true,
-   "id": "26ac326437d3",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T19:19:33Z"
   },
   {
    "source": "gh_aljazeera",
@@ -3122,43 +3414,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-30T16:42:19Z"
-  },
-  {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "published_at": "2027-01-01T16:37:30Z",
-   "category_hint": "military",
-   "score_hint": 56,
-   "domain": "military",
-   "title_zh": "龙卷风袭击洛杉矶，强风暴扰乱加州新年庆祝",
-   "summary_zh": "南加州面临持续强降雨、大风与潜在洪水，新年活动受扰。",
-   "ai_analysis": {
-    "impact": "局部供应链与能源设施受扰，市场情绪偏谨慎。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪灾情与能源供应，关注保险与航运风险。"
-   },
-   "financial_impact": "灾害或扰动能源与保险，推升避险需求。",
-   "ai_enriched": true,
-   "id": "616f10f19979",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-30T16:37:30Z"
   },
   {
    "source": "gh_investing",
@@ -44091,266 +44346,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T00:00:21Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
-   "summary": "American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and firing the first shot does not guarantee the power to define the endgame,” according to Li Bingshuo, an assistant researcher at the Institute of W",
-   "published_at": "2026-12-31T00:00:16Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "中国研究称美企与三国成伊朗战争主要受益者",
-   "summary_zh": "一项中国研究认为，美国企业、俄罗斯、土耳其和阿曼是美国与以色列对伊朗军事行动的主要受益方，并指出发动战争者未必获利，先开火也不保证掌控结局。",
-   "ai_analysis": {
-    "impact": "中东冲突受益方格局或改变能源与资本流向预期。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources"
-    ],
-    "action": "关注中东局势与能源、避险资产联动。"
-   },
-   "financial_impact": "地缘冲突推升避险与能源波动，关注黄金、债市、外汇与股指。",
-   "ai_enriched": true,
-   "id": "3e70f3bddcc7",
-   "place": "Russia",
-   "region": "Europe",
-   "lat": 61.524,
-   "lng": 105.3188,
-   "financial_assets": [
-    "黄金与避险",
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T00:00:16Z"
-  },
-  {
-   "source": "gh_cisa_kev",
-   "source_name": "CISA KEV",
-   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-   "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API appli",
-   "published_at": "2026-12-31T00:00:00Z",
-   "category_hint": "cyber",
-   "score_hint": 95,
-   "domain": "cyber",
-   "title_zh": "CVE-2026-160777：HaloPSA认证绕过漏洞",
-   "summary_zh": "HaloPSA的/api/Tickets端点存在认证绕过，未授权攻击者可访问工单导入功能并以数据库权限执行SQL，可能创建管理员API应用。",
-   "ai_analysis": {
-    "impact": "高危漏洞可致未授权访问与数据风险。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "cyber",
-     "finance"
-    ],
-    "action": "尽快修补HaloPSA并排查异常API访问。"
-   },
-   "financial_impact": "关键服务漏洞或引发数据泄露与合规成本。",
-   "ai_enriched": true,
-   "id": "c9e1c9c4bc4b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-   "published_at": "2026-12-31T00:00:00Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "伊朗战争直播：更多油轮在霍尔木兹海峡触雷起火",
-   "summary_zh": "霍尔木兹海峡更多油轮触雷起火，特朗普将就伊朗作战与团队会商。",
-   "ai_analysis": {
-    "impact": "能源运输中断风险上升，全球油价与航运保险费或飙升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "trade",
-     "finance"
-    ],
-    "action": "密切跟踪霍尔木兹海峡通航与油价、运价波动。"
-   },
-   "financial_impact": "海峡风险推升避险与油价、运价，关注黄金与避险、海运运价、原油与能源。",
-   "ai_enriched": true,
-   "id": "bdfc6f5e807e",
-   "place": "Strait of Hormuz",
-   "region": "Middle East",
-   "lat": 26.5667,
-   "lng": 56.25,
-   "financial_assets": [
-    "黄金与避险",
-    "海运运价",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_oilprice",
-   "source_name": "OilPrice",
-   "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-   "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
-   "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2 oilfields. ExxonMobil’s contract for Majnoon targets production ",
-   "published_at": "2026-12-31T00:00:00Z",
-   "category_hint": "resources",
-   "score_hint": 59,
-   "domain": "resources",
-   "title_zh": "埃克森与雪佛龙或重塑伊拉克石油前景",
-   "summary_zh": "伊拉克推动OPEC+提高配额至每日590万桶，并设2030—2032年国内产能达每日1000万桶目标；巴格达上周与埃克森美孚、雪佛龙签约开发Majnoon与West Qurna 2油田。",
-   "ai_analysis": {
-    "impact": "伊拉克增产与美企介入或增加中长期原油供给。",
-    "direction": "watch",
-    "cross_domain": [
-     "resources",
-     "trade"
-    ],
-    "action": "跟踪OPEC+配额谈判与油田开发进度。"
-   },
-   "financial_impact": "原油供给预期变化影响油价与通胀预期，关注能源与关键矿产。",
-   "ai_enriched": true,
-   "id": "a6c75841395b",
-   "place": "Iraq",
-   "region": "Middle East",
-   "lat": 33.2232,
-   "lng": 43.6793,
-   "financial_assets": [
-    "原油与能源",
-    "关键矿产"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_wsj",
-   "source_name": "WSJ World",
-   "title": "America’s Fight With Canada Has a Surprise Winner: China",
-   "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews",
-   "summary": "Beijing seizes an opening as Mark Carney tries to steer “middle powers” away from their dependency on the U.S. economy and dollar.",
-   "published_at": "2026-12-31T00:00:00Z",
-   "category_hint": "finance",
-   "score_hint": 57,
-   "domain": "finance",
-   "title_zh": "美加争端出人意料的赢家：中国",
-   "summary_zh": "卡尼试图引导中等国家摆脱对美经济与美元依赖，北京借机扩大影响力。",
-   "ai_analysis": {
-    "impact": "去美元化与中等国家联盟或重塑贸易与货币格局。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注美加关系与中等国家货币合作动向。"
-   },
-   "financial_impact": "地缘经济格局变化或影响美元与资本流动，关注外汇市场与全球主要股指。",
-   "ai_enriched": true,
-   "id": "3574e895ea27",
-   "place": "Beijing",
-   "region": "East Asia",
-   "lat": 39.9042,
-   "lng": 116.4074,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T00:00:00Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
-   "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
-   "published_at": "2026-12-30T23:51:20Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "title_zh": "标普500与纳指连续第三日下跌，科技股走弱，美联储纪要显示通胀黏性",
-   "summary_zh": "美联储12月纪要显示一致支持加息25个基点，并预期2027年继续加息，科技股承压。",
-   "ai_analysis": {
-    "impact": "利率上行与通胀黏性加大估值压力，市场波动上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注美联储加息路径与科技股回调风险。"
-   },
-   "financial_impact": "加息预期压制股指与科技股，关注利率与债市、全球主要股指、外汇市场。",
-   "ai_enriched": true,
-   "id": "e963cb84b94c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:51:20Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Sanmina chief accounting officer to resign, CFO named interim replacement",
-   "url": "https://www.investing.com/news/sec-filings/sanmina-chief-accounting-officer-to-resign-cfo-named-interim-replacement-93CH-5108365",
-   "summary": "",
-   "published_at": "2026-12-30T23:49:48Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "b11fee8c2fa8",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "公司治理变动或影响投资者信心，关注股指与外汇。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T23:49:48Z",
-   "title_zh": "Sanmina首席会计官辞职，CFO暂代",
-   "summary_zh": "Sanmina首席会计官将辞职，首席财务官被任命为临时接任者。",
-   "ai_analysis": {
-    "impact": "财务高管变动带来短期治理不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注公司后续财报与内控披露。"
-   },
-   "ai_enriched": true
   }
  ]
 }

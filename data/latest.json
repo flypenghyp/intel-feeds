@@ -1,9 +1,11 @@
 {
- "generated_at": "2027-01-01T03:57:07Z",
+ "generated_at": "2027-01-01T04:01:02Z",
  "count": 1200,
- "fresh": 741,
- "ok_sources": 39,
- "errors": [],
+ "fresh": 701,
+ "ok_sources": 38,
+ "errors": [
+  "GDACS: The read operation timed out"
+ ],
  "sources_meta": [
   {
    "id": "gh_cisa_kev",
@@ -271,9 +273,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "gh_reliefweb",
@@ -508,6 +510,83 @@
  ],
  "items": [
   {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "What is the arts body China’s first lady Peng Liyuan helps lead?",
+   "url": "https://www.scmp.com/news/china/politics/article/3379958/what-arts-body-chinas-first-lady-peng-liyuan-helps-lead",
+   "summary": "Videos of attendees dancing after the latest national congress of the China Federation of Literary and Art Circles (CFLAC) went viral on Chinese social media last month, renewing curiosity about an organisation little known outside the Chinese cultural world but whose role extends well beyond the arts to Beijing’s broader ideological agenda. Concluding at th",
+   "published_at": "2027-01-01T04:00:17Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "id": "4dab43833ba9",
+   "place": "Beijing",
+   "region": "East Asia",
+   "lat": 39.9042,
+   "lng": 116.4074,
+   "financial_assets": [
+    "利率与债市",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "文化意识形态政策或影响文化传媒板块估值与外资情绪，间接影响跨境资本流动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T04:00:17Z",
+   "title_zh": "中国第一夫人彭丽媛参与领导的艺术机构是什么？",
+   "summary_zh": "中国文联全国代表大会后与会者跳舞视频在社交媒体走红，引发外界对这一鲜为人知但深度参与意识形态议程的机构关注。",
+   "ai_analysis": {
+    "impact": "文化政策信号，对市场直接影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "culture",
+     "policy"
+    ],
+    "action": "关注文化领域政策动向及传媒板块情绪变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "North Korea’s Kim vows ‘all possible support’ for Putin – at what price?",
+   "url": "https://www.scmp.com/week-asia/politics/article/3380018/north-koreas-kim-vows-all-possible-support-putin-what-price",
+   "summary": "Despite renewed pledges of solidarity, the scale of North Korea’s continued backing for Russia’s war in Ukraine in 2027 will hinge on what Moscow delivers in return, analysts say. In a New Year message to Russian President Vladimir Putin on Wednesday, North Korean leader Kim Jong-un vowed “all possible support” for Russia as Pyongyang, Moscow and Beijing dra",
+   "published_at": "2027-01-01T03:58:20Z",
+   "category_hint": "trade",
+   "score_hint": 68,
+   "domain": "trade",
+   "id": "9f93619c57c8",
+   "place": "Pyongyang",
+   "region": "East Asia",
+   "lat": 39.0392,
+   "lng": 125.7625,
+   "financial_assets": [
+    "黄金与避险",
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘风险或推升黄金、原油与海运运价，扰动外汇与全球股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-06-30T03:58:20Z",
+   "title_zh": "金正恩承诺对普京提供“一切可能支持”——代价几何？",
+   "summary_zh": "朝鲜重申对俄支持，但2027年援助规模取决于莫斯科回报，朝俄中三方互动值得关注。",
+   "ai_analysis": {
+    "impact": "地缘政治风险上升，避险资产受益。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy",
+     "shipping"
+    ],
+    "action": "关注黄金、原油及海运运价波动，评估避险配置。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_ft",
    "source_name": "Financial Times",
    "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
@@ -553,19 +632,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "72366b4970fb",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "短期对股指、利率与外汇影响有限，主要影响AI板块情绪与合规成本预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T03:18:19Z",
    "title_zh": "Anthropic将在隐私事件后审计数据实践与供应商关系",
    "summary_zh": "Anthropic宣布在发生隐私事件后，对其数据实践及供应商关系开展审计，以排查数据合规与第三方风险。",
    "ai_analysis": {
@@ -577,7 +643,20 @@
     ],
     "action": "关注AI合规监管动向及科技板块情绪波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "短期对股指、利率与外汇影响有限，主要影响AI板块情绪与合规成本预期。",
+   "ai_enriched": true,
+   "id": "72366b4970fb",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T03:18:19Z"
   },
   {
    "source": "gh_scmp",
@@ -2625,7 +2704,7 @@
   {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
-   "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+   "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
    "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
    "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
    "published_at": "2027-01-01T00:16:17Z",
@@ -4909,6 +4988,41 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
+   "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+   "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
+   "published_at": "2026-12-31T22:15:04Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Rithm跌幅超大盘",
+   "summary_zh": "Rithm收于8.28美元，较前一日下跌2.24%。",
+   "ai_analysis": {
+    "impact": "抵押贷款相关板块走弱。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率敏感型金融股。"
+   },
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "1c5cce4fdab3",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:04Z"
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
    "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
    "url": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
    "summary": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
@@ -5089,41 +5203,6 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
-   "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
-   "published_at": "2026-12-31T22:15:04Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Rithm跌幅超大盘",
-   "summary_zh": "Rithm收于8.28美元，较前一日下跌2.24%。",
-   "ai_analysis": {
-    "impact": "抵押贷款相关板块走弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率敏感型金融股。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "1c5cce4fdab3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
    "title": "Why ATI (ATI) Dipped More Than Broader Market Today",
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-ati-ati-dipped-more-221504104.html?.tsrc=rss",
    "summary": "In the latest trading session, ATI (ATI) closed at $215.17, marking a -3.39% move from the previous day.",
@@ -5160,41 +5239,6 @@
   {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
-   "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
-   "summary": "Annaly Capital Management (NLY) closed at $17.1 in the latest trading session, marking a -3.77% move from the prior day.",
-   "published_at": "2026-12-31T22:15:03Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Annaly Capital跌幅超大盘",
-   "summary_zh": "Annaly Capital收于17.1美元，较前一日下跌3.77%。",
-   "ai_analysis": {
-    "impact": "抵押REIT受利率预期拖累。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注利率与MBS市场走势。"
-   },
-   "financial_impact": "个股短期承压。",
-   "ai_enriched": true,
-   "id": "6e4dd9a21848",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T22:15:03Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
    "title": "Dropbox (DBX) Suffers a Larger Drop Than the General Market: Key Insights",
    "url": "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-suffers-larger-drop-221503978.html?.tsrc=rss",
    "summary": "The latest trading day saw Dropbox (DBX) settling at $35.57, representing a -1.08% change from its previous close.",
@@ -5226,6 +5270,41 @@
    "signal_level": "normal",
    "expires_at": "2027-06-29T22:15:03Z",
    "ai_enriched": false
+  },
+  {
+   "source": "gh_yahoo",
+   "source_name": "Yahoo Finance",
+   "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
+   "summary": "Annaly Capital Management (NLY) closed at $17.1 in the latest trading session, marking a -3.77% move from the prior day.",
+   "published_at": "2026-12-31T22:15:03Z",
+   "category_hint": "finance",
+   "score_hint": 51,
+   "domain": "finance",
+   "title_zh": "Annaly Capital跌幅超大盘",
+   "summary_zh": "Annaly Capital收于17.1美元，较前一日下跌3.77%。",
+   "ai_analysis": {
+    "impact": "抵押REIT受利率预期拖累。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注利率与MBS市场走势。"
+   },
+   "financial_impact": "个股短期承压。",
+   "ai_enriched": true,
+   "id": "6e4dd9a21848",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-29T22:15:03Z"
   },
   {
    "source": "gh_yahoo",
@@ -44125,78 +44204,6 @@
      "finance"
     ],
     "action": "关注英股与英镑联动。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Spain stocks higher at close of trade; IBEX 35 up 0.05%",
-   "url": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647",
-   "summary": "",
-   "published_at": "2026-12-30T17:08:44Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "d898bfd90616",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "小幅上涨，市场情绪平稳。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T17:08:44Z",
-   "title_zh": "西班牙股市收高，IBEX 35指数涨0.05%",
-   "summary_zh": "西班牙股市收盘上涨，IBEX 35指数上涨0.05%。",
-   "ai_analysis": {
-    "impact": "西股小幅收涨。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注欧股整体走势。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Portugal stocks higher at close of trade; PSI up 0.09%",
-   "url": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-009-5107646",
-   "summary": "",
-   "published_at": "2026-12-30T17:08:19Z",
-   "category_hint": "finance",
-   "score_hint": 56,
-   "domain": "finance",
-   "id": "e6d6d7ebd1c0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "小幅上涨，市场情绪平稳。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-28T17:08:19Z",
-   "title_zh": "葡萄牙股市收高，PSI指数涨0.09%",
-   "summary_zh": "葡萄牙股市收盘上涨，PSI指数上涨0.09%。",
-   "ai_analysis": {
-    "impact": "葡股小幅收涨。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注欧股整体走势。"
    },
    "ai_enriched": true
   }

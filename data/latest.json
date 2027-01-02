@@ -1,11 +1,12 @@
 {
- "generated_at": "2027-01-02T04:01:02Z",
+ "generated_at": "2027-01-02T04:30:54Z",
  "count": 1200,
- "fresh": 691,
- "ok_sources": 37,
+ "fresh": 668,
+ "ok_sources": 36,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
   {
@@ -75,7 +76,7 @@
    "url": "https://www.twz.com/feed",
    "homepage": "https://www.twz.com",
    "status": "ok",
-   "count": 12,
+   "count": 13,
    "error": ""
   },
   {
@@ -205,7 +206,7 @@
    "url": "https://www.ft.com/rss/home",
    "homepage": "https://www.ft.com",
    "status": "ok",
-   "count": 9,
+   "count": 8,
    "error": ""
   },
   {
@@ -294,9 +295,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "ok",
-   "count": 23,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "id": "gh_noaa",
@@ -511,164 +512,125 @@
  ],
  "items": [
   {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Key laws in Hong Kong that will take effect or be scrutinised by Legco in 2027",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380101/key-laws-hong-kong-will-take-effect-or-be-scrutinised-legco-2027",
-   "summary": "As 2027 begins, Hong Kong will see several significant new laws take effect, including enforcement against notorious unregistered subdivided flats that have long plagued the city, and subsidiary legislation to accelerate the Northern Metropolis megaproject. The Legislative Council is also preparing for a heavy workload in the coming year, with the government",
-   "published_at": "2027-01-02T04:00:31Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "id": "b48b793d4624",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
+   "source": "gh_twz",
+   "source_name": "The War Zone",
+   "title": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+   "url": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
+   "summary": "The island was a logical choice for the GBU-43 MOAB due to a number of factors, with access to it being the most important. The post This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf appeared first on TWZ .",
+   "published_at": "2027-01-02T04:26:23Z",
+   "category_hint": "military",
+   "score_hint": 61,
+   "domain": "military",
+   "id": "45e1fc3cf6a9",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
    "financial_assets": [
-    "利率与债市",
-    "外汇市场",
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "政策与监管变化或影响跨境资本流动及市场预期。",
+   "financial_impact": "地缘冲突升级或推升避险资产并扰动能源与航运。",
    "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T04:00:31Z",
-   "title_zh": "香港2027年多项重要法律生效或提交立法会审议",
-   "summary_zh": "2027年起香港将实施多项新法，包括打击长期存在的未登记劏房，以及加快北部都会区大型项目的附属法例；立法会预计将面临繁重审议工作。",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:26:23Z",
+   "title_zh": "美军GBU-43“炸弹之母”打击伊朗革命卫队波斯湾岛屿据点",
+   "summary_zh": "报道称美军使用GBU-43大型空爆弹打击伊朗革命卫队在波斯湾岛屿的据点，岛屿可达性是选择该目标的关键因素。",
    "ai_analysis": {
-    "impact": "关注香港监管与基建政策对利率、外汇及股指的潜在扰动。",
-    "direction": "watch",
+    "impact": "波斯湾军事打击加剧中东紧张，原油与航运风险溢价上升。",
+    "direction": "risk-up",
     "cross_domain": [
-     "trade",
-     "real_estate",
-     "policy"
+     "finance",
+     "trade"
     ],
-    "action": "跟踪立法会审议进度及北部都会区相关法例落地节奏。"
+    "action": "关注原油、黄金及海运运价波动，评估中东航线风险敞口。"
    },
    "ai_enriched": true
   },
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "As India’s military modernisation quickens in 2027, is self-reliance in sight?",
-   "url": "https://www.scmp.com/week-asia/politics/article/3380094/indias-military-modernisation-quickens-2027-self-reliance-sight",
-   "summary": "India is entering 2027 with plans to accelerate military modernisation, but observers warn that advances in domestic defence production may not be enough to overcome its dependence on foreign technology and narrow the capability gap with China. New Delhi is eyeing several defence milestones this year, including the induction of the long-delayed Tejas Mk1A fi",
-   "published_at": "2027-01-02T04:00:27Z",
+   "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+   "summary": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara in Gopalganj district, Hasina’s ancestral home, after her supporters attempted to",
+   "published_at": "2027-01-02T04:19:59Z",
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "f2690f6c45c8",
-   "place": "New Delhi",
-   "region": "South Asia",
-   "lat": 28.6139,
-   "lng": 77.209,
+   "id": "8016aa1cd39b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
    "financial_assets": [
-    "黄金与避险",
-    "利率与债市",
+    "海运运价",
+    "原油与能源",
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "国防开支与进口依赖或影响财政及外汇市场。",
+   "financial_impact": "或影响关税预期与跨境资本流动。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T04:00:27Z",
-   "title_zh": "印度2027年加速军事现代化，自主化仍存疑",
-   "summary_zh": "印度计划在2027年加快军事现代化，但观察人士警告，本土国防生产进展可能不足以克服对外国技术的依赖，也难以缩小与中国的军力差距；新德里关注包括延迟已久的Tejas Mk1A战机服役等里程碑。",
+   "expires_at": "2027-07-01T04:19:59Z",
+   "title_zh": "孟加拉国哈西娜返国受阻引发冲突致6人死亡",
+   "summary_zh": "孟加拉国安全部队向被罢免总理哈西娜的支持者开火，造成至少6人死亡、20人受伤，事件发生在其祖籍地戈帕尔甘杰。",
    "ai_analysis": {
-    "impact": "地缘军备动态或推升避险情绪，扰动印度相关资产。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "trade",
-     "fx"
-    ],
-    "action": "关注印度国防预算、进口依赖及中印军力对比变化。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?",
-   "url": "https://www.scmp.com/news/china/politics/article/3380033/chinas-teachers-law-overhaul-vows-cut-workloads-will-schools-see-real-change",
-   "summary": "Weighed down by non-teaching duties and the demands of parents, China’s overstretched teachers have been promised relief under a proposed overhaul of the country’s Teachers Law, but scepticism runs deep over whether much will change in schools. Submitted to the 14th National People’s Congress Standing Committee on Monday, the draft revision seeks to scale ba",
-   "published_at": "2027-01-02T04:00:19Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "id": "9aa4803304c1",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "教育政策调整对短期金融市场影响有限。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T04:00:19Z",
-   "title_zh": "中国教师法修订拟减轻负担，学校实际变化待观察",
-   "summary_zh": "中国教师长期承受非教学事务与家长压力，教师法修订草案承诺减负，但外界对学校层面能否真正改变持怀疑态度；草案已提交十四届全国人大常委会审议。",
-   "ai_analysis": {
-    "impact": "社会政策信号，关注教育支出与消费预期。",
-    "direction": "watch",
-    "cross_domain": [
-     "policy",
-     "education",
-     "consumption"
-    ],
-    "action": "跟踪草案审议结果及地方落实措施。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
-   "summary": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings, rejected US President Donald Trump’s claim that",
-   "published_at": "2027-01-02T03:55:26Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "id": "4c01e7d14bb9",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "美古紧张或推升避险资产需求。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T03:55:26Z",
-   "title_zh": "古巴否认美国关于哈瓦那船厂无人机威胁的说法",
-   "summary_zh": "古巴军方承认遭美军空袭的哈瓦那船厂正在研发数十架空中与海上无人机，但坚称纯属防御用途；古方负责人带记者参观受损建筑，驳斥特朗普的相关指控。",
-   "ai_analysis": {
-    "impact": "地缘冲突风险上升，扰动能源与避险市场。",
+    "impact": "政治动荡加剧孟加拉国政策不确定性，影响外贸与资本流动。",
     "direction": "risk-up",
     "cross_domain": [
-     "military",
-     "geopolitics",
-     "energy"
+     "finance"
     ],
-    "action": "关注美古局势升级及对加勒比航运与避险资产的影响。"
+    "action": "关注孟加拉国政局与外汇、航运风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+   "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+   "summary": "Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.",
+   "published_at": "2027-01-02T04:18:09Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "b00e54faa2a4",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "financial_impact": "或推升避险情绪并扰动能源与航运。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:18:09Z",
+   "title_zh": "记者探访遭美军轰炸的古巴军事设施",
+   "summary_zh": "记者在古巴军方安排下探访遭美军炸弹袭击的古巴军事综合体，观察现场情况。",
+   "ai_analysis": {
+    "impact": "美古军事冲突升级，加勒比地区地缘风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade"
+    ],
+    "action": "关注美古局势及加勒比航运与避险资产。"
    },
    "ai_enriched": true
   },
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, sayi",
-   "published_at": "2027-01-02T03:41:35Z",
+   "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social",
+   "published_at": "2027-01-02T04:15:29Z",
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
@@ -686,6 +648,292 @@
    "financial_impact": "外贸与政策变动影响关税预期与跨境资本流动。",
    "ai_enriched": true,
    "id": "f247b8fef856",
+   "place": "Strait of Hormuz",
+   "region": "Middle East",
+   "lat": 26.5667,
+   "lng": 56.25,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Trump pins legacy on revival of Iran war",
+   "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+   "summary": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+   "published_at": "2027-01-02T04:08:13Z",
+   "category_hint": "finance",
+   "score_hint": 64,
+   "domain": "finance",
+   "id": "8f07328f119d",
+   "place": "Washington",
+   "region": "North America",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "或传导至股指、利率与外汇市场。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:08:13Z",
+   "title_zh": "特朗普将政治遗产押注于重启对伊战争",
+   "summary_zh": "特朗普在民主党即将掌控国会前发动大规模新攻势，无视公众对冲突的反对。",
+   "ai_analysis": {
+    "impact": "美国政治与军事政策不确定性上升，市场波动加剧。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "trade"
+    ],
+    "action": "关注美股、美元及避险资产波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+   "published_at": "2027-01-02T04:03:12Z",
+   "category_hint": "military",
+   "score_hint": 70,
+   "domain": "military",
+   "id": "2f426653ef51",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险",
+    "原油与能源"
+   ],
+   "financial_impact": "或推升避险与能源价格，冲击股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:03:12Z",
+   "title_zh": "目击者拍摄美以打击伊朗马什哈德瞬间",
+   "summary_zh": "伊朗东北部城市马什哈德目击者拍摄到美以联合打击伊朗的画面。",
+   "ai_analysis": {
+    "impact": "美以对伊打击扩大至伊朗腹地，冲突升级风险显著。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注原油、黄金及全球股指，评估网络与金融基础设施风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Key laws in Hong Kong that will take effect or be scrutinised by Legco in 2027",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380101/key-laws-hong-kong-will-take-effect-or-be-scrutinised-legco-2027",
+   "summary": "As 2027 begins, Hong Kong will see several significant new laws take effect, including enforcement against notorious unregistered subdivided flats that have long plagued the city, and subsidiary legislation to accelerate the Northern Metropolis megaproject. The Legislative Council is also preparing for a heavy workload in the coming year, with the government",
+   "published_at": "2027-01-02T04:00:31Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "title_zh": "香港2027年多项重要法律生效或提交立法会审议",
+   "summary_zh": "2027年起香港将实施多项新法，包括打击长期存在的未登记劏房，以及加快北部都会区大型项目的附属法例；立法会预计将面临繁重审议工作。",
+   "ai_analysis": {
+    "impact": "关注香港监管与基建政策对利率、外汇及股指的潜在扰动。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "real_estate",
+     "policy"
+    ],
+    "action": "跟踪立法会审议进度及北部都会区相关法例落地节奏。"
+   },
+   "financial_impact": "政策与监管变化或影响跨境资本流动及市场预期。",
+   "ai_enriched": true,
+   "id": "b48b793d4624",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "利率与债市",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T04:00:31Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "As India’s military modernisation quickens in 2027, is self-reliance in sight?",
+   "url": "https://www.scmp.com/week-asia/politics/article/3380094/indias-military-modernisation-quickens-2027-self-reliance-sight",
+   "summary": "India is entering 2027 with plans to accelerate military modernisation, but observers warn that advances in domestic defence production may not be enough to overcome its dependence on foreign technology and narrow the capability gap with China. New Delhi is eyeing several defence milestones this year, including the induction of the long-delayed Tejas Mk1A fi",
+   "published_at": "2027-01-02T04:00:27Z",
+   "category_hint": "trade",
+   "score_hint": 63,
+   "domain": "trade",
+   "title_zh": "印度2027年加速军事现代化，自主化仍存疑",
+   "summary_zh": "印度计划在2027年加快军事现代化，但观察人士警告，本土国防生产进展可能不足以克服对外国技术的依赖，也难以缩小与中国的军力差距；新德里关注包括延迟已久的Tejas Mk1A战机服役等里程碑。",
+   "ai_analysis": {
+    "impact": "地缘军备动态或推升避险情绪，扰动印度相关资产。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "trade",
+     "fx"
+    ],
+    "action": "关注印度国防预算、进口依赖及中印军力对比变化。"
+   },
+   "financial_impact": "国防开支与进口依赖或影响财政及外汇市场。",
+   "ai_enriched": true,
+   "id": "f2690f6c45c8",
+   "place": "New Delhi",
+   "region": "South Asia",
+   "lat": 28.6139,
+   "lng": 77.209,
+   "financial_assets": [
+    "黄金与避险",
+    "利率与债市",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:00:27Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?",
+   "url": "https://www.scmp.com/news/china/politics/article/3380033/chinas-teachers-law-overhaul-vows-cut-workloads-will-schools-see-real-change",
+   "summary": "Weighed down by non-teaching duties and the demands of parents, China’s overstretched teachers have been promised relief under a proposed overhaul of the country’s Teachers Law, but scepticism runs deep over whether much will change in schools. Submitted to the 14th National People’s Congress Standing Committee on Monday, the draft revision seeks to scale ba",
+   "published_at": "2027-01-02T04:00:19Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "title_zh": "中国教师法修订拟减轻负担，学校实际变化待观察",
+   "summary_zh": "中国教师长期承受非教学事务与家长压力，教师法修订草案承诺减负，但外界对学校层面能否真正改变持怀疑态度；草案已提交十四届全国人大常委会审议。",
+   "ai_analysis": {
+    "impact": "社会政策信号，关注教育支出与消费预期。",
+    "direction": "watch",
+    "cross_domain": [
+     "policy",
+     "education",
+     "consumption"
+    ],
+    "action": "跟踪草案审议结果及地方落实措施。"
+   },
+   "financial_impact": "教育政策调整对短期金融市场影响有限。",
+   "ai_enriched": true,
+   "id": "9aa4803304c1",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T04:00:19Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+   "summary": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings, rejected US President Donald Trump’s claim that",
+   "published_at": "2027-01-02T03:55:26Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "title_zh": "古巴否认美国关于哈瓦那船厂无人机威胁的说法",
+   "summary_zh": "古巴军方承认遭美军空袭的哈瓦那船厂正在研发数十架空中与海上无人机，但坚称纯属防御用途；古方负责人带记者参观受损建筑，驳斥特朗普的相关指控。",
+   "ai_analysis": {
+    "impact": "地缘冲突风险上升，扰动能源与避险市场。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "geopolitics",
+     "energy"
+    ],
+    "action": "关注美古局势升级及对加勒比航运与避险资产的影响。"
+   },
+   "financial_impact": "美古紧张或推升避险资产需求。",
+   "ai_enriched": true,
+   "id": "4c01e7d14bb9",
+   "place": "Cuba",
+   "region": "Americas",
+   "lat": 21.5218,
+   "lng": -77.7812,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:55:26Z"
+  },
+  {
+   "source": "gh_ft",
+   "source_name": "Financial Times",
+   "title": "Congress vs Trump",
+   "url": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+   "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+   "published_at": "2027-01-02T03:53:24Z",
+   "category_hint": "finance",
+   "score_hint": 54,
+   "domain": "finance",
+   "id": "9031d69a9f2d",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "或影响外汇与全球股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T03:53:24Z",
+   "title_zh": "国会与特朗普的对峙",
+   "summary_zh": "从伊朗问题到弹劾，民主党与总统之间即将爆发多项争端。",
+   "ai_analysis": {
+    "impact": "美国政治僵局风险上升，政策不确定性增加。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注美国政治进展及美元、股指反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+   "published_at": "2027-01-02T03:52:07Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "e4f9e28fcd30",
    "place": "Israel",
    "region": "Middle East",
    "lat": 31.0461,
@@ -693,12 +941,98 @@
    "financial_assets": [
     "海运运价",
     "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "financial_impact": "或推升原油、黄金并扰动航运与股指。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "报道称美以打击目标包括伊朗最高领袖及其他官员",
+   "summary_zh": "伊朗前首席核谈判代表贾利利在美以新一轮袭击中身亡。",
+   "ai_analysis": {
+    "impact": "伊朗高层遇袭，中东冲突急剧升级，报复风险高。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade"
+    ],
+    "action": "关注原油、黄金、海运运价及中东局势。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+   "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “imme",
+   "published_at": "2027-01-02T03:52:06Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "d8705d376d3a",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
     "外汇市场",
     "全球主要股指"
    ],
+   "financial_impact": "或影响避险资产、外汇与股指。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T03:41:35Z"
+   "expires_at": "2027-07-01T03:52:06Z",
+   "title_zh": "阿尔巴尼斯称中东冲突重启“令人深感担忧”并呼吁伊朗停止袭击",
+   "summary_zh": "澳大利亚总理加强批评战争，绿党指责美以“更多非法轰炸”。",
+   "ai_analysis": {
+    "impact": "盟友立场分化，外交压力上升，或影响贸易与政策预期。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注澳方表态及外汇、避险资产反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "summary": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "published_at": "2027-01-02T03:37:19Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "effa42d44de5",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "或影响避险资产、原油与股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:37:19Z",
+   "title_zh": "国会民主党人誓言限制特朗普使用军事力量",
+   "summary_zh": "参议员舒默表示新一届参议院民主党多数将动用一切宪法工具约束总统。",
+   "ai_analysis": {
+    "impact": "美国军事授权面临国会制约，政策不确定性上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance"
+    ],
+    "action": "关注国会立法进展及市场避险情绪。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_nyt",
@@ -735,6 +1069,43 @@
      "energy"
     ],
     "action": "跟踪国会立法动向及对军事行动的限制效果。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "published_at": "2027-01-02T03:34:52Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "id": "8211df9de49c",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "或推升原油与黄金，压制股指。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "特朗普称希望在对伊问题上取得胜利而非达成协议",
+   "summary_zh": "特朗普表示尚不清楚打击是否击毙最高领袖，称经济制裁见效太慢，自称更倾向“动能”手段。",
+   "ai_analysis": {
+    "impact": "美对伊政策转向军事优先，冲突长期化风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "finance",
+     "trade"
+    ],
+    "action": "关注原油、黄金及全球股指，评估中东风险敞口。"
    },
    "ai_enriched": true
   },
@@ -1499,7 +1870,7 @@
   {
    "source": "gh_wsj",
    "source_name": "WSJ World",
-   "title": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
+   "title": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance",
    "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
    "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
    "published_at": "2027-01-02T02:00:00Z",
@@ -1838,9 +2209,9 @@
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+   "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
    "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Que",
+   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queen",
    "published_at": "2027-01-02T01:52:09Z",
    "category_hint": "trade",
    "score_hint": 64,
@@ -4204,7 +4575,7 @@
    "source_name": "SCMP",
    "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
    "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-   "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility and the country’s supreme leader and sparking explosions across the country, including in Tehran. Iran responded by firing multiple retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts and ",
+   "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as explosions rocked Tehran and other cities. Iran responded by firing multiple retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts an",
    "published_at": "2027-01-01T23:20:58Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -9562,20 +9933,6 @@
    "category_hint": "tech",
    "score_hint": 51,
    "domain": "tech",
-   "id": "2c030d42b5d9",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "financial_impact": "科技竞争或影响成长股与供应链预期。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-30T14:00:02Z",
    "title_zh": "美中研发支出万亿美元级并驾齐驱",
    "summary_zh": "按购买力平价计算，美中2024年研发支出几乎持平，中国约8590亿美元；两国为全球最大研发投入方，反映科技竞争格局。",
    "ai_analysis": {
@@ -9588,7 +9945,21 @@
     ],
     "action": "关注美中研发政策、半导体供应链与AI投资动向。"
    },
-   "ai_enriched": true
+   "financial_impact": "科技竞争或影响成长股与供应链预期。",
+   "ai_enriched": true,
+   "id": "2c030d42b5d9",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "AI 与半导体"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-06-30T14:00:02Z"
   },
   {
    "source": "gh_verge",
@@ -44100,368 +44471,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T05:35:32Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
-   "url": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/?.tsrc=rss",
-   "summary": "Interestingly, the fund that's losing by a wide margin this year raised its dividend by far more.",
-   "published_at": "2026-12-31T05:24:01Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "嘉信理财股息ETF以史上最大年度优势跑赢标普500",
-   "summary_zh": "嘉信理财股息ETF今年以史上最大年度幅度跑赢标普500，而落后基金反而大幅提高股息。",
-   "ai_analysis": {
-    "impact": "股息策略相对表现突出，资金配置或转向防御型ETF。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注股息ETF与标普500相对表现及资金流向。"
-   },
-   "financial_impact": "影响股指与股息策略配置，关注全球主要股指。",
-   "ai_enriched": true,
-   "id": "c0a21952df9e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:24:01Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Brazilian footballer Diogenes dies in speedboat accident",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-   "summary": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby.",
-   "published_at": "2026-12-31T05:17:32Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "巴西足球运动员迪奥热内斯在快艇事故中身亡",
-   "summary_zh": "巴西门将迪奥热内斯·维尼修斯在快艇事故中身亡，其母亲和11个月大的婴儿一同遇难。",
-   "ai_analysis": {
-    "impact": "社会事件，对市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "military"
-    ],
-    "action": "无需特别市场操作，关注后续报道。"
-   },
-   "financial_impact": "对金融市场影响有限，关注避险与能源。",
-   "ai_enriched": true,
-   "id": "e3a405086cca",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:17:32Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Hong Kong tutor pleads guilty to indecently assaulting 3 primary school girls",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379901/hong-kong-tutor-pleads-guilty-indecently-assaulting-3-primary-school-girls",
-   "summary": "A tutor in Hong Kong has pleaded guilty to 11 counts of indecent assault on three primary school pupils last year, telling a court he had acted on impulse. The District Court on Thursday recorded a guilty plea from Lew Ho-tin, 26, over the offences committed at a Tin Shui Wai tutorial centre between January 24 and March 16, 2025. Prosecutors agreed not to pr",
-   "published_at": "2026-12-31T05:13:56Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "香港补习教师承认猥亵三名小学生",
-   "summary_zh": "一名香港补习教师承认去年在天水围补习中心对三名小学生犯下11项猥亵罪，称系一时冲动。",
-   "ai_analysis": {
-    "impact": "属本地社会司法事件，对宏观金融影响微弱。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "无需调整金融仓位，仅作舆情跟踪。"
-   },
-   "financial_impact": "社会事件对金融市场直接影响有限。",
-   "ai_enriched": true,
-   "id": "333c1d528283",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:13:56Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-   "summary": "Washington&#039;s departure comes just three years after rejoining the UN agency in part to counter China&#039;s influence.",
-   "published_at": "2026-12-31T05:07:34Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "美国退出联合国教科文组织，拖欠7.57亿美元会费",
-   "summary_zh": "美国在重新加入该机构三年后再次退出，此前加入部分意在制衡中国影响力。",
-   "ai_analysis": {
-    "impact": "美中在多边机构博弈加剧，国际治理不确定性上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注地缘政治风险对避险资产的支撑。"
-   },
-   "financial_impact": "地缘政治与多边机构变动可能影响避险情绪与全球股指。",
-   "ai_enriched": true,
-   "id": "36342a12f1a7",
-   "place": "Washington",
-   "region": "North America",
-   "lat": 38.9072,
-   "lng": -77.0369,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:07:34Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-   "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-   "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-   "published_at": "2026-12-31T05:01:20Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "美国袭击哈瓦那后，古巴领导人表示已准备好战斗",
-   "summary_zh": "特朗普政府希望古巴领导人交出权力。这些官员表示，除非他们死去，否则绝不让步。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（United States）。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "resources",
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（United States）。",
-   "id": "ab61c0174f6c",
-   "place": "United States",
-   "region": "North America",
-   "lat": 37.0902,
-   "lng": -95.7129,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:01:20Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Cuban Officials Say They Are Digging In for a Fight",
-   "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
-   "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-   "published_at": "2026-12-31T05:01:20Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "古巴官员称正备战固守",
-   "summary_zh": "特朗普政府要求古巴领导人交权，古巴官员表示绝不屈服。",
-   "ai_analysis": {
-    "impact": "美古对抗升级，加勒比地区地缘风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注避险资产与地区风险敞口。"
-   },
-   "financial_impact": "地缘紧张可能推升避险情绪并扰动能源与全球股指。",
-   "ai_enriched": true,
-   "id": "70a379d531fd",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:01:20Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-   "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
-   "published_at": "2026-12-31T05:01:10Z",
-   "category_hint": "military",
-   "score_hint": 56,
-   "domain": "military",
-   "title_zh": "苏格兰高地野火罕见，如今焦黑且令人担忧",
-   "summary_zh": "气候变化带来高温干旱，使苏格兰高地富含碳的泥炭地面临更大火灾风险。",
-   "ai_analysis": {
-    "impact": "气候灾害风险上升，长期影响碳汇与保险业。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注气候风险对保险与能源资产的长期影响。"
-   },
-   "financial_impact": "气候风险可能影响能源与保险相关资产。",
-   "ai_enriched": true,
-   "id": "388747f258a0",
-   "place": "United Kingdom",
-   "region": "Europe",
-   "lat": 55.3781,
-   "lng": -3.436,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:01:10Z"
-  },
-  {
-   "source": "gh_mining",
-   "source_name": "Mining.com",
-   "title": "The top 50 biggest mining companies in the world",
-   "url": "https://www.mining.com/top-50-biggest-mining-companies/",
-   "summary": "The ten largest came through 2026 slightly ahead. The other forty lost more than a fifth of their value, which puts rank and file miners in bear market territory.",
-   "published_at": "2026-12-31T05:01:00Z",
-   "category_hint": "resources",
-   "score_hint": 57,
-   "domain": "resources",
-   "title_zh": "全球市值最大的50家矿业公司",
-   "summary_zh": "前十大公司在2026年略有领先，其余四十家市值缩水超过五分之一，使普通矿业公司陷入熊市区间。",
-   "ai_analysis": {
-    "impact": "能源与矿产变化可能影响原油、工业金属与通胀预期；关注原油与能源、关键矿产（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "resources"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "能源与矿产变化可能影响原油、工业金属与通胀预期；关注原油与能源、关键矿产（全球）。",
-   "id": "9cfa9750e16e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "原油与能源",
-    "关键矿产"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:01:00Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Chinese engines are powering new wave of Russian drones, experts say",
-   "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-   "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult f",
-   "published_at": "2026-12-31T05:00:43Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "专家称中国发动机正驱动新一轮俄罗斯无人机",
-   "summary_zh": "乌克兰战场上新一代喷气式攻击无人机多使用中国来源发动机，速度可达600公里/小时。",
-   "ai_analysis": {
-    "impact": "中俄军民两用技术贸易或招致西方制裁压力。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注出口管制与制裁风险，评估相关供应链。"
-   },
-   "financial_impact": "可能引发出口管制与关税预期变化，影响外汇与股指。",
-   "ai_enriched": true,
-   "id": "3261b27178f8",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:00:43Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-   "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-   "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them ",
-   "published_at": "2026-12-31T05:00:42Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "数万少数族裔阿拉伯人在大规模驱逐令前逃离尼日尔",
-   "summary_zh": "尼日尔军政府要求马哈米德阿拉伯游牧民12月31日前离境，人权组织称其可能沦为无国籍者。",
-   "ai_analysis": {
-    "impact": "萨赫勒地区人道与安全风险上升，跨境流动受扰。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注地区风险对能源与航运的传导。"
-   },
-   "financial_impact": "地区动荡可能影响海运运价、原油与外汇市场。",
-   "ai_enriched": true,
-   "id": "7205cbc5c81f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:00:42Z"
   }
  ]
 }

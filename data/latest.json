@@ -1,14 +1,13 @@
 {
- "generated_at": "2027-01-02T01:31:02Z",
+ "generated_at": "2027-01-02T02:01:21Z",
  "count": 1200,
- "fresh": 636,
- "ok_sources": 34,
+ "fresh": 647,
+ "ok_sources": 35,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
   "GDACS: The read operation timed out",
   "ReliefWeb: empty body HTTP 202",
-  "UN News: not well-formed (invalid token): line 1, column 0",
-  "Splash247: HTTP Error 403: Forbidden"
+  "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
   {
@@ -78,7 +77,7 @@
    "url": "https://www.twz.com/feed",
    "homepage": "https://www.twz.com",
    "status": "ok",
-   "count": 11,
+   "count": 12,
    "error": ""
   },
   {
@@ -387,9 +386,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -475,11 +474,11 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
+   "url": "http://www.meteor.com",
    "homepage": "https://news.ycombinator.com",
-   "status": "error",
-   "count": 0,
-   "error": "The read operation timed out"
+   "status": "ok",
+   "count": 25,
+   "error": ""
   },
   {
    "id": "opp_github",
@@ -516,225 +515,381 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "Why Britain is in no position to lecture Hong Kong",
-   "url": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
-   "summary": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to have pioneered the free press today jails people for speaking out and posting online. As a former power in long-term declin",
-   "published_at": "2027-01-02T01:30:06Z",
+   "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+   "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+   "summary": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other sectors and US tech curbs. Last year, the country’s exports surged by 68.2 per cent to nearly",
+   "published_at": "2027-01-02T02:00:19Z",
+   "category_hint": "trade",
+   "score_hint": 67,
+   "domain": "trade",
+   "id": "2949d97bbe37",
+   "place": "South Korea",
+   "region": "East Asia",
+   "lat": 35.9078,
+   "lng": 127.7669,
+   "financial_assets": [
+    "黄金与避险",
+    "AI 与半导体",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源",
+    "外汇市场"
+   ],
+   "financial_impact": "出口强劲利好韩元与半导体板块，但美国科技管制与行业分化可能加剧波动。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T02:00:19Z",
+   "title_zh": "韩国年度出口创53年最快增速，AI热潮推动但增长不均引发担忧",
+   "summary_zh": "韩国12月出口在AI相关半导体全球需求激增下继续创纪录扩张，成为第四个加入万亿美元出口俱乐部的国家；但分析师警告其他行业增长缓慢及美国科技限制带来风险。",
+   "ai_analysis": {
+    "impact": "利好AI半导体与韩国出口链，但需警惕美国科技限制与增长不均。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance",
+     "technology"
+    ],
+    "action": "关注韩国半导体出口数据、韩元走势及美国对华科技管制进展。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Outrage erupts over mild reprimand for Chinese student who threw hot coffee at waitress",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380088/outrage-erupts-over-mild-reprimand-chinese-student-who-threw-hot-coffee-waitress",
+   "summary": "A university in southwestern China has sparked public outcry after declining to impose a serious punishment on a student who threw hot coffee over a waitress because she was dissatisfied with the service. Southwest Jiaotong University, in Chengdu, Sichuan province, issued a brief statement on December 18 saying it had given the student “serious criticism and",
+   "published_at": "2027-01-02T02:00:17Z",
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "3209af8e1326",
-   "place": "Hong Kong",
+   "id": "1d62a6346968",
+   "place": "China",
    "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
+   "lat": 35.8617,
+   "lng": 104.1954,
    "financial_assets": [
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "中英关系与涉港政策摩擦或影响关税预期及跨境资本流动。",
+   "financial_impact": "社会舆情事件对金融市场直接影响有限。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T01:30:06Z",
-   "title_zh": "英国无权对香港指手画脚",
-   "summary_zh": "文章质疑英国为何仍定期发布香港政治评估，并批评其政客持续为黎智英站台，指出英国自身言论自由状况恶化，作为长期衰落的前宗主国已无资格说教。",
+   "expires_at": "2027-07-01T02:00:17Z",
+   "title_zh": "中国学生泼热咖啡仅受轻微处分引发舆论愤怒",
+   "summary_zh": "四川成都西南交通大学因对一名向服务员泼热咖啡的学生仅给予“严肃批评”而未重罚，引发公众强烈不满。",
    "ai_analysis": {
-    "impact": "外交摩擦升温，港股与外汇市场情绪或受扰动。",
+    "impact": "社会舆情风险，对市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "society"
+    ],
+    "action": "关注舆情发酵及对消费与服务业信心的潜在影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+   "summary": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the supply of fresh water and 5G network. Enrolment at Yongxing School on Woody Island rose last year, according to a report by the official Sansha TV on Tue",
+   "published_at": "2027-01-02T02:00:11Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "id": "2f466b6a588f",
+   "place": "South China Sea",
+   "region": "East Asia",
+   "lat": 12.0,
+   "lng": 114.0,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "南海局势与基础设施建设可能影响航运运价与区域地缘风险溢价。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T02:00:11Z",
+   "title_zh": "北京南海前哨唯一学校学生人数上升",
+   "summary_zh": "中国在争议南海的前哨永兴岛唯一学校入学人数上升，官方强调改善淡水供应与5G网络，显示当地人口增长迹象。",
+   "ai_analysis": {
+    "impact": "南海地缘紧张与航运风险上升。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "military",
+     "geopolitics"
+    ],
+    "action": "关注南海航运通道安全与相关运价波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Khanna calls for impeachment articles against Trump.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "summary": "",
+   "published_at": "2027-01-02T01:54:29Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "title_zh": "卡纳呼吁对特朗普提出弹劾条款",
+   "summary_zh": "美国议员卡纳呼吁对特朗普提出弹劾条款，政治不确定性上升。",
+   "ai_analysis": {
+    "impact": "美国政治风险上升，政策连续性预期受扰。",
     "direction": "watch",
     "cross_domain": [
      "politics",
      "geopolitics"
     ],
-    "action": "关注中英外交表态及港股、外汇波动。"
+    "action": "跟踪弹劾程序进展及市场对政策不确定性的定价。"
    },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
-   "summary": "",
-   "published_at": "2027-01-02T01:25:57Z",
-   "category_hint": "military",
-   "score_hint": 55,
-   "domain": "military",
-   "id": "835283207f13",
+   "financial_impact": "政治不确定性或扰动避险资产与股指。",
+   "ai_enriched": true,
+   "id": "d3ddb449f43b",
    "place": null,
    "region": null,
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "海运运价",
-    "原油与能源",
     "黄金与避险",
+    "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "避险需求上升，能源与航运价格或走高。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T01:25:57Z",
-   "title_zh": "伊朗媒体开始报道伤亡情况",
-   "summary_zh": "伊朗媒体出现人员伤亡报道，显示冲突已造成实际损失，局势升级风险上升。",
-   "ai_analysis": {
-    "impact": "地缘冲突升级，推升避险情绪并扰动能源供应。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "geopolitics",
-     "energy"
-    ],
-    "action": "增配黄金避险，关注原油与海运运价。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-07-01T01:54:29Z"
   },
   {
    "source": "gh_nyt",
    "source_name": "NYT World",
-   "title": "Jordan says it is facing a missile attack.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
    "summary": "",
-   "published_at": "2027-01-02T01:24:08Z",
+   "published_at": "2027-01-02T01:54:07Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "27515bbcde2a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险资产走强，原油风险溢价上升。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:24:08Z",
-   "title_zh": "约旦称正遭受导弹袭击",
-   "summary_zh": "约旦报告遭到导弹袭击，中东冲突外溢至更多国家，地区安全形势恶化。",
+   "title_zh": "沙特实际领导人试图阻止特朗普恢复大规模打击",
+   "summary_zh": "数小时前，沙特实际领导人试图劝阻特朗普恢复对伊朗的大规模军事打击。",
    "ai_analysis": {
-    "impact": "冲突扩大化，全球风险偏好或下降。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "geopolitics",
-     "energy"
-    ],
-    "action": "关注黄金、原油及股指期货波动。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "The incoming chair of the Senate Armed Forces Committee criticizes the strikes.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
-   "summary": "",
-   "published_at": "2027-01-02T01:23:29Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "id": "34e82d58ee5a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "政策不确定性上升，避险资产受支撑。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:23:29Z",
-   "title_zh": "美参院军事委员会候任主席批评空袭",
-   "summary_zh": "美国参议院军事委员会候任主席公开批评相关空袭行动，显示美内部对军事行动存在分歧。",
-   "ai_analysis": {
-    "impact": "美政策分歧加大，市场对冲突走向预期分化。",
+    "impact": "海湾国家介入或缓和冲突，但局势仍高度不确定。",
     "direction": "watch",
     "cross_domain": [
      "geopolitics",
-     "politics"
+     "energy",
+     "diplomacy"
     ],
-    "action": "跟踪美方表态与国会动向。"
+    "action": "关注美沙伊外交动向及原油市场反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "外交斡旋结果影响油价与避险资产波动。",
+   "ai_enriched": true,
+   "id": "425bacc35fac",
+   "place": "Saudi Arabia",
+   "region": "Middle East",
+   "lat": 23.8859,
+   "lng": 45.0792,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:54:07Z"
   },
   {
    "source": "gh_nyt",
    "source_name": "NYT World",
-   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "title": "Police and bomb disposal teams scour sites in Israel.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
    "summary": "",
-   "published_at": "2027-01-02T01:20:19Z",
+   "published_at": "2027-01-02T01:53:42Z",
    "category_hint": "military",
-   "score_hint": 65,
+   "score_hint": 50,
    "domain": "military",
-   "id": "7422e6c93c27",
+   "title_zh": "以色列多地警方与排爆队展开排查",
+   "summary_zh": "以色列多地警方与排爆小组对相关地点进行排查，安全警戒升级。",
+   "ai_analysis": {
+    "impact": "地缘安全事件推升避险需求，扰动能源与航运预期。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy"
+    ],
+    "action": "跟踪以色列安全局势与避险资产、油价反应。"
+   },
+   "financial_impact": "避险情绪或升温，关注黄金、原油及全球股指波动。",
+   "ai_enriched": true,
+   "id": "1e2574b84cb9",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:53:42Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+   "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+   "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+   "published_at": "2027-01-02T01:53:31Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "乌克兰重回攻势之年",
+   "summary_zh": "乌克兰多年来最大规模反攻“鲸鱼行动”显示战场势头不再有利于俄罗斯。",
+   "ai_analysis": {
+    "impact": "地缘冲突走向信号，避险情绪或缓和。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "跟踪战局进展与欧洲能源、黄金反应。"
+   },
+   "financial_impact": "战局变化或影响避险资产与欧洲能源风险溢价。",
+   "ai_enriched": true,
+   "id": "a22a39f698fc",
+   "place": "Ukraine",
+   "region": "Europe",
+   "lat": 48.3794,
+   "lng": 31.1656,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:53:31Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+   "summary": "",
+   "published_at": "2027-01-02T01:53:08Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "title_zh": "黎巴嫩总理呼吁“理性占上风”",
+   "summary_zh": "黎巴嫩总理呼吁各方保持克制，让理性主导局势。",
+   "ai_analysis": {
+    "impact": "黎巴嫩担忧冲突外溢，呼吁降温。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "关注冲突是否向黎巴嫩及周边扩散。"
+   },
+   "financial_impact": "地区避险与能源扰动风险延续。",
+   "ai_enriched": true,
+   "id": "f137fc99bdbd",
+   "place": "Lebanon",
+   "region": "Middle East",
+   "lat": 33.8547,
+   "lng": 35.8623,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:53:08Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Kuwait says it is intercepting missile attacks from Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "summary": "",
+   "published_at": "2027-01-02T01:52:20Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "b89baa1e45bd",
    "place": "Iran",
    "region": "Middle East",
    "lat": 32.4279,
    "lng": 53.688,
    "financial_assets": [
-    "海运运价",
-    "原油与能源",
     "黄金与避险",
+    "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "中东供应风险上升，原油与航运价格承压上行。",
+   "financial_impact": "避险需求上升，原油价格与航运风险溢价可能走高。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T01:20:19Z",
-   "title_zh": "伊拉克军方称伊朗关联民兵据点遭袭",
-   "summary_zh": "伊拉克军方报告伊朗关联民兵组织据点遭袭，冲突向伊拉克境内蔓延。",
+   "expires_at": "2027-07-01T01:52:20Z",
+   "title_zh": "科威特称正在拦截来自伊朗的导弹袭击",
+   "summary_zh": "科威特表示正在拦截来自伊朗的导弹攻击，中东冲突升级。",
    "ai_analysis": {
-    "impact": "冲突范围扩大，能源供应链风险加剧。",
+    "impact": "中东冲突升级推升避险与油价。",
     "direction": "risk-up",
     "cross_domain": [
-     "geopolitics",
-     "energy"
+     "military",
+     "energy",
+     "finance"
     ],
-    "action": "关注原油、海运运价及黄金。"
+    "action": "增配黄金避险，关注原油与航运运价，评估股指风险敞口。"
    },
    "ai_enriched": true
   },
   {
    "source": "gh_nyt",
    "source_name": "NYT World",
-   "title": "Renewed strikes follow a rushed entry into war.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
    "summary": "",
-   "published_at": "2027-01-02T01:18:57Z",
+   "published_at": "2027-01-02T01:51:09Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "504fe88bcd96",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
+   "title_zh": "美中央司令部称对伊朗革命卫队的打击仍在进行",
+   "summary_zh": "美军确认针对伊朗伊斯兰革命卫队的军事打击持续进行。",
+   "ai_analysis": {
+    "impact": "军事行动持续，冲突短期难以降温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "密切跟踪军事进展与油价、金价反应。"
+   },
+   "financial_impact": "原油与避险资产面临上行压力。",
+   "ai_enriched": true,
+   "id": "7599f43ff539",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
    "financial_assets": [
     "黄金与避险",
     "原油与能源",
     "全球主要股指"
    ],
-   "financial_impact": "避险情绪升温，能源与股指波动加大。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T01:18:57Z",
-   "title_zh": "仓促参战后再度爆发空袭",
-   "summary_zh": "报道称在仓促介入冲突后再度出现空袭，局势反复升级。",
-   "ai_analysis": {
-    "impact": "冲突反复，市场不确定性持续。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "geopolitics",
-     "energy"
-    ],
-    "action": "保持避险配置，关注能源价格。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-07-01T01:51:09Z"
   },
   {
    "source": "gh_nyt",
@@ -742,7 +897,7 @@
    "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
    "summary": "",
-   "published_at": "2027-01-02T01:17:49Z",
+   "published_at": "2027-01-02T01:50:43Z",
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
@@ -772,7 +927,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T01:17:49Z"
+   "expires_at": "2027-07-01T01:50:43Z"
   },
   {
    "source": "gh_nyt",
@@ -780,7 +935,7 @@
    "title": "Saudi Arabia urges de-escalation.",
    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
    "summary": "",
-   "published_at": "2027-01-02T01:14:19Z",
+   "published_at": "2027-01-02T01:50:24Z",
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
@@ -810,7 +965,641 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T01:14:19Z"
+   "expires_at": "2027-07-01T01:50:24Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "summary": "",
+   "published_at": "2027-01-02T01:50:07Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "仓促参战后再度爆发空袭",
+   "summary_zh": "报道称在仓促介入冲突后再度出现空袭，局势反复升级。",
+   "ai_analysis": {
+    "impact": "冲突反复，市场不确定性持续。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy"
+    ],
+    "action": "保持避险配置，关注能源价格。"
+   },
+   "financial_impact": "避险情绪升温，能源与股指波动加大。",
+   "ai_enriched": true,
+   "id": "504fe88bcd96",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:50:07Z"
+  },
+  {
+   "source": "gh_twz",
+   "source_name": "The War Zone",
+   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "url": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-221",
+   "summary": "Here we go again... And again... And... The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ .",
+   "published_at": "2027-01-02T01:49:52Z",
+   "category_hint": "military",
+   "score_hint": 56,
+   "domain": "military",
+   "id": "2fafb38d2c3c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "评论性内容，对市场无直接财务影响。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:49:52Z",
+   "title_zh": "Bunker Talk：本周未覆盖话题讨论",
+   "summary_zh": "TWZ专栏回顾本周军事话题中未及覆盖的内容。",
+   "ai_analysis": {
+    "impact": "信息性内容，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "作为背景信息跟踪，无需交易动作。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "The incoming chair of the Senate Armed Forces Committee criticizes the strikes.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "summary": "",
+   "published_at": "2027-01-02T01:49:48Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "美参院军事委员会候任主席批评空袭",
+   "summary_zh": "美国参议院军事委员会候任主席公开批评相关空袭行动，显示美内部对军事行动存在分歧。",
+   "ai_analysis": {
+    "impact": "美政策分歧加大，市场对冲突走向预期分化。",
+    "direction": "watch",
+    "cross_domain": [
+     "geopolitics",
+     "politics"
+    ],
+    "action": "跟踪美方表态与国会动向。"
+   },
+   "financial_impact": "政策不确定性上升，避险资产受支撑。",
+   "ai_enriched": true,
+   "id": "34e82d58ee5a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:49:48Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Jordan says it is facing a missile attack.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "summary": "",
+   "published_at": "2027-01-02T01:49:29Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "约旦称正遭受导弹袭击",
+   "summary_zh": "约旦报告遭到导弹袭击，中东冲突外溢至更多国家，地区安全形势恶化。",
+   "ai_analysis": {
+    "impact": "冲突扩大化，全球风险偏好或下降。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy"
+    ],
+    "action": "关注黄金、原油及股指期货波动。"
+   },
+   "financial_impact": "避险资产走强，原油风险溢价上升。",
+   "ai_enriched": true,
+   "id": "27515bbcde2a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:49:29Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Democrats threaten to withhold funding over war.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "summary": "",
+   "published_at": "2027-01-02T01:49:13Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "404bb060a9cf",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "政府资金僵局风险可能扰动市场情绪与避险资产。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:49:13Z",
+   "title_zh": "民主党威胁因战争扣留资金",
+   "summary_zh": "民主党威胁因战争问题扣留资金，美国政治博弈加剧。",
+   "ai_analysis": {
+    "impact": "美国政治不确定性上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance",
+     "politics"
+    ],
+    "action": "关注政府停摆风险与避险资产配置。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+   "summary": "",
+   "published_at": "2027-01-02T01:48:57Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "ca62717f6897",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "中东安全风险上升，可能影响区域航空、旅游与能源运输。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:48:57Z",
+   "title_zh": "美国务院将阿联酋旅行警告升至4级“请勿前往”",
+   "summary_zh": "美国国务院将阿联酋旅行警告提升至最高级别4级，建议不要前往。",
+   "ai_analysis": {
+    "impact": "中东安全风险显著上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "关注中东航线、油价与避险资产。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+   "summary": "",
+   "published_at": "2027-01-02T01:48:37Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "3f7b1dc86f9e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "政策表态可能引发关税、地缘与市场波动。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:48:37Z",
+   "title_zh": "特朗普称将于周六上午举行新闻发布会",
+   "summary_zh": "特朗普表示将于周六上午召开新闻发布会，市场关注其政策表态。",
+   "ai_analysis": {
+    "impact": "政策不确定性，关注发布会内容。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "trade",
+     "finance"
+    ],
+    "action": "等待发布会内容，评估关税与地缘政策影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+   "summary": "",
+   "published_at": "2027-01-02T01:47:32Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "bf2efd78afc6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘升级担忧可能推升避险情绪。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:47:32Z",
+   "title_zh": "众议院情报委员会民主党高层对局势升级表示担忧",
+   "summary_zh": "众议院情报委员会民主党首席成员对冲突升级表达关切。",
+   "ai_analysis": {
+    "impact": "地缘风险担忧上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注避险资产与股指波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+   "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its worst winter storms in more than half a century, with some of the heaviest snowfall in decades and",
+   "published_at": "2027-01-02T01:41:38Z",
+   "category_hint": "trade",
+   "score_hint": 64,
+   "domain": "trade",
+   "id": "31fa3b993f0c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "自然灾害对区域经济与供应链影响有限，但可能扰动当地活动。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:41:38Z",
+   "title_zh": "印控克什米尔雪崩致72人死亡，军队抗击风暴",
+   "summary_zh": "印控克什米尔雪崩已致72人死亡、至少10人失踪，救援人员在极端天气中搜救，该地区遭遇半世纪以来最严重冬季风暴之一。",
+   "ai_analysis": {
+    "impact": "区域灾害风险，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "society"
+    ],
+    "action": "关注区域物流与保险风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Iran is under a nearly total internet blackout.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+   "summary": "",
+   "published_at": "2027-01-02T01:40:31Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "title_zh": "伊朗近乎全面断网",
+   "summary_zh": "伊朗出现近乎全面的互联网中断，信息流通受阻。",
+   "ai_analysis": {
+    "impact": "局势透明度下降，风险溢价上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注局势核实信息，控制仓位。"
+   },
+   "financial_impact": "信息不透明加剧市场不确定性。",
+   "ai_enriched": true,
+   "id": "54bc93627b9d",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:40:31Z"
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that h",
+   "published_at": "2027-01-02T01:40:08Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "title_zh": "中东危机直播：伊朗多城报告爆炸",
+   "summary_zh": "特朗普会见安全幕僚后，伊朗多城传出爆炸，报道称美以对伊多处目标发动打击。",
+   "ai_analysis": {
+    "impact": "海运运价、原油、外汇与股指承压波动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "监测航运与能源价格，评估供应链风险。"
+   },
+   "financial_impact": "外贸与政策变动影响关税预期与跨境资本流动。",
+   "ai_enriched": true,
+   "id": "f247b8fef856",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:40:08Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "summary": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+   "published_at": "2027-01-02T01:39:43Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "5684cb201163",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "以伊冲突升级推升避险与油价，扰动全球股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:39:43Z",
+   "title_zh": "艾森科特警告以色列人：为对伊朗战争的“艰难日子”做准备",
+   "summary_zh": "以色列新总理称袭击旨在造成“重大长期损害”，并暗示行动可能是“长期努力”。",
+   "ai_analysis": {
+    "impact": "中东战争风险升级，避险与油价上行。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "增配黄金，关注原油与航运，降低风险资产敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "summary": "",
+   "published_at": "2027-01-02T01:35:29Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "库恩斯称伊朗打击是“鲁莽升级”",
+   "summary_zh": "美国议员批评对伊朗的打击属于鲁莽的局势升级。",
+   "ai_analysis": {
+    "impact": "美国国内政治争议升温，冲突持续性存疑。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance",
+     "trade"
+    ],
+    "action": "关注美国国会与政策走向对市场情绪的影响。"
+   },
+   "financial_impact": "政策分歧加大市场不确定性。",
+   "ai_enriched": true,
+   "id": "da63cda78f66",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:35:29Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Why Britain is in no position to lecture Hong Kong",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
+   "summary": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to have pioneered the free press today jails people for speaking out and posting online. As a former power in long-term declin",
+   "published_at": "2027-01-02T01:30:06Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "title_zh": "英国无权对香港指手画脚",
+   "summary_zh": "文章质疑英国为何仍定期发布香港政治评估，并批评其政客持续为黎智英站台，指出英国自身言论自由状况恶化，作为长期衰落的前宗主国已无资格说教。",
+   "ai_analysis": {
+    "impact": "外交摩擦升温，港股与外汇市场情绪或受扰动。",
+    "direction": "watch",
+    "cross_domain": [
+     "politics",
+     "geopolitics"
+    ],
+    "action": "关注中英外交表态及港股、外汇波动。"
+   },
+   "financial_impact": "中英关系与涉港政策摩擦或影响关税预期及跨境资本流动。",
+   "ai_enriched": true,
+   "id": "3209af8e1326",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T01:30:06Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "summary": "",
+   "published_at": "2027-01-02T01:25:57Z",
+   "category_hint": "military",
+   "score_hint": 55,
+   "domain": "military",
+   "title_zh": "伊朗媒体开始报道伤亡情况",
+   "summary_zh": "伊朗媒体出现人员伤亡报道，显示冲突已造成实际损失，局势升级风险上升。",
+   "ai_analysis": {
+    "impact": "地缘冲突升级，推升避险情绪并扰动能源供应。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy"
+    ],
+    "action": "增配黄金避险，关注原油与海运运价。"
+   },
+   "financial_impact": "避险需求上升，能源与航运价格或走高。",
+   "ai_enriched": true,
+   "id": "835283207f13",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:25:57Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "summary": "",
+   "published_at": "2027-01-02T01:20:19Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "title_zh": "伊拉克军方称伊朗关联民兵据点遭袭",
+   "summary_zh": "伊拉克军方报告伊朗关联民兵组织据点遭袭，冲突向伊拉克境内蔓延。",
+   "ai_analysis": {
+    "impact": "冲突范围扩大，能源供应链风险加剧。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy"
+    ],
+    "action": "关注原油、海运运价及黄金。"
+   },
+   "financial_impact": "中东供应风险上升，原油与航运价格承压上行。",
+   "ai_enriched": true,
+   "id": "7422e6c93c27",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:20:19Z"
+  },
+  {
+   "source": "gh_investing",
+   "source_name": "Investing.com",
+   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+   "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+   "summary": "",
+   "published_at": "2027-01-02T01:18:42Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "0a6443887b3a",
+   "place": "Pyongyang",
+   "region": "East Asia",
+   "lat": 39.0392,
+   "lng": 125.7625,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "financial_impact": "对全球金融市场直接影响有限，关注区域地缘与制裁动态。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T01:18:42Z",
+   "title_zh": "朝鲜经济受俄中关系支撑但收益不均",
+   "summary_zh": "朝鲜经济受俄罗斯与中国关系支撑，但增长收益分布不均。",
+   "ai_analysis": {
+    "impact": "区域地缘与制裁风险，市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "finance",
+     "trade",
+     "geopolitics"
+    ],
+    "action": "关注对朝制裁与区域贸易变化。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_nyt",
@@ -889,118 +1678,6 @@
    "expires_at": null
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
-   "summary": "",
-   "published_at": "2027-01-02T01:10:11Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "库恩斯称伊朗打击是“鲁莽升级”",
-   "summary_zh": "美国议员批评对伊朗的打击属于鲁莽的局势升级。",
-   "ai_analysis": {
-    "impact": "美国国内政治争议升温，冲突持续性存疑。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance",
-     "trade"
-    ],
-    "action": "关注美国国会与政策走向对市场情绪的影响。"
-   },
-   "financial_impact": "政策分歧加大市场不确定性。",
-   "ai_enriched": true,
-   "id": "da63cda78f66",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:10:11Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that h",
-   "published_at": "2027-01-02T01:08:23Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "中东危机直播：伊朗多城报告爆炸",
-   "summary_zh": "特朗普会见安全幕僚后，伊朗多城传出爆炸，报道称美以对伊多处目标发动打击。",
-   "ai_analysis": {
-    "impact": "海运运价、原油、外汇与股指承压波动。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "监测航运与能源价格，评估供应链风险。"
-   },
-   "financial_impact": "外贸与政策变动影响关税预期与跨境资本流动。",
-   "ai_enriched": true,
-   "id": "f247b8fef856",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:08:23Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
-   "summary": "",
-   "published_at": "2027-01-02T01:07:12Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "黎巴嫩总理呼吁“理性占上风”",
-   "summary_zh": "黎巴嫩总理呼吁各方保持克制，让理性主导局势。",
-   "ai_analysis": {
-    "impact": "黎巴嫩担忧冲突外溢，呼吁降温。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "energy",
-     "finance"
-    ],
-    "action": "关注冲突是否向黎巴嫩及周边扩散。"
-   },
-   "financial_impact": "地区避险与能源扰动风险延续。",
-   "ai_enriched": true,
-   "id": "f137fc99bdbd",
-   "place": "Lebanon",
-   "region": "Middle East",
-   "lat": 33.8547,
-   "lng": 35.8623,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:07:12Z"
-  },
-  {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
    "title": "California hit by flash floods on New Year’s Day",
@@ -1010,20 +1687,6 @@
    "category_hint": "military",
    "score_hint": 56,
    "domain": "military",
-   "id": "d5149438be82",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "局部保险与基建损失，对全球市场影响有限。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:07:09Z",
    "title_zh": "加州元旦遭遇山洪",
    "summary_zh": "强冬季风暴袭击加州，洛杉矶街道被淹并引发泥石流，造成局部灾害。",
    "ai_analysis": {
@@ -1035,37 +1698,13 @@
     ],
     "action": "关注灾损评估与保险赔付影响。"
    },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
-   "summary": "",
-   "published_at": "2027-01-02T01:03:18Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "美中央司令部称对伊朗革命卫队的打击仍在进行",
-   "summary_zh": "美军确认针对伊朗伊斯兰革命卫队的军事打击持续进行。",
-   "ai_analysis": {
-    "impact": "军事行动持续，冲突短期难以降温。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "energy",
-     "finance"
-    ],
-    "action": "密切跟踪军事进展与油价、金价反应。"
-   },
-   "financial_impact": "原油与避险资产面临上行压力。",
+   "financial_impact": "局部保险与基建损失，对全球市场影响有限。",
    "ai_enriched": true,
-   "id": "7599f43ff539",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
+   "id": "d5149438be82",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
    "financial_assets": [
     "黄金与避险",
     "原油与能源",
@@ -1073,7 +1712,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T01:03:18Z"
+   "expires_at": "2027-07-01T01:07:09Z"
   },
   {
    "source": "gh_nyt",
@@ -1187,43 +1826,6 @@
    "expires_at": "2027-07-01T00:55:24Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Police and bomb disposal teams scour sites in Israel.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
-   "summary": "",
-   "published_at": "2027-01-02T00:53:59Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "以色列多地警方与排爆队展开排查",
-   "summary_zh": "以色列多地警方与排爆小组对相关地点进行排查，安全警戒升级。",
-   "ai_analysis": {
-    "impact": "地缘安全事件推升避险需求，扰动能源与航运预期。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "geopolitics",
-     "energy"
-    ],
-    "action": "跟踪以色列安全局势与避险资产、油价反应。"
-   },
-   "financial_impact": "避险情绪或升温，关注黄金、原油及全球股指波动。",
-   "ai_enriched": true,
-   "id": "1e2574b84cb9",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T00:53:59Z"
-  },
-  {
    "source": "gh_yahoo",
    "source_name": "Yahoo Finance",
    "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
@@ -1333,44 +1935,6 @@
     "action": "密切跟踪伊朗局势、原油供应与黄金避险走势。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
-   "summary": "",
-   "published_at": "2027-01-02T00:47:21Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "沙特实际领导人试图阻止特朗普恢复大规模打击",
-   "summary_zh": "数小时前，沙特实际领导人试图劝阻特朗普恢复对伊朗的大规模军事打击。",
-   "ai_analysis": {
-    "impact": "海湾国家介入或缓和冲突，但局势仍高度不确定。",
-    "direction": "watch",
-    "cross_domain": [
-     "geopolitics",
-     "energy",
-     "diplomacy"
-    ],
-    "action": "关注美沙伊外交动向及原油市场反应。"
-   },
-   "financial_impact": "外交斡旋结果影响油价与避险资产波动。",
-   "ai_enriched": true,
-   "id": "425bacc35fac",
-   "place": "Saudi Arabia",
-   "region": "Middle East",
-   "lat": 23.8859,
-   "lng": 45.0792,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T00:47:21Z"
   },
   {
    "source": "gh_breakingdef",
@@ -1677,43 +2241,6 @@
    "expires_at": "2027-07-01T00:34:37Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Khanna calls for impeachment articles against Trump.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-   "summary": "",
-   "published_at": "2027-01-02T00:33:24Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "卡纳呼吁对特朗普提出弹劾条款",
-   "summary_zh": "美国议员卡纳呼吁对特朗普提出弹劾条款，政治不确定性上升。",
-   "ai_analysis": {
-    "impact": "美国政治风险上升，政策连续性预期受扰。",
-    "direction": "watch",
-    "cross_domain": [
-     "politics",
-     "geopolitics"
-    ],
-    "action": "跟踪弹劾程序进展及市场对政策不确定性的定价。"
-   },
-   "financial_impact": "政治不确定性或扰动避险资产与股指。",
-   "ai_enriched": true,
-   "id": "d3ddb449f43b",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T00:33:24Z"
-  },
-  {
    "source": "gh_guardian",
    "source_name": "Guardian World",
    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
@@ -1864,43 +2391,6 @@
     "action": "增配黄金，关注原油与股指波动。"
    },
    "ai_enriched": true
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Iran is under a nearly total internet blackout.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
-   "summary": "",
-   "published_at": "2027-01-02T00:20:02Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "伊朗近乎全面断网",
-   "summary_zh": "伊朗出现近乎全面的互联网中断，信息流通受阻。",
-   "ai_analysis": {
-    "impact": "局势透明度下降，风险溢价上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注局势核实信息，控制仓位。"
-   },
-   "financial_impact": "信息不透明加剧市场不确定性。",
-   "ai_enriched": true,
-   "id": "54bc93627b9d",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T00:20:02Z"
   },
   {
    "source": "gh_nyt",
@@ -2805,7 +3295,7 @@
    "source_name": "SCMP",
    "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
    "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-   "summary": "The United States and Israel launched a new round of strikes on Iran on Friday, amid reports of explosions across the country, including in Tehran. Iran responded by firing retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Explosions were also reported in the United Arab Emirates and Iraq, suggesting the conflic",
+   "summary": "The United States and Israel launched a new round of strikes on Iran on Friday, amid reports of explosions across the country, including in Tehran. Iran responded by firing retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Explosions were also reported in the United Arab Emirates, Saudi Arabia and Iraq, suggesti",
    "published_at": "2027-01-01T23:20:58Z",
    "category_hint": "trade",
    "score_hint": 68,
@@ -2957,7 +3447,7 @@
    "source_name": "Financial Times",
    "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
    "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-   "summary": "Tehran says it has retaliated against American and Israeli targets, plunging the region into turmoil",
+   "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
    "published_at": "2027-01-01T23:14:46Z",
    "category_hint": "finance",
    "score_hint": 69,
@@ -2975,10 +3465,10 @@
    "financial_impact": "金融市场信号传导至股指、利率与外汇。",
    "ai_enriched": true,
    "id": "e9fc06b78884",
-   "place": "Tehran",
+   "place": "Israel",
    "region": "Middle East",
-   "lat": 35.6892,
-   "lng": 51.389,
+   "lat": 31.0461,
+   "lng": 34.8516,
    "financial_assets": [
     "原油与能源",
     "黄金与避险",
@@ -28964,43 +29454,6 @@
    "expires_at": "2027-06-29T15:44:30Z"
   },
   {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-   "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-   "published_at": "2026-12-31T15:44:07Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "乌克兰重回攻势之年",
-   "summary_zh": "乌克兰多年来最大规模反攻“鲸鱼行动”显示战场势头不再有利于俄罗斯。",
-   "ai_analysis": {
-    "impact": "地缘冲突走向信号，避险情绪或缓和。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "跟踪战局进展与欧洲能源、黄金反应。"
-   },
-   "financial_impact": "战局变化或影响避险资产与欧洲能源风险溢价。",
-   "ai_enriched": true,
-   "id": "a22a39f698fc",
-   "place": "Ukraine",
-   "region": "Europe",
-   "lat": 48.3794,
-   "lng": 31.1656,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T15:44:07Z"
-  },
-  {
    "source": "gh_investing",
    "source_name": "Investing.com",
    "title": "Why is CoreWeave stock sliding today?",
@@ -43986,432 +44439,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-06-29T03:56:28Z"
-  },
-  {
-   "source": "gh_reliefweb",
-   "source_name": "ReliefWeb",
-   "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
-   "url": "https://reliefweb.int/report/sudan/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
-   "summary": "Country: Sudan Source: Médecins Sans Frontières The streets grow busier as you head south through Khartoum, the capital of Sudan . Families are returning to their neighbourhoods, and daily life is gradually resuming, even as the effects of the war remain visible. At Bashair teaching hospital, patients continue to come through the doors. In the postnatal ward",
-   "published_at": "2026-12-31T03:56:18Z",
-   "category_hint": "weather",
-   "score_hint": 62,
-   "domain": "weather",
-   "title_zh": "苏丹：无国界医生结束在喀土穆巴沙伊尔教学医院的活动",
-   "summary_zh": "无国界医生宣布结束在苏丹喀土穆巴沙伊尔教学医院的活动，当地居民逐步返回，日常生活缓慢恢复，但战争影响仍存。",
-   "ai_analysis": {
-    "impact": "苏丹局势仍不稳定，医疗与人道风险持续。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注苏丹停火进展及对红海航运与地区稳定的影响。"
-   },
-   "financial_impact": "人道援助退出反映苏丹医疗体系脆弱，冲突风险仍压制投资与航运。",
-   "ai_enriched": true,
-   "id": "b6f006a8309d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "海运运价"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T03:56:18Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
-   "url": "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
-   "summary": "",
-   "published_at": "2026-12-31T03:54:17Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "中国将对加拿大农产品与海产品的关税暂停延长至2028年",
-   "summary_zh": "中国将针对加拿大农产品和海产品的关税暂停措施延长至2028年。",
-   "ai_analysis": {
-    "impact": "中加贸易关系边际改善。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注相关农产品与海产品贸易流向。"
-   },
-   "financial_impact": "缓和双边贸易摩擦，利好相关农产品与海产品贸易及航运。",
-   "ai_enriched": true,
-   "id": "a429f47d3380",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:54:17Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
-   "summary": "Hong Kong police have arrested a man on suspicion of trafficking dangerous drugs and seized about HK$4.76 million (US$607,000) worth of illegal narcotics in his Tseung Kwan O flat. The force said on Thursday that officers from Tsuen Wan district special duty squad, following intelligence analysis, apprehended the 32-year-old local man in a Tseung Kwan O resi",
-   "published_at": "2026-12-31T03:51:49Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "香港警方将军澳单位检获约476万港元疑似毒品并拘一人",
-   "summary_zh": "香港警方在将军澳一住宅单位拘捕32岁本地男子，检获市值约476万港元（约60.7万美元）疑似危险药物。",
-   "ai_analysis": {
-    "impact": "本地治安事件，市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "无需特别操作，留意本地治安动态。"
-   },
-   "financial_impact": "属治安个案，对金融市场直接影响有限。",
-   "ai_enriched": true,
-   "id": "995d9701ae4a",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T03:51:49Z"
-  },
-  {
-   "source": "gh_reliefweb",
-   "source_name": "ReliefWeb",
-   "title": "Myanmar Health Cluster Bulletin November-December 2026",
-   "url": "https://reliefweb.int/report/myanmar/myanmar-health-cluster-bulletin-november-december-2026",
-   "summary": "Country: Myanmar Sources: Health Cluster, World Health Organization Please refer to the attached file. Highlights Between 1 February 2021 and 31 December 2026, 590 verified attacks on health care were reported by WHO’s Surveillance System for Attacks on Health Care (SSA), resulting in 566 injuries and 327 deaths. The majority of attacks were caused by heavy ",
-   "published_at": "2026-12-31T03:48:47Z",
-   "category_hint": "weather",
-   "score_hint": 67,
-   "domain": "weather",
-   "title_zh": "缅甸卫生集群简报（2026年11-12月）",
-   "summary_zh": "世卫组织监测系统显示，2021年2月至2026年12月共记录590起经核实的医疗设施袭击，造成566人受伤、327人死亡，多数由重型武器造成。",
-   "ai_analysis": {
-    "impact": "缅甸人道与安全形势恶化，区域风险偏高。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "trade"
-    ],
-    "action": "关注缅甸及周边航运与能源供应链风险。"
-   },
-   "financial_impact": "冲突持续或扰动区域能源、航运与供应链。",
-   "ai_enriched": true,
-   "id": "8e2fdc21c5e6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T03:48:47Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
-   "url": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
-   "summary": "",
-   "published_at": "2026-12-31T03:48:22Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "古驰CEO称泄露视频言论被断章取义",
-   "summary_zh": "古驰CEO表示对泄露视频中的用词感到遗憾，称相关言论被断章取义。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪舆情演变与品牌销售数据。"
-   },
-   "financial_impact": "品牌舆情事件或对奢侈品板块情绪产生轻微扰动。",
-   "ai_enriched": true,
-   "id": "9cb1f8f4b437",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:48:22Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Analysis-China’s consumer subsidy boom fades, leaving demand problem unsolved",
-   "url": "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450",
-   "summary": "",
-   "published_at": "2026-12-31T03:42:22Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "分析：中国消费补贴热潮退去，需求问题未解",
-   "summary_zh": "中国消费补贴效应减弱，内需疲弱问题仍未解决。",
-   "ai_analysis": {
-    "impact": "中国消费与增长前景承压。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注后续促消费政策与消费数据。"
-   },
-   "financial_impact": "内需疲弱或压制企业盈利与股指表现，并影响人民币汇率预期。",
-   "ai_enriched": true,
-   "id": "c8bb1d5d3862",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:42:22Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low",
-   "summary": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front sweeps across the coast of southern China, the city’s forecaster has said. The weather is also expected to be cloudy, with one or two rain patches on Thursday night and low visibility in some areas, as the city hosts its longest-ever New Year countdown firework",
-   "published_at": "2026-12-31T03:36:28Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "冷锋除夕夜袭港，最低气温降至16度",
-   "summary_zh": "香港天文台称冷锋已在华南内陆形成并南下，除夕夜气温将明显下降，最低约16摄氏度。",
-   "ai_analysis": {
-    "impact": "短期天气扰动，影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注本地能源需求与零售数据。"
-   },
-   "financial_impact": "天气转冷或影响本地消费与能源需求，市场影响有限。",
-   "ai_enriched": true,
-   "id": "b925b33dc70c",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:36:28Z"
-  },
-  {
-   "source": "gh_reliefweb",
-   "source_name": "ReliefWeb",
-   "title": "Data for Afghanistan: Latest Poverty Lines by Afghanistan Provinces, November 2026",
-   "url": "https://reliefweb.int/report/afghanistan/data-afghanistan-latest-poverty-lines-afghanistan-provinces-november-2026",
-   "summary": "Country: Afghanistan Source: Data for Afghanistan Please refer to the attached file. Summary: Data for Afghanistan estimates that as of November 2026, the average monthly poverty line per person is 2,787 Afghanis . This comprises 1,660 Afghanis for food items and 1,128 Afghanis for non-food items. See the attached full report for provincial poverty lines.",
-   "published_at": "2026-12-31T03:28:32Z",
-   "category_hint": "weather",
-   "score_hint": 57,
-   "domain": "weather",
-   "title_zh": "阿富汗数据：2026年11月各省最新贫困线",
-   "summary_zh": "截至2026年11月，阿富汗人均月贫困线约2787阿富汗尼，其中食品1660、非食品1128。",
-   "ai_analysis": {
-    "impact": "阿富汗民生压力持续。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注人道援助与粮食价格走势。"
-   },
-   "financial_impact": "贫困高企或影响区域人道援助与粮食需求。",
-   "ai_enriched": true,
-   "id": "c36d41084c4c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:28:32Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-   "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
-   "summary": "",
-   "published_at": "2026-12-31T03:25:21Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "法官驳回谷歌、Meta、TikTok阻止加州青少年社交媒体法的请求",
-   "summary_zh": "法院拒绝科技巨头阻止加州青少年社交媒体监管法生效的申请，平台合规压力上升。",
-   "ai_analysis": {
-    "impact": "平台面临更严格内容与年龄验证义务，合规支出增加。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注科技平台监管诉讼进展及合规成本。"
-   },
-   "financial_impact": "监管合规成本上升或压制科技股估值，关注全球主要股指与外汇市场。",
-   "ai_enriched": true,
-   "id": "475a1b310a89",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:25:21Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-   "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
-   "summary": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Odebrecht to secure public works contracts in the Central American country. Ten others, including four former ministers, were also convicted and sentenced in conne",
-   "published_at": "2026-12-31T03:24:37Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "巴拿马前总统因贿赂丑闻获刑10年但免于入狱",
-   "summary_zh": "巴拿马法院裁定前总统里卡多·马蒂内利洗钱罪成立，判处10年监禁，涉及巴西建筑巨头奥德布雷希特为获取公共工程合同而支付的数百万美元贿赂；另有包括四名前部长在内的十人同案获刑。",
-   "ai_analysis": {
-    "impact": "拉美反腐执法强化，公共工程合同与跨境资本流动存在不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪巴拿马基建项目与奥德布雷希特相关合同风险敞口。"
-   },
-   "financial_impact": "或影响巴拿马公共工程招标与外资信心，关注外汇市场与全球主要股指。",
-   "ai_enriched": true,
-   "id": "18248c60a425",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:24:37Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "China’s factory slump persists in December as demand sags",
-   "url": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
-   "summary": "",
-   "published_at": "2026-12-31T03:24:30Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "中国12月制造业PMI显示工厂部门持续收缩",
-   "summary_zh": "中国12月制造业活动延续收缩态势。",
-   "ai_analysis": {
-    "impact": "中",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注后续政策刺激与汇率、股指反应。"
-   },
-   "financial_impact": "可能压制股指与人民币汇率预期。",
-   "ai_enriched": true,
-   "id": "f7f0c1d15add",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:24:30Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Tom Lee Bets On Tech To Power S&P 500 To 8,500 By May 2027 — Ryan Detrick Sees 3 Sectors Stealing The Spotlight",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
-   "summary": "Lee expects a softer Fed by mid-2027, while Detrick anticipates further rate hikes and cautions investors against hoping for cuts.",
-   "published_at": "2026-12-31T03:24:17Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "Tom Lee押注科技股推动标普500于2027年5月升至8500点，Ryan Detrick看好三大板块",
-   "summary_zh": "Lee预计美联储到2027年中转鸽；Detrick预期进一步加息并警告勿押注降息。",
-   "ai_analysis": {
-    "impact": "美股预期分歧，波动或上升。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注美联储路径与科技股盈利。"
-   },
-   "financial_impact": "机构观点分歧加大，或放大股指与利率波动。",
-   "ai_enriched": true,
-   "id": "66d299ac6dcc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T03:24:17Z"
   }
  ]
 }

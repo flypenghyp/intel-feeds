@@ -1,11 +1,10 @@
 {
- "generated_at": "2027-01-02T15:00:57Z",
+ "generated_at": "2027-01-02T15:06:51Z",
  "count": 1200,
- "fresh": 694,
- "ok_sources": 37,
+ "fresh": 734,
+ "ok_sources": 38,
  "errors": [
-  "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out"
+  "MIT Tech Review: not well-formed (invalid token): line 262, column 245"
  ],
  "sources_meta": [
   {
@@ -274,9 +273,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "error",
-   "count": 0,
-   "error": "The read operation timed out"
+   "status": "ok",
+   "count": 40,
+   "error": ""
   },
   {
    "id": "gh_reliefweb",
@@ -516,7 +515,7 @@
    "title": "Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran",
    "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
    "summary": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.",
-   "published_at": "2027-01-02T14:58:29Z",
+   "published_at": "2027-01-02T15:03:45Z",
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
@@ -545,7 +544,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T14:58:29Z"
+   "expires_at": "2027-07-01T15:03:45Z"
   },
   {
    "source": "gh_yahoo",
@@ -557,19 +556,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "b83502fc8715",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "美股长期回报信号，可能提振风险偏好与资金流入股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T14:53:02Z",
    "title_zh": "若15年前投资5000美元于先锋标普500 ETF（VOO），如今价值几何",
    "summary_zh": "文章指出，15年前投资VOO可获得超过500%的收益，凸显美股长期回报的复利效应。",
    "ai_analysis": {
@@ -580,7 +566,20 @@
     ],
     "action": "关注美股ETF资金流向与估值水平。"
    },
-   "ai_enriched": true
+   "financial_impact": "美股长期回报信号，可能提振风险偏好与资金流入股指。",
+   "ai_enriched": true,
+   "id": "b83502fc8715",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T14:53:02Z"
   },
   {
    "source": "gh_nyt",
@@ -628,6 +627,20 @@
    "category_hint": "trade",
    "score_hint": 68,
    "domain": "trade",
+   "title_zh": "特朗普为对伊朗打击辩护，并吹嘘格陵兰与委内瑞拉议题",
+   "summary_zh": "特朗普称美以联合打击伊朗“轻松”，中东冲突进入新升级阶段，伊朗封锁油轮并造成海湾地区航空大面积中断。",
+   "ai_analysis": {
+    "impact": "避险升温，能源与航运风险溢价上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "military",
+     "supply"
+    ],
+    "action": "对冲油价与避险资产，评估航运敞口。"
+   },
+   "financial_impact": "原油、黄金、利率、海运运价与外汇波动加剧。",
+   "ai_enriched": true,
    "id": "c1536282b8aa",
    "place": "Venezuela",
    "region": "Americas",
@@ -641,21 +654,44 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "原油、黄金、利率、海运运价与外汇波动加剧。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T14:51:11Z",
-   "title_zh": "特朗普为对伊朗打击辩护，并吹嘘格陵兰与委内瑞拉议题",
-   "summary_zh": "特朗普称美以联合打击伊朗“轻松”，中东冲突进入新升级阶段，伊朗封锁油轮并造成海湾地区航空大面积中断。",
+   "expires_at": "2027-07-01T14:51:11Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "The curious case of India’s lost property detective",
+   "url": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+   "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
+   "published_at": "2027-01-02T14:49:25Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "aa9e3f0c9d0f",
+   "place": "India",
+   "region": "South Asia",
+   "lat": 20.5937,
+   "lng": 78.9629,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "无直接金融影响；若被误读为地缘风险，或短暂扰动黄金避险与能源航运预期。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:49:25Z",
+   "title_zh": "印度“失物侦探”的奇特故事",
+   "summary_zh": "拉凯什·夏尔马退休后仍执着于归还失物，已帮助归还2000件被遗忘的物品。该报道属社会人文题材，与军事地缘冲突无直接关联。",
    "ai_analysis": {
-    "impact": "避险升温，能源与航运风险溢价上升。",
-    "direction": "risk-up",
+    "impact": "低：社会新闻，非军事冲突事件，对市场影响有限。",
+    "direction": "watch",
     "cross_domain": [
-     "trade",
      "military",
-     "supply"
+     "society"
     ],
-    "action": "对冲油价与避险资产，评估航运敞口。"
+    "action": "忽略其军事标签，仅作社会人文信息归档，不据此调整仓位。"
    },
    "ai_enriched": true
   },
@@ -669,20 +705,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "b944960ecc7a",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险资产与能源价格可能受支撑，股指承压。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T14:48:19Z",
    "title_zh": "艾森科特称美以对伊朗联合行动早有规划",
    "summary_zh": "以色列总理艾森科特表示，美以针对伊朗的联合军事行动是事先规划好的。",
    "ai_analysis": {
@@ -694,7 +716,21 @@
     ],
     "action": "跟踪冲突持续时间与能源供应影响。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险资产与能源价格可能受支撑，股指承压。",
+   "ai_enriched": true,
+   "id": "b944960ecc7a",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:48:19Z"
   },
   {
    "source": "gh_aljazeera",
@@ -706,6 +742,18 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
+   "title_zh": "以色列空袭加沙城车辆致两名巴勒斯坦人死亡",
+   "summary_zh": "巴勒斯坦媒体报道，以色列空袭加沙城西部al-Sina'a路口一辆车辆，造成两人死亡。",
+   "ai_analysis": {
+    "impact": "局部冲突延续，风险情绪偏谨慎。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "关注加沙局势对区域航运的影响。"
+   },
+   "financial_impact": "对海运运价、原油与避险资产形成边际扰动。",
+   "ai_enriched": true,
    "id": "d38117f59138",
    "place": "Gaza",
    "region": "Middle East",
@@ -717,21 +765,9 @@
     "黄金与避险",
     "全球主要股指"
    ],
-   "financial_impact": "对海运运价、原油与避险资产形成边际扰动。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T14:48:11Z",
-   "title_zh": "以色列空袭加沙城车辆致两名巴勒斯坦人死亡",
-   "summary_zh": "巴勒斯坦媒体报道，以色列空袭加沙城西部al-Sina'a路口一辆车辆，造成两人死亡。",
-   "ai_analysis": {
-    "impact": "局部冲突延续，风险情绪偏谨慎。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military"
-    ],
-    "action": "关注加沙局势对区域航运的影响。"
-   },
-   "ai_enriched": true
+   "expires_at": "2027-07-01T14:48:11Z"
   },
   {
    "source": "gh_guardian",
@@ -781,21 +817,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "9fde12bd5e5a",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "利率与债市",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "黄金、利率、原油与股指波动加大。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T14:43:40Z",
    "title_zh": "特朗普在海湖庄园记者会上夸耀对伊朗打击规模",
    "summary_zh": "特朗普称新一轮打击规模远超2月冲突初期的对伊打击。",
    "ai_analysis": {
@@ -807,7 +828,22 @@
     ],
     "action": "提高避险配置，监控油价与美债收益率。"
    },
-   "ai_enriched": true
+   "financial_impact": "黄金、利率、原油与股指波动加大。",
+   "ai_enriched": true,
+   "id": "9fde12bd5e5a",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "利率与债市",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:43:40Z"
   },
   {
    "source": "gh_guardian",
@@ -819,21 +855,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "540d7bb1796c",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "海运运价、原油、外汇与股指受影响。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T14:38:38Z",
    "title_zh": "美以重启对伊攻击后中东大量航班取消",
    "summary_zh": "敌对行动恢复导致中东地区航空运输严重中断，正值区域出行旺季，多家航空公司取消航班。",
    "ai_analysis": {
@@ -846,7 +867,22 @@
     ],
     "action": "评估航空与航运敞口，关注运价指数。"
    },
-   "ai_enriched": true
+   "financial_impact": "海运运价、原油、外汇与股指受影响。",
+   "ai_enriched": true,
+   "id": "540d7bb1796c",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:38:38Z"
   },
   {
    "source": "gh_aljazeera",
@@ -858,20 +894,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "19f63f9b26dd",
-   "place": "Iraq",
-   "region": "Middle East",
-   "lat": 33.2232,
-   "lng": 43.6793,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险资产与原油受支撑，股指承压。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T14:35:18Z",
    "title_zh": "伊拉克美国大使馆遭伊朗无人机袭击",
    "summary_zh": "巴格达美国大使馆遭五次伊朗无人机袭击，现场冒烟起火。",
    "ai_analysis": {
@@ -883,7 +905,21 @@
     ],
     "action": "监控中东安全局势与能源设施风险。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险资产与原油受支撑，股指承压。",
+   "ai_enriched": true,
+   "id": "19f63f9b26dd",
+   "place": "Iraq",
+   "region": "Middle East",
+   "lat": 33.2232,
+   "lng": 43.6793,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:35:18Z"
   },
   {
    "source": "gh_gcaptain",
@@ -895,19 +931,6 @@
    "category_hint": "supply",
    "score_hint": 74,
    "domain": "supply",
-   "id": "ce2dff48c51e",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价"
-   ],
-   "financial_impact": "原油与海运运价上行风险突出。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "美国重启对伊攻势，海湾航运危机进入危险新阶段",
    "summary_zh": "伊朗威胁波斯湾与阿曼湾石油出口终端，美军据报暂停相关行动，海上安全危机显著升级。",
    "ai_analysis": {
@@ -920,7 +943,20 @@
     ],
     "action": "对冲油价与运价，评估供应链替代路线。"
    },
-   "ai_enriched": true
+   "financial_impact": "原油与海运运价上行风险突出。",
+   "ai_enriched": true,
+   "id": "ce2dff48c51e",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_bbc",
@@ -970,20 +1006,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "505d2204c160",
-   "place": "Jerusalem",
-   "region": "Middle East",
-   "lat": 31.7683,
-   "lng": 35.2137,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险与原油价格受支撑，股指波动。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "耶路撒冷日报：以色列在加沙与伊朗造成人员死亡",
    "summary_zh": "以色列在加沙造成至少20人死亡，同时警报响起，地区紧张持续。",
    "ai_analysis": {
@@ -994,7 +1016,21 @@
     ],
     "action": "跟踪加沙与伊朗局势进展。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险与原油价格受支撑，股指波动。",
+   "ai_enriched": true,
+   "id": "505d2204c160",
+   "place": "Jerusalem",
+   "region": "Middle East",
+   "lat": 31.7683,
+   "lng": 35.2137,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_aljazeera",
@@ -1006,21 +1042,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "1ca0eaa6c5b6",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "黄金与避险",
-    "全球主要股指"
-   ],
-   "financial_impact": "海运运价、原油与避险资产受扰动。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T14:25:09Z",
    "title_zh": "美以空袭伊拉克卡尔巴拉宗教场所致11名礼拜者死亡",
    "summary_zh": "据报道，美以空袭伊拉克卡尔巴拉一处宗教场所，造成11人死亡。",
    "ai_analysis": {
@@ -1032,7 +1053,22 @@
     ],
     "action": "警惕冲突扩大与油价跳升。"
    },
-   "ai_enriched": true
+   "financial_impact": "海运运价、原油与避险资产受扰动。",
+   "ai_enriched": true,
+   "id": "1ca0eaa6c5b6",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:25:09Z"
   },
   {
    "source": "gh_aljazeera",
@@ -1044,20 +1080,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "cc3949190c91",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "若外交进展，避险与油价溢价可能回落。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T14:25:03Z",
    "title_zh": "土耳其告知伊朗愿协助重启外交",
    "summary_zh": "土耳其外长对各方攻击表示关切，推动对话以防局势升级。",
    "ai_analysis": {
@@ -1069,7 +1091,21 @@
     ],
     "action": "关注外交斡旋进展与油价反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "若外交进展，避险与油价溢价可能回落。",
+   "ai_enriched": true,
+   "id": "cc3949190c91",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T14:25:03Z"
   },
   {
    "source": "gh_investing",
@@ -1081,19 +1117,6 @@
    "category_hint": "finance",
    "score_hint": 46,
    "domain": "finance",
-   "id": "ae66484423df",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "利好美股与电动车产业链情绪。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T14:24:19Z",
    "title_zh": "特斯拉季度交付量超预期",
    "summary_zh": "特斯拉季度交付数据好于市场预期。",
    "ai_analysis": {
@@ -1104,7 +1127,20 @@
     ],
     "action": "关注交付数据细节与利润率指引。"
    },
-   "ai_enriched": true
+   "financial_impact": "利好美股与电动车产业链情绪。",
+   "ai_enriched": true,
+   "id": "ae66484423df",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T14:24:19Z"
   },
   {
    "source": "gh_bbc",
@@ -1764,20 +1800,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "52c88f459e7b",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险与原油风险溢价可能持续。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T13:18:48Z",
    "title_zh": "专家称伊朗再遭袭击后更可能升级而非退让",
    "summary_zh": "分析人士认为伊朗领导层希望让冲突对各方都“痛苦”，以阻止美以再次行动。",
    "ai_analysis": {
@@ -1790,7 +1812,21 @@
     ],
     "action": "维持避险对冲，监控伊朗报复行动。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险与原油风险溢价可能持续。",
+   "ai_enriched": true,
+   "id": "52c88f459e7b",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T13:18:48Z"
   },
   {
    "source": "gh_nyt",
@@ -2989,7 +3025,7 @@
    "source_name": "Al Jazeera",
    "title": "World reacts to renewed US-Israeli attacks on Iran",
    "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
-   "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+   "summary": "Countries around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
    "published_at": "2027-01-02T11:19:59Z",
    "category_hint": "military",
    "score_hint": 60,
@@ -4172,9 +4208,9 @@
   {
    "source": "gh_aljazeera",
    "source_name": "Al Jazeera",
-   "title": "Brighton vs Manchester United LIVE: Premier League",
+   "title": "Brighton 4-2 Manchester United LIVE: Premier League",
    "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-   "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+   "summary": "Updates with reaction and interview coverage from our live text commentary stream as Bruno Fernandes headlined.",
    "published_at": "2027-01-02T09:32:50Z",
    "category_hint": "military",
    "score_hint": 50,
@@ -37742,224 +37778,6 @@
    "expires_at": "2027-06-29T15:07:25Z"
   },
   {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
-   "url": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html?.tsrc=rss",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi argues the S&P 500 (^GSPC) is not cheap just because its forward P/E fell from 25.5 to 20.1 this year, warning about earnings estimates and Magnificent Seven AI spending.",
-   "published_at": "2026-12-31T15:05:38Z",
-   "category_hint": "finance",
-   "score_hint": 65,
-   "domain": "finance",
-   "title_zh": "标普500市盈率今年下降，但并非“清仓甩卖”",
-   "summary_zh": "标普500远期市盈率从25.5降至20.1，但分析师警告盈利预期与“七巨头”AI支出风险。",
-   "ai_analysis": {
-    "impact": "美股估值吸引力有限，AI资本开支受审视。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "ai"
-    ],
-    "action": "关注盈利预期修正与AI资本开支指引。"
-   },
-   "financial_impact": "估值下降但盈利风险犹存，美股波动或加大。",
-   "ai_enriched": true,
-   "id": "68787753ce69",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T15:05:38Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-   "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands. Slatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look",
-   "published_at": "2026-12-31T15:05:21Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "市场结束全年交易，2026年餐厅破产数量激增",
-   "summary_zh": "雅虎财经执行编辑布莱恩·索齐回顾餐饮业在经历一年特许经营关店和多个快餐品牌破产后的困境，并与Slatestone Wealth合伙人兼首席市场策略师肯尼·波尔卡里讨论过去一年的市场表现。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-   "id": "08472680f9cc",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T15:05:21Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Borr Drilling (BORR): Cash Flow Resilience and Insider Buying Reaffirm Bullish Fundamental Case",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/borr-drilling-borr-cash-flow-150504215.html?.tsrc=rss",
-   "summary": "Alpha Wealth Funds, LLC, an investment management company, released its Q3 2026 investor letter for the “Insiders Fund”. A copy of the letter can be downloaded here. The Fund lost 3.99% in September, declining 1.39% for the third quarter and 0.65% YTD, compared to the S&P 500’s returns of -0.40%, 2.03%, and 12.75%, respectively. Performance […]",
-   "published_at": "2026-12-31T15:05:04Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "title_zh": "Borr Drilling现金流韧性与内部人增持强化看多逻辑",
-   "summary_zh": "Alpha Wealth Funds认为Borr Drilling现金流韧性与内部人买入强化基本面看多逻辑。",
-   "ai_analysis": {
-    "impact": "Borr Drilling基本面获机构认可。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注油价与钻井平台利用率。"
-   },
-   "financial_impact": "海上钻井板块获机构看好，与油价联动。",
-   "ai_enriched": true,
-   "id": "5105fd0b1c32",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T15:05:04Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027",
-   "url": "https://beincrypto.com/wall-street-record-streaks-bitcoin-outlook-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "summary": "Two historic Wall Street streaks are raising concerns for Bitcoin investors. Can BTC sustain its 9% recovery as borrowing costs climb in 2027?",
-   "published_at": "2026-12-31T15:04:01Z",
-   "category_hint": "finance",
-   "score_hint": 46,
-   "domain": "finance",
-   "id": "01d410d1ecde",
-   "place": "Wall Street",
-   "region": "North America",
-   "lat": 40.7074,
-   "lng": -74.0113,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Wall Street）。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T15:04:01Z",
-   "title_zh": "两个创纪录连涨势头为比特币2027年发出关键信号",
-   "summary_zh": "华尔街两个历史性连涨势头引发比特币投资者担忧。随着2027年借贷成本上升，比特币能否维持9%的反弹？",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指（Wall Street）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-   "url": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
-   "summary": "Oil producers keep winning while the market's biggest AI name keeps sliding, and Iran headlines are pulling yields in two directions. As 2026 winds down, one stock shows how a calm index can hide a deep split underneath.",
-   "published_at": "2026-12-31T15:02:57Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "title_zh": "今日股市：道指、标普500与纳指早盘聚焦",
-   "summary_zh": "油企持续走强而最大AI股下滑，伊朗相关消息令收益率双向波动，指数平静下分化明显。",
-   "ai_analysis": {
-    "impact": "市场内部分化加剧，能源强、AI弱。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "ai"
-    ],
-    "action": "关注伊朗局势、油价与美债收益率。"
-   },
-   "financial_impact": "能源与AI板块分化，利率与油价波动加大股指风险。",
-   "ai_enriched": true,
-   "id": "429a1b8afc39",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T15:02:57Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
-   "summary": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly murdered by her son helped “countless women flee the violence of men” through her work with the Women’s Aid charity, her family have said. Joseph Carew, 43, is accused of killing his mother, Melanie Carew, 69, w",
-   "published_at": "2026-12-31T15:02:37Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "伦敦一前家庭律师疑遭其子杀害，家属称其曾帮助女性逃离暴力",
-   "summary_zh": "伦敦南部一名知名前家庭律师被发现身亡，其子被控谋杀，家属称她曾帮助众多女性逃离男性暴力。",
-   "ai_analysis": {
-    "impact": "社会安全事件，市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注英国社会治安与慈善机构相关舆情。"
-   },
-   "financial_impact": "社会事件对金融市场影响有限。",
-   "ai_enriched": true,
-   "id": "d3f19b8789ec",
-   "place": "London",
-   "region": "Europe",
-   "lat": 51.5074,
-   "lng": -0.1278,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T15:02:37Z"
-  },
-  {
    "source": "gh_cisa_adv",
    "source_name": "CISA Advisories",
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -39308,7 +39126,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39336,7 +39154,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、海运运价、原油与能源（Japan）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "供应链转移之际，日本永旺梦乐城将扩大柬埔寨仓储规模",
    "summary_zh": "供应链转移之际，日本永旺梦乐城将扩大柬埔寨仓储规模。",
    "ai_analysis": {
@@ -39387,7 +39205,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -39424,7 +39242,7 @@
    "financial_impact": "影响传媒与AI内容产业预期。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -39452,7 +39270,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、海运运价（全球）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "美国通过人工智能芯片出口管制法案，亚洲科技股下挫",
    "summary_zh": "美国通过人工智能芯片出口管制法案，亚洲科技股下挫。",
    "ai_analysis": {
@@ -39502,7 +39320,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -39537,7 +39355,7 @@
    "financial_impact": "影响运动鞋服消费与出口预期。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -39573,7 +39391,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39609,7 +39427,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39645,7 +39463,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39684,7 +39502,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39721,7 +39539,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39747,7 +39565,7 @@
    "financial_impact": "影响运动鞋服消费与出口预期。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "亚瑟士发布单指系带运动鞋，便于穿脱",
    "summary_zh": "亚瑟士发布单指系带运动鞋，便于穿脱。",
    "ai_analysis": {
@@ -39794,7 +39612,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39830,7 +39648,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -39855,7 +39673,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Cuba）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "特朗普称美国打击古巴军事设施",
    "summary_zh": "特朗普表示美国对古巴发动打击，目标是军事设施。",
    "ai_analysis": {
@@ -39892,7 +39710,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（Ukraine）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "东南亚人被虚假招聘诱骗赴俄参与乌克兰战争",
    "summary_zh": "东南亚人被虚假招聘诱骗赴俄参与乌克兰战争。",
    "ai_analysis": {
@@ -39929,7 +39747,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注网络安全与金融基础设施、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "从特朗普到高市早苗，民粹政治损害国家实力",
    "summary_zh": "从特朗普到高市早苗，民粹政治损害国家实力。",
    "ai_analysis": {
@@ -39965,7 +39783,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（South Korea）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "韩国造船企业现代重工与韩华寻求美国军事订单",
    "summary_zh": "韩国造船企业现代重工与韩华寻求美国军事订单。",
    "ai_analysis": {
@@ -40014,7 +39832,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:51Z",
    "ai_enriched": false
   },
   {
@@ -40054,7 +39872,7 @@
    "financial_impact": "半导体与AI供应链资金流向分化。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40092,7 +39910,7 @@
    "financial_impact": "AI芯片与算力竞争格局变化，影响相关供应链。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40130,7 +39948,7 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -40156,7 +39974,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（Japan）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "外资买入日本股票创13年新高，关注焦点从人工智能转移",
    "summary_zh": "随着市场关注焦点从人工智能板块转移，外资对日本股票的买入规模升至13年来最高水平。",
    "ai_analysis": {
@@ -40193,7 +40011,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "美国芯片打压行动考验中美贸易休战，1月10日截止期限临近",
    "summary_zh": "美国针对芯片领域的打压措施对中美贸易休战构成考验，双方需在1月10日截止期限前处理相关分歧。",
    "ai_analysis": {
@@ -40229,7 +40047,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（London）。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "伦敦寄望哈萨克斯坦和乌兹别克斯坦国有企业打破IPO荒",
    "summary_zh": "伦敦市场寄希望于哈萨克斯坦和乌兹别克斯坦的国有企业上市，以结束首次公开募股长期低迷的局面。",
    "ai_analysis": {
@@ -40278,7 +40096,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40314,7 +40132,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40351,7 +40169,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40389,7 +40207,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40427,7 +40245,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40467,7 +40285,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40504,7 +40322,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40540,7 +40358,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -40575,7 +40393,7 @@
    "financial_impact": "增长放缓影响利率与汇率预期，关注债市、外汇与股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40610,7 +40428,7 @@
    "financial_impact": "政策刺激提振板块情绪，关注外汇与全球股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40646,7 +40464,7 @@
    "financial_impact": "消费需求变化影响能源与汇率预期，关注原油、外汇与股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40681,7 +40499,7 @@
    "financial_impact": "日元贬值影响外汇与股指，关注外汇市场与全球股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40718,7 +40536,7 @@
    "financial_impact": "进口冲击影响海运运价与能源成本，关注海运、原油与外汇。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40753,7 +40571,7 @@
    "financial_impact": "劳动力供给与消费预期或受影响，关注外汇与股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40788,7 +40606,7 @@
    "financial_impact": "产品策略影响板块情绪，关注外汇与全球股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -40825,7 +40643,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -40863,7 +40681,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -40902,7 +40720,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -40941,7 +40759,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -40979,7 +40797,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41018,7 +40836,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41057,7 +40875,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41094,7 +40912,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41131,7 +40949,7 @@
    "financial_impact": "进口冲击影响海运运价与能源成本，关注海运、原油与外汇。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -41157,7 +40975,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "日本科技企业性别平衡落后于韩国和台湾",
    "summary_zh": "日本科技企业在企业性别平衡方面落后于韩国和台湾。",
    "ai_analysis": {
@@ -41207,7 +41025,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41246,7 +41064,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41282,7 +41100,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Hanoi）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41320,7 +41138,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注原油与能源、外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41359,7 +41177,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41397,7 +41215,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注原油与能源、外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -41422,7 +41240,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "瑞穗证券将扩大日本投资者投资美国上市股票的渠道",
    "summary_zh": "瑞穗证券计划扩大日本投资者买卖美国上市股票的渠道，便利跨境投资。",
    "ai_analysis": {
@@ -41459,7 +41277,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "燃油成本飙升，泰国配送骑手要求设定最低报酬标准",
    "summary_zh": "在燃油成本大幅上涨的背景下，泰国配送骑手要求设定最低报酬标准。",
    "ai_analysis": {
@@ -41495,7 +41313,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Canada）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "印度与美国、欧盟和加拿大达成三项贸易协议，后续影响待观察",
    "summary_zh": "印度分别与美国、欧盟和加拿大达成三项贸易协议，其后续落实与影响仍有待观察。",
    "ai_analysis": {
@@ -41531,7 +41349,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "中美将贸易休战延长六个月至7月10日",
    "summary_zh": "中美双方同意将贸易休战延长六个月，新的截止日期为7月10日。",
    "ai_analysis": {
@@ -41569,7 +41387,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "日产股价大涨14%，因报道称其与丰田洽谈发动机合作",
    "summary_zh": "有报道称日产与丰田正就发动机合作进行洽谈，受此消息提振日产股价上涨14%。",
    "ai_analysis": {
@@ -41608,7 +41426,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "香港机场贵宾室运营商着眼亚洲航空出行之外的多元需求",
    "summary_zh": "香港机场贵宾室运营商正寻求拓展亚洲市场，关注航空出行之外的更多消费需求。",
    "ai_analysis": {
@@ -41646,7 +41464,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "中国地方国有企业取消180亿美元债券发行",
    "summary_zh": "中国地方国有企业取消了总额约180亿美元的债券发行计划。",
    "ai_analysis": {
@@ -41682,7 +41500,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "日本内衣品牌华歌尔邀宝莱坞明星代言并以低价开拓印度市场",
    "summary_zh": "日本内衣品牌华歌尔邀请宝莱坞明星代言，并采取较低定价策略开拓印度市场。",
    "ai_analysis": {
@@ -41719,7 +41537,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注利率与债市、外汇市场、全球主要股指（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "日本拟以6美元最低认购额和更高利率吸引更多散户购买国债",
    "summary_zh": "日本计划通过6美元的最低认购门槛和更高利率，吸引更多散户投资者购买政府债券。",
    "ai_analysis": {
@@ -41757,7 +41575,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "中国因出口违规对日本稀土企业处以罚款",
    "summary_zh": "中国以出口违规为由对日本稀土相关企业实施罚款处罚。",
    "ai_analysis": {
@@ -41796,7 +41614,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Hong Kong）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "黎智英住院报道令这位在押香港大亨再度受到关注",
    "summary_zh": "有关黎智英住院的报道使这位在押的香港商界人物再次成为舆论关注焦点。",
    "ai_analysis": {
@@ -41835,7 +41653,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Taiwan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "日本Mercian公司将向台湾出口价格亲民的国产葡萄酒",
    "summary_zh": "日本Mercian公司计划向台湾出口价格较为亲民的日本国产葡萄酒。",
    "ai_analysis": {
@@ -41872,7 +41690,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Israel）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "以色列央行行长敦促新总理修复与贸易伙伴的关系",
    "summary_zh": "以色列央行行长呼吁新任总理改善与主要贸易伙伴的关系。",
    "ai_analysis": {
@@ -41908,7 +41726,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "贝森特称中美贸易休战延长六个月至7月10日",
    "summary_zh": "美国财政部长贝森特表示，中美贸易休战已延长六个月，截止日期为7月10日。",
    "ai_analysis": {
@@ -41946,7 +41764,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注海运运价、原油与能源、外汇市场（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "帕劳总统支持日本加强防务，称其为“以实力求和平”",
    "summary_zh": "帕劳总统对日本加强防务建设表示支持，并将其视为“以实力求和平”的举措。",
    "ai_analysis": {
@@ -41983,7 +41801,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "以大楼换贸易协议：越南利用特朗普的私人商业关系",
    "summary_zh": "越南借助与特朗普私人商业相关的安排推动贸易协议，以换取更有利的贸易条件。",
    "ai_analysis": {
@@ -42031,7 +41849,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42067,7 +41885,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42103,7 +41921,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42139,7 +41957,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42175,7 +41993,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42211,7 +42029,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42247,7 +42065,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42283,7 +42101,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -42319,7 +42137,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_politico",
@@ -42355,7 +42173,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_politico",
@@ -42390,7 +42208,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:51Z",
    "ai_enriched": false
   },
   {
@@ -42427,7 +42245,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:51Z",
    "ai_enriched": false
   },
   {
@@ -42464,7 +42282,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:51Z",
    "ai_enriched": false
   },
   {
@@ -42501,7 +42319,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:51Z",
    "ai_enriched": false
   },
   {
@@ -42538,7 +42356,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:51Z",
    "ai_enriched": false
   },
   {
@@ -42574,7 +42392,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -42610,7 +42428,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -42646,7 +42464,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -42683,7 +42501,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42720,7 +42538,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42757,7 +42575,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42794,7 +42612,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42831,7 +42649,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42868,7 +42686,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42905,7 +42723,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42942,7 +42760,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（China）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -42979,7 +42797,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注黄金与避险、外汇市场、全球主要股指（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -43016,7 +42834,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -43042,7 +42860,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（Tokyo）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "东京初创企业Atom携手芯片厂商瑞萨，打造日本制造而非中国制造的机器人",
    "summary_zh": "东京初创公司Atom与芯片制造商瑞萨合作，推动在日本本土而非中国生产机器人。",
    "ai_analysis": {
@@ -43079,7 +42897,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（Japan）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "日本NTT将为人工智能数据中心铺设更高速光纤电缆",
    "summary_zh": "日本电信企业NTT计划为人工智能数据中心安装速度更快的光纤电缆。",
    "ai_analysis": {
@@ -43116,7 +42934,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（全球）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "英伟达陷入危机，人工智能担忧压过热情：2026年科技大事回顾",
    "summary_zh": "文章回顾2026年科技领域重大事件，指出英伟达面临危机，市场对人工智能的担忧已超过此前的热情。",
    "ai_analysis": {
@@ -43153,7 +42971,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "人工智能焦虑加剧韩国学生反对法官弹劾的抗议",
    "summary_zh": "人工智能带来的焦虑情绪为韩国学生反对法官弹劾的抗议活动增添了新的紧张因素。",
    "ai_analysis": {
@@ -43190,7 +43008,7 @@
    "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注AI 与半导体、全球主要股指、外汇市场（South Korea）。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "title_zh": "LG与SK竞相主导韩国主权人工智能建设",
    "summary_zh": "韩国企业LG与SK展开竞争，力争在韩国主权人工智能建设中占据主导地位。",
    "ai_analysis": {
@@ -43238,7 +43056,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43274,7 +43092,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43310,7 +43128,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43346,7 +43164,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43383,7 +43201,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43419,7 +43237,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43455,7 +43273,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43492,7 +43310,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43528,7 +43346,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43565,7 +43383,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43601,7 +43419,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43637,7 +43455,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43674,7 +43492,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43711,7 +43529,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43748,7 +43566,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43785,7 +43603,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43821,7 +43639,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43857,7 +43675,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43893,7 +43711,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43929,7 +43747,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -43966,7 +43784,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z"
+   "expires_at": "2027-07-01T15:06:51Z"
   },
   {
    "source": "gh_nikkei",
@@ -44001,7 +43819,7 @@
    "financial_impact": "区域贸易与投资预期或受扰动，影响外汇与股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -44037,7 +43855,7 @@
    "financial_impact": "旅游与服务业收入或提升，影响印度外汇与股指预期。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -44073,7 +43891,7 @@
    "financial_impact": "汽车产业链与相关股指、汇率预期或受影响。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -44109,7 +43927,7 @@
    "financial_impact": "科技与数据合规成本预期变化，影响相关股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -44145,7 +43963,7 @@
    "financial_impact": "企业信心改善或支撑日股与日元预期。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -44181,7 +43999,7 @@
    "financial_impact": "中日贸易与政策预期或受扰动，影响外汇与股指。",
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": true
   },
   {
@@ -44217,7 +44035,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44253,7 +44071,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44289,7 +44107,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44325,7 +44143,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44361,7 +44179,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44397,7 +44215,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44433,7 +44251,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:00:58Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44469,7 +44287,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:01:00Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44505,7 +44323,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:01:00Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44541,7 +44359,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:01:00Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44577,7 +44395,7 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:01:00Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
   },
   {
@@ -44613,8 +44431,188 @@
    ],
    "retention": "180d",
    "signal_level": "normal",
-   "expires_at": "2027-07-01T15:01:00Z",
+   "expires_at": "2027-07-01T15:06:52Z",
    "ai_enriched": false
+  },
+  {
+   "source": "gh_nikkei",
+   "source_name": "Nikkei Asia",
+   "title": "Japan education minister resigns, second to quit Takaichi cabinet",
+   "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet",
+   "summary": "",
+   "published_at": "",
+   "category_hint": "trade",
+   "score_hint": 52,
+   "domain": "trade",
+   "title_zh": "日本文部科学大臣辞职，成为高市内阁第二位离职成员",
+   "summary_zh": "日本文部科学大臣宣布辞职，成为高市内阁中第二位离任的成员。",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Japan）。",
+   "id": "56abee954cef",
+   "place": "Japan",
+   "region": "East Asia",
+   "lat": 36.2048,
+   "lng": 138.2529,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T15:06:53Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_nikkei",
+   "source_name": "Nikkei Asia",
+   "title": "Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel",
+   "summary": "",
+   "published_at": "",
+   "category_hint": "trade",
+   "score_hint": 52,
+   "domain": "trade",
+   "title_zh": "日经小组：台湾危机可能迫使日本实行稀土配给",
+   "summary_zh": "日经专题小组指出，台湾危机可能迫使日本对稀土实行配给。",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Taiwan）。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Taiwan）。",
+   "id": "dc89ffedb17f",
+   "place": "Taiwan",
+   "region": "East Asia",
+   "lat": 25.033,
+   "lng": 121.5654,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T15:06:53Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_nikkei",
+   "source_name": "Nikkei Asia",
+   "title": "Taiwan gray-zone crisis could trigger cascading economic shocks: Nikkei panel",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-gray-zone-crisis-could-trigger-cascading-economic-shocks-nikkei-panel",
+   "summary": "",
+   "published_at": "",
+   "category_hint": "trade",
+   "score_hint": 52,
+   "domain": "trade",
+   "title_zh": "日经小组：台湾灰色地带危机可能引发连锁经济冲击",
+   "summary_zh": "日经专题小组警告，台湾灰色地带危机可能引发连锁性经济冲击。",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Taiwan）。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（Taiwan）。",
+   "id": "d71bec1ea32e",
+   "place": "Taiwan",
+   "region": "East Asia",
+   "lat": 25.033,
+   "lng": 121.5654,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T15:06:53Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_nikkei",
+   "source_name": "Nikkei Asia",
+   "title": "A year since truce, Thai cluster bombs still threaten Cambodia",
+   "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
+   "summary": "",
+   "published_at": "",
+   "category_hint": "trade",
+   "score_hint": 52,
+   "domain": "trade",
+   "title_zh": "停火一年后，泰国集束炸弹仍威胁柬埔寨",
+   "summary_zh": "停火协议达成一年后，泰国遗留的集束炸弹仍对柬埔寨构成安全威胁。",
+   "ai_analysis": {
+    "impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "外贸与政策变动可能影响关税预期与跨境资本流动；关注外汇市场、全球主要股指（全球）。",
+   "id": "3f94870d6418",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T15:06:53Z",
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_nikkei",
+   "source_name": "Nikkei Asia",
+   "title": "Japan business leaders more bullish on economic growth than 6 months ago: poll",
+   "url": "https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-6-months-ago-poll",
+   "summary": "",
+   "published_at": "",
+   "category_hint": "trade",
+   "score_hint": 52,
+   "domain": "trade",
+   "id": "9124757e9f23",
+   "place": "Japan",
+   "region": "East Asia",
+   "lat": 36.2048,
+   "lng": 138.2529,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "利好日本股市与日元资产情绪；关注外汇市场与全球主要股指的联动。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T15:06:53Z",
+   "title_zh": "调查显示日本企业领袖对经济增长较半年前更乐观",
+   "summary_zh": "调查显示日本企业领袖对经济增长的信心较六个月前增强，反映企业预期改善，可能支撑日元资产与日股情绪。",
+   "ai_analysis": {
+    "impact": "中低：企业信心改善，温和支撑风险偏好。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "trade",
+     "macro"
+    ],
+    "action": "关注日股与日元走势，作为风险偏好边际改善的观察指标。"
+   },
+   "ai_enriched": true
   }
  ]
 }

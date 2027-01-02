@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:18:03Z",
+ "generated_at": "2027-01-02T01:31:33Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -76,11 +76,11 @@
    "id": "opp_hn",
    "name": "Hacker News Show HN",
    "domain": "ai",
-   "url": "http://www.meteor.com",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=AI&hitsPerPage=25",
    "homepage": "https://news.ycombinator.com",
-   "status": "ok",
-   "count": 25,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "opp_github",
@@ -687,216 +687,6 @@
  ],
  "community_projects": [
   {
-   "name": "OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-   "platform": "Hacker News",
-   "description": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my retirement plan except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie has more details)",
-   "metric": 156,
-   "metric_label": "points",
-   "url": "https://ooopsie.dev/",
-   "published_at": "2027-01-01T13:29:19Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "一个可视化展示 CPU 各种奇妙行为的工具，并提供多种不同类型的 CPU 供实验。这是我退休计划的集大成之作，只不过在退休前就完成了……AI 声明：本站点大量借助 AI 辅助编写（详情见 https://xania.org/202701/introducing-ooopsie）。"
-  },
-  {
-   "name": "SkillForum – A shared, self-hosted memory for AI agents",
-   "platform": "Hacker News",
-   "description": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://github.com/molarmuaz/SkillForum",
-   "published_at": "2027-01-01T19:05:00Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：SkillForum——面向 AI 智能体的共享自托管记忆库。"
-  },
-  {
-   "name": "Local Link – Portable AI Agents (MIT/Apache)",
-   "platform": "Hacker News",
-   "description": "Hi HN. I made Local Link, a CLI for running AI agents on your computer or in the cloud. Available under MIT and Apache. Here&#x27;s the story: I wanted to run my own intelligence, not rent it. I tried several open source harnesses but I encountered a few problems: 1) Agents can be a challenge to rebuild if you want to temporarily try another harness. 2) Agents cannot always be trusted to run locally without a separat",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://www.local.link",
-   "published_at": "2027-01-01T19:03:23Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，我做了 Local Link，一个用于在本机或云端运行 AI 智能体的命令行工具，采用 MIT 和 Apache 许可。起因是：我想运行属于自己的智能，而不是租用别人的。我试过几个开源框架，但遇到了一些问题：1）如果想临时换用另一个框架，智能体很难重建；2）智能体并不总能被信任在本地运行而不需要隔离……"
-  },
-  {
-   "name": "Tico – Run Autonomous Companies",
-   "platform": "Hacker News",
-   "description": "In 2026 I worked with 6 different companies to make them highly automated from the tops down. Today I’m sharing Tico, the open source system I&#x27;ve used to align humans+agents at companies with over $100M in combined revenue. Managing large volumes of agents has a number of issues that we solved, and we are releasing what we used to get there. What is it? It is a server, MCP, and frontend you can use the pieces of",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://tico.dev/",
-   "published_at": "2027-01-01T18:01:23Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "2026 年我与 6 家不同公司合作，帮助它们实现自上而下的高度自动化。今天分享 Tico，这是我用来在合计营收超过 1 亿美元的公司中协调人与智能体的开源系统。管理大量智能体存在诸多问题，我们解决了这些问题，并公开了所用的方案。它是什么？一个服务器、MCP 和前端，你可以按需取用各部分。"
-  },
-  {
-   "name": "F1 News – HN Style Site for F1 Fans",
-   "platform": "Hacker News",
-   "description": "I&#x27;m a big F1 fan and having fun creating news sites where agents can do daily content discovery (see https:&#x2F;&#x2F;tradernews.fyi , https:&#x2F;&#x2F;mlnews.fyi , and https:&#x2F;&#x2F;venturenews.fyi ). F1 News ( https:&#x2F;&#x2F;f1news.fyi&#x2F; ) is for F1. I built it because I have frustrations with the current places to get F1 news. You can Google F1 news and you get sites with load of ads creating cli",
-   "metric": 3,
-   "metric_label": "points",
-   "url": "https://f1news.fyi/",
-   "published_at": "2027-01-01T10:23:21Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我是 F1 铁粉，也喜欢做让智能体每天自动发现内容的新闻站点（参见 tradernews.fyi、mlnews.fyi 和 venturenews.fyi）。F1 News（https://f1news.fyi/）专为 F1 打造。我做它是因为对现有的 F1 新闻获取渠道很不满：在谷歌搜索 F1 新闻，出来的站点满是广告，内容杂乱……"
-  },
-  {
-   "name": "What if we vibe coded together?",
-   "platform": "Hacker News",
-   "description": "I feel we are living in new age of software development where we all work with our agents to develop the next multi-million dollar app. However, many us are developing the same things and eventually abandoning them a couple days&#x2F;weeks later when we move on to the next chase. This got me thinking. What if instead of all of us doing the same thing in our basements, we would collaborate to make that one thing toget",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://madesofar.com/",
-   "published_at": "2027-01-01T21:51:38Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我觉得我们正处在软件开发的新时代，大家都在和智能体一起打造下一个价值数百万美元的应用。但很多人都在做同样的东西，几天或几周后就放弃，转去追逐下一个目标。这让我思考：如果我们不再各自在地下室里重复同样的事，而是一起协作做出那一个东西，会怎样？"
-  },
-  {
-   "name": "Reverse engineering bet365's bytecode VM and integrity header in Rust",
-   "platform": "Hacker News",
-   "description": "Hi HN, first post here. I&#x27;ve been in the RE game for a while (came up through sneaker botting), and I am now incredibly grateful to have my paycheque depend on taking apart bot detection on a day to day basis. This has also led me to become a staunch skeptic of it. I don&#x27;t want to be a doomer, but with AI and a little domain knowledge, a scalable bypass for many of these systems is now a day or two of work,",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/0xARYA/bet365-solver",
-   "published_at": "2027-01-01T21:12:40Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "大家好，这是我在 HN 的第一帖。我在逆向工程领域摸爬滚打多年（从球鞋抢购机器人起步），如今非常庆幸自己的薪水就来自每天拆解机器人检测系统。这也让我成为它的坚定怀疑者。我不想唱衰，但借助 AI 加一点领域知识，如今对许多这类系统实现可扩展的绕过只需一两天的工作……"
-  },
-  {
-   "name": "Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
-   "platform": "Hacker News",
-   "description": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://pivotthegame.com/bench/",
-   "published_at": "2027-01-01T21:04:46Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：Pivot Bench——给你的 AI 智能体一个已知最优解的谜题。"
-  },
-  {
-   "name": "Build a live job index from company career websites",
-   "platform": "Hacker News",
-   "description": "I have built Recuity to simplify collecting and maintaining jobs form company career websites. It works with both ATS and custom built career website. You just need to pass the main website url and will start tracking jobs from it. My aim is to give same flexibility to any one as if they are building and operating their own crawler but without having to build or maintain the infra. The jobs are accessible through API",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://recuity.ai/",
-   "published_at": "2027-01-01T17:38:01Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我做了 Recuity，用来简化从公司招聘网站收集和维护职位信息。它同时支持 ATS 系统和自建招聘网站，你只需提供主站网址，它就会开始跟踪职位。我的目标是让任何人都能像自建并运营爬虫一样灵活，而无需自己搭建或维护基础设施。职位可通过 API 获取。"
-  },
-  {
-   "name": "Agent flows that make AI work more predictable",
-   "platform": "Hacker News",
-   "description": "Show HN: Agent flows that make AI work more predictable",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/dockazor/agent-presets",
-   "published_at": "2027-01-01T16:36:53Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：让 AI 工作更可预测的智能体流程。"
-  },
-  {
-   "name": "NetSentinel – my network dropped every minute, so I built this tool",
-   "platform": "Hacker News",
-   "description": "My network got dropped in down state once every minute. I could not find any free tool that gave me all the info to find the culprit so I build the tool myself. Reason was a Nest router I used as a speaker in my Deco network, the root bridge election did kill my network. Now 8 months later the tool have just grown and grown. Free open source. I used AI as a coder and sparring partner. The end tool have zero AI requir",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/ossianericson/netsentinel",
-   "published_at": "2027-01-01T16:03:39Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "我的网络每分钟就会掉线一次。我找不到任何免费工具能提供排查元凶所需的全部信息，于是自己动手做了这个工具。原因是 Deco 网络里被我当作音箱使用的一台 Nest 路由器，根桥选举把我的网络搞挂了。8 个月后，这个工具不断壮大。免费开源。我用 AI 作为编码助手和讨论伙伴，最终工具本身完全不依赖 AI。"
-  },
-  {
-   "name": "Nano neural chess – a 25 KB chess model with no search",
-   "platform": "Hacker News",
-   "description": "Spent a week training the tiniest chess models that match typical human perf (elo 1400, 1800 and 2100). To my knowledge, these are the smallest (25KB for 1400ELO) no search, no rules, plain neural net chess models in the world.",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://dasatomic.com/ai/2027/01/01/nano-neural-chess.html",
-   "published_at": "2027-01-01T15:22:39Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "花了一周训练最小的国际象棋模型，达到典型人类水平（等级分 1400、1800 和 2100）。据我所知，这些是世界上最小的无搜索、无规则、纯神经网络国际象棋模型（1400 等级分仅 25KB）。"
-  },
-  {
-   "name": "Old Habits – Habits from Windows but on Mac",
-   "platform": "Hacker News",
-   "description": "Okay so TLDR: I&#x27;ve been a Windows user for 16 years, I was forced to switch to macOS (more or less), ever since I&#x27;ve been fighting apps and patching them in order to do what I was used to on Windows, till eventually I got pissed off and built my own thing who now does the classic stuff like actually quitting the app when you click the red button, or the Finder having an address bar you can use like on Windo",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/thtsdaniel/old-habits",
-   "published_at": "2027-01-01T14:04:00Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "简单说：我用了 16 年 Windows，后来被迫（或多或少）改用 macOS，此后一直在和各种应用较劲、打补丁，只为恢复 Windows 上的习惯，直到忍无可忍，自己做了个东西。它现在实现了那些经典功能，比如点红色按钮时真正退出应用，或者让访达拥有像 Windows 那样可用的地址栏……"
-  },
-  {
-   "name": "Walk inside an image in real time with WASD and mouse",
-   "platform": "Hacker News",
-   "description": "Show HN: Walk inside an image in real time with WASD and mouse",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://thecreativestudio.live/ai-world-generator",
-   "published_at": "2027-01-01T11:46:37Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Show HN：用 WASD 和鼠标实时走进一张图片。"
-  },
-  {
-   "name": "Umberwatch – see what AI desktop apps sent from your machine",
-   "platform": "Hacker News",
-   "description": "Show HN: Umberwatch – see what AI desktop apps sent from your machine",
-   "metric": 2,
-   "metric_label": "points",
-   "url": "https://github.com/zerotrustiq/umberwatch/",
-   "published_at": "2027-01-01T10:34:42Z",
-   "tags": [
-    "show_hn",
-    "ai"
-   ],
-   "description_zh": "Hacker News 展示：Umberwatch——查看AI桌面应用从你的机器发送了什么"
-  },
-  {
    "name": "PycKamil/skyfall",
    "platform": "GitHub",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
@@ -1183,20 +973,6 @@
    "description_zh": "strix——改编自一个热门项目"
   },
   {
-   "name": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-   "platform": "Hugging Face",
-   "description": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to asse",
-   "metric": 33,
-   "metric_label": "upvotes",
-   "url": "https://huggingface.co/papers/2612.51192",
-   "published_at": "2026-12-30T19:00:00Z",
-   "tags": [
-    "paper",
-    "ai"
-   ],
-   "description_zh": "我们旨在充分释放世界-动作模型（WAM）的潜力，将其丰富的物理交互视频知识和语言基础能力迁移到机器人动作中，尤其是在泛化到未见任务方面。我们的方法基于两个洞见：（1）让WAM想象成功的视频未来也能改进其动作预测；（2）想象视频的正确性更容易被评估……"
-  },
-  {
    "name": "MetaEnv: Learning to Build an Agent-Native World",
    "platform": "Hugging Face",
    "description": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraint",
@@ -1214,7 +990,7 @@
    "name": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
    "platform": "Hugging Face",
    "description": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ",
-   "metric": 22,
+   "metric": 23,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.49973",
    "published_at": "2026-12-30T19:00:00Z",
@@ -1391,6 +1167,20 @@
     "ai"
    ],
    "description_zh": "语义3D高斯泼溅（3DGS）为高斯基元附加高维特征，但也带来了存储开销过大和传输带宽受限等关键挑战。现有的紧凑场方法通常重新设计场的构建方式，而通用向量编解码器则忽略了特征行之间共享的3D结构。本文提出ACGaussian，一种事后编解码器，可重建……"
+  },
+  {
+   "name": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+   "platform": "Hugging Face",
+   "description": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free physical health-check ",
+   "metric": 0,
+   "metric_label": "upvotes",
+   "url": "https://huggingface.co/papers/2612.36489",
+   "published_at": "2026-12-21T19:00:00Z",
+   "tags": [
+    "paper",
+    "ai"
+   ],
+   "description_zh": "模仿学习数据集只记录演示是否成功，而不记录当物体略微变重或接触更滑时该成功是否仍然成立。由于这类物理偏差在操作中很常见，脆弱的训练数据会削弱下游策略在物理变化下的表现。我们表明，脆弱的成功普遍存在且有害，并提出一种端到端、无策略的物理健康检查方法。"
   },
   {
    "name": "DevRevenue",
@@ -1591,173 +1381,153 @@
  "opportunities": [
   {
    "id": "opp-001",
-   "title_zh": "AI代理共享记忆平台",
-   "title_en": "Shared Memory Platform for AI Agents",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "a16z、Khosla Ventures等顶级风投持续加注AI基础设施，但该细分领域尚无明确大额融资案例。",
-   "community_signal": "Hacker News上SkillForum项目获得关注，显示开发者对自托管、共享AI代理记忆的需求。",
-   "target_users_zh": "AI应用开发者、多代理系统团队、企业AI平台工程师",
-   "mvp_idea_zh": "提供一个开源自托管的记忆层，支持多个AI代理共享上下文和知识，提供API和SDK，简化集成。",
-   "risk_zh": "技术门槛不高，易被复制；需要建立开发者生态和信任；大厂可能推出类似服务。",
+   "title_zh": "本地优先的桌面AI代理",
+   "title_en": "Local-First Desktop AI Agent",
+   "track": "AI Agent",
+   "confidence": "high",
+   "vc_backing": "a16z等投资机构持续加注AI代理赛道，但本地优先方向尚属早期。",
+   "community_signal": "GitHub项目PycKamil/skyfall获得3474星，显示开发者对本地AI代理的高度兴趣。",
+   "target_users_zh": "注重数据隐私的开发者、企业IT管理员、个人知识工作者。",
+   "mvp_idea_zh": "开发一个macOS桌面代理，利用本地LLM（如Gemma）理解屏幕内容并提议自动化操作，所有数据处理在设备端完成，提供API供开发者扩展。",
+   "risk_zh": "本地模型性能与云端差距可能影响体验；苹果生态政策限制；用户习惯培养成本高。",
    "related_urls": [
     {
-     "label": "SkillForum on GitHub",
-     "url": "https://github.com/molarmuaz/SkillForum"
+     "label": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall"
     }
    ]
   },
   {
    "id": "opp-002",
-   "title_zh": "本地优先的桌面AI代理",
-   "title_en": "Local-First Desktop AI Agent",
-   "track": "AI Security",
+   "title_zh": "AI订阅与API价格比较平台",
+   "title_en": "AI Subscription & API Price Comparison Platform",
+   "track": "Vertical SaaS",
    "confidence": "high",
-   "vc_backing": "a16z的Martin Casado强调AI安全并非末日，但本地化代理符合数据隐私趋势；General Catalyst等对AI安全有布局。",
-   "community_signal": "GitHub上skyfall项目获得3474星，显示对本地运行、隐私保护的电脑使用代理的强烈兴趣。",
-   "target_users_zh": "注重隐私的个人用户、企业安全团队、开发者",
-   "mvp_idea_zh": "构建一个本地运行的桌面代理，利用本地LLM（如Gemma）理解屏幕内容并执行自动化任务，所有数据不离开设备。",
-   "risk_zh": "本地模型性能可能不足；需要适配多种操作系统；用户习惯培养需要时间。",
+   "vc_backing": "垂直SaaS领域受Sequoia等机构关注，但价格比较工具尚未见大额融资。",
+   "community_signal": "GitHub项目xuliang2024/lowb获得1520星，聚合1400+卡网和170+API中转站数据。",
+   "target_users_zh": "AI开发者、中小企业采购人员、重度AI工具用户。",
+   "mvp_idea_zh": "构建一个实时比价平台，监控各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供历史价格趋势和采购建议，并通过CLI工具集成到开发工作流。",
+   "risk_zh": "数据抓取可能面临反爬和法律风险；市场价格波动频繁，维护成本高；盈利模式依赖广告或佣金，可能影响中立性。",
    "related_urls": [
     {
-     "label": "skyfall on GitHub",
-     "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-     "label": "a16z on AI security",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+     "label": "xuliang2024/lowb",
+     "url": "https://github.com/xuliang2024/lowb"
     }
    ]
   },
   {
    "id": "opp-003",
-   "title_zh": "AI代理任务市场",
-   "title_en": "AI Agent Task Marketplace",
-   "track": "Vertical SaaS",
-   "confidence": "medium",
-   "vc_backing": "AI rollup模式受资本青睐（如Aries Global获5亿美元），但任务市场尚属新兴；Orange Collective等新基金关注AI原生投资。",
-   "community_signal": "sleepytoken项目获得3069星，展示利用闲置AI代币自动执行任务的潜力。",
-   "target_users_zh": "拥有闲置AI算力或代币的用户、需要自动化任务的企业、开发者",
-   "mvp_idea_zh": "搭建一个平台，让用户发布任务（如代码生成、数据分析），由AI代理竞标并执行，利用闲置AI资源，平台抽成。",
-   "risk_zh": "任务质量难以保证；需要建立信任和评价体系；可能面临监管和版权问题。",
+   "title_zh": "AI驱动的软件公司收购与改造平台",
+   "title_en": "AI-Powered Software Company Rollup Platform",
+   "track": "DevTools",
+   "confidence": "high",
+   "vc_backing": "General Catalyst向Aries Global提供5亿美元非稀释性资金，验证了AI rollup模式。",
+   "community_signal": "Crunchbase数据显示2026年AI和生物科技推动十亿美元级并购激增。",
+   "target_users_zh": "传统软件公司所有者、私募股权基金、企业IT部门。",
+   "mvp_idea_zh": "建立一个平台，专门收购小型传统软件公司，利用AI重构其产品（如自动化客服、智能分析），提升运营效率后出售或保留现金流。初期可聚焦于垂直领域（如医疗预约系统）。",
+   "risk_zh": "收购整合难度大，文化冲突；AI改造效果不确定；资金需求巨大，需持续融资。",
    "related_urls": [
     {
-     "label": "sleepytoken on GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
+     "label": "Aries Global融资新闻",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
     },
     {
-     "label": "Aries Global funding",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+     "label": "十亿美元级并购激增",
+     "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
     }
    ]
   },
   {
    "id": "opp-004",
-   "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription & API Price Comparison Platform",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "Ribbit Capital募集15亿美元关注金融科技，价格比较属于金融科技范畴；但该领域尚无大额融资披露。",
-   "community_signal": "lowb项目获得1520星，聚合1400+卡网和39500+商品报价，显示市场需求。",
-   "target_users_zh": "AI开发者、企业采购、个人用户",
-   "mvp_idea_zh": "构建一个比价平台，实时监控各大AI订阅服务（ChatGPT、Claude等）和API中转站的价格与可用性，提供采购建议和CLI工具。",
-   "risk_zh": "数据抓取可能违反服务条款；价格变动频繁，维护成本高；盈利模式依赖佣金或广告。",
-   "related_urls": [
-    {
-     "label": "lowb on GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
-    },
-    {
-     "label": "Ribbit Capital new funds",
-     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
-    }
-   ]
-  },
-  {
-   "id": "opp-005",
-   "title_zh": "AI代理工作流编排平台",
-   "title_en": "AI Agent Workflow Orchestration Platform",
-   "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "Permanent Capital Ventures关注AI创业公司收入持续性，工作流编排是提高收入粘性的关键；但该赛道竞争激烈。",
-   "community_signal": "Hacker News上Agent flows项目获得关注，强调让AI工作更可预测。",
-   "target_users_zh": "企业AI团队、开发者、自动化工程师",
-   "mvp_idea_zh": "提供一个可视化工具，用于设计、测试和部署多代理工作流，支持条件分支、错误处理和监控，确保AI任务可靠执行。",
-   "risk_zh": "市场已有Zapier、Make等玩家；需要差异化；技术复杂度高。",
-   "related_urls": [
-    {
-     "label": "Agent flows on GitHub",
-     "url": "https://github.com/dockazor/agent-presets"
-    },
-    {
-     "label": "Permanent Capital Ventures strategy",
-     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
-    }
-   ]
-  },
-  {
-   "id": "opp-006",
-   "title_zh": "AI代理安全监控工具",
-   "title_en": "AI Agent Security Monitoring Tool",
+   "title_zh": "AI安全与社交工程防御",
+   "title_en": "AI Security & Social Engineering Defense",
    "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "a16z对AI安全有持续关注，但Martin Casado认为网络安全并非主要担忧；然而企业需求真实存在。",
-   "community_signal": "Umberwatch项目获得关注，可查看AI桌面应用发送的数据，反映隐私监控需求。",
-   "target_users_zh": "企业安全团队、隐私关注者、IT管理员",
-   "mvp_idea_zh": "开发一个工具，监控本地AI桌面应用的数据外发行为，提供实时警报和审计日志，防止敏感信息泄露。",
-   "risk_zh": "需要深入操作系统底层；可能被用户视为侵入性；大厂可能内置类似功能。",
+   "vc_backing": "a16z合伙人Martin Casado认为AI安全并非末日，但投资方向尚不明确。",
+   "community_signal": "朝鲜黑客利用AI和社交工程攻击加密交易所，造成63亿美元损失，引发关注。",
+   "target_users_zh": "加密货币交易所、金融机构、企业安全团队。",
+   "mvp_idea_zh": "开发一个AI驱动的防御平台，模拟社交工程攻击以培训员工，并实时检测异常行为（如异常登录、钓鱼尝试），提供自动化响应建议。",
+   "risk_zh": "安全领域竞争激烈，客户信任建立周期长；攻击手段不断演变，需持续更新模型；误报可能影响用户体验。",
    "related_urls": [
     {
-     "label": "Umberwatch on GitHub",
-     "url": "https://github.com/zerotrustiq/umberwatch/"
+     "label": "朝鲜黑客AI攻击新闻",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
-     "label": "a16z on AI security",
+     "label": "a16z Martin Casado谈AI安全",
      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
-   "id": "opp-007",
-   "title_zh": "AI代理基准测试平台",
-   "title_en": "AI Agent Benchmarking Platform",
-   "track": "DevTools",
+   "id": "opp-005",
+   "title_zh": "AI原生风险投资平台",
+   "title_en": "AI-Native Venture Capital Platform",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "AI评估工具受关注，如WorldAAKit获得1156星；但风投信号较弱，仅Orange Collective等早期基金可能关注。",
-   "community_signal": "Pivot Bench项目提供已知最优解的谜题来测试AI代理，显示对标准化评估的需求。",
-   "target_users_zh": "AI研究者、企业AI团队、开发者",
-   "mvp_idea_zh": "构建一个平台，提供多样化的任务基准（如 puzzles、编程、推理），自动评估AI代理性能并生成报告，支持自定义基准。",
-   "risk_zh": "基准设计需要专业知识和公正性；可能被大厂免费工具取代；商业化路径不清晰。",
+   "vc_backing": "Orange Collective募集5600万美元基金，采用AI驱动的研究和主动尽职调查。",
+   "community_signal": "AI原生VC模式受到关注，但社区讨论较少。",
+   "target_users_zh": "早期风险投资机构、天使投资人、企业创投部门。",
+   "mvp_idea_zh": "构建一个SaaS平台，利用AI持续监控创业公司数据（融资、招聘、产品更新），自动生成投资备忘录和尽职调查报告，帮助VC提高决策效率。",
+   "risk_zh": "数据来源有限，AI分析质量依赖数据质量；VC行业保守，采用新技术速度慢；可能面临传统数据提供商的竞争。",
    "related_urls": [
     {
-     "label": "Pivot Bench",
-     "url": "https://pivotthegame.com/bench/"
-    },
+     "label": "Orange Collective新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    }
+   ]
+  },
+  {
+   "id": "opp-006",
+   "title_zh": "AI代理原生环境优化",
+   "title_en": "Agent-Native Environment Optimization",
+   "track": "AI Agent",
+   "confidence": "medium",
+   "vc_backing": "暂无直接VC信号，但AI代理是热门赛道。",
+   "community_signal": "Hugging Face论文MetaEnv提出“代理世界优化”新范式，获得27个赞。",
+   "target_users_zh": "AI代理开发者、企业自动化团队、软件工具提供商。",
+   "mvp_idea_zh": "开发工具包，帮助软件厂商优化其API和界面以便AI代理更高效地操作，例如提供代理友好的文档、自动化测试框架和性能监控。",
+   "risk_zh": "概念较新，市场需求不确定；需要与大量软件厂商合作；标准尚未形成。",
+   "related_urls": [
     {
-     "label": "WorldAAKit on GitHub",
-     "url": "https://github.com/MassLab-SII/WorldAAKit"
+     "label": "MetaEnv论文",
+     "url": "https://huggingface.co/papers/2612.39189"
+    }
+   ]
+  },
+  {
+   "id": "opp-007",
+   "title_zh": "AI音乐与音频创作引擎",
+   "title_en": "AI Music & Audio Creation Engine",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "暂无直接VC信号，但创作者经济工具受关注。",
+   "community_signal": "GitHub项目DominikScholz/walzer获得1072星，提供JavaScript音乐编程和Rust/WASM引擎。",
+   "target_users_zh": "独立音乐人、游戏开发者、音频内容创作者。",
+   "mvp_idea_zh": "打造一个AI辅助的音乐创作平台，用户通过自然语言描述生成音乐片段，并可在浏览器中实时编辑，导出为多种格式，集成到游戏引擎或视频编辑软件。",
+   "risk_zh": "音乐版权问题复杂；AI生成质量需达到专业水准；市场竞争激烈（如Suno、Udio）。",
+   "related_urls": [
+    {
+     "label": "DominikScholz/walzer",
+     "url": "https://github.com/DominikScholz/walzer"
     }
    ]
   },
   {
    "id": "opp-008",
-   "title_zh": "AI代理协作开发平台",
-   "title_en": "Collaborative AI Agent Development Platform",
-   "track": "DevTools",
+   "title_zh": "AI教育教材与互动实验室",
+   "title_en": "AI Education Textbook & Interactive Labs",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "风投对开发者工具持续投资，如LoftyInc Capital 6000万美元基金关注早期创业公司；但该概念较新，尚无明确信号。",
-   "community_signal": "Hacker News上“What if we vibe coded together?”项目获得少量关注，反映协作开发AI应用的想法。",
-   "target_users_zh": "独立开发者、小型团队、AI爱好者",
-   "mvp_idea_zh": "创建一个平台，让多个开发者可以共同构建、测试和部署AI代理，共享组件和知识，减少重复劳动。",
-   "risk_zh": "社区冷启动困难；需要强大的协作功能；盈利模式不明确。",
+   "vc_backing": "教育科技领域投资活跃，但AI教材方向尚属早期。",
+   "community_signal": "GitHub项目aporiafox/AI-Xue获得1195星，提供免费高中AI教材和互动实验。",
+   "target_users_zh": "高中教师、学生、教育机构、自学者。",
+   "mvp_idea_zh": "开发一个互动学习平台，结合AI教材和可运行的代码实验室，让学生通过实践理解LLM原理，提供自动评分和个性化学习路径。",
+   "risk_zh": "教育市场销售周期长；内容需符合课程标准；免费资源竞争（如现有开源教材）。",
    "related_urls": [
     {
-     "label": "What if we vibe coded together?",
-     "url": "https://madesofar.com/"
-    },
-    {
-     "label": "LoftyInc Capital fund",
-     "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+     "label": "aporiafox/AI-Xue",
+     "url": "https://github.com/aporiafox/AI-Xue"
     }
    ]
   }

@@ -26,6 +26,9 @@ jobs:
           python-version: "3.11"
 
       # 个别源 404/超时由采集器隔离；脚本自身异常仍应让 job 失败
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v
+
       - name: Fetch feeds
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

@@ -25,7 +25,9 @@ import traceback
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from email.utils import parsedate_to_datetime
 from urllib.parse import urlparse
 
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -252,6 +254,10 @@ MAX_AGE_HOURS = 48
 FETCH_LOOKBACK_HOURS = 168
 KEV_AGE_DAYS = 14
 LATEST_CAP = 1200
+# Reserve a floor so high-volume domains cannot erase smaller ones, then cap any
+# single domain while filling the remaining latest.json slots by recency.
+DOMAIN_FLOOR = 48
+DOMAIN_CEILING = 320
 AI_TRANSLATE_CAP = 150
 AI_ANALYSIS_CAP = 20
 AI_BATCH_SIZE = 25
@@ -371,31 +377,95 @@ def _clean(s, limit=400):
     return s[:limit]
 
 
+def _to_utc_naive(d):
+    if not d:
+        return None
+    if d.tzinfo:
+        return d.astimezone(dt.timezone.utc).replace(tzinfo=None)
+    return d
+
+
 def _parse_date(txt):
+    """Parse a confirmed feed/publication timestamp. Never invents a value."""
     if not txt:
         return None
     txt = str(txt).strip()
-    txt = txt.replace('Z', '+0000') if txt.endswith('Z') and 'T' in txt else txt
-    for fmt in ('%a, %d %b %Y %H:%M:%S %z', '%a, %d %b %Y %H:%M:%S %Z',
+    # RFC 2822 / RSS pubDate, including CISA 2-digit years and Politico EST/EDT.
+    try:
+        d = parsedate_to_datetime(txt)
+        if d is not None:
+            return _to_utc_naive(d)
+    except Exception:
+        pass
+    txt_norm = txt.replace('Z', '+0000') if txt.endswith('Z') and 'T' in txt else txt
+    for fmt in ('%a, %d %b %Y %H:%M:%S %z', '%a, %d %b %y %H:%M:%S %z',
+                '%a, %d %b %Y %H:%M:%S %Z', '%a, %d %b %y %H:%M:%S %Z',
                 '%Y-%m-%dT%H:%M:%S%z', '%Y-%m-%dT%H:%M:%S.%f%z',
                 '%Y-%m-%dT%H:%M:%S%z', '%Y-%m-%dT%H:%M:%S',
                 '%Y-%m-%d %H:%M:%S', '%Y-%m-%d'):
         try:
-            d = dt.datetime.strptime(txt.replace('+00:00', '+0000'), fmt)
-            if d.tzinfo:
-                d = d.astimezone(dt.timezone.utc).replace(tzinfo=None)
-            return d
+            d = dt.datetime.strptime(txt_norm.replace('+00:00', '+0000'), fmt)
+            return _to_utc_naive(d)
         except Exception:
             continue
     # ISO fallback
     try:
         t = txt.replace('Z', '+00:00')
         d = dt.datetime.fromisoformat(t)
-        if d.tzinfo:
-            d = d.astimezone(dt.timezone.utc).replace(tzinfo=None)
-        return d
+        return _to_utc_naive(d)
     except Exception:
         return None
+
+
+# Timestamp data shape
+# --------------------
+# published_at  Confirmed publication time from the feed/parser. Empty when the
+#               source provides no parseable date. Never copied from fetch time.
+# first_seen_at Stable first observation time for this item id. Set once and
+#               never bumped on later polls. Used only as a sort/window fallback
+#               for undated items.
+# fetched_at    Same instant as first_seen_at (first successful observation).
+#               Not updated on repeated polls, so old undated items cannot be
+#               refreshed as "new" every 10-30 minutes.
+
+
+def confirmed_published_at(item):
+    return _parse_date((item or {}).get('published_at') or '')
+
+
+def first_seen_time(item):
+    item = item or {}
+    return _parse_date(item.get('first_seen_at') or '') or _parse_date(item.get('fetched_at') or '')
+
+
+def effective_time(item):
+    """Recency used for sort/window: confirmed published_at, else first_seen_at."""
+    return confirmed_published_at(item) or first_seen_time(item)
+
+
+def stamp_observation(item, prev, now, observed=False):
+    """Attach stable first-seen recency without forging published_at."""
+    item = item or {}
+    prev = prev or {}
+    published = (item.get('published_at') or '').strip()
+    if not published:
+        prev_published = (prev.get('published_at') or '').strip()
+        if prev_published and _parse_date(prev_published):
+            item['published_at'] = prev_published
+        else:
+            item['published_at'] = ''
+    seen = (prev.get('first_seen_at') or item.get('first_seen_at')
+            or prev.get('fetched_at') or item.get('fetched_at') or '')
+    seen_dt = _parse_date(seen)
+    if seen_dt:
+        stamp = iso_z(seen_dt)
+    elif observed:
+        stamp = iso_z(now)
+    else:
+        stamp = ''
+    item['first_seen_at'] = stamp
+    item['fetched_at'] = stamp
+    return item
 
 
 def _text(el, names):
@@ -842,16 +912,29 @@ def enrich_item(item, prev=None):
         item['financial_impact'] = cached_impact
     item['retention'] = retention_for(item)
     item['signal_level'] = signal_for(item)
-    published = _parse_date(item.get('published_at') or '') or utcnow()
+    if prev.get('first_seen_at') and not item.get('first_seen_at'):
+        item['first_seen_at'] = prev.get('first_seen_at')
+    if prev.get('fetched_at') and not item.get('fetched_at'):
+        item['fetched_at'] = prev.get('fetched_at')
+    if not (item.get('published_at') or '').strip() and (prev.get('published_at') or '').strip():
+        if _parse_date(prev.get('published_at')):
+            item['published_at'] = prev.get('published_at')
+    published = confirmed_published_at(item) or first_seen_time(item)
     if item['retention'] == 'permanent':
         item['expires_at'] = None
-    else:
+    elif published:
         item['expires_at'] = iso_z(published + dt.timedelta(days=ARCHIVE_DAYS))
+    else:
+        # Legacy undated rows keep a previously stored expiry instead of sliding
+        # the 180-day window forward on every poll.
+        item['expires_at'] = item.get('expires_at') or prev.get('expires_at') or iso_z(
+            utcnow() + dt.timedelta(days=ARCHIVE_DAYS))
     item = fallback_zh(item)
     # Keep original keys present
     for k, default in (
         ('source', ''), ('source_name', ''), ('title', ''), ('url', ''),
-        ('summary', ''), ('published_at', ''),
+        ('summary', ''), ('published_at', ''), ('first_seen_at', ''),
+        ('fetched_at', ''),
     ):
         item.setdefault(k, default)
     return item
@@ -970,24 +1053,82 @@ def _dump_json(path, payload):
 
 
 def _item_time(item):
-    return _parse_date(item.get('published_at') or '') or dt.datetime(1970, 1, 1)
+    return effective_time(item) or dt.datetime(1970, 1, 1)
 
 
 def _within_hours(item, now, hours):
-    t = _parse_date(item.get('published_at') or '')
+    t = effective_time(item)
     if not t:
-        return True
+        # Undated items with no stable first-seen stamp are legacy/unknown
+        # recency and must not enter the rolling latest window as "now".
+        return False
     return (now - t).total_seconds() <= hours * 3600
 
 
 def _older_than_days(item, now, days):
-    t = _parse_date(item.get('published_at') or '')
+    t = effective_time(item)
     if not t:
         exp = _parse_date(item.get('expires_at') or '')
         if exp:
             return now > exp
         return False
     return (now - t).days > days
+
+
+def select_latest_items(items, now, cap=None, hours=None, floor=None, ceiling=None):
+    """Pick a bounded, domain-balanced latest window.
+
+    Items stay eligible for MAX_AGE_HOURS using confirmed published_at, or
+    first_seen_at when the feed is genuinely undated. Finance-scale volume
+    cannot consume the whole cap: each domain keeps a floor, then a ceiling
+    applies while remaining slots fill by recency.
+    """
+    cap = LATEST_CAP if cap is None else cap
+    hours = MAX_AGE_HOURS if hours is None else hours
+    floor = DOMAIN_FLOOR if floor is None else floor
+    ceiling = DOMAIN_CEILING if ceiling is None else ceiling
+    window = [it for it in items if _within_hours(it, now, hours)]
+    window = sort_items(window)
+    if cap <= 0:
+        return []
+
+    by_domain = {}
+    for it in window:
+        by_domain.setdefault(it.get('domain') or 'trade', []).append(it)
+
+    selected = []
+    selected_ids = set()
+    domain_counts = Counter()
+
+    def take(it):
+        iid = it.get('id')
+        if not iid or iid in selected_ids or len(selected) >= cap:
+            return False
+        selected.append(it)
+        selected_ids.add(iid)
+        domain_counts[it.get('domain') or 'trade'] += 1
+        return True
+
+    for domain in DOMAINS:
+        for it in by_domain.get(domain, [])[:max(0, floor)]:
+            take(it)
+            if len(selected) >= cap:
+                return sort_items(selected)
+
+    for it in window:
+        if len(selected) >= cap:
+            break
+        domain = it.get('domain') or 'trade'
+        if domain_counts[domain] >= ceiling:
+            continue
+        take(it)
+
+    if len(selected) < cap:
+        for it in window:
+            if len(selected) >= cap:
+                break
+            take(it)
+    return sort_items(selected)
 
 
 def load_archive(archive_dir):
@@ -1025,7 +1166,89 @@ def index_by_id(items):
                     if prev.get(k):
                         merged[k] = prev[k]
             out[iid] = merged
+        kept = out[iid]
+        seen_candidates = [
+            _parse_date(prev.get('first_seen_at') or ''),
+            _parse_date(it.get('first_seen_at') or ''),
+            _parse_date(prev.get('fetched_at') or ''),
+            _parse_date(it.get('fetched_at') or ''),
+            _parse_date(kept.get('first_seen_at') or ''),
+        ]
+        seen_candidates = [d for d in seen_candidates if d]
+        if seen_candidates:
+            stamp = iso_z(min(seen_candidates))
+            kept['first_seen_at'] = stamp
+            kept['fetched_at'] = stamp
+        if not (kept.get('published_at') or '').strip():
+            for src in (it, prev):
+                if (src.get('published_at') or '').strip() and _parse_date(src.get('published_at')):
+                    kept['published_at'] = src.get('published_at')
+                    break
+        elif not (prev.get('published_at') or '').strip() and (it.get('published_at') or '').strip():
+            kept['published_at'] = it.get('published_at')
     return out
+
+
+def merge_collected(fresh, prev_items, now, prev_index=None):
+    """Merge fresh feed items with stored cache, preserving translations and first_seen_at."""
+    prev_items = list(prev_items or [])
+    prev_index = prev_index or index_by_id(prev_items)
+    merged_map = {}
+
+    def ingest(raw, is_fresh=False):
+        raw = dict(raw or {})
+        iid_guess = raw.get('id') or make_id(raw.get('url'), raw.get('title'))
+        prev = prev_index.get(iid_guess) or {}
+        title_low = (raw.get('title') or '').lower()
+        if any(s in title_low for s in SKIP_TITLE_SNIPPETS):
+            return
+        existing = merged_map.get(iid_guess)
+        basis = dict(prev)
+        if existing:
+            if existing.get('first_seen_at') and not basis.get('first_seen_at'):
+                basis['first_seen_at'] = existing.get('first_seen_at')
+            if existing.get('fetched_at') and not basis.get('fetched_at'):
+                basis['fetched_at'] = existing.get('fetched_at')
+            if existing.get('published_at') and not basis.get('published_at'):
+                basis['published_at'] = existing.get('published_at')
+        stamp_observation(raw, basis, now, observed=bool(is_fresh))
+        item = enrich_item(raw, prev=prev or existing)
+        iid = item['id']
+        existing = merged_map.get(iid)
+        if existing:
+            # keep AI cache
+            if (existing.get('ai_enriched') or is_translated(existing)) and not (item.get('ai_enriched') or is_translated(item)):
+                item['ai_enriched'] = bool(existing.get('ai_enriched'))
+                for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
+                    if existing.get(k):
+                        item[k] = existing[k]
+            seen_candidates = [
+                _parse_date(existing.get('first_seen_at') or ''),
+                _parse_date(item.get('first_seen_at') or ''),
+            ]
+            seen_candidates = [d for d in seen_candidates if d]
+            if seen_candidates:
+                stamp = iso_z(min(seen_candidates))
+                item['first_seen_at'] = stamp
+                item['fetched_at'] = stamp
+            if not (item.get('published_at') or '').strip() and (existing.get('published_at') or '').strip():
+                item['published_at'] = existing.get('published_at')
+            if is_fresh:
+                merged_map[iid] = item
+            return
+        merged_map[iid] = item
+
+    for it in fresh or []:
+        ingest(it, is_fresh=True)
+    for it in prev_items:
+        ingest(it, is_fresh=False)
+
+    alive = []
+    for it in merged_map.values():
+        if it.get('retention') != 'permanent' and _older_than_days(it, now, ARCHIVE_DAYS):
+            continue
+        alive.append(it)
+    return alive
 
 
 def sort_items(items):
@@ -1190,7 +1413,7 @@ def write_archive(archive_dir, items, now):
     for it in items:
         if it.get('retention') == 'permanent':
             continue
-        t = _parse_date(it.get('published_at') or '') or now
+        t = effective_time(it) or now
         month = t.strftime('%Y-%m')
         buckets.setdefault(month, []).append(it)
     written = []
@@ -1286,42 +1509,8 @@ def main():
             print('%-24s 失败      %.1fs  %s' % (r['name'], r['elapsed'], (r['error'] or '')[:80]))
 
     now = utcnow()
-    merged_map = {}
-
-    def ingest(raw, is_fresh=False):
-        prev = prev_index.get(raw.get('id') or make_id(raw.get('url'), raw.get('title')))
-        title_low = (raw.get('title') or '').lower()
-        if any(s in title_low for s in SKIP_TITLE_SNIPPETS):
-            return
-        item = enrich_item(dict(raw), prev=prev)
-        iid = item['id']
-        existing = merged_map.get(iid)
-        if existing:
-            # keep AI cache
-            if (existing.get('ai_enriched') or is_translated(existing)) and not (item.get('ai_enriched') or is_translated(item)):
-                item['ai_enriched'] = bool(existing.get('ai_enriched'))
-                for k in ('title_zh', 'summary_zh', 'ai_analysis', 'financial_impact'):
-                    if existing.get(k):
-                        item[k] = existing[k]
-            if is_fresh:
-                merged_map[iid] = item
-            return
-        merged_map[iid] = item
-
-    for it in fresh:
-        ingest(it, is_fresh=True)
-    for it in prev_items:
-        ingest(it, is_fresh=False)
-
-    # drop expired non-permanent
-    alive = []
-    for it in merged_map.values():
-        if it.get('retention') != 'permanent' and _older_than_days(it, now, ARCHIVE_DAYS):
-            continue
-        alive.append(it)
-
-    latest_items = [it for it in alive if _within_hours(it, now, MAX_AGE_HOURS)]
-    latest_items = sort_items(latest_items)[:LATEST_CAP]
+    alive = merge_collected(fresh, prev_items, now, prev_index=prev_index)
+    latest_items = select_latest_items(alive, now)
 
     # Translate displayed items first: newest/highest-priority untranslated, never re-bill cache.
     pending = []
@@ -1343,7 +1532,10 @@ def main():
     # permanent timeline: never auto-delete
     timeline_map = {}
     for it in (prev_timeline.get('items') or []):
-        enriched = enrich_item(dict(it), prev=prev_index.get(it.get('id')))
+        raw = dict(it)
+        prev = prev_index.get(it.get('id')) or it
+        stamp_observation(raw, prev, now, observed=False)
+        enriched = enrich_item(raw, prev=prev)
         if enriched.get('retention') == 'permanent' or it.get('retention') == 'permanent':
             enriched['retention'] = 'permanent'
             enriched['expires_at'] = None

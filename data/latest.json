@@ -1,12 +1,11 @@
 {
- "generated_at": "2027-01-02T05:00:57Z",
+ "generated_at": "2027-01-02T05:30:52Z",
  "count": 1200,
- "fresh": 668,
- "ok_sources": 36,
+ "fresh": 689,
+ "ok_sources": 37,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "UN News: not well-formed (invalid token): line 1, column 0"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -206,7 +205,7 @@
    "url": "https://www.ft.com/rss/home",
    "homepage": "https://www.ft.com",
    "status": "ok",
-   "count": 8,
+   "count": 6,
    "error": ""
   },
   {
@@ -295,9 +294,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "error",
-   "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "status": "ok",
+   "count": 23,
+   "error": ""
   },
   {
    "id": "gh_noaa",
@@ -512,78 +511,41 @@
  ],
  "items": [
   {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "China’s Li Shufu becomes second automotive magnate to own a satellite constellation",
-   "url": "https://www.scmp.com/business/china-evs/article/3380063/chinas-li-shufu-becomes-second-automotive-magnate-own-satellite-constellation",
-   "summary": "With last month’s launch of 12 satellites, Geely Holding Group chairman Li Shufu has become the second automotive magnate to own a satellite constellation, pressing ahead with his goal to build an international business empire with “a century-long legacy”. While US billionaire Elon Musk, the CEO of EV maker Tesla and reusable rocket maker SpaceX, envisions a",
-   "published_at": "2027-01-02T05:00:12Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "id": "659d2a4353e3",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "卫星与汽车跨界布局或影响科技产业链预期，关注全球主要股指与外汇市场。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T05:00:12Z",
-   "title_zh": "李书福成为第二位拥有卫星星座的汽车大亨",
-   "summary_zh": "吉利控股集团董事长李书福上月发射12颗卫星后，成为第二位拥有卫星星座的汽车业大亨，推进其打造“百年基业”国际商业帝国的目标。",
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "published_at": "2027-01-02T05:22:45Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "title_zh": "特朗普称希望在对伊问题上取得胜利而非达成协议",
+   "summary_zh": "特朗普表示尚不清楚打击是否击毙最高领袖，称经济制裁见效太慢，自称更倾向“动能”手段。",
    "ai_analysis": {
-    "impact": "低：属企业战略扩张，短期对市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪吉利卫星业务进展及对汽车科技板块估值影响。"
-   },
-   "ai_enriched": true
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
-   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
-   "summary": "Bed occupancy at Queen Mary Hospital has hit capacity as Hong Kong enters its peak winter flu season, with elderly patients making up a large proportion of those being admitted for influenza or related complications. Professor Ivan Hung Fan-ngai, chair professor of infectious diseases at the University of Hong Kong, said on Saturday that admissions at Queen ",
-   "published_at": "2027-01-02T04:51:21Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "id": "66a4a7734ab1",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "医疗资源紧张或影响消费与旅游活动，关注外汇市场与全球主要股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T04:51:21Z",
-   "title_zh": "香港进入冬季流感高峰，玛丽医院床位占用率达饱和",
-   "summary_zh": "香港进入冬季流感高峰期，玛丽医院床位占用率已达饱和，入院患者中长者占比较高，多为流感或相关并发症。",
-   "ai_analysis": {
-    "impact": "中：公共卫生压力可能抑制本地消费与访港客流。",
+    "impact": "美对伊政策转向军事优先，冲突长期化风险上升。",
     "direction": "risk-up",
     "cross_domain": [
-     "trade",
-     "finance"
+     "finance",
+     "trade"
     ],
-    "action": "关注流感高峰对香港零售、旅游及医疗板块的影响。"
+    "action": "关注原油、黄金及全球股指，评估中东风险敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "或推升原油与黄金，压制股指。",
+   "ai_enriched": true,
+   "id": "8211df9de49c",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_guardian",
@@ -591,7 +553,7 @@
    "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
    "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social",
-   "published_at": "2027-01-02T04:51:01Z",
+   "published_at": "2027-01-02T05:15:45Z",
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
@@ -622,6 +584,118 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "summary": "Emergency personnel in Karbala, Iraq, working at the site of a mosque damaged in an airstrike on Saturday.",
+   "published_at": "2027-01-02T05:08:25Z",
+   "category_hint": "military",
+   "score_hint": 65,
+   "domain": "military",
+   "title_zh": "伊拉克军方称伊朗关联民兵据点遭袭",
+   "summary_zh": "伊拉克军方报告伊朗关联民兵组织据点遭袭，冲突向伊拉克境内蔓延。",
+   "ai_analysis": {
+    "impact": "冲突范围扩大，能源供应链风险加剧。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "geopolitics",
+     "energy"
+    ],
+    "action": "关注原油、海运运价及黄金。"
+   },
+   "financial_impact": "中东供应风险上升，原油与航运价格承压上行。",
+   "ai_enriched": true,
+   "id": "7422e6c93c27",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "China’s Li Shufu becomes second automotive magnate to own a satellite constellation",
+   "url": "https://www.scmp.com/business/china-evs/article/3380063/chinas-li-shufu-becomes-second-automotive-magnate-own-satellite-constellation",
+   "summary": "With last month’s launch of 12 satellites, Geely Holding Group chairman Li Shufu has become the second automotive magnate to own a satellite constellation, pressing ahead with his goal to build an international business empire with “a century-long legacy”. While US billionaire Elon Musk, the CEO of EV maker Tesla and reusable rocket maker SpaceX, envisions a",
+   "published_at": "2027-01-02T05:00:12Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "title_zh": "李书福成为第二位拥有卫星星座的汽车大亨",
+   "summary_zh": "吉利控股集团董事长李书福上月发射12颗卫星后，成为第二位拥有卫星星座的汽车业大亨，推进其打造“百年基业”国际商业帝国的目标。",
+   "ai_analysis": {
+    "impact": "低：属企业战略扩张，短期对市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "跟踪吉利卫星业务进展及对汽车科技板块估值影响。"
+   },
+   "financial_impact": "卫星与汽车跨界布局或影响科技产业链预期，关注全球主要股指与外汇市场。",
+   "ai_enriched": true,
+   "id": "659d2a4353e3",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T05:00:12Z"
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
+   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
+   "summary": "Bed occupancy at Queen Mary Hospital has hit capacity as Hong Kong enters its peak winter flu season, with elderly patients making up a large proportion of those being admitted for influenza or related complications. Professor Ivan Hung Fan-ngai, chair professor of infectious diseases at the University of Hong Kong, said on Saturday that admissions at Queen ",
+   "published_at": "2027-01-02T04:51:21Z",
+   "category_hint": "trade",
+   "score_hint": 53,
+   "domain": "trade",
+   "title_zh": "香港进入冬季流感高峰，玛丽医院床位占用率达饱和",
+   "summary_zh": "香港进入冬季流感高峰期，玛丽医院床位占用率已达饱和，入院患者中长者占比较高，多为流感或相关并发症。",
+   "ai_analysis": {
+    "impact": "中：公共卫生压力可能抑制本地消费与访港客流。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注流感高峰对香港零售、旅游及医疗板块的影响。"
+   },
+   "financial_impact": "医疗资源紧张或影响消费与旅游活动，关注外汇市场与全球主要股指。",
+   "ai_enriched": true,
+   "id": "66a4a7734ab1",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T04:51:21Z"
   },
   {
    "source": "gh_guardian",
@@ -671,21 +745,6 @@
    "category_hint": "finance",
    "score_hint": 61,
    "domain": "finance",
-   "id": "c7a8a4daa5a5",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "原油与能源",
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "油价上行推升通胀预期，避险资产受益，关注原油与能源、黄金与避险、外汇市场。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T04:42:17Z",
    "title_zh": "伊朗再遭袭击，油价面临新的上行压力",
    "summary_zh": "伊朗再次遭到袭击，市场对原油供应中断的担忧升温，油价面临新的上行压力。",
    "ai_analysis": {
@@ -698,7 +757,22 @@
     ],
     "action": "关注油价、黄金及避险货币走势，评估通胀与航运成本传导。"
    },
-   "ai_enriched": true
+   "financial_impact": "油价上行推升通胀预期，避险资产受益，关注原油与能源、黄金与避险、外汇市场。",
+   "ai_enriched": true,
+   "id": "c7a8a4daa5a5",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "原油与能源",
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:42:17Z"
   },
   {
    "source": "gh_scmp",
@@ -710,19 +784,6 @@
    "category_hint": "trade",
    "score_hint": 48,
    "domain": "trade",
-   "id": "975a27b5fa26",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "消费与访港客流回暖利好本地经济，关注外汇市场与全球主要股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T04:39:00Z",
    "title_zh": "香港餐饮业除夕营业额达4亿港元，同比增长15%",
    "summary_zh": "香港餐饮业除夕营业额估计达4亿港元（约5100万美元），同比增长约15%，接近疫情前水平，业界预计农历新年将有类似增幅。入境处数据显示除夕及元旦访港旅客逾50万人次。",
    "ai_analysis": {
@@ -734,7 +795,20 @@
     ],
     "action": "关注农历新年消费数据及访港旅客趋势对零售餐饮板块的支撑。"
    },
-   "ai_enriched": true
+   "financial_impact": "消费与访港客流回暖利好本地经济，关注外汇市场与全球主要股指。",
+   "ai_enriched": true,
+   "id": "975a27b5fa26",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T04:39:00Z"
   },
   {
    "source": "gh_aljazeera",
@@ -746,21 +820,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "802fda94a895",
-   "place": "Tehran",
-   "region": "Middle East",
-   "lat": 35.6892,
-   "lng": 51.389,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "黄金与避险",
-    "全球主要股指"
-   ],
-   "financial_impact": "军事冲突升级推升避险情绪并扰动能源与航运，关注海运运价、原油与能源、黄金与避险。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T04:35:53Z",
    "title_zh": "美以再次袭击伊朗：目前已知情况",
    "summary_zh": "据报道以色列试图刺杀伊朗最高领袖，德黑兰发射导弹，海湾国家戒备可能遭袭。",
    "ai_analysis": {
@@ -773,7 +832,22 @@
     ],
     "action": "密切跟踪冲突升级、霍尔木兹海峡航运及油价与黄金反应。"
    },
-   "ai_enriched": true
+   "financial_impact": "军事冲突升级推升避险情绪并扰动能源与航运，关注海运运价、原油与能源、黄金与避险。",
+   "ai_enriched": true,
+   "id": "802fda94a895",
+   "place": "Tehran",
+   "region": "Middle East",
+   "lat": 35.6892,
+   "lng": 51.389,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T04:35:53Z"
   },
   {
    "source": "gh_twz",
@@ -1301,43 +1375,6 @@
    "source": "gh_nyt",
    "source_name": "NYT World",
    "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
-   "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
-   "published_at": "2027-01-02T03:34:52Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "特朗普称希望在对伊问题上取得胜利而非达成协议",
-   "summary_zh": "特朗普表示尚不清楚打击是否击毙最高领袖，称经济制裁见效太慢，自称更倾向“动能”手段。",
-   "ai_analysis": {
-    "impact": "美对伊政策转向军事优先，冲突长期化风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "关注原油、黄金及全球股指，评估中东风险敞口。"
-   },
-   "financial_impact": "或推升原油与黄金，压制股指。",
-   "ai_enriched": true,
-   "id": "8211df9de49c",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
    "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
    "published_at": "2027-01-02T03:34:51Z",
@@ -1830,7 +1867,7 @@
    "source_name": "Guardian World",
    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
    "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting a barrage of missiles launched by Tehran at Israel. Donald ",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s",
    "published_at": "2027-01-02T02:14:50Z",
    "category_hint": "trade",
    "score_hint": 63,
@@ -1849,10 +1886,10 @@
    "financial_impact": "外贸与政策变动影响关税预期与跨境资本流动。",
    "ai_enriched": true,
    "id": "5bb84ed341b5",
-   "place": "Tehran",
-   "region": "Middle East",
-   "lat": 35.6892,
-   "lng": 51.389,
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
    "financial_assets": [
     "海运运价",
     "原油与能源",
@@ -3029,44 +3066,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-07-01T01:25:57Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-   "summary": "",
-   "published_at": "2027-01-02T01:20:19Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "伊拉克军方称伊朗关联民兵据点遭袭",
-   "summary_zh": "伊拉克军方报告伊朗关联民兵组织据点遭袭，冲突向伊拉克境内蔓延。",
-   "ai_analysis": {
-    "impact": "冲突范围扩大，能源供应链风险加剧。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "geopolitics",
-     "energy"
-    ],
-    "action": "关注原油、海运运价及黄金。"
-   },
-   "financial_impact": "中东供应风险上升，原油与航运价格承压上行。",
-   "ai_enriched": true,
-   "id": "7422e6c93c27",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "黄金与避险",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:20:19Z"
   },
   {
    "source": "gh_investing",
@@ -4762,7 +4761,7 @@
    "source_name": "SCMP",
    "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
    "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-   "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as explosions rocked Tehran and other cities. Iran responded by firing multiple retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts an",
+   "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as explosions rocked Tehran and other cities. The attacks appear to be ongoing, with the Israel Defence Forces saying it had begun a new wave of strikes on Iran’s ballistic missile posit",
    "published_at": "2027-01-01T23:20:58Z",
    "category_hint": "trade",
    "score_hint": 58,
@@ -4786,7 +4785,6 @@
    "lat": 37.0902,
    "lng": -95.7129,
    "financial_assets": [
-    "黄金与避险",
     "外汇市场",
     "全球主要股指"
    ],

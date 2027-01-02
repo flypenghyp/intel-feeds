@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:31:20Z",
+ "generated_at": "2027-01-02T04:01:54Z",
  "quarter": "2027 Q1",
  "sources_status": [
   {
@@ -690,7 +690,7 @@
    "name": "OoOpsie – Out-of-order pipeline simulator and interactive explorer",
    "platform": "Hacker News",
    "description": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my retirement plan except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie has more details)",
-   "metric": 181,
+   "metric": 191,
    "metric_label": "points",
    "url": "https://ooopsie.dev/",
    "published_at": "2027-01-01T13:29:19Z",
@@ -704,7 +704,7 @@
    "name": "Mushroom Designer",
    "platform": "Hacker News",
    "description": "A few years ago I saw [1] this article about generating images of mushrooms and loved it Finally with the help of some ai, I was able to make a version that animates growth and allows you to configure your own mushrooms What’s it’s purpose?… I thought it would be cool [1] https:&#x2F;&#x2F;hackernoon.com&#x2F;how-to-draw-generative-nft-mushrooms-...",
-   "metric": 3,
+   "metric": 5,
    "metric_label": "points",
    "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
    "published_at": "2027-01-02T02:03:35Z",
@@ -979,7 +979,7 @@
    "name": "MassLab-SII/WorldAAKit",
    "platform": "GitHub",
    "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
-   "metric": 1160,
+   "metric": 1162,
    "metric_label": "stars",
    "url": "https://github.com/MassLab-SII/WorldAAKit",
    "published_at": "2026-12-08T05:36:00Z",
@@ -1186,7 +1186,7 @@
    "name": "MetaEnv: Learning to Build an Agent-Native World",
    "platform": "Hugging Face",
    "description": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraint",
-   "metric": 42,
+   "metric": 43,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.39189",
    "published_at": "2026-12-22T19:00:00Z",
@@ -1200,7 +1200,7 @@
    "name": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
    "platform": "Hugging Face",
    "description": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ",
-   "metric": 27,
+   "metric": 28,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.49973",
    "published_at": "2026-12-30T19:00:00Z",
@@ -1228,7 +1228,7 @@
    "name": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
    "platform": "Hugging Face",
    "description": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue tha",
-   "metric": 8,
+   "metric": 12,
    "metric_label": "upvotes",
    "url": "https://huggingface.co/papers/2612.48539",
    "published_at": "2026-12-29T19:00:00Z",
@@ -1591,161 +1591,181 @@
  "opportunities": [
   {
    "id": "opp-001",
-   "title_zh": "AI代理共享记忆平台",
-   "title_en": "Shared Memory Platform for AI Agents",
+   "title_zh": "AI 原生风投研究平台",
+   "title_en": "AI-Native Venture Capital Research Platform",
    "track": "DevTools",
-   "confidence": "medium",
-   "vc_backing": "a16z等投资机构持续加注AI基础设施，但该细分领域尚未出现明显头部",
-   "community_signal": "Hacker News上SkillForum项目获得关注，显示开发者对自托管、共享记忆的需求",
-   "target_users_zh": "AI应用开发者、多代理系统构建者、企业AI团队",
-   "mvp_idea_zh": "提供一个开源的、自托管的记忆存储与检索服务，支持多个AI代理共享上下文，提供API和SDK，简化代理间的知识传递",
-   "risk_zh": "技术门槛不高，易被复制；需要建立开发者生态和信任；大厂可能推出类似服务",
+   "confidence": "high",
+   "vc_backing": "Orange Collective 募集 5600 万美元新基金，采用主动尽调与 AI 驱动研究；Permanent Capital Ventures 强调评估 AI 收入持续性。",
+   "community_signal": "Hacker News 上多个 Show HN 项目聚焦 AI 代理与自动化工具，如 SkillForum（AI 代理共享记忆）、Local Link（便携 AI 代理），显示开发者对 AI 工具链的强烈兴趣。",
+   "target_users_zh": "早期风险投资机构、企业风险投资部门、家族办公室",
+   "mvp_idea_zh": "构建一个 AI 驱动的投资研究平台，自动抓取并分析初创公司数据（融资、团队、产品、市场），生成投资备忘录和尽调报告，支持协作与决策。",
+   "risk_zh": "数据获取的准确性与合规性；与现有数据库（Crunchbase、PitchBook）的竞争；用户对 AI 生成内容的信任度。",
    "related_urls": [
     {
-     "label": "SkillForum on GitHub",
-     "url": "https://github.com/molarmuaz/SkillForum"
+     "label": "Orange Collective 新基金",
+     "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+    },
+    {
+     "label": "Permanent Capital Ventures 投资策略",
+     "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
     }
    ]
   },
   {
    "id": "opp-002",
-   "title_zh": "本地优先的桌面AI代理",
-   "title_en": "Local-First Desktop AI Agents",
-   "track": "AI Security",
+   "title_zh": "AI 代理本地记忆与协作平台",
+   "title_en": "Local Memory & Collaboration Platform for AI Agents",
+   "track": "DevTools",
    "confidence": "high",
-   "vc_backing": "a16z关注AI安全，但本地代理方向尚属早期；General Catalyst等对AI改造传统软件感兴趣",
-   "community_signal": "GitHub上skyfall项目获得3475星，显示本地化、隐私优先的代理需求旺盛",
-   "target_users_zh": "注重隐私的个人用户、企业安全团队、开发者",
-   "mvp_idea_zh": "构建一个在本地运行、不依赖云端的桌面AI代理，能够理解屏幕内容并执行自动化任务，强调数据不出本地",
-   "risk_zh": "性能与功能平衡难；本地模型能力有限；企业市场销售周期长",
+   "vc_backing": "a16z 的 Martin Casado 全力投入 AI，并构建持久化世界；Khosla Ventures 募集超 60 亿美元新基金，关注 AI 基础设施。",
+   "community_signal": "SkillForum（AI 代理共享自托管记忆）在 Hacker News 获关注；Local Link（便携 AI 代理）强调本地运行与开源；GitHub 上 skyfall（本地优先 macOS 计算机使用代理）获 3475 星，显示本地 AI 代理需求旺盛。",
+   "target_users_zh": "AI 开发者、企业 AI 团队、隐私敏感行业（金融、医疗）",
+   "mvp_idea_zh": "开发一个自托管的 AI 代理记忆层，支持多代理共享上下文、本地存储与同步，提供 API 和 CLI，便于集成到现有代理框架。",
+   "risk_zh": "技术复杂度高；与云服务（如 OpenAI 记忆功能）竞争；开源项目的商业化路径。",
    "related_urls": [
     {
-     "label": "skyfall on GitHub",
+     "label": "SkillForum GitHub",
+     "url": "https://github.com/molarmuaz/SkillForum"
+    },
+    {
+     "label": "Local Link",
+     "url": "https://www.local.link"
+    },
+    {
+     "label": "skyfall GitHub",
      "url": "https://github.com/PycKamil/skyfall"
     }
    ]
   },
   {
    "id": "opp-003",
-   "title_zh": "AI代理行为可观测性与安全审计",
-   "title_en": "AI Agent Observability & Security Audit",
-   "track": "AI Security",
-   "confidence": "medium",
-   "vc_backing": "AI安全是a16z等机构关注领域，但具体投资案例较少",
-   "community_signal": "Umberwatch项目在Hacker News上展示监控AI桌面应用数据外发的需求",
-   "target_users_zh": "企业安全团队、合规部门、AI应用开发者",
-   "mvp_idea_zh": "开发一个工具，实时监控AI代理与外部服务的通信，记录并分析数据外发行为，提供审计日志和风险警报",
-   "risk_zh": "技术实现复杂；需要与各类AI框架集成；市场教育成本高",
+   "title_zh": "AI 驱动的软件公司收购与改造平台",
+   "title_en": "AI-Powered Software Company Rollup Platform",
+   "track": "Vertical SaaS",
+   "confidence": "high",
+   "vc_backing": "Aries Global 获 General Catalyst 5 亿美元非稀释性融资，用于收购成熟软件公司并用 AI 改造；2026 年十亿美元级初创收购激增，AI 与生物科技推动 M&A 繁荣。",
+   "community_signal": "Hacker News 上 Tico（运行自治公司）项目获关注，展示 AI 代理管理公司的潜力；GitHub 上 sleepytoken（利用闲置 AI 令牌生成项目）获 3071 星，反映自动化趋势。",
+   "target_users_zh": "私募股权公司、企业买家、寻求退出的软件创始人",
+   "mvp_idea_zh": "构建一个 AI 驱动的收购平台，识别适合 AI 改造的传统软件公司，提供自动化尽调、估值和改造方案，并连接买家与卖家。",
+   "risk_zh": "收购整合风险；AI 改造效果的不确定性；高资本需求。",
    "related_urls": [
     {
-     "label": "Umberwatch on GitHub",
-     "url": "https://github.com/zerotrustiq/umberwatch/"
+     "label": "Aries Global 融资",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+     "label": "十亿美元级收购激增",
+     "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/"
     }
    ]
   },
   {
    "id": "opp-004",
-   "title_zh": "AI驱动的软件公司收购与改造平台",
-   "title_en": "AI-Powered Software Rollup Platform",
-   "track": "Vertical SaaS",
-   "confidence": "high",
-   "vc_backing": "General Catalyst向Aries Global投资5亿美元非稀释性资金，验证了AI rollup模式",
-   "community_signal": "Tico项目展示自动化运营公司的开源系统，反映企业自动化需求",
-   "target_users_zh": "私募股权公司、企业软件运营商、寻求转型的传统软件公司",
-   "mvp_idea_zh": "构建一个平台，帮助收购方快速评估目标软件公司的AI改造潜力，并提供自动化工具包以降低运营成本、提升产品智能化",
-   "risk_zh": "收购整合难度大；需要深厚的行业知识；资本密集",
+   "title_zh": "AI 订阅与 API 成本优化平台",
+   "title_en": "AI Subscription & API Cost Optimization Platform",
+   "track": "DevTools",
+   "confidence": "medium",
+   "vc_backing": "Ribbit Capital 拟募集 15 亿美元 across 3 只新基金，关注金融科技；T. Rowe Price 募集 8.8 亿美元投资后期初创，包括 Anthropic 和 Databricks。",
+   "community_signal": "GitHub 上 lowb 项目（AI 订阅卡网比价与 API 中转站监控）获 1520 星，显示市场对 AI 成本优化的强烈需求；sleepytoken 项目利用闲置令牌，反映资源利用痛点。",
+   "target_users_zh": "AI 开发团队、企业 IT 部门、AI 重度用户",
+   "mvp_idea_zh": "开发一个平台，聚合各大 AI 服务（OpenAI、Anthropic、Google 等）的订阅价格和 API 费率，提供比价、成本监控和自动优化建议，支持团队预算管理。",
+   "risk_zh": "数据动态变化快，维护成本高；与官方渠道的竞争；用户对第三方平台的信任。",
    "related_urls": [
     {
-     "label": "Aries Global funding news",
-     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+     "label": "lowb GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
     },
     {
-     "label": "Tico - Run Autonomous Companies",
-     "url": "https://tico.dev/"
+     "label": "Ribbit Capital 新基金",
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ]
   },
   {
    "id": "opp-005",
-   "title_zh": "AI订阅与API价格比较平台",
-   "title_en": "AI Subscription & API Price Comparison",
-   "track": "Vertical SaaS",
+   "title_zh": "AI 安全与反社会工程攻击平台",
+   "title_en": "AI Security & Anti-Social Engineering Platform",
+   "track": "AI Security",
    "confidence": "medium",
-   "vc_backing": "暂无直接VC信号，但AI成本优化是热点",
-   "community_signal": "lowb项目在GitHub获得1520星，聚合1400+卡网和170+API中转站价格",
-   "target_users_zh": "AI开发者、企业采购、重度AI用户",
-   "mvp_idea_zh": "创建一个实时比价平台，监控各大AI服务（如ChatGPT、Claude、Gemini）的订阅价格和API中转站可用性，提供历史价格和采购建议",
-   "risk_zh": "数据获取难度大；商业模式依赖佣金或广告；竞争激烈",
+   "vc_backing": "a16z 的 Martin Casado 讨论 AI 安全，认为网络安全不足为惧；但朝鲜加密货币黑客利用 AI 和社会工程攻击，造成 63 亿美元损失，显示安全需求迫切。",
+   "community_signal": "Hacker News 上 Umberwatch（监控 AI 桌面应用发送的数据）项目获关注；GitHub 上 deepseek-pojia（破甲提示词与测试集）获 979 星，反映 AI 安全攻防的活跃。",
+   "target_users_zh": "企业安全团队、加密货币交易所、金融机构",
+   "mvp_idea_zh": "构建一个 AI 驱动的社会工程攻击检测平台，分析邮件、消息和用户行为，识别钓鱼和欺诈企图，并提供实时警报和员工培训。",
+   "risk_zh": "误报率控制；攻击手段不断演变；与现有安全厂商竞争。",
    "related_urls": [
     {
-     "label": "lowb on GitHub",
-     "url": "https://github.com/xuliang2024/lowb"
+     "label": "朝鲜加密货币黑客利用 AI",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+     "label": "a16z 的 Martin Casado 谈 AI 安全",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ]
   },
   {
    "id": "opp-006",
-   "title_zh": "AI代理基准测试与评估平台",
-   "title_en": "AI Agent Benchmark & Evaluation Platform",
-   "track": "DevTools",
+   "title_zh": "AI 原生教育平台（高中 AI 与 LLM 数学）",
+   "title_en": "AI-Native Education Platform (High School AI & LLM Math)",
+   "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Orange Collective等AI原生VC关注评估工具，但具体投资未披露",
-   "community_signal": "Pivot Bench项目提供已知最优解的谜题测试代理能力；WorldAAKit提供世界模型评估工具",
-   "target_users_zh": "AI研究者、企业AI团队、代理开发者",
-   "mvp_idea_zh": "构建一个标准化测试套件，包含多种任务（如规划、推理、工具使用），自动评估AI代理性能并生成报告，支持横向对比",
-   "risk_zh": "评估标准难以统一；需要持续更新测试集；商业化路径不清晰",
+   "vc_backing": "Planet A 新基金 2.15 亿美元，关注对社会和环境有益的技术；LoftyInc Capital 6000 万美元基金支持非洲早期初创。",
+   "community_signal": "GitHub 上 AI-Xue（免费高中 AI 与 LLM 数学教材）获 1195 星，显示对 AI 教育的需求；Hacker News 上 Mushroom Designer（AI 生成蘑菇图像）等创意工具受关注。",
+   "target_users_zh": "高中教师、学生、教育科技公司",
+   "mvp_idea_zh": "开发一个交互式 AI 学习平台，提供 AI 与 LLM 数学课程、实验和自动评估，支持教师备课和学生自学。",
+   "risk_zh": "教育市场销售周期长；内容本地化挑战；与现有教育平台竞争。",
    "related_urls": [
     {
-     "label": "Pivot Bench",
-     "url": "https://pivotthegame.com/bench/"
+     "label": "AI-Xue GitHub",
+     "url": "https://github.com/aporiafox/AI-Xue"
     },
     {
-     "label": "WorldAAKit on GitHub",
-     "url": "https://github.com/MassLab-SII/WorldAAKit"
+     "label": "Planet A 新基金",
+     "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
     }
    ]
   },
   {
    "id": "opp-007",
-   "title_zh": "AI原生工作流自动化平台",
-   "title_en": "AI-Native Workflow Automation",
+   "title_zh": "AI 驱动的招聘信息聚合与索引平台",
+   "title_en": "AI-Powered Job Index Aggregation Platform",
    "track": "Vertical SaaS",
    "confidence": "medium",
-   "vc_backing": "Khosla Ventures等募集新基金，关注AI应用；Vertical SaaS是热点",
-   "community_signal": "Agent flows项目在Hacker News上展示可预测的AI工作流；Tico项目用于自动化公司运营",
-   "target_users_zh": "中小企业、运营团队、希望自动化重复任务的部门",
-   "mvp_idea_zh": "提供一个可视化工具，让用户通过拖拽方式组合AI代理和自动化步骤，创建可预测的工作流，并集成常见业务应用",
-   "risk_zh": "市场竞争激烈（Zapier等）；需要大量集成；用户教育成本高",
+   "vc_backing": "Sequoia 前投资人募集 3.35 亿美元，专注印度创始人；LoftyInc Capital 6000 万美元基金支持非洲早期初创，显示新兴市场招聘需求。",
+   "community_signal": "Hacker News 上 Recuity（从公司招聘网站构建实时职位索引）项目获关注，提供 API 访问，显示对自动化招聘数据的需求。",
+   "target_users_zh": "招聘机构、HR 团队、求职者",
+   "mvp_idea_zh": "构建一个 AI 驱动的职位聚合平台，自动抓取公司招聘页面（支持 ATS 和自定义网站），提供实时职位搜索、匹配和提醒，并通过 API 提供给客户。",
+   "risk_zh": "数据抓取的合法性与反爬虫；市场竞争激烈（Indeed、LinkedIn）；盈利模式挑战。",
    "related_urls": [
     {
-     "label": "Agent flows on GitHub",
-     "url": "https://github.com/dockazor/agent-presets"
+     "label": "Recuity",
+     "url": "https://recuity.ai/"
     },
     {
-     "label": "Tico - Run Autonomous Companies",
-     "url": "https://tico.dev/"
+     "label": "Sequoia 前投资人新基金",
+     "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     }
    ]
   },
   {
    "id": "opp-008",
-   "title_zh": "AI编程代理的协作平台",
-   "title_en": "Collaborative Platform for AI Coding Agents",
+   "title_zh": "AI 音频与音乐创作平台",
+   "title_en": "AI Audio & Music Creation Platform",
    "track": "DevTools",
    "confidence": "medium",
-   "vc_backing": "a16z等投资机构关注AI编程，但协作平台方向尚不明确",
-   "community_signal": "Hacker News上“What if we vibe coded together?”项目探索多人协作编程；sleepytoken项目利用闲置token生成项目",
-   "target_users_zh": "远程开发团队、开源社区、编程教育者",
-   "mvp_idea_zh": "创建一个平台，允许多个开发者与AI代理共同编辑代码，实时同步，并利用闲置AI token进行后台任务",
-   "risk_zh": "技术复杂度高；协作模式未验证；盈利模式不清晰",
+   "vc_backing": "Khosla Ventures 募集超 60 亿美元，关注 AI 与创意工具；a16z 的 Martin Casado 对 AI 创意应用充满热情。",
+   "community_signal": "GitHub 上 walzer（AI 优先的音频编程库，类似 three.js 的音频版）获 1072 星，显示开发者对 AI 音频工具的兴趣；ai-motion-studio（AI 动态图形与 3D 工具包）获 760 星。",
+   "target_users_zh": "音乐制作人、游戏开发者、内容创作者",
+   "mvp_idea_zh": "开发一个 AI 驱动的音乐创作平台，允许用户通过自然语言描述生成音乐片段，提供实时编辑和协作功能，并支持导出到多种格式。",
+   "risk_zh": "版权问题；音频质量与创意控制；与现有 DAW 软件竞争。",
    "related_urls": [
     {
-     "label": "What if we vibe coded together?",
-     "url": "https://madesofar.com/"
+     "label": "walzer GitHub",
+     "url": "https://github.com/DominikScholz/walzer"
     },
     {
-     "label": "sleepytoken on GitHub",
-     "url": "https://github.com/erkamyaman/sleepytoken"
+     "label": "ai-motion-studio GitHub",
+     "url": "https://github.com/gmidave/ai-motion-studio"
     }
    ]
   }

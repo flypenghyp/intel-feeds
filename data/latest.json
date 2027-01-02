@@ -1,11 +1,12 @@
 {
- "generated_at": "2027-01-02T06:30:52Z",
+ "generated_at": "2027-01-02T07:00:57Z",
  "count": 1200,
- "fresh": 692,
- "ok_sources": 37,
+ "fresh": 669,
+ "ok_sources": 36,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out"
+  "GDACS: The read operation timed out",
+  "UN News: not well-formed (invalid token): line 1, column 0"
  ],
  "sources_meta": [
   {
@@ -294,9 +295,9 @@
    "domain": "weather",
    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
    "homepage": "https://news.un.org",
-   "status": "ok",
-   "count": 23,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "id": "gh_noaa",
@@ -511,6 +512,230 @@
  ],
  "items": [
   {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social",
+   "published_at": "2027-01-02T06:53:23Z",
+   "category_hint": "trade",
+   "score_hint": 63,
+   "domain": "trade",
+   "title_zh": "中东危机直播：伊朗多城报告爆炸",
+   "summary_zh": "特朗普会见安全幕僚后，伊朗多城传出爆炸，报道称美以对伊多处目标发动打击。",
+   "ai_analysis": {
+    "impact": "海运运价、原油、外汇与股指承压波动。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "监测航运与能源价格，评估供应链风险。"
+   },
+   "financial_impact": "外贸与政策变动影响关税预期与跨境资本流动。",
+   "ai_enriched": true,
+   "id": "f247b8fef856",
+   "place": "Strait of Hormuz",
+   "region": "Middle East",
+   "lat": 26.5667,
+   "lng": 56.25,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "published_at": "2027-01-02T06:53:12Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "aea5ee5f86e9",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险需求上升，能源与航运受扰动。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:53:12Z",
+   "title_zh": "美以对伊朗发动导弹与无人机打击，现场升起浓烟",
+   "summary_zh": "美国与以色列周五夜间对伊朗发动导弹和无人机袭击，现场视频显示浓烟升空。",
+   "ai_analysis": {
+    "impact": "中东冲突升级，推升黄金与原油风险溢价，压制风险资产。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "geopolitics"
+    ],
+    "action": "增配黄金，关注原油与航运波动，降低股指风险敞口。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "summary": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham urged Donald Trump to consider “all alternatives to military action” in a call on Friday night, as the",
+   "published_at": "2027-01-02T06:48:47Z",
+   "category_hint": "trade",
+   "score_hint": 68,
+   "domain": "trade",
+   "id": "9da7163d5b98",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "利率与债市",
+    "海运运价",
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "政策不确定性影响债市、运价与汇率。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:48:47Z",
+   "title_zh": "伯纳姆通话中敦促特朗普考虑对伊动武的替代方案",
+   "summary_zh": "英国首相在与美国总统通话中重申需要“有意义的 diplomacy”，并敦促考虑军事行动之外的所有替代方案。",
+   "ai_analysis": {
+    "impact": "外交斡旋信号或缓和局势，但政策分歧仍扰动市场预期。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "geopolitics",
+     "energy"
+    ],
+    "action": "跟踪外交进展，关注利率与海运运价变化。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+   "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+   "summary": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two civilians dead. The operation against the trafficking group, the Conquering Self-Defence Forces of the Sierra Nevada, took place at dawn in the Caribbean departm",
+   "published_at": "2027-01-02T06:45:36Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "77ef87477506",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "局部安全风险影响汇率与股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:45:36Z",
+   "title_zh": "哥伦比亚空袭致33人死亡，叛军炸毁基地",
+   "summary_zh": "哥伦比亚对贩毒集团发动空袭致至少31人死亡，ELN游击队袭击另致2名平民死亡。",
+   "ai_analysis": {
+    "impact": "拉美安全局势恶化，或影响投资者对区域资产的风险偏好。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "geopolitics"
+    ],
+    "action": "关注哥伦比亚比索与区域股指波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_guardian",
+   "source_name": "Guardian World",
+   "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+   "summary": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an increasingly polarised society. Scott Green, of the West Midlands force, replaced Craig Guildford who was ou",
+   "published_at": "2027-01-02T06:42:20Z",
+   "category_hint": "trade",
+   "score_hint": 48,
+   "domain": "trade",
+   "id": "b5e4c18ea799",
+   "place": "United Kingdom",
+   "region": "Europe",
+   "lat": 55.3781,
+   "lng": -3.436,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "社会极化影响汇率与股指情绪。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T06:42:20Z",
+   "title_zh": "西米德兰兹警察局长称警方须与被贴“极端分子”标签者对话",
+   "summary_zh": "英国高级警官格林表示，在日益两极化的社会中，警方需与被贴上“极端分子”标签的人沟通以深化社区理解。",
+   "ai_analysis": {
+    "impact": "英国社会紧张情绪上升，或影响政策与市场信心。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "geopolitics"
+    ],
+    "action": "关注英国社会与政策动态对英镑的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+   "summary": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel’s new government was sworn in last month. Among those killed were a 4-year-old boy in Gaza City and the adult so",
+   "published_at": "2027-01-02T06:33:19Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "fa359b2db95f",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘风险影响汇率与股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:33:19Z",
+   "title_zh": "以色列新政府任内加沙死亡人数超100",
+   "summary_zh": "以色列周五对加沙的袭击致至少18人死亡，包括同一家庭7名成员，为新政府上任以来最致命日子之一。",
+   "ai_analysis": {
+    "impact": "加沙冲突持续，区域风险溢价维持高位。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "trade",
+     "geopolitics"
+    ],
+    "action": "关注中东局势对区域资产与避险资产的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "What we know about US and Israel's latest strikes on Iran",
@@ -520,21 +745,6 @@
    "category_hint": "military",
    "score_hint": 65,
    "domain": "military",
-   "id": "a2c324bd1b51",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "黄金与避险",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险需求上升，原油与海运运价波动加剧。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "美以对伊朗最新打击情况",
    "summary_zh": "美国称已向伊朗投下“炸弹之母”，据报为其最强非核弹药；军事冲突升级可能推升避险情绪并扰动能源与航运。",
    "ai_analysis": {
@@ -547,31 +757,33 @@
     ],
     "action": "关注原油、黄金及海运运价，控制风险敞口。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险需求上升，原油与海运运价波动加剧。",
+   "ai_enriched": true,
+   "id": "a2c324bd1b51",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "海运运价",
+    "原油与能源",
+    "黄金与避险",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_ft",
    "source_name": "Financial Times",
-   "title": "Trump gambles with new offensive against a hardened Iran",
+   "title": "Trump gambles against battle-hardened Iran",
    "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
    "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
    "published_at": "2027-01-02T06:19:12Z",
    "category_hint": "finance",
-   "score_hint": 64,
+   "score_hint": 54,
    "domain": "finance",
-   "id": "2df169950306",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "股指与外汇波动可能加大。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T06:19:12Z",
    "title_zh": "特朗普对强硬伊朗发动新攻势的豪赌",
    "summary_zh": "伊朗政权在已故最高领袖被杀后更趋教条与军事化；市场信号可能传导至股指、利率与外汇。",
    "ai_analysis": {
@@ -583,7 +795,20 @@
     ],
     "action": "跟踪外汇与股指波动，适度对冲。"
    },
-   "ai_enriched": true
+   "financial_impact": "股指与外汇波动可能加大。",
+   "ai_enriched": true,
+   "id": "2df169950306",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T06:19:12Z"
   },
   {
    "source": "gh_scmp",
@@ -595,21 +820,6 @@
    "category_hint": "trade",
    "score_hint": 68,
    "domain": "trade",
-   "id": "88e2b5fefdbd",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "原油与能源",
-    "海运运价",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "油价大涨、风险资产下跌，跨境资本流动或受扰动。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T06:17:02Z",
    "title_zh": "局势升级“颠覆前景”：美袭伊朗后油价飙升、比特币下挫",
    "summary_zh": "美以新一轮打击伊朗后，全球油价跳涨、比特币下跌，能源与风险资产受冲击；观察人士称对中国经济整体影响或有限。",
    "ai_analysis": {
@@ -622,7 +832,22 @@
     ],
     "action": "关注原油、海运运价与外汇，防范波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "油价大涨、风险资产下跌，跨境资本流动或受扰动。",
+   "ai_enriched": true,
+   "id": "88e2b5fefdbd",
+   "place": "China",
+   "region": "East Asia",
+   "lat": 35.8617,
+   "lng": 104.1954,
+   "financial_assets": [
+    "原油与能源",
+    "海运运价",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:17:02Z"
   },
   {
    "source": "gh_nyt",
@@ -664,44 +889,6 @@
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social",
-   "published_at": "2027-01-02T06:07:13Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "中东危机直播：伊朗多城报告爆炸",
-   "summary_zh": "特朗普会见安全幕僚后，伊朗多城传出爆炸，报道称美以对伊多处目标发动打击。",
-   "ai_analysis": {
-    "impact": "海运运价、原油、外汇与股指承压波动。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "监测航运与能源价格，评估供应链风险。"
-   },
-   "financial_impact": "外贸与政策变动影响关税预期与跨境资本流动。",
-   "ai_enriched": true,
-   "id": "f247b8fef856",
-   "place": "Strait of Hormuz",
-   "region": "Middle East",
-   "lat": 26.5667,
-   "lng": 56.25,
-   "financial_assets": [
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
    "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
    "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
    "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Te",
@@ -709,20 +896,6 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
-   "id": "c9c2198a8855",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险资产与外汇波动上升。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T06:02:31Z",
    "title_zh": "特朗普再度试图清除伊朗领导层",
    "summary_zh": "美方未明确打击目标，但重复此前对伊行动的不满；此举带有政权更迭色彩，伊朗新领导层面临新年袭击。",
    "ai_analysis": {
@@ -735,7 +908,21 @@
     ],
     "action": "增配避险资产，关注外汇与股指。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险资产与外汇波动上升。",
+   "ai_enriched": true,
+   "id": "c9c2198a8855",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:02:31Z"
   },
   {
    "source": "gh_scmp",
@@ -747,6 +934,18 @@
    "category_hint": "trade",
    "score_hint": 58,
    "domain": "trade",
+   "title_zh": "香港葵涌燃气管事故致三名工人入院",
+   "summary_zh": "香港葵涌永基路55号发生疑似燃气管维修相关工业事故，三名工人送院；警方上午10时53分接报。",
+   "ai_analysis": {
+    "impact": "局部工业安全事故，能源设施风险受关注。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade"
+    ],
+    "action": "关注能源设施安全与局部供应影响。"
+   },
+   "financial_impact": "局部能源基础设施安全事件，影响有限。",
+   "ai_enriched": true,
    "id": "eac89ce21d51",
    "place": "Hong Kong",
    "region": "East Asia",
@@ -758,19 +957,82 @@
     "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "局部能源基础设施安全事件，影响有限。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T06:02:01Z",
-   "title_zh": "香港葵涌燃气管事故致三名工人入院",
-   "summary_zh": "香港葵涌永基路55号发生疑似燃气管维修相关工业事故，三名工人送院；警方上午10时53分接报。",
+   "expires_at": "2027-07-01T06:02:01Z"
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "published_at": "2027-01-02T06:01:22Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "8c59a08e2890",
+   "place": "Ukraine",
+   "region": "Europe",
+   "lat": 48.3794,
+   "lng": 31.1656,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险与能源风险上升。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "米利班德称2027年“正成为危险之年”",
+   "summary_zh": "前英国外交大臣米利班德称“无人真正掌舵”，并提及美国对古巴打击及俄罗斯入侵乌克兰。",
    "ai_analysis": {
-    "impact": "局部工业安全事故，能源设施风险受关注。",
+    "impact": "全球地缘秩序不确定性上升，推升避险资产需求。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "geopolitics",
+     "energy"
+    ],
+    "action": "增配黄金与避险资产，关注能源价格。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+   "published_at": "2027-01-02T06:01:19Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "c33b9f848408",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "政策博弈影响避险与能源。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T06:01:19Z",
+   "title_zh": "民主党誓言在国会推动反对美以新袭击伊朗",
+   "summary_zh": "众议员卡纳与冈萨雷斯-托雷斯将提出弹劾条款，国会考虑阻止战争拨款。",
+   "ai_analysis": {
+    "impact": "美国政治分歧加剧，战争拨款与弹劾程序增加政策不确定性。",
     "direction": "watch",
     "cross_domain": [
-     "trade"
+     "military",
+     "geopolitics"
     ],
-    "action": "关注能源设施安全与局部供应影响。"
+    "action": "跟踪国会动向，关注避险资产与能源波动。"
    },
    "ai_enriched": true
   },
@@ -784,6 +1046,19 @@
    "category_hint": "trade",
    "score_hint": 67,
    "domain": "trade",
+   "title_zh": "中国机器人产业瞄准2027年“ChatGPT时刻”",
+   "summary_zh": "中国机器人产业期待技术成熟触发广泛社会采用与经济价值，类似OpenAI聊天机器人2022年底的突破；AI进展加速。",
+   "ai_analysis": {
+    "impact": "AI与机器人产业预期升温，科技板块受益。",
+    "direction": "risk-down",
+    "cross_domain": [
+     "trade",
+     "finance"
+    ],
+    "action": "关注AI与半导体产业链及股指机会。"
+   },
+   "financial_impact": "AI与半导体板块及股指或受提振。",
+   "ai_enriched": true,
    "id": "ed2cbbf0ffed",
    "place": "China",
    "region": "East Asia",
@@ -796,20 +1071,43 @@
     "AI 与半导体",
     "外汇市场"
    ],
-   "financial_impact": "AI与半导体板块及股指或受提振。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T06:00:16Z",
-   "title_zh": "中国机器人产业瞄准2027年“ChatGPT时刻”",
-   "summary_zh": "中国机器人产业期待技术成熟触发广泛社会采用与经济价值，类似OpenAI聊天机器人2022年底的突破；AI进展加速。",
+   "expires_at": "2027-07-01T06:00:16Z"
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+   "published_at": "2027-01-02T05:59:33Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "c33e5952675b",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T05:59:33Z",
+   "title_zh": "马梅洛迪日落球员阿瑟·萨莱斯训练受伤后去世，年仅24岁",
+   "summary_zh": "萨莱斯上月代表日落队出战洲际杯对阵巴黎圣日耳曼后，因训练场受伤去世。",
    "ai_analysis": {
-    "impact": "AI与机器人产业预期升温，科技板块受益。",
-    "direction": "risk-down",
+    "impact": "体育界悲剧事件，对宏观金融影响有限。",
+    "direction": "watch",
     "cross_domain": [
-     "trade",
-     "finance"
+     "military"
     ],
-    "action": "关注AI与半导体产业链及股指机会。"
+    "action": "无需特别金融操作。"
    },
    "ai_enriched": true
   },
@@ -2043,6 +2341,44 @@
    "ai_enriched": true
   },
   {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "published_at": "2027-01-02T03:28:53Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "e6033463de46",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险与能源风险上升。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:28:53Z",
+   "title_zh": "分析：特朗普重启伊朗战争并准备与国会交锋",
+   "summary_zh": "特朗普在民主党即将掌控国会前几天对古巴和伊朗发动重大军事行动。",
+   "ai_analysis": {
+    "impact": "军事行动与国会权力博弈叠加，地缘与政策风险双升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "geopolitics",
+     "energy"
+    ],
+    "action": "增配黄金，关注原油与股指波动。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_scmp",
    "source_name": "SCMP",
    "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
@@ -2197,10 +2533,10 @@
    "source_name": "SCMP",
    "title": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
    "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
-   "summary": "A cyclist has died after being run over by a heavy crane truck in an industrial area in Hong Kong’s New Territories. Police said they received a report at around 8.15am on Saturday about a traffic accident at Sai Tso Wan Road, a heavy industrial area in Tsing Yi with logistics warehouses, an asphalt plant and an oil depot. The force said that a heavy truck h",
+   "summary": "A 57-year-old employee riding on a bicycle has died after being run over by a heavy crane truck in a steel storage warehouse in Hong Kong’s New Territories. The 48-year-old driver of the truck, surnamed Ng, has been arrested and detained on suspicion of dangerous driving causing death in relation to the fatal accident. Police said they received a report at a",
    "published_at": "2027-01-02T03:06:05Z",
    "category_hint": "trade",
-   "score_hint": 78,
+   "score_hint": 63,
    "domain": "trade",
    "title_zh": "青衣工业区吊车撞死骑行者",
    "summary_zh": "香港新界青衣西草湾路工业区发生交通事故，一名骑行者被重型吊车碾压身亡，该区域聚集物流仓库、沥青厂与油库。",
@@ -2221,16 +2557,15 @@
    "lat": 22.3193,
    "lng": 114.1694,
    "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "原油与能源",
     "黄金与避险",
     "海运运价",
-    "外汇市场"
+    "原油与能源",
+    "外汇市场",
+    "全球主要股指"
    ],
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:06:05Z"
   },
   {
    "source": "gh_wsj",
@@ -2379,6 +2714,42 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-07-01T02:43:38Z"
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "published_at": "2027-01-02T02:33:52Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "b3602edd062a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "对金融市场影响有限。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T02:33:52Z",
+   "title_zh": "缅甸新年迎来政变以来最大K-pop演出Rain",
+   "summary_zh": "Rain的演出引发争议，因缅甸政府多年来基本被国际社会孤立。",
+   "ai_analysis": {
+    "impact": "文化与政治争议事件，对宏观金融影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military"
+    ],
+    "action": "无需特别金融操作。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_coindesk",
@@ -3437,6 +3808,44 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-07-01T01:47:32Z"
+  },
+  {
+   "source": "gh_bbc",
+   "source_name": "BBC World",
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+   "published_at": "2027-01-02T01:47:25Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "id": "b279fb5bce26",
+   "place": "Canada",
+   "region": "North America",
+   "lat": 56.1304,
+   "lng": -106.3468,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "贸易摩擦影响能源与股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T01:47:25Z",
+   "title_zh": "“肘部抬起”：卡尼治下的加拿大如何反击特朗普",
+   "summary_zh": "分析加拿大能否顶住邻国美国的压力。",
+   "ai_analysis": {
+    "impact": "美加贸易紧张或影响北美供应链与能源市场。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "trade",
+     "energy"
+    ],
+    "action": "关注美加贸易谈判与能源价格。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_scmp",
@@ -43965,522 +44374,114 @@
    "expires_at": "2027-06-29T07:06:11Z"
   },
   {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-   "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-   "summary": "Medicines UK argues more routine legal interventions by health service would stop profiting from IP system Pharmaceutical companies are routinely using patents and legal challenges to delay cheaper medicines reaching the market, potentially costing the NHS hundreds of millions of pounds, generic drugmakers have claimed. With a wave of patent expiries on big-",
-   "published_at": "2026-12-31T07:00:45Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "仿制药商称“滥用专利游戏”拖延廉价药上市，令NHS损失数百万",
-   "summary_zh": "仿制药企指称原研药企惯用专利与诉讼拖延廉价药上市，或令英国NHS损失数亿英镑。",
+   "source": "gh_cisa_adv",
+   "source_name": "CISA Advisories",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risk",
+   "published_at": "",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "title_zh": "CISA将一已知被利用漏洞加入目录",
+   "summary_zh": "CISA基于活跃利用证据，将HaloPSA认证绕过漏洞CVE-2026-160777加入已知被利用漏洞目录。",
    "ai_analysis": {
-    "impact": "中",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注英国药品定价与专利政策动向。"
-   },
-   "financial_impact": "或推动药价与专利政策调整，影响制药板块。",
-   "ai_enriched": true,
-   "id": "e6bd45fcbad1",
-   "place": "United Kingdom",
-   "region": "Europe",
-   "lat": 55.3781,
-   "lng": -3.436,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T07:00:45Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Wildcats breed in English countryside for first time in more than a century",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-   "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the",
-   "published_at": "2026-12-31T07:00:45Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "英格兰乡村百年来首次出现野猫繁殖",
-   "summary_zh": "萨默塞特郡放归36只本土野猫后，林地发现幼猫。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "无需操作。"
-   },
-   "financial_impact": "生态保护事件，无直接金融影响。",
-   "ai_enriched": true,
-   "id": "f67c61625a5c",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T07:00:45Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong",
-   "url": "https://www.scmp.com/business/cryptocurrency/article/3379878/new-set-eyes-crypto-asset-reporting-rules-take-effect-hong-kong",
-   "summary": "A new tax reporting framework taking effect in Hong Kong on Friday is set to give authorities greater visibility into cryptocurrency transactions, as global regulators move to strengthen transparency in digital assets. Under the Crypto-Asset Reporting Framework (CARF), a range of financial institutions and crypto trading platforms must collect and annually r",
-   "published_at": "2026-12-31T07:00:37Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "香港加密资产申报规则生效：“一双新眼睛”",
-   "summary_zh": "香港周五生效的加密资产申报框架要求金融机构与交易平台收集并年度申报交易信息。",
-   "ai_analysis": {
-    "impact": "中",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "关注加密平台合规与资金流向变化。"
-   },
-   "financial_impact": "提升数字资产透明度，或影响加密交易与合规成本。",
-   "ai_enriched": true,
-   "id": "d52d326b2fa3",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T07:00:37Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
-   "summary": "Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon, according to a state media commentary. Chinese AI model developers including Z.ai, also known as Zhipu, were “advancing the adaptation of domestically pr",
-   "published_at": "2026-12-31T07:00:11Z",
-   "category_hint": "trade",
-   "score_hint": 67,
-   "domain": "trade",
-   "title_zh": "中国官媒称芯片国产替代将迎“好消息”，Z.ai等推进适配",
-   "summary_zh": "中国官方媒体评论称，美国收紧出口管制并不能保证在人工智能竞赛中取胜，国内替代持续取得进展，Z.ai（智谱）等AI模型开发商正推进国产芯片适配，预计不久将有更多突破。",
-   "ai_analysis": {
-    "impact": "利好国产算力链，但美方管制升级仍构成不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪国产芯片适配进展与美方管制细则，评估AI半导体仓位。"
-   },
-   "financial_impact": "强化半导体国产替代预期，影响AI与半导体板块估值及跨境资本流向。",
-   "ai_enriched": true,
-   "id": "3ae2542ff064",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "AI 与半导体",
-    "海运运价",
-    "原油与能源",
-    "外汇市场"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T07:00:11Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-   "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-   "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives",
-   "published_at": "2026-12-31T06:57:46Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "土耳其旅游大巴坠崖致23名游客死亡",
-   "summary_zh": "前往格鲁吉亚庆祝新年的旅游大巴在结冰路面失控，坠落约50米。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注土耳其旅游与保险风险。"
-   },
-   "financial_impact": "局部旅游与交通中断，宏观影响有限。",
-   "ai_enriched": true,
-   "id": "d299b0234e43",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T06:57:46Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-   "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-   "summary": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
-   "published_at": "2026-12-31T06:56:22Z",
-   "category_hint": "military",
-   "score_hint": 65,
-   "domain": "military",
-   "title_zh": "佛得角、安东内利、女武神等：2026年六大体育时刻",
-   "summary_zh": "半岛电视台盘点过去12个月足球、篮球、田径与F1等体育亮点。",
-   "ai_analysis": {
-    "impact": "低",
-    "direction": "watch",
-    "cross_domain": [
-     "military"
-    ],
-    "action": "无需操作。"
-   },
-   "financial_impact": "体育内容，无直接金融影响。",
-   "ai_enriched": true,
-   "id": "f13af7b9f2a0",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源",
-    "黄金与避险"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:56:22Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Trump signs order banning money transfers to Somalia from or through US",
-   "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-   "summary": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
-   "published_at": "2026-12-31T06:53:03Z",
-   "category_hint": "military",
-   "score_hint": 55,
-   "domain": "military",
-   "title_zh": "特朗普签署命令禁止向索马里汇款",
-   "summary_zh": "汇款占索马里GDP近四分之一，禁令或重创其经济。",
-   "ai_analysis": {
-    "impact": "中",
+    "impact": "关键系统认证绕过漏洞被活跃利用，企业面临入侵风险。",
     "direction": "risk-up",
     "cross_domain": [
-     "military",
-     "finance"
+     "cyber",
+     "financial_infrastructure"
     ],
-    "action": "关注索马里汇款渠道与地区风险。"
+    "action": "尽快修补HaloPSA漏洞，加强身份认证监控。"
    },
-   "financial_impact": "或影响索马里侨汇流入与地区金融稳定。",
-   "ai_enriched": true,
-   "id": "68c4022f83fb",
+   "id": "051f01863b5e",
    "place": null,
    "region": null,
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
+    "网络安全与金融基础设施",
     "全球主要股指"
    ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:53:03Z"
+   "financial_impact": "网络安全风险冲击基础设施与风险偏好。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "ai_enriched": true
   },
   {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Iochpe-Maxion stock rated Overweight by JPMorgan after India acquisition",
-   "url": "https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474",
-   "summary": "",
-   "published_at": "2026-12-31T06:49:00Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "摩根大通在印度收购后将Iochpe-Maxion评为增持",
-   "summary_zh": "摩根大通在印度收购交易后上调Iochpe-Maxion评级至增持。",
+   "source": "gh_cisa_adv",
+   "source_name": "CISA Advisories",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket",
+   "published_at": "",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "title_zh": "CISA将三个已知被利用漏洞加入目录",
+   "summary_zh": "美国网络安全和基础设施安全局（CISA）根据活跃利用证据，将三个新漏洞加入已知被利用漏洞（KEV）目录：Six Apart Movable Type代码注入漏洞、SonicWall SMA1000设备通过替代路径或通道绕过身份验证漏洞，以及Rocket Software Rocket相关漏洞。",
    "ai_analysis": {
-    "impact": "低",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注该股与印度汽车产业链。"
-   },
-   "financial_impact": "利好该公司股价与汽车零部件板块情绪。",
-   "ai_enriched": true,
-   "id": "d7edfa4e2934",
-   "place": "India",
-   "region": "South Asia",
-   "lat": 20.5937,
-   "lng": 78.9629,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T06:49:00Z"
-  },
-  {
-   "source": "gh_bbc",
-   "source_name": "BBC World",
-   "title": "Former Liberia vice-president ordered back to prison over drug charges",
-   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "published_at": "2026-12-31T06:48:52Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "利比里亚前副总统因毒品指控被令重返监狱",
-   "summary_zh": "在2026年查获多起重大毒品案件后，利比里亚加大了对可卡因贩运的打击力度。",
-   "ai_analysis": {
-    "impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
     "direction": "risk-up",
     "cross_domain": [
-     "military",
-     "resources",
+     "cyber",
      "finance"
     ],
     "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
-   "financial_impact": "军事与地缘冲突可能推升避险并扰动能源与航运；关注黄金与避险、原油与能源、全球主要股指（全球）。",
-   "id": "ef9f4ac83fe9",
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、黄金与避险（全球）。",
+   "id": "538006770148",
    "place": null,
    "region": null,
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:48:52Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-   "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-   "summary": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-   "published_at": "2026-12-31T06:48:30Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "以色列人权组织称2026年每六小时一名巴勒斯坦人丧生",
-   "summary_zh": "以色列人权组织B'Tselem记录到1535名巴勒斯坦人死亡，约旦河西岸拆除行动达20年新高，地区冲突持续。",
-   "ai_analysis": {
-    "impact": "中东局势紧张，推升黄金与原油风险溢价。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注黄金与原油避险配置，监测冲突升级信号。"
-   },
-   "financial_impact": "避险需求上升，扰动能源与航运风险溢价。",
-   "ai_enriched": true,
-   "id": "9e7193202d97",
-   "place": "Israel",
-   "region": "Middle East",
-   "lat": 31.0461,
-   "lng": 34.8516,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "黄金与避险"
    ],
    "retention": "permanent",
    "signal_level": "high",
-   "expires_at": null
+   "expires_at": null,
+   "ai_enriched": false
   },
   {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Why is Palestine uniting football’s fiercest rivals?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-   "summary": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-   "published_at": "2026-12-31T06:44:51Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "巴勒斯坦为何让足球界最激烈的对手团结起来",
-   "summary_zh": "从伊斯坦布尔到圣地亚哥，巴勒斯坦议题让足球界最激烈的对手走到一起。",
+   "source": "gh_cisa_adv",
+   "source_name": "CISA Advisories",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors a",
+   "published_at": "",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "title_zh": "CISA将两个已知被利用漏洞加入目录",
+   "summary_zh": "CISA基于活跃利用的证据，将两个新漏洞加入已知被利用漏洞（KEV）目录：CVE-2026-138442 ServiceNow AI平台不安全反射漏洞，以及CVE-2026-145459苹果iOS和iPadOS SQL注入漏洞。此类漏洞是恶意网络行为者常用的攻击途径。",
    "ai_analysis": {
-    "impact": "地缘政治情绪升温，避险资产受关注。",
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（全球）。",
     "direction": "risk-up",
     "cross_domain": [
-     "military"
-    ],
-    "action": "关注中东局势对黄金与能源价格的传导。"
-   },
-   "financial_impact": "地缘冲突可能推升黄金避险并扰动能源与航运。",
-   "ai_enriched": true,
-   "id": "3963456e5ef4",
-   "place": "Istanbul",
-   "region": "Europe",
-   "lat": 41.0082,
-   "lng": 28.9784,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:44:51Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Cancellation threat hangs over offshore wind schemes in Europe - report",
-   "url": "https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471",
-   "summary": "",
-   "published_at": "2026-12-31T06:35:27Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "报告称欧洲海上风电项目面临取消威胁",
-   "summary_zh": "有报告指出欧洲海上风电项目面临被取消的风险，反映成本与政策压力下可再生能源投资的不确定性。",
-   "ai_analysis": {
-    "impact": "欧洲绿能投资承压，能源板块与相关股指波动加大。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "跟踪欧洲风电项目取消进展及政策支持变化。"
-   },
-   "financial_impact": "影响能源转型投资与相关股指、外汇及海运运价预期。",
-   "ai_enriched": true,
-   "id": "a027dceef068",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T06:35:27Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-   "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-   "summary": "The world is at war. But that’s not the whole story.",
-   "published_at": "2026-12-31T06:35:08Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "战争研究者：为何我对2027年仍抱希望",
-   "summary_zh": "评论文章指出全球多地处于战争状态，但并非全貌，作者对2027年前景保持谨慎乐观。",
-   "ai_analysis": {
-    "impact": "情绪面偏中性，地缘风险仍存。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
+     "cyber",
      "finance"
     ],
-    "action": "作为地缘情绪参考，结合硬数据判断避险仓位。"
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
    },
-   "financial_impact": "地缘风险叙事影响避险资产与能源价格预期。",
-   "ai_enriched": true,
-   "id": "01c23240da13",
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、AI 与半导体（全球）。",
+   "id": "cf9436cdbd7c",
    "place": null,
    "region": null,
    "lat": null,
    "lng": null,
    "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "AI 与半导体"
    ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:35:08Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Kowloon Peak landslide: company director, 7 others remanded in custody",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379914/5-illegal-mainland-chinese-workers-charged-kowloon-peak-landslide-case",
-   "summary": "The director of a company that owns a Kowloon Peak site, where unauthorised slope works triggered a landslide that killed an illegal worker, has been remanded in custody along with five mainland Chinese labourers he allegedly employed unlawfully and two other men. Businessman Benson Wang, whose name was given as Wang Dingben, 49, appeared at Kwun Tong Court ",
-   "published_at": "2026-12-31T06:34:08Z",
-   "category_hint": "trade",
-   "score_hint": 64,
-   "domain": "trade",
-   "title_zh": "香港九龙峰山体滑坡案五名内地非法劳工被起诉",
-   "summary_zh": "五名持双程证的内地建筑工人因在九龙峰未经授权进行斜坡工程、导致山体滑坡并活埋一名同事，被控违反逗留条件，在观塘法院提堂并还押。",
-   "ai_analysis": {
-    "impact": "局部合规事件，对金融市场影响有限。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注香港建筑行业合规监管动向。"
-   },
-   "financial_impact": "影响香港建筑合规与劳动力监管预期，对市场影响有限。",
-   "ai_enriched": true,
-   "id": "83b8c9bd2769",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T06:34:08Z"
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "ai_enriched": false
   }
  ]
 }

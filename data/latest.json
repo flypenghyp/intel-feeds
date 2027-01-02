@@ -1,14 +1,11 @@
 {
- "generated_at": "2027-01-02T03:01:14Z",
+ "generated_at": "2027-01-02T03:30:53Z",
  "count": 1200,
- "fresh": 620,
- "ok_sources": 34,
+ "fresh": 690,
+ "ok_sources": 37,
  "errors": [
   "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
-  "GDACS: The read operation timed out",
-  "ReliefWeb: empty body HTTP 202",
-  "SCMP: HTTP Error 429: Too Many Requests",
-  "Splash247: HTTP Error 403: Forbidden"
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -287,9 +284,9 @@
    "domain": "weather",
    "url": "https://reliefweb.int/updates/rss.xml",
    "homepage": "https://reliefweb.int",
-   "status": "error",
-   "count": 0,
-   "error": "empty body HTTP 202"
+   "status": "ok",
+   "count": 20,
+   "error": ""
   },
   {
    "id": "gh_unnews",
@@ -327,9 +324,9 @@
    "domain": "trade",
    "url": "https://www.scmp.com/rss/91/feed",
    "homepage": "https://www.scmp.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "status": "ok",
+   "count": 40,
+   "error": ""
   },
   {
    "id": "gh_nikkei",
@@ -387,9 +384,9 @@
    "domain": "supply",
    "url": "https://splash247.com/feed/",
    "homepage": "https://splash247.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 10,
+   "error": ""
   },
   {
    "id": "gh_scdive",
@@ -514,40 +511,39 @@
  ],
  "items": [
   {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
-   "published_at": "2027-01-02T02:43:38Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "id": "d05fb648a152",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre",
+   "summary": "Hong Kong police have warned the public about a fake website impersonating the force’s Anti-Deception Coordination Centre to steal personal information. The police said on Saturday that the fraudulent website attempted to deceive residents into providing their personal information. “Members of the public are reminded not to click on any related hyperlinks or",
+   "published_at": "2027-01-02T03:28:34Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "3267eed7a271",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
    "financial_assets": [
     "黄金与避险",
-    "原油与能源",
+    "外汇市场",
     "全球主要股指"
    ],
-   "financial_impact": "体育赛事本身对黄金、原油及全球股指无直接实质影响，相关资产波动主要受地缘与宏观因素驱动。",
+   "financial_impact": "短期对跨境资本流动影响有限，但削弱公众对金融基础设施信任。",
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T02:43:38Z",
-   "title_zh": "布莱顿对阵曼联：英超联赛——球队、预测与首发阵容",
-   "summary_zh": "曼联在连续两场英超胜利后客场挑战布莱顿，布莱顿则有意冲击冠军。该条目实为体育赛事，与军事地缘冲突无直接关联，但系统标注的金融资产涉及黄金与避险、原油与能源及全球主要股指。",
+   "expires_at": "2027-07-01T03:28:34Z",
+   "title_zh": "香港警方警示仿冒反诈骗协调中心假网站",
+   "summary_zh": "香港警方提醒公众警惕仿冒警方反诈骗协调中心的虚假网站，该网站试图诱骗居民提供个人信息，警方呼吁勿点击相关链接。",
    "ai_analysis": {
-    "impact": "低：体育新闻，金融传导有限。",
+    "impact": "仿冒官方反诈平台可能加剧个人信息泄露与诈骗风险，影响香港金融与网络安全声誉。",
     "direction": "watch",
     "cross_domain": [
-     "military",
-     "energy",
-     "equity"
+     "finance",
+     "cybersecurity"
     ],
-    "action": "忽略该条目的军事关联，仅作体育信息跟踪。"
+    "action": "监测仿冒域名与钓鱼链接，提醒客户核验官方渠道。"
    },
    "ai_enriched": true
   },
@@ -557,7 +553,7 @@
    "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
    "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, sayi",
-   "published_at": "2027-01-02T02:43:04Z",
+   "published_at": "2027-01-02T03:21:23Z",
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
@@ -587,7 +583,345 @@
    ],
    "retention": "180d",
    "signal_level": "medium",
-   "expires_at": "2027-07-01T02:43:04Z"
+   "expires_at": "2027-07-01T03:21:23Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "summary": "",
+   "published_at": "2027-01-02T03:12:31Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "title_zh": "美参院军事委员会候任主席批评空袭",
+   "summary_zh": "美国参议院军事委员会候任主席公开批评相关空袭行动，显示美内部对军事行动存在分歧。",
+   "ai_analysis": {
+    "impact": "美政策分歧加大，市场对冲突走向预期分化。",
+    "direction": "watch",
+    "cross_domain": [
+     "geopolitics",
+     "politics"
+    ],
+    "action": "跟踪美方表态与国会动向。"
+   },
+   "financial_impact": "政策不确定性上升，避险资产受支撑。",
+   "ai_enriched": true,
+   "id": "34e82d58ee5a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:12:31Z"
+  },
+  {
+   "source": "gh_nyt",
+   "source_name": "NYT World",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+   "summary": "",
+   "published_at": "2027-01-02T03:11:08Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "title_zh": "特朗普称将于周六上午举行新闻发布会",
+   "summary_zh": "特朗普表示将于周六上午召开新闻发布会，市场关注其政策表态。",
+   "ai_analysis": {
+    "impact": "政策不确定性，关注发布会内容。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "trade",
+     "finance"
+    ],
+    "action": "等待发布会内容，评估关税与地缘政策影响。"
+   },
+   "financial_impact": "政策表态可能引发关税、地缘与市场波动。",
+   "ai_enriched": true,
+   "id": "3f7b1dc86f9e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:11:08Z"
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Opinion | This Time, Win the Iran War",
+   "url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_worldnews",
+   "summary": "Trump concludes the Islamic regime isn’t serious about peace.",
+   "published_at": "2027-01-02T03:11:00Z",
+   "category_hint": "finance",
+   "score_hint": 62,
+   "domain": "finance",
+   "id": "64456201f3c6",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "地缘冲突升级预期推升黄金与避险资产，扰动原油与全球股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T03:11:00Z",
+   "title_zh": "评论：这一次要打赢伊朗战争",
+   "summary_zh": "特朗普认为伊朗政权并非真心寻求和平，评论主张对伊采取强硬军事立场。",
+   "ai_analysis": {
+    "impact": "美伊对抗言论升温，增加中东军事冲突与能源供应中断风险。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "提高避险资产配置，关注原油与黄金波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+   "summary": "A cyclist has died after being run over by a heavy crane truck in an industrial area in Hong Kong’s New Territories. Police said they received a report at around 8.15am on Saturday about a traffic accident at Sai Tso Wan Road, a heavy industrial area in Tsing Yi with logistics warehouses, an asphalt plant and an oil depot. The force said that a heavy truck h",
+   "published_at": "2027-01-02T03:06:05Z",
+   "category_hint": "trade",
+   "score_hint": 78,
+   "domain": "trade",
+   "id": "e1fa64cfd9ec",
+   "place": "Hong Kong",
+   "region": "East Asia",
+   "lat": 22.3193,
+   "lng": 114.1694,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "原油与能源",
+    "黄金与避险",
+    "海运运价",
+    "外汇市场"
+   ],
+   "financial_impact": "局部物流与工业运输短期受扰，对整体市场影响有限。",
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "title_zh": "青衣工业区吊车撞死骑行者",
+   "summary_zh": "香港新界青衣西草湾路工业区发生交通事故，一名骑行者被重型吊车碾压身亡，该区域聚集物流仓库、沥青厂与油库。",
+   "ai_analysis": {
+    "impact": "工业区交通安全事故可能引发物流作业与道路安全监管关注。",
+    "direction": "watch",
+    "cross_domain": [
+     "logistics",
+     "trade"
+    ],
+    "action": "关注青衣物流通道短期通行与运输延误。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+   "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
+   "summary": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
+   "published_at": "2027-01-02T03:00:00Z",
+   "category_hint": "finance",
+   "score_hint": 57,
+   "domain": "finance",
+   "id": "ed636d8549b9",
+   "place": "Moscow",
+   "region": "Europe",
+   "lat": 55.7558,
+   "lng": 37.6173,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "冲突持续影响外汇与全球股指风险溢价。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T03:00:00Z",
+   "title_zh": "俄罗斯欲摧毁乌克兰经济，企业奋起抵抗",
+   "summary_zh": "超市与购物中心成为抵御克里姆林宫瓦解乌克兰士气努力的新前线。",
+   "ai_analysis": {
+    "impact": "俄乌经济战延续，乌克兰民生与商业设施面临打击风险。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "finance"
+    ],
+    "action": "关注东欧供应链与外汇波动。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_wsj",
+   "source_name": "WSJ World",
+   "title": "The Game of Chicken at the Center of France’s Election",
+   "url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews",
+   "summary": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
+   "published_at": "2027-01-02T03:00:00Z",
+   "category_hint": "finance",
+   "score_hint": 52,
+   "domain": "finance",
+   "id": "6107627e562f",
+   "place": "France",
+   "region": "Europe",
+   "lat": 46.2276,
+   "lng": 2.2137,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "选举不确定性可能传导至欧元汇率与欧洲股指。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T03:00:00Z",
+   "title_zh": "法国大选核心的“胆小鬼博弈”",
+   "summary_zh": "建制派候选人若足够多人退选，仍有机会赢得总统职位。",
+   "ai_analysis": {
+    "impact": "法国政治格局不确定，建制派整合成败影响政策连续性预期。",
+    "direction": "watch",
+    "cross_domain": [
+     "politics",
+     "finance"
+    ],
+    "action": "跟踪候选人退选动态与欧元、法股反应。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "published_at": "2027-01-02T02:47:19Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "ddc9c12f34a4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "中东冲突推升避险与原油风险溢价，扰动全球股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T02:47:19Z",
+   "title_zh": "巴格达绿区爆炸，人民动员组织总部遭袭",
+   "summary_zh": "视频显示巴格达绿区升起浓烟，爆炸与警报声响起，此前人民动员组织总部遭打击。",
+   "ai_analysis": {
+    "impact": "伊拉克安全局势恶化，地区冲突外溢风险上升。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "finance"
+    ],
+    "action": "增配黄金避险，监测原油与航运风险。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+   "published_at": "2027-01-02T02:43:38Z",
+   "category_hint": "military",
+   "score_hint": 50,
+   "domain": "military",
+   "title_zh": "布莱顿对阵曼联：英超联赛——球队、预测与首发阵容",
+   "summary_zh": "曼联在连续两场英超胜利后客场挑战布莱顿，布莱顿则有意冲击冠军。该条目实为体育赛事，与军事地缘冲突无直接关联，但系统标注的金融资产涉及黄金与避险、原油与能源及全球主要股指。",
+   "ai_analysis": {
+    "impact": "低：体育新闻，金融传导有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "military",
+     "energy",
+     "equity"
+    ],
+    "action": "忽略该条目的军事关联，仅作体育信息跟踪。"
+   },
+   "financial_impact": "体育赛事本身对黄金、原油及全球股指无直接实质影响，相关资产波动主要受地缘与宏观因素驱动。",
+   "ai_enriched": true,
+   "id": "d05fb648a152",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T02:43:38Z"
+  },
+  {
+   "source": "gh_coindesk",
+   "source_name": "CoinDesk",
+   "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+   "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+   "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening.",
+   "published_at": "2027-01-02T02:25:08Z",
+   "category_hint": "finance",
+   "score_hint": 56,
+   "domain": "finance",
+   "id": "702a25342c0d",
+   "place": "United States",
+   "region": "North America",
+   "lat": 37.0902,
+   "lng": -95.7129,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "风险资产承压，避险资产与外汇波动加剧。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T02:25:08Z",
+   "title_zh": "美国对伊朗发动新一轮打击，比特币跌至4.7万美元",
+   "summary_zh": "特朗普称美国以导弹、空中与无人机袭击伊朗，规模在现代军事时代罕见，比特币随之下挫。",
+   "ai_analysis": {
+    "impact": "美伊军事冲突升级，加密与风险资产抛售，市场避险情绪升温。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "crypto",
+     "finance"
+    ],
+    "action": "降低风险敞口，关注黄金、原油与加密资产联动。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_guardian",
@@ -599,21 +933,6 @@
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
-   "id": "7ebcc50266b8",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "地缘冲突升级可能推升黄金避险需求、扰动原油供给与航运，并加大债市与外汇波动。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T02:24:40Z",
    "title_zh": "特朗普对伊朗强硬表态，国内权力走弱",
    "summary_zh": "在导弹袭击古巴数日后、民主党控制的国会即将开会前，特朗普以混乱言辞重启对伊朗的战争姿态。一周内轰炸两国或加剧中东地缘风险，推升避险情绪并扰动能源与跨境资本流动。",
    "ai_analysis": {
@@ -628,7 +947,22 @@
     ],
     "action": "增配黄金避险，关注原油与航运风险溢价，对冲外汇与债市波动。"
    },
-   "ai_enriched": true
+   "financial_impact": "地缘冲突升级可能推升黄金避险需求、扰动原油供给与航运，并加大债市与外汇波动。",
+   "ai_enriched": true,
+   "id": "7ebcc50266b8",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "利率与债市",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T02:24:40Z"
   },
   {
    "source": "gh_yahoo",
@@ -817,43 +1151,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-07-01T02:06:00Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
-   "summary": "",
-   "published_at": "2027-01-02T02:01:44Z",
-   "category_hint": "military",
-   "score_hint": 60,
-   "domain": "military",
-   "title_zh": "美参院军事委员会候任主席批评空袭",
-   "summary_zh": "美国参议院军事委员会候任主席公开批评相关空袭行动，显示美内部对军事行动存在分歧。",
-   "ai_analysis": {
-    "impact": "美政策分歧加大，市场对冲突走向预期分化。",
-    "direction": "watch",
-    "cross_domain": [
-     "geopolitics",
-     "politics"
-    ],
-    "action": "跟踪美方表态与国会动向。"
-   },
-   "financial_impact": "政策不确定性上升，避险资产受支撑。",
-   "ai_enriched": true,
-   "id": "34e82d58ee5a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T02:01:44Z"
   },
   {
    "source": "gh_scmp",
@@ -1243,21 +1540,6 @@
    "category_hint": "cyber",
    "score_hint": 85,
    "domain": "cyber",
-   "id": "6f107b622ae4",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "网络安全与金融基础设施",
-    "全球主要股指",
-    "海运运价",
-    "原油与能源"
-   ],
-   "financial_impact": "移动端零交互漏洞可能冲击金融与关键基础设施安全，压低风险偏好并推高网络安全支出。",
-   "retention": "permanent",
-   "signal_level": "high",
-   "expires_at": null,
    "title_zh": "新型d0wnp0ur漏洞利用工具包通过被黑网站无交互攻击iOS 27用户",
    "summary_zh": "iVerify与Report URI发现首个针对iOS 27的已知利用链，攻击者通过Safari浏览器经被入侵网站感染目标，无需用户交互。该漏洞链代号d0wnp0ur，基于sl0pra1n利用链。",
    "ai_analysis": {
@@ -1270,7 +1552,22 @@
     ],
     "action": "排查iOS终端与Safari风险，加强移动端防护与应急响应。"
    },
-   "ai_enriched": true
+   "financial_impact": "移动端零交互漏洞可能冲击金融与关键基础设施安全，压低风险偏好并推高网络安全支出。",
+   "ai_enriched": true,
+   "id": "6f107b622ae4",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "海运运价",
+    "原油与能源"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null
   },
   {
    "source": "gh_nyt",
@@ -1647,44 +1944,6 @@
    "retention": "180d",
    "signal_level": "medium",
    "expires_at": "2027-07-01T01:48:57Z"
-  },
-  {
-   "source": "gh_nyt",
-   "source_name": "NYT World",
-   "title": "Trump says he will hold a news conference Saturday morning.",
-   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
-   "summary": "",
-   "published_at": "2027-01-02T01:48:37Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "特朗普称将于周六上午举行新闻发布会",
-   "summary_zh": "特朗普表示将于周六上午召开新闻发布会，市场关注其政策表态。",
-   "ai_analysis": {
-    "impact": "政策不确定性，关注发布会内容。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "trade",
-     "finance"
-    ],
-    "action": "等待发布会内容，评估关税与地缘政策影响。"
-   },
-   "financial_impact": "政策表态可能引发关税、地缘与市场波动。",
-   "ai_enriched": true,
-   "id": "3f7b1dc86f9e",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T01:48:37Z"
   },
   {
    "source": "gh_nyt",
@@ -2364,10 +2623,10 @@
    "source_name": "Breaking Defense",
    "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
    "url": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
-   "summary": "The strikes reportedly targeted Iran&#8217;s top leader.",
+   "summary": "US Central Command released videos of a MOAB being released over Iran.",
    "published_at": "2027-01-02T00:43:33Z",
    "category_hint": "military",
-   "score_hint": 69,
+   "score_hint": 64,
    "domain": "military",
    "title_zh": "美以对伊朗发动新一轮打击，新年冲突升级",
    "summary_zh": "报道称美以对伊朗发动新一轮空袭，目标据称包括伊朗最高领导人，冲突在新年之际再度升级。",
@@ -2389,9 +2648,8 @@
    "lat": 31.0461,
    "lng": 34.8516,
    "financial_assets": [
-    "海运运价",
-    "原油与能源",
     "黄金与避险",
+    "原油与能源",
     "全球主要股指"
    ],
    "retention": "180d",
@@ -3716,12 +3974,12 @@
   {
    "source": "gh_scmp",
    "source_name": "SCMP",
-   "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
+   "title": "US and Israel launch fresh strikes on Iran, targeting nuclear site",
    "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-   "summary": "The United States and Israel launched a new round of strikes on Iran, sparking explosions across the country on Saturday, including in Tehran. Iran responded by firing retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts were also reported in the United Arab Emirates, Saudi Arabia and Iraq, raising fears of ",
+   "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility and sparking explosions across the country, including in Tehran. Iran responded by firing multiple retaliatory missiles towards Israel, setting off air alert sirens as interceptors were launched. Blasts and missile alerts were also reported",
    "published_at": "2027-01-01T23:20:58Z",
    "category_hint": "trade",
-   "score_hint": 68,
+   "score_hint": 63,
    "domain": "trade",
    "title_zh": "伊朗多地包括德黑兰传出爆炸声",
    "summary_zh": "美伊紧张升级之际，伊朗国家媒体称全国多地发生爆炸，袭击规模与目标尚不明确。",
@@ -3743,7 +4001,6 @@
    "lng": -95.7129,
    "financial_assets": [
     "黄金与避险",
-    "利率与债市",
     "海运运价",
     "原油与能源",
     "外汇市场",
@@ -44203,262 +44460,6 @@
    "retention": "180d",
    "signal_level": "normal",
    "expires_at": "2027-06-29T05:00:19Z"
-  },
-  {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Offshore wind developers threaten to cancel or delay European projects",
-   "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
-   "summary": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
-   "published_at": "2026-12-31T05:00:19Z",
-   "category_hint": "finance",
-   "score_hint": 54,
-   "domain": "finance",
-   "title_zh": "海上风电开发商威胁取消或推迟欧洲项目",
-   "summary_zh": "BP、道达尔等此前获得开发权的公司因成本飙升正重新评估项目。",
-   "ai_analysis": {
-    "impact": "欧洲可再生能源投资放缓，能源转型节奏受扰。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "关注能源企业资本开支与项目风险。"
-   },
-   "financial_impact": "成本上升或影响能源企业盈利与欧洲股指。",
-   "ai_enriched": true,
-   "id": "8a9e83671685",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T05:00:19Z"
-  },
-  {
-   "source": "gh_ft",
-   "source_name": "Financial Times",
-   "title": "Activist short sellers enjoy revival as AI trade unravels",
-   "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-   "summary": "Biggest fall since 2022 in shares of companies targeted by campaigners",
-   "published_at": "2026-12-31T05:00:09Z",
-   "category_hint": "finance",
-   "score_hint": 63,
-   "domain": "finance",
-   "title_zh": "AI交易瓦解之际，激进做空者迎来复兴",
-   "summary_zh": "被做空公司股价出现2022年以来最大跌幅。",
-   "ai_analysis": {
-    "impact": "市场下行压力加大，个股尾部风险上升。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "警惕做空目标个股，控制杠杆与集中度。"
-   },
-   "financial_impact": "做空活动升温加剧股指与AI半导体板块波动。",
-   "ai_enriched": true,
-   "id": "5d1dc3ccd859",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T05:00:09Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Antonio Guterres bids farewell as the UN Secretary-General",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-   "summary": "Antonio Guterres bids farewell as the UN Secretary-General",
-   "published_at": "2026-12-31T04:54:22Z",
-   "category_hint": "military",
-   "score_hint": 50,
-   "domain": "military",
-   "title_zh": "古特雷斯告别联合国秘书长任期",
-   "summary_zh": "安东尼奥·古特雷斯结束联合国秘书长任期。",
-   "ai_analysis": {
-    "impact": "多边治理过渡期，地缘协调能力或受关注。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注继任者对多边政策的影响。"
-   },
-   "financial_impact": "联合国领导层更替对避险与全球股指影响有限。",
-   "ai_enriched": true,
-   "id": "f72bce026c28",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T04:54:22Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Malaysia’s Umno sets January 9 showdown, defying Anwar and testing the king",
-   "url": "https://www.scmp.com/week-asia/politics/article/3379897/malaysias-umno-sets-jan-9-showdown-defying-anwar-and-testing-king",
-   "summary": "Malaysia’s Umno is seeking greater leverage over Prime Minister Anwar Ibrahim by delaying its decision on his cabinet reshuffle, in a move analysts say reflects party president Ahmad Zahid Hamidi’s fight for political survival. The United Malays National Organisation (Umno) announced on Wednesday that it would leave the final decision to a special general as",
-   "published_at": "2026-12-31T04:52:42Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "马来西亚巫统定于1月9日摊牌，挑战安瓦尔与王室",
-   "summary_zh": "巫统推迟对安瓦尔内阁改组的决定，以争取更大政治筹码，分析人士认为这反映党主席扎希德的政治生存之战，最终决定将交由特别大会。",
-   "ai_analysis": {
-    "impact": "执政联盟稳定性受考验，政策连续性存疑。",
-    "direction": "watch",
-    "cross_domain": [
-     "politics",
-     "finance"
-    ],
-    "action": "跟踪1月9日特别大会结果及林吉特波动。"
-   },
-   "financial_impact": "政治不确定性可能影响马来西亚林吉特与股市情绪。",
-   "ai_enriched": true,
-   "id": "9f73a21c2eb3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T04:52:42Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Fire breaks out at Fanling village warehouse, over 20 residents nearby evacuated",
-   "url": "https://www.scmp.com/news/hong-kong/article/3379896/fire-breaks-out-fanling-village-warehouse-over-20-residents-nearby-evacuated",
-   "summary": "A fire has broken out at a village warehouse in Hong Kong’s Fanling, reportedly triggering explosions as more than 20 residents were evacuated from the surrounding area. The Fire Services Department received reports at 10.58am on Thursday that a fire had broken out at a warehouse at Kwan Tei North village in Fanling, sending up billowing dark smoke. Firefigh",
-   "published_at": "2026-12-31T04:50:42Z",
-   "category_hint": "trade",
-   "score_hint": 63,
-   "domain": "trade",
-   "title_zh": "香港粉岭村仓库起火，逾20名居民疏散",
-   "summary_zh": "香港粉岭军地北村一处仓库发生火灾并传出爆炸声，消防处接报后赶赴现场，浓烟滚滚，周边逾20名居民被疏散。",
-   "ai_analysis": {
-    "impact": "短期扰动周边仓储物流，需关注是否涉及危险品。",
-    "direction": "watch",
-    "cross_domain": [
-     "logistics",
-     "finance"
-    ],
-    "action": "关注火情进展及对周边仓储物流的影响。"
-   },
-   "financial_impact": "局部事件对区域物流与保险影响有限。",
-   "ai_enriched": true,
-   "id": "70fd372586a2",
-   "place": "Hong Kong",
-   "region": "East Asia",
-   "lat": 22.3193,
-   "lng": 114.1694,
-   "financial_assets": [
-    "黄金与避险",
-    "海运运价",
-    "原油与能源",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T04:50:42Z"
-  },
-  {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-   "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island na",
-   "published_at": "2026-12-31T04:49:39Z",
-   "category_hint": "trade",
-   "score_hint": 58,
-   "domain": "trade",
-   "title_zh": "古巴总统誓言绝不屈服，多国领导人谴责特朗普空袭",
-   "summary_zh": "迪亚斯-卡内尔称对哈瓦那的袭击“荒谬”，古巴不构成威胁；美方行动遭国际批评。",
-   "ai_analysis": {
-    "impact": "关注外汇市场与全球股指。",
-    "direction": "risk-up",
-    "cross_domain": [
-     "trade",
-     "military",
-     "finance"
-    ],
-    "action": "监测古巴危机升级及制裁、资本流动变化。"
-   },
-   "financial_impact": "或影响外汇、跨境资本流动与风险偏好。",
-   "ai_enriched": true,
-   "id": "c48be65b5e37",
-   "place": "Cuba",
-   "region": "Americas",
-   "lat": 21.5218,
-   "lng": -77.7812,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T04:49:39Z"
-  },
-  {
-   "source": "gh_coindesk",
-   "source_name": "CoinDesk",
-   "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-   "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
-   "published_at": "2026-12-31T04:39:51Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "title_zh": "比特币升破5.1万美元，ZEC与DASH领涨",
-   "summary_zh": "Zcash与DASH领涨，尽管鹰派美联储会议纪要推升美元。",
-   "ai_analysis": {
-    "impact": "加密市场情绪回暖，但美元走强构成压制。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注美联储纪要后美元走势与加密资产波动。"
-   },
-   "financial_impact": "加密资产波动影响外汇与股指，关注利率与债市。",
-   "ai_enriched": true,
-   "id": "36a462f93964",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T04:39:51Z"
   }
  ]
 }

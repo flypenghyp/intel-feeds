@@ -1,10 +1,11 @@
 {
- "generated_at": "2027-01-02T07:52:24Z",
+ "generated_at": "2027-01-02T08:00:57Z",
  "count": 1200,
- "fresh": 732,
- "ok_sources": 38,
+ "fresh": 692,
+ "ok_sources": 37,
  "errors": [
-  "MIT Tech Review: not well-formed (invalid token): line 262, column 245"
+  "MIT Tech Review: not well-formed (invalid token): line 262, column 245",
+  "GDACS: The read operation timed out"
  ],
  "sources_meta": [
   {
@@ -273,9 +274,9 @@
    "domain": "weather",
    "url": "https://www.gdacs.org/xml/rss.xml",
    "homepage": "https://www.gdacs.org",
-   "status": "ok",
-   "count": 40,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "The read operation timed out"
   },
   {
    "id": "gh_reliefweb",
@@ -510,6 +511,80 @@
  ],
  "items": [
   {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Last 9 of 17 defendants in fatal Kowloon Peak landslide case charged, denied bail",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380118/last-9-17-defendants-fatal-kowloon-peak-landslide-case-charged-denied-bail",
+   "summary": "Seven domestic helpers and two mainland Chinese men are the last of 17 people to face charges for allegedly breaking immigration rules in connection with a fatal landslide at a Kowloon Peak construction site. As of Saturday, prosecutors have charged all 17 people who were arrested over the case. The alleged breaches came to light after a 50-year-old mainland",
+   "published_at": "2027-01-02T07:54:49Z",
+   "category_hint": "trade",
+   "score_hint": 54,
+   "domain": "trade",
+   "id": "811e3bd2f85e",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "属本地司法与入境执法事件，对关税预期及跨境资本流动影响有限。",
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T07:54:49Z",
+   "title_zh": "九龙峰致命山泥倾泻案：17名被告中最后9人被起诉并拒保释",
+   "summary_zh": "7名家庭佣工及2名内地男子成为该案17名被告中的最后一批，涉嫌与九龙峰建筑工地致命山泥倾泻相关的违反入境规定行为。截至周六，检方已对全部17名被捕者提出起诉。相关涉嫌违规行为在一名50岁内地男子事件后曝光。",
+   "ai_analysis": {
+    "impact": "低；主要影响香港本地劳工与入境合规监管，对金融市场影响有限。",
+    "direction": "watch",
+    "cross_domain": [
+     "trade",
+     "labor"
+    ],
+    "action": "关注香港入境执法与建筑工地合规审查是否趋严，评估对本地建筑及外劳用工成本的影响。"
+   },
+   "ai_enriched": true
+  },
+  {
+   "source": "gh_scmp",
+   "source_name": "SCMP",
+   "title": "Why fresh US-Israel strikes on Iran risk a forever war under an unreined Trump",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
+   "summary": "The US and Israel’s renewed war against Iran has driven an already war-torn Middle East further into chaos at the start of 2027, with one analyst warning of a widening geopolitical confrontation amid fears of an open-ended conflict. The strikes, which began in the early hours of Saturday local time, targeted the bunker of Iran’s Supreme Leader Mojtaba Khamen",
+   "published_at": "2027-01-02T07:52:26Z",
+   "category_hint": "trade",
+   "score_hint": 58,
+   "domain": "trade",
+   "id": "ae8a81e0dc33",
+   "place": "Israel",
+   "region": "Middle East",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "financial_assets": [
+    "黄金与避险",
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "financial_impact": "避险需求上升，推升黄金与油价，扰动全球股指与外汇市场。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T07:52:26Z",
+   "title_zh": "美以再度空袭伊朗，恐演变为无约束特朗普治下的“永久战争”",
+   "summary_zh": "美以对伊朗重启军事打击，使本已战乱的中东在2027年初进一步陷入混乱。分析人士警告地缘对抗可能扩大，担忧冲突无休止。空袭于当地时间周六凌晨开始，目标包括伊朗最高领袖穆杰塔巴·哈梅内伊的掩体。",
+   "ai_analysis": {
+    "impact": "高；中东冲突升级推升避险情绪与能源风险溢价，压制风险资产。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "geopolitics"
+    ],
+    "action": "增配黄金等避险资产，关注原油与航运风险溢价，对全球股指保持防御。"
+   },
+   "ai_enriched": true
+  },
+  {
    "source": "gh_bbc",
    "source_name": "BBC World",
    "title": "What we know about US and Israel's latest strikes on Iran",
@@ -551,10 +626,10 @@
   {
    "source": "gh_guardian",
    "source_name": "Guardian World",
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social",
-   "published_at": "2027-01-02T07:27:53Z",
+   "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, sayin",
+   "published_at": "2027-01-02T07:41:02Z",
    "category_hint": "trade",
    "score_hint": 63,
    "domain": "trade",
@@ -585,6 +660,44 @@
    "retention": "permanent",
    "signal_level": "high",
    "expires_at": null
+  },
+  {
+   "source": "gh_aljazeera",
+   "source_name": "Al Jazeera",
+   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.",
+   "published_at": "2027-01-02T07:40:24Z",
+   "category_hint": "military",
+   "score_hint": 60,
+   "domain": "military",
+   "id": "f96cba1b85d0",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "financial_impact": "冲突升级风险推升黄金与原油，扰动全球股指。",
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T07:40:24Z",
+   "title_zh": "佩泽希齐扬：美以“野蛮侵略”不会迫使伊朗屈服",
+   "summary_zh": "伊朗总统马苏德·佩泽希齐扬谴责美以对伊朗全境的新一轮袭击，并誓言作出“毁灭性”回应。",
+   "ai_analysis": {
+    "impact": "高；伊朗强硬回应增加冲突扩大与能源供应中断风险。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "military",
+     "energy",
+     "geopolitics"
+    ],
+    "action": "跟踪伊朗报复行动与霍尔木兹海峡航运风险，维持避险与能源对冲。"
+   },
+   "ai_enriched": true
   },
   {
    "source": "gh_nyt",
@@ -633,20 +746,6 @@
    "category_hint": "military",
    "score_hint": 50,
    "domain": "military",
-   "id": "37d5735d75ad",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "无直接金融影响；体育赛事结果通常不传导至黄金、原油或股指。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T07:13:47Z",
    "title_zh": "文班亚马闪耀，马刺豪取八连胜；詹姆斯创NBA历史",
    "summary_zh": "文班亚马砍下24分，马刺大胜奇才；詹姆斯在76人击败雄鹿的比赛中打破自己保持的联盟纪录。该条目归类为军事，但内容实为NBA赛事，与地缘冲突无直接关联。",
    "ai_analysis": {
@@ -658,7 +757,21 @@
     ],
     "action": "核实分类标签，剔除误标条目，避免误判为地缘风险信号。"
    },
-   "ai_enriched": true
+   "financial_impact": "无直接金融影响；体育赛事结果通常不传导至黄金、原油或股指。",
+   "ai_enriched": true,
+   "id": "37d5735d75ad",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T07:13:47Z"
   },
   {
    "source": "gh_nyt",
@@ -781,20 +894,6 @@
    "category_hint": "military",
    "score_hint": 60,
    "domain": "military",
-   "id": "4a78d1d770fb",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "financial_impact": "避险需求上升，黄金与美债受支撑；原油风险溢价与航运扰动加大，全球股指承压。",
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-07-01T07:00:26Z",
    "title_zh": "穆杰塔巴·哈梅内伊是谁：美以战争下的伊朗最高领袖",
    "summary_zh": "穆杰塔巴·哈梅内伊接替其父阿里·哈梅内伊，后者在美以联合袭击中遇刺身亡。伊朗权力交接与美以冲突升级，构成中东地缘风险事件。",
    "ai_analysis": {
@@ -807,7 +906,21 @@
     ],
     "action": "增配黄金等避险资产，对冲原油与航运风险，密切跟踪伊朗局势与霍尔木兹海峡动态。"
    },
-   "ai_enriched": true
+   "financial_impact": "避险需求上升，黄金与美债受支撑；原油风险溢价与航运扰动加大，全球股指承压。",
+   "ai_enriched": true,
+   "id": "4a78d1d770fb",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "黄金与避险",
+    "原油与能源",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "medium",
+   "expires_at": "2027-07-01T07:00:26Z"
   },
   {
    "source": "gh_aljazeera",
@@ -2529,19 +2642,6 @@
    "category_hint": "finance",
    "score_hint": 54,
    "domain": "finance",
-   "id": "ce11e60d849b",
-   "place": "Iran",
-   "region": "Middle East",
-   "lat": 32.4279,
-   "lng": 53.688,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "政策不确定性可能扰动股指与外汇，美元与美债波动加大。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-07-01T03:53:24Z",
    "title_zh": "国会对决特朗普：博弈开始",
    "summary_zh": "从伊朗议题到弹劾，民主党与总统之间即将爆发的一系列争端。美国政治不确定性上升，可能影响政策连续性与市场情绪。",
    "ai_analysis": {
@@ -2553,7 +2653,20 @@
     ],
     "action": "关注国会与白宫争端进展，控制股指与外汇敞口，留意政策与制裁相关信号。"
    },
-   "ai_enriched": true
+   "financial_impact": "政策不确定性可能扰动股指与外汇，美元与美债波动加大。",
+   "ai_enriched": true,
+   "id": "ce11e60d849b",
+   "place": "Iran",
+   "region": "Middle East",
+   "lat": 32.4279,
+   "lng": 53.688,
+   "financial_assets": [
+    "外汇市场",
+    "全球主要股指"
+   ],
+   "retention": "180d",
+   "signal_level": "normal",
+   "expires_at": "2027-07-01T03:53:24Z"
   },
   {
    "source": "gh_ft",
@@ -43869,224 +43982,6 @@
    "expires_at": null
   },
   {
-   "source": "gh_guardian",
-   "source_name": "Guardian World",
-   "title": "Scientists taking ingenious steps in search for aliens",
-   "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-   "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings. “Sometimes I think the surest sign that intelligent life exists elsewhere in the universe is that none of it has ",
-   "published_at": "2026-12-31T08:00:45Z",
-   "category_hint": "trade",
-   "score_hint": 53,
-   "domain": "trade",
-   "title_zh": "科学家以创新手段搜寻外星生命",
-   "summary_zh": "外星生命搜寻长期依赖射电信号，专家现转向寻找异常事件等新方法。",
-   "ai_analysis": {
-    "impact": "无直接金融影响。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade"
-    ],
-    "action": "无需特别操作，仅作信息跟踪。"
-   },
-   "financial_impact": "属科普信息，对市场影响有限；关注利率与债市、外汇市场、全球主要股指。",
-   "ai_enriched": true,
-   "id": "d16f68aadb2d",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "利率与债市",
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T08:00:45Z"
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "SCMP Plus previews what’s ahead in 2027",
-   "url": "https://www.scmp.com/plus/news/china/politics/article/3376731/scmp-plus-previews-whats-ahead-2027",
-   "summary": "Subscribers: The Daily Pulse will not be published on Friday, January 1, New Year’s Day. We resume publication on Monday, January 4. Happy New Year! The biggest event on China’s calendar next year is the national congress of the Communist Party, to be held in the second half of the year, which will bring a reshuffling of its leadership and is expected to see",
-   "published_at": "2026-12-31T08:00:09Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "南华早报前瞻2027年重大事件",
-   "summary_zh": "南华早报预告2027年看点，中国下半年将召开党代会并进行领导层调整。",
-   "ai_analysis": {
-    "impact": "党代会与领导层调整或带来政策不确定性。",
-    "direction": "watch",
-    "cross_domain": [
-     "trade",
-     "finance"
-    ],
-    "action": "跟踪党代会时间表与政策信号。"
-   },
-   "financial_impact": "政策预期可能影响跨境资本流动；关注外汇市场、全球主要股指。",
-   "ai_enriched": true,
-   "id": "0580d2ab1c7e",
-   "place": "China",
-   "region": "East Asia",
-   "lat": 35.8617,
-   "lng": 104.1954,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T08:00:09Z"
-  },
-  {
-   "source": "gh_aljazeera",
-   "source_name": "Al Jazeera",
-   "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-   "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-   "published_at": "2026-12-31T07:55:36Z",
-   "category_hint": "military",
-   "score_hint": 55,
-   "domain": "military",
-   "title_zh": "网络侦探追查AI生成作品引发文坛震动",
-   "summary_zh": "AI检测工具标记大量短篇小说与诗歌，引发文学界分歧。",
-   "ai_analysis": {
-    "impact": "AI生成内容版权与检测争议升温。",
-    "direction": "watch",
-    "cross_domain": [
-     "military",
-     "finance"
-    ],
-    "action": "关注AI内容监管与版权政策进展。"
-   },
-   "financial_impact": "AI内容监管讨论可能影响科技板块情绪；关注利率与债市、黄金与避险、原油与能源、全球主要股指。",
-   "ai_enriched": true,
-   "id": "813f5664078f",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "利率与债市",
-    "黄金与避险",
-    "原油与能源",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "medium",
-   "expires_at": "2027-06-29T07:55:36Z"
-  },
-  {
-   "source": "gh_yahoo",
-   "source_name": "Yahoo Finance",
-   "title": "Nvidia, Micron and Others Are “About Two-Thirds of the Expected Earnings Growth” in the S&P 500, per Dan Nathan",
-   "url": "https://www.tikr.com/blog/nvidia-micron-and-others-are-about-two-thirds-of-the-expected-earnings-growth-in-the-sp-500-per-dan-nathan?ref=yahoofinance&tlnk=yf-261231-cgm54694&.tsrc=rss",
-   "summary": "Key TakeawaysDan Nathan said on the RiskReversal Pod that Nvidia, Micron and a few other stocks make up about two-thirds of the S&P 500’s expected earnings growth. Whether the real share is two-thirds or the roughly half other strategists cite, S&P 500 holders are leaning hard on memory prices.",
-   "published_at": "2026-12-31T07:55:31Z",
-   "category_hint": "finance",
-   "score_hint": 55,
-   "domain": "finance",
-   "title_zh": "丹·内森称，英伟达、美光等公司占标普500指数预期盈利增长的“约三分之二”",
-   "summary_zh": "要点：丹·内森在RiskReversal播客上表示，英伟达、美光及其他少数股票占标普500指数预期盈利增长的约三分之二。无论实际份额是三分之二还是其他策略师所说的约一半，标普500指数持有者都高度依赖内存价格。",
-   "ai_analysis": {
-    "impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
-   },
-   "financial_impact": "金融市场信号可能传导至股指、利率与外汇；关注外汇市场、全球主要股指、利率与债市（全球）。",
-   "id": "4431de9f319a",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指",
-    "利率与债市",
-    "AI 与半导体"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T07:55:31Z",
-   "ai_enriched": false
-  },
-  {
-   "source": "gh_scmp",
-   "source_name": "SCMP",
-   "title": "Mahathir still mourns wife, hopes Malaysia gets courageous leaders in 2027",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379930/mahathir-still-mourns-wife-hopes-malaysia-gets-courageous-leaders-2027",
-   "summary": "Former Malaysian prime minister Mahathir Mohamad on Thursday said he was still coming to terms with the loss of his wife, Siti Hasmah Mohamad Ali, as he looked ahead to the new year. Mahathir said 2026 had left a profound personal impact on him and expressed gratitude to Malaysians for their continued prayers for his late wife, who died on September 28 aged ",
-   "published_at": "2026-12-31T07:53:53Z",
-   "category_hint": "trade",
-   "score_hint": 48,
-   "domain": "trade",
-   "title_zh": "马哈蒂尔悼念亡妻，寄望马来西亚2027年出现有勇气的领导人",
-   "summary_zh": "马来西亚前总理马哈蒂尔表示仍在适应妻子西蒂·哈斯玛去世后的生活，并展望新年，称2026年对其个人影响深远，感谢马来西亚民众持续为其亡妻祈祷。",
-   "ai_analysis": {
-    "impact": "对市场直接影响有限，但可能影响马来西亚政策连续性预期。",
-    "direction": "watch",
-    "cross_domain": [
-     "finance"
-    ],
-    "action": "关注马来西亚政局与政策信号，暂不调整仓位。"
-   },
-   "financial_impact": "政治人物表态或影响政策预期与跨境资本流动，关注外汇与股指。",
-   "ai_enriched": true,
-   "id": "3e370b95bab3",
-   "place": null,
-   "region": null,
-   "lat": null,
-   "lng": null,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T07:53:53Z"
-  },
-  {
-   "source": "gh_investing",
-   "source_name": "Investing.com",
-   "title": "Saudi Aramco cuts January propane, butane prices after five months of increases",
-   "url": "https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500",
-   "summary": "",
-   "published_at": "2026-12-31T07:52:53Z",
-   "category_hint": "finance",
-   "score_hint": 51,
-   "domain": "finance",
-   "id": "075302d4cd45",
-   "place": "Saudi Arabia",
-   "region": "Middle East",
-   "lat": 23.8859,
-   "lng": 45.0792,
-   "financial_assets": [
-    "外汇市场",
-    "全球主要股指"
-   ],
-   "financial_impact": "液化气价格下调可能影响能源与化工成本；关注外汇市场、全球主要股指。",
-   "retention": "180d",
-   "signal_level": "normal",
-   "expires_at": "2027-06-29T07:52:53Z",
-   "title_zh": "沙特阿美在连涨五个月后下调1月丙烷、丁烷价格",
-   "summary_zh": "沙特阿美在连续五个月上调后，下调1月丙烷和丁烷价格。",
-   "ai_analysis": {
-    "impact": "中东液化气价格回落，化工成本压力缓解。",
-    "direction": "risk-down",
-    "cross_domain": [
-     "finance",
-     "trade"
-    ],
-    "action": "跟踪液化气价格对化工与航运成本的影响。"
-   },
-   "ai_enriched": true
-  },
-  {
    "source": "gh_cisa_adv",
    "source_name": "CISA Advisories",
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -44484,6 +44379,115 @@
    "financial_assets": [
     "网络安全与金融基础设施",
     "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_adv",
+   "source_name": "CISA Advisories",
+   "title": "Oxford Instruments Imaris Viewer",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer =11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access",
+   "published_at": "",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "title_zh": "Oxford Instruments Imaris Viewer 漏洞",
+   "summary_zh": "成功利用这些漏洞可能使攻击者泄露信息并执行任意代码。受影响版本为 Imaris Viewer 11.01，CVSS 评分 7.8。",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+   "id": "cbc26c00e41a",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_adv",
+   "source_name": "CISA Advisories",
+   "title": "LPD-MAX LPD-503",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function",
+   "published_at": "",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "title_zh": "LPD-MAX LPD-503 漏洞",
+   "summary_zh": "成功利用该漏洞可能使未认证攻击者查看并修改设备的网络和 Modbus 配置。受影响版本为 LPD-503 全部版本，CVSS 评分 9.8。",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指（全球）。",
+   "id": "0b45e1f95ce7",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指"
+   ],
+   "retention": "permanent",
+   "signal_level": "high",
+   "expires_at": null,
+   "ai_enriched": false
+  },
+  {
+   "source": "gh_cisa_adv",
+   "source_name": "CISA Advisories",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability ",
+   "published_at": "",
+   "category_hint": "cyber",
+   "score_hint": 95,
+   "domain": "cyber",
+   "title_zh": "西门子SIMATIC S7 PLC Web服务器",
+   "summary_zh": "SIMATIC S7-1500设备的集成Web服务器存在多个漏洞，可使远程攻击者通过活动会话保留未授权访问，或通过跨站请求伪造执行非预期的PLC变量写入。成功利用可能危及机密性、完整性和可用性。",
+   "ai_analysis": {
+    "impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
+    "direction": "risk-up",
+    "cross_domain": [
+     "cyber",
+     "finance"
+    ],
+    "action": "持续跟踪官方通报与市场价格反应，核验是否升级为跨领域冲击。"
+   },
+   "financial_impact": "网络事件可能冲击关键基础设施与风险偏好；关注网络安全与金融基础设施、全球主要股指、利率与债市（全球）。",
+   "id": "04a7cf3ac94c",
+   "place": null,
+   "region": null,
+   "lat": null,
+   "lng": null,
+   "financial_assets": [
+    "网络安全与金融基础设施",
+    "全球主要股指",
+    "利率与债市"
    ],
    "retention": "permanent",
    "signal_level": "high",
